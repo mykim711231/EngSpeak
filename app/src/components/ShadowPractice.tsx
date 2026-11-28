@@ -1,12 +1,12 @@
 import { useState } from 'react';
 import { MAX_RECORDING_SECONDS, useShadowRecording } from '../hooks/useShadowRecording';
-import type { Turn } from '../types/lesson';
+import type { ListeningItem } from '../lib/listeningTargets';
 import Icon from './Icon';
 
 const control = 'inline-flex min-h-9 items-center gap-1.5 rounded-full border px-3 py-1.5 text-sm font-semibold disabled:opacity-50';
 
 export default function ShadowPractice({ turns, active, done, onDone }: {
-  turns: Turn[];
+  turns: ListeningItem[];
   active: boolean;
   done: boolean;
   onDone: () => void;

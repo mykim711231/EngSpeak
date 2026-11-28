@@ -1,5 +1,5 @@
 import { useProgressStore, type ProgressData } from '../stores/useProgressStore';
-import { useReviewStore, type ReviewItem } from '../stores/useReviewStore';
+import { REVIEW_MODES, useReviewStore, type ReviewItem } from '../stores/useReviewStore';
 import { KOREAN_AUDIO_DEFAULTS, useSettingsStore, type SettingsData } from '../stores/useSettingsStore';
 import { sentenceMarkVolume, type SentenceMark } from './sentenceMarks';
 
@@ -78,7 +78,12 @@ function readReview(value: unknown): ReviewItem[] {
     const { en, ko, at } = item;
     if (!lessonId(item.lessonId) || typeof en !== 'string' || !en.trim() || typeof ko !== 'string' || !ko.trim()) invalid();
     if (typeof at !== 'number' || !Number.isFinite(at) || at < 0) invalid();
-    return { lessonId: item.lessonId, en, ko, at };
+    const saved = item.passed === undefined ? {} : object(item.passed);
+    const passed: ReviewItem['passed'] = {};
+    for (const mode of REVIEW_MODES) {
+      if (saved[mode] === true) passed[mode] = true;
+    }
+    return { lessonId: item.lessonId, en, ko, at, passed };
   });
 }
 

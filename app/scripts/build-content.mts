@@ -261,7 +261,7 @@ for (let vol = 1; vol <= 12; vol++) {
   total += lessons.length;
   console.log(`vol${vol}: ${lessons.length} lessons`);
 }
-writeVocabularyTopics(ROOT, meta);
+writeVocabularyTopics(ROOT, volumes.flat());
 writeFileSync(join(OUT, 'lessons-meta.json'), JSON.stringify(meta));
 writeFileSync(join(OUT, 'word-index.json'), JSON.stringify(Object.fromEntries(words)));
 writeFileSync(join(OUT, 'common-words.json'), JSON.stringify(readCommonWords(join(ROOT, 'Doc', 'Dictionary', 'common-words.md'))));

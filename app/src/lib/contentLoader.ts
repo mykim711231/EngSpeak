@@ -1,4 +1,4 @@
-import type { Lesson, LessonMeta } from '../types/lesson';
+import type { Lesson, LessonMeta, VocabularyGroup } from '../types/lesson';
 
 const B = import.meta.env.BASE_URL;
 const cache = new Map<number, Lesson[]>();
@@ -31,4 +31,13 @@ export async function loadLesson(id: string): Promise<Lesson | null> {
   if (!m) return null;
   const rows = await loadVolume(Number(m[1]));
   return rows.find((l) => l.id === id) ?? null;
+}
+
+let vocabularyGroups: Promise<Record<string, VocabularyGroup[]>> | undefined;
+export async function loadVocabularyGroups(id: string): Promise<VocabularyGroup[]> {
+  vocabularyGroups ??= fetch(`${B}data/vocabulary-groups.json`).then((response) => {
+    if (!response.ok) throw new Error('Could not load vocabulary groups.');
+    return response.json() as Promise<Record<string, VocabularyGroup[]>>;
+  }).catch((error) => { vocabularyGroups = undefined; throw error; });
+  return (await vocabularyGroups)[id] ?? [];
 }

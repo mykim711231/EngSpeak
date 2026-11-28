@@ -8,7 +8,7 @@ export const LISTENING_TARGETS = [
 ] as const;
 
 export type ListeningTarget = typeof LISTENING_TARGETS[number][0];
-type ListeningItem = { en: string; ko: string; chunks: string[]; speaker?: Turn['speaker'] };
+export type ListeningItem = { en: string; ko: string; chunks: string[]; speaker?: Turn['speaker'] };
 
 export function targetLines(lesson: Lesson, target: ListeningTarget): ListeningItem[] {
   if (target === 'basic' || target === 'applied') return lesson.dialogs.find((dialog) => dialog.kind === target)?.turns ?? [];

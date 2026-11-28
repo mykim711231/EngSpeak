@@ -5,7 +5,9 @@ import { speak, stopSpeak } from '../lib/tts';
 import { useProgressStore } from '../stores/useProgressStore';
 import { useReviewStore } from '../stores/useReviewStore';
 import { useSettingsStore } from '../stores/useSettingsStore';
-import type { Lesson, Turn } from '../types/lesson';
+import type { Lesson } from '../types/lesson';
+import { LISTENING_TARGETS, targetLines, type ListeningItem, type ListeningTarget } from '../lib/listeningTargets';
+import ListeningTargetSelector from '../components/ListeningTargetSelector';
 import Icon from '../components/Icon';
 import ShadowPractice from '../components/ShadowPractice';
 
@@ -22,7 +24,7 @@ export default function MasteryPage() {
   const [meta, setMeta] = useState<Awaited<ReturnType<typeof loadMeta>>>([]);
   const id = params.get('id') ?? meta[0]?.id ?? '';
   const [lesson, setLesson] = useState<Lesson | null | undefined>(undefined);
-  const [target, setTarget] = useState<'basic' | 'applied'>('basic');
+  const [target, setTarget] = useState<ListeningTarget>('basic');
   const [stage, setStage] = useState<Stage>(0);
   const [quiz, setQuiz] = useState<{ correct: number; total: number } | null>(null);
   const [recall, setRecall] = useState<{ correct: number; total: number } | null>(null);
@@ -49,10 +51,10 @@ export default function MasteryPage() {
     return () => { active = false; stopSpeak(); };
   }, [id, reset]);
 
-  const dialog = lesson?.dialogs.find((d) => d.kind === target);
-  const turns = dialog?.turns ?? [];
+  const turns = useMemo(() => lesson ? targetLines(lesson, target) : [], [lesson, target]);
+  const targetLabel = LISTENING_TARGETS.find(([value]) => value === target)?.[1];
 
-  const changeTarget = (next: 'basic' | 'applied') => {
+  const changeTarget = (next: ListeningTarget) => {
     if (next === target) return;
     setTarget(next);
     reset();
@@ -92,16 +94,8 @@ export default function MasteryPage() {
         </label>
       </div>
 
-      <div role="group" aria-label="학습 대상" className="flex gap-2">
-        {(['basic', 'applied'] as const).map((k) => (
-          <button key={k} type="button" aria-pressed={target === k} onClick={() => changeTarget(k)}
-            disabled={!lesson.dialogs.some((d) => d.kind === k && d.turns.length)}
-            className={`flex-1 rounded-full border px-3 py-2 text-sm font-semibold disabled:opacity-40 ${target === k ? 'border-brand bg-brand text-white' : 'border-slate-200 bg-white text-slate-600'}`}>
-            {k === 'basic' ? '기본 대화' : '응용 대화'}
-          </button>
-        ))}
-      </div>
-      <p className="text-xs text-slate-500">{target === 'basic' ? '기본 대화' : '응용 대화'} · {turns.length}문장</p>
+      <ListeningTargetSelector value={target} onChange={changeTarget} enabled={(value) => targetLines(lesson, value).length > 0} />
+      <p className="text-xs text-slate-500">{targetLabel} · {turns.length}문장</p>
 
       <ol className="grid grid-cols-3 gap-1" aria-label="진행 단계">
         {STAGES.map((s, i) => (
@@ -110,7 +104,8 @@ export default function MasteryPage() {
         ))}
       </ol>
 
-      {stage === 0 && <Quiz key={`${lesson.id}:${target}:quiz`} turns={turns} onDone={(r) => setQuiz(r)} />}
+      {stage === 0 && <Quiz key={`${lesson.id}:${target}:quiz`} turns={turns}
+        onWrong={(t) => review.add({ lessonId: lesson.id, en: t.en, ko: t.ko })} onDone={(r) => setQuiz(r)} />}
       {stage === 1 && <Recall key={`${lesson.id}:${target}:recall`} turns={turns} onWrong={(t) => review.add({ lessonId: lesson.id, en: t.en, ko: t.ko })} onDone={(r) => setRecall(r)} />}
       <ShadowPractice key={`${lesson.id}:${target}:shadow`} turns={turns} active={stage === 2} done={shadowDone} onDone={() => setShadowDone(true)} />
 
@@ -128,7 +123,7 @@ export default function MasteryPage() {
   );
 }
 
-function Quiz({ turns, onDone }: { turns: Turn[]; onDone: (r: { correct: number; total: number }) => void }) {
+function Quiz({ turns, onWrong, onDone }: { turns: ListeningItem[]; onWrong: (turn: ListeningItem) => void; onDone: (r: { correct: number; total: number }) => void }) {
   const rate = useSettingsStore((s) => s.rate);
   const voiceUri = useSettingsStore((s) => s.voiceUri);
   const questions = useMemo(() => {
@@ -151,6 +146,7 @@ function Quiz({ turns, onDone }: { turns: Turn[]; onDone: (r: { correct: number;
     if (picked) return;
     setPicked(opt);
     if (opt === q.turn.ko) setCorrect((n) => n + 1);
+    else onWrong(q.turn);
   };
   const next = () => {
     if (i + 1 >= questions.length) onDone({ correct, total: questions.length });
@@ -175,7 +171,7 @@ function Quiz({ turns, onDone }: { turns: Turn[]; onDone: (r: { correct: number;
   );
 }
 
-function Recall({ turns, onWrong, onDone }: { turns: Turn[]; onWrong: (t: Turn) => void; onDone: (r: { correct: number; total: number }) => void }) {
+function Recall({ turns, onWrong, onDone }: { turns: ListeningItem[]; onWrong: (t: ListeningItem) => void; onDone: (r: { correct: number; total: number }) => void }) {
   const cards = useMemo(() => shuffle(turns), [turns]);
   const rate = useSettingsStore((s) => s.rate);
   const voiceUri = useSettingsStore((s) => s.voiceUri);

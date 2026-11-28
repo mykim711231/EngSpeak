@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { loadLesson, loadMeta } from '../lib/contentLoader';
 import { LISTENING_TARGETS, targetLines, type ListeningTarget } from '../lib/listeningTargets';
+import ListeningTargetSelector from '../components/ListeningTargetSelector';
 import { speakAsync, speakKorean, stopSpeak } from '../lib/tts';
 import { today, useProgressStore } from '../stores/useProgressStore';
 import { useSettingsStore } from '../stores/useSettingsStore';
@@ -21,7 +22,6 @@ const mmss = (seconds: number) => {
   const whole = Math.max(0, Math.ceil(seconds));
   return `${String(Math.floor(whole / 60)).padStart(2, '0')}:${String(whole % 60).padStart(2, '0')}`;
 };
-const targetClass = (active: boolean) => `flex-1 rounded-full border px-3 py-2 text-sm font-semibold disabled:opacity-40 ${active ? 'border-brand bg-brand text-white' : 'border-slate-200 bg-white text-slate-600'}`;
 
 export default function DailyPage() {
   const [params, setParams] = useSearchParams();
@@ -151,16 +151,7 @@ export default function DailyPage() {
         {state === 'running' || state === 'paused' ? <span className="font-mono text-lg">{mmss(remaining)}</span> : null}
       </div>
 
-      <div className="space-y-2">
-        <p id="daily-target-heading" className="text-sm font-semibold">학습 대상</p>
-        <div role="group" aria-labelledby="daily-target-heading" className="grid grid-cols-2 gap-2">
-          {LISTENING_TARGETS.map(([value, label]) => (
-            <button key={value} type="button" aria-pressed={target === value} onClick={() => changeTarget(value)} className={targetClass(target === value)}>
-              {label}
-            </button>
-          ))}
-        </div>
-      </div>
+      <ListeningTargetSelector value={target} onChange={changeTarget} />
       <p className="text-xs text-slate-500">{targetLabel} · {lines.length}문장 {isDone ? '· 오늘 완료' : ''}</p>
 
       {state === 'idle' && (

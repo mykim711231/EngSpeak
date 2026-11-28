@@ -1,15 +1,13 @@
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react';
-import { vocabularyTopics } from '../lib/vocabularyTopics';
 import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom';
-import { loadLesson, loadMeta, loadVolume } from '../lib/contentLoader';
+import { loadLesson, loadMeta, loadVocabularyGroups } from '../lib/contentLoader';
 import type { ExpressionKind } from '../lib/expressionSearch';
 import { usePlaybackFollow } from '../hooks/usePlaybackFollow';
 import { sentenceMarkId } from '../lib/sentenceMarks';
-import { wordKey } from '../lib/wordLookup';
 import { speakAsync, speakKorean, stopSpeak } from '../lib/tts';
 import { useProgressStore } from '../stores/useProgressStore';
 import { useSettingsStore } from '../stores/useSettingsStore';
-import type { Dialog, Lesson, LessonMeta, Turn, Vocab } from '../types/lesson';
+import type { Dialog, Lesson, LessonMeta, Turn, Vocab, VocabularyGroup } from '../types/lesson';
 import Icon from '../components/Icon';
 import LessonPracticeNotes, { NoteText } from '../components/LessonPracticeNotes';
 import SentenceMarkButton from '../components/SentenceMarkButton';
@@ -51,8 +49,7 @@ export default function LessonPage() {
   const [lesson, setLesson] = useState<Lesson | null | undefined>(undefined);
   const [meta, setMeta] = useState<LessonMeta[]>([]);
   const [tab, setTab] = useState<Tab>(initialTab);
-  const [volumeLessons, setVolumeLessons] = useState<Lesson[]>([]);
-  const [topic, setTopic] = useState('');
+  const [loadedGroups, setLoadedGroups] = useState<{ id: string; groups: VocabularyGroup[] } | null>(null);
   const [playing, setPlaying] = useState<Playback | null>(null);
   const [listeningDone, setListeningDone] = useState(false);
   const [koreanUnavailable, setKoreanUnavailable] = useState(false);
@@ -69,16 +66,20 @@ export default function LessonPage() {
   const showEnglish = stage ? stage.showEn && !recalling : settings.showEn;
   const showKorean = stage?.showKo ?? settings.showKo;
   const playbackKey = playing?.sequence ? `${playing.kind}-${playing.idx}` : '';
-  const follow = usePlaybackFollow(playbackKey, `${id}:${tab}:${topic}`, !!lesson);
+  const follow = usePlaybackFollow(playbackKey, `${id}:${tab}`, !!lesson);
 
   useEffect(() => { void loadMeta().then(setMeta); }, []);
-  const volume = lesson?.vol;
+  const loaded = loadedGroups?.id === id;
+  const memoryGroups = loaded ? loadedGroups.groups : [];
   useEffect(() => {
-    if (tab !== 'memory' || !volume) return;
+    if (tab !== 'memory' || !id || loaded) return;
     let active = true;
-    void loadVolume(volume).then((lessons) => { if (active) setVolumeLessons(lessons); });
+    void loadVocabularyGroups(id).then(
+      (groups) => { if (active) setLoadedGroups({ id, groups }); },
+      () => { if (active) setLoadedGroups({ id, groups: [] }); },
+    );
     return () => { active = false; };
-  }, [tab, volume]);
+  }, [tab, id, loaded]);
   useEffect(() => {
     let active = true;
     setLesson(undefined);
@@ -90,7 +91,6 @@ export default function LessonPage() {
     setPlaying(null);
     setListeningDone(false);
     setKoreanUnavailable(false);
-    setTopic('');
     setWord(null);
     return () => { stopSpeak(); token.current++; };
   }, [id, focus, initialTab]);
@@ -165,10 +165,6 @@ export default function LessonPage() {
     return { prev: i > 0 ? meta[i - 1] : undefined, next: i >= 0 ? meta[i + 1] : undefined };
   }, [meta, id]);
 
-  const memoryTopics = useMemo(() => {
-    if (!lesson || tab !== 'memory') return [];
-    return vocabularyTopics(lesson, volumeLessons.filter((row) => row.vol === lesson.vol), (word) => wordKey(word.term));
-  }, [lesson, tab, volumeLessons]);
 
   if (focus?.startsWith('practice-')) return <Navigate to={`/lesson/${id}/practice?focus=${focus}`} replace />;
   if (lesson === undefined) return <main className="p-4">불러오는 중…</main>;
@@ -176,8 +172,7 @@ export default function LessonPage() {
 
   const dialog = lesson.dialogs.find((entry) => entry.kind === tab);
   const isVocabulary = tab === 'vocab' || tab === 'memory';
-  const memoryTopic = memoryTopics.find((group) => group.id === topic) ?? memoryTopics[0];
-  const vocabulary = tab === 'memory' ? memoryTopic?.words ?? [] : lesson.vocab;
+  const vocabulary = tab === 'memory' ? memoryGroups.flatMap((group) => group.words) : lesson.vocab;
   const listeningGroup = tab === 'notes' ? null : tab;
   const lines = listeningGroup ? listeningLines(lesson, listeningGroup, vocabulary) : [];
   const sequencePlaying = listeningGroup !== null && playing?.sequence?.group === listeningGroup && playing.sequence.stage === null;
@@ -205,6 +200,38 @@ export default function LessonPage() {
     const key = `${kind}-${index}`;
     return { id: `lesson-entry-${key}`, tabIndex: key === focus ? -1 : undefined, 'data-expression-match': key === focus || undefined, 'data-playback-line': key };
   };
+
+  const renderVocabulary = (words: Vocab[], start: number, label: string) => (
+      <ul className="space-y-2" aria-label={label}>
+        {words.map((v, row) => {
+          const i = start + row;
+          const kind = tab === 'memory' ? 'memory' : 'vocab';
+          const playingExample = playing?.kind === 'vocab-example' && playing.idx === i;
+          const current = playing?.kind === tab && playing.idx === i;
+          const showTerm = showEnglish && (!stage?.recall || current);
+          return (
+            <li key={i} {...location(kind, i)} aria-current={current || playingExample || undefined} className={`card !p-3 ${current || playingExample ? 'ring-2 ring-brand' : ''}`}>
+              <div className="flex items-start gap-2">
+                <button type="button" aria-label="듣기" onClick={() => void playText(tab, i, v.term)} className="grid h-8 w-8 flex-none place-items-center rounded-full bg-brand text-white"><Icon name="speaker" size={14} /></button>
+                <div className="min-w-0">
+                  {showTerm && <p className="font-en text-lg font-semibold"><button lang="en" type="button" aria-haspopup="dialog" className="cursor-pointer rounded-sm text-left hover:bg-brand-50 hover:underline focus-visible:bg-brand-50" onClick={(event) => openWord({ entry: v, trigger: event.currentTarget })}>{v.term}</button> {v.ipa && <span className="font-sans text-xs text-slate-500">/{v.ipa}/</span>} {v.pos && <span className="font-sans text-xs text-slate-500">{v.pos}</span>}</p>}
+                  {showKorean && <p className="text-sm text-slate-700">{v.meaning}</p>}
+                  {!stage && v.example && (
+                    <>
+                      {showEnglish && <WordText text={v.example} className="mt-1 text-sm text-slate-800" onSelect={openWord} />}
+                      {showKorean && <p className="text-xs text-slate-500">{v.translation}</p>}
+                      <button type="button" onClick={() => { if (playingExample) stopAll(); else void playText('vocab-example', i, v.example); }} className="mt-2 inline-flex items-center gap-1 text-xs font-semibold text-brand">
+                        <Icon name="speaker" size={13} /> {playingExample ? '예문 재생 멈추기' : '예문 듣기'}
+                      </button>
+                    </>
+                  )}
+                </div>
+              </div>
+            </li>
+          );
+        })}
+      </ul>
+  );
 
   return (
     <main ref={follow.readingRef} className="p-4 pb-28 space-y-4">
@@ -247,16 +274,8 @@ export default function LessonPage() {
         {playing?.sequence && (
           <span role="status" className="basis-full rounded-lg border border-brand bg-white px-3 py-1.5 text-xs text-brand">
             {stage && activeStage != null ? `${activeStage + 1}/${LISTENING_STAGES.length}단계 · ${stage.label} · ` : '재생 중 '}
-            {playing.sequence.position}/{playing.sequence.total}{isVocabulary ? '단어' : '문장'}
+            {playing.sequence.position}/{playing.sequence.total}{tab === 'memory' ? '항목' : isVocabulary ? '단어' : '문장'}
           </span>
-        )}
-        {tab === 'memory' && memoryTopics.length > 1 && memoryTopic && (
-          <label className="flex basis-full items-center gap-2 text-sm font-semibold">
-            묶음 주제
-            <select value={memoryTopic.id} onChange={(event) => { stopAll(); setTopic(event.target.value); }} className="min-w-0 flex-1 rounded-lg border border-slate-300 bg-white px-2 py-1.5 text-sm font-normal">
-              {memoryTopics.map((group) => <option key={group.id} value={group.id}>{group.title}</option>)}
-            </select>
-          </label>
         )}
       </div>
       {listeningDone && <p role="status" className="text-sm text-brand">{LISTENING_STAGES.length}단계 학습 듣기를 마쳤어요. 기존 표시 설정으로 돌아왔어요.</p>}
@@ -344,37 +363,21 @@ export default function LessonPage() {
         </div>
       )}
 
-      {isVocabulary && (
-        <div {...panelProps} className="space-y-3">
-          {tab === 'memory' && memoryTopic && <h2 className="text-sm font-bold text-brand">{memoryTopic.title}</h2>}
-          {tab === 'memory' && !memoryTopic && <p role="status" className="text-sm text-slate-600">이 과의 주제별 단어를 불러오는 중이에요.</p>}
-          <ul className="space-y-2" aria-label={tab === 'memory' ? '선택한 묶음 단어' : '이 과의 주요 단어'}>
-            {vocabulary.map((v, i) => {
-              const playingExample = playing?.kind === 'vocab-example' && playing.idx === i;
-              const current = playing?.kind === tab && playing.idx === i;
-              const showTerm = showEnglish && (!stage?.recall || current);
-              return (
-                <li key={i} {...location(tab, i)} aria-current={current || playingExample || undefined} className={`card !p-3 ${current || playingExample ? 'ring-2 ring-brand' : ''}`}>
-                  <div className="flex items-start gap-2">
-                    <button type="button" aria-label="듣기" onClick={() => void playText(tab, i, v.term)} className="grid h-8 w-8 flex-none place-items-center rounded-full bg-brand text-white"><Icon name="speaker" size={14} /></button>
-                    <div className="min-w-0">
-                      {showTerm && <p className="font-en text-lg font-semibold"><button lang="en" type="button" aria-haspopup="dialog" className="cursor-pointer rounded-sm text-left hover:bg-brand-50 hover:underline focus-visible:bg-brand-50" onClick={(event) => openWord({ entry: v, trigger: event.currentTarget })}>{v.term}</button> <span className="font-sans text-xs text-slate-500">/{v.ipa}/</span></p>}
-                      {showKorean && <p className="text-sm text-slate-700">{v.meaning}</p>}
-                      {!stage && (
-                        <>
-                          {showEnglish && <WordText text={v.example} className="mt-1 text-sm text-slate-800" onSelect={openWord} />}
-                          {showKorean && <p className="text-xs text-slate-500">{v.translation}</p>}
-                          <button type="button" onClick={() => { if (playingExample) stopAll(); else void playText('vocab-example', i, v.example); }} className="mt-2 inline-flex items-center gap-1 text-xs font-semibold text-brand">
-                            <Icon name="speaker" size={13} /> {playingExample ? '예문 재생 멈추기' : '예문 듣기'}
-                          </button>
-                        </>
-                      )}
-                    </div>
-                  </div>
-                </li>
-              );
-            })}
-          </ul>
+      {tab === 'vocab' && <div {...panelProps}>{renderVocabulary(lesson.vocab, 0, '주요 단어')}</div>}
+
+      {tab === 'memory' && (
+        <div {...panelProps} className="space-y-4">
+          <header>
+            <h2 className="text-sm font-bold text-brand">묶음 단어</h2>
+            <p className="text-sm text-slate-600">{lesson.titleKo} · {lesson.titleEn}</p>
+          </header>
+          {memoryGroups.length === 0 && <p role="status" className="text-sm text-slate-600">{loaded ? '이 과의 묶음 단어를 불러오지 못했어요.' : '묶음 단어를 불러오는 중이에요.'}</p>}
+          {memoryGroups.map((group, groupIndex) => (
+            <section key={group.title} className="space-y-2">
+              <h3 className="text-sm font-semibold text-brand">{group.title} ({group.words.length})</h3>
+              {renderVocabulary(group.words, memoryGroups.slice(0, groupIndex).reduce((count, previous) => count + previous.words.length, 0), group.title)}
+            </section>
+          ))}
         </div>
       )}
 

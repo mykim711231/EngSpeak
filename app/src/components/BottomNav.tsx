@@ -11,7 +11,7 @@ const ITEMS = [
 
 export default function BottomNav() {
   const { pathname } = useLocation();
-  const inStudy = /^\/(?:study|daily|mastery|passive|review|lesson\/[^/]+\/practice)(?:\/|$)/.test(pathname);
+  const inStudy = /^\/(?:study|flashcards|daily|mastery|passive|review|lesson\/[^/]+\/practice)(?:\/|$)/.test(pathname);
   return (
     <nav data-app-bottom-nav aria-label="하단 메뉴" className="fixed inset-x-0 bottom-0 z-30 border-t border-slate-200 bg-white pb-[env(safe-area-inset-bottom)]">
       <div className="mx-auto flex max-w-xl">
