@@ -36,8 +36,8 @@ html[data-theme="dark"] .text-slate-900, html[data-theme="dark"] .text-slate-800
 html[data-theme="dark"] .text-slate-700, html[data-theme="dark"] .text-slate-600 { color: #cbd5e1 !important; }
 html[data-theme="dark"] .text-slate-500, html[data-theme="dark"] .text-slate-400 { color: #94a3b8 !important; }
 html[data-theme="dark"] .border-slate-200, html[data-theme="dark"] .border-slate-300 { border-color: #334155 !important; }
-html[data-theme="dark"] .bg-brand-50 { background-color: #172554 !important; }
-html[data-theme="dark"] .text-brand { color: #93c5fd !important; }
+html[data-theme="dark"] .bg-brand-50 { background-color: #042F2E !important; }
+html[data-theme="dark"] .text-brand { color: #5EEAD4 !important; }
 html[data-theme="dark"] .bg-amber-50 { background-color: #422006 !important; color: #fde68a !important; }
 html[data-theme="dark"] .bg-red-50 { background-color: #450a0a !important; }
 

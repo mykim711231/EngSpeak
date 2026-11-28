@@ -43,7 +43,7 @@ export const KOREAN_AUDIO_DEFAULTS = {
 
 export const STUDY_SETTING_DEFAULTS = {
   showIpa: true,
-  theme: 'system' as Theme,
+  theme: 'light' as Theme,
   keepAwake: false,
   ttsVolume: 1,
   wifiOnlyDownloads: false,
