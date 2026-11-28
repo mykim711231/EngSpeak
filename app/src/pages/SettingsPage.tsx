@@ -287,6 +287,10 @@ export default function SettingsPage() {
             <span className="inline-flex items-center gap-2"><Icon name="help" size={16} className="text-brand" /> 도움말 · 설치·음성 안내</span>
             <Icon name="chevronRight" size={16} className="text-slate-400" />
           </Link>
+          <button type="button" onClick={() => window.dispatchEvent(new Event('open-install-guide'))} className="flex w-full items-center justify-between gap-3 px-4 py-3 text-left">
+            <span className="inline-flex items-center gap-2"><Icon name="download" size={16} className="text-brand" /> 앱 설치 안내 다시 보기</span>
+            <Icon name="chevronRight" size={16} className="text-slate-400" />
+          </button>
           <button type="button" onClick={() => { s.setOnboarded(false); navigate('/onboarding'); }} className="flex w-full items-center justify-between gap-3 px-4 py-3 text-left">
             <span className="inline-flex items-center gap-2"><Icon name="refresh" size={16} className="text-brand" /> 온보딩 다시 보기</span>
             <Icon name="chevronRight" size={16} className="text-slate-400" />

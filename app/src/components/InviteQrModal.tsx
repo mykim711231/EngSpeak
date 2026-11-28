@@ -29,7 +29,7 @@ export default function InviteQrModal({ url, onClose }: { url: string; onClose: 
           <h3 id="qr-title" className="text-xl font-bold">QR 코드로 공유하기</h3>
           <button type="button" onClick={onClose} aria-label="닫기" className="text-2xl leading-none text-slate-500">×</button>
         </div>
-        <p className="font-semibold">휴대폰 카메라로 아래 그림을 비추면 EngSpeak가 열려요. Android에서는 Chrome으로 바로 열립니다. iPhone은 주소를 복사해 Safari에서 열어 주세요.</p>
+        <p className="font-semibold">휴대폰 카메라로 아래 그림을 비추면 EngSpeak가 열려요. QR은 휴대폰 기본 브라우저로 열립니다. 설치 화면에서 Chrome에서 설치를 눌러 주세요.</p>
         <div className="mt-4 flex justify-center">
           <div className="rounded-2xl border border-slate-200 bg-white p-4">
             <img src={`${import.meta.env.BASE_URL}icons/engspeak-qr.svg`} width={224} height={224} alt="EngSpeak 주소 QR 코드" className="h-56 w-56 max-w-full" />
