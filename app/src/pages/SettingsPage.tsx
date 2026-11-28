@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Link, useLocation, useNavigate } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { deviceVoices, speak, speakKorean, stopSpeak } from '../lib/tts';
 import { useProgressStore } from '../stores/useProgressStore';
 import { useReviewStore } from '../stores/useReviewStore';
@@ -22,7 +22,6 @@ const pill = 'inline-flex items-center gap-1.5 rounded-full border border-brand 
 
 export default function SettingsPage() {
   const s = useSettingsStore();
-  const navigate = useNavigate();
   const basic = isBasicMode();
   const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
   const [koreanVoices, setKoreanVoices] = useState<SpeechSynthesisVoice[]>([]);
@@ -289,10 +288,6 @@ export default function SettingsPage() {
           </Link>
           <button type="button" onClick={() => window.dispatchEvent(new Event('open-install-guide'))} className="flex w-full items-center justify-between gap-3 px-4 py-3 text-left">
             <span className="inline-flex items-center gap-2"><Icon name="download" size={16} className="text-brand" /> 앱 설치 안내 다시 보기</span>
-            <Icon name="chevronRight" size={16} className="text-slate-400" />
-          </button>
-          <button type="button" onClick={() => { s.setOnboarded(false); navigate('/onboarding'); }} className="flex w-full items-center justify-between gap-3 px-4 py-3 text-left">
-            <span className="inline-flex items-center gap-2"><Icon name="refresh" size={16} className="text-brand" /> 온보딩 다시 보기</span>
             <Icon name="chevronRight" size={16} className="text-slate-400" />
           </button>
           <button type="button" onClick={() => { if (window.confirm('화면·음성·학습 설정만 기본값으로 되돌릴까요? 학습 진도와 기록은 유지됩니다.')) s.resetSettings(); }} className="w-full px-4 py-3 text-left text-sm font-semibold text-red-700">
