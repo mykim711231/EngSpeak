@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { onPlaybackExit, playbackDelay } from '../lib/playbackLifecycle';
 import { Link, useSearchParams } from 'react-router-dom';
 import { loadLesson, loadMeta } from '../lib/contentLoader';
 import { LISTENING_TARGETS, targetLines, type ListeningTarget } from '../lib/listeningTargets';
@@ -56,9 +57,21 @@ export default function DailyPage() {
 
   const lines = useMemo(() => lesson ? targetLines(lesson, target) : [], [lesson, target]);
 
+  const timerRef = useRef<number>();
+  const playbackRef = useRef<AbortController>();
+  const pauseSession = useCallback(() => {
+    playbackRef.current?.abort();
+    window.clearInterval(timerRef.current);
+    stopSpeak();
+    setState((current) => current === 'running' ? 'paused' : current);
+  }, []);
+
+  useEffect(() => onPlaybackExit(pauseSession), [pauseSession]);
+
   useEffect(() => {
-    if (state !== 'running') return;
+    if (state !== 'running' || document.hidden) return;
     const t = window.setInterval(() => setLeft((v) => v - 0.25), 250);
+    timerRef.current = t;
     return () => window.clearInterval(t);
   }, [state]);
 
@@ -73,48 +86,35 @@ export default function DailyPage() {
   }, [left]); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
-    if (state !== 'running' || !lines.length) return;
-    let alive = true;
+    if (state !== 'running' || document.hidden || !lines.length) return;
+    const session = new AbortController();
+    playbackRef.current = session;
+    const { signal } = session;
     void (async () => {
-      while (alive) {
+      while (!signal.aborted) {
         const i = cursor.current % lines.length;
         setIdx(i);
         const started = Date.now();
         await speakAsync(lines[i].en, rate, voiceUri);
         const spent = Date.now() - started;
-        if (!alive) break;
+        if (signal.aborted) break;
         if (readKorean && step !== 4) {
-          await new Promise((r) => setTimeout(r, 250));
-          if (!alive) break;
+          await playbackDelay(250, signal);
+          if (signal.aborted) break;
           await speakKorean(lines[i].ko);
-          if (!alive) break;
+          if (signal.aborted) break;
         }
-        await new Promise((r) => setTimeout(r, stepRef.current === 4 ? Math.min(6000, Math.max(1200, spent + 500)) : 450));
-        if (!alive) break;
+        await playbackDelay(stepRef.current === 4 ? Math.min(6000, Math.max(1200, spent + 500)) : 450, signal);
+        if (signal.aborted) break;
         cursor.current = (i + 1) % lines.length;
       }
     })();
-    return () => { alive = false; stopSpeak(); };
+    return () => { session.abort(); stopSpeak(); };
   }, [state, step, lines, rate, voiceUri, readKorean]);
 
   useEffect(() => {
     stopSpeak();
     return () => stopSpeak();
-  }, []);
-
-  useEffect(() => {
-    const pauseOnHidden = () => {
-      if (document.visibilityState !== 'hidden') return;
-      stopSpeak();
-      setState((s) => (s === 'running' ? 'paused' : s));
-    };
-    const stopOnPageHide = () => stopSpeak();
-    document.addEventListener('visibilitychange', pauseOnHidden);
-    window.addEventListener('pagehide', stopOnPageHide);
-    return () => {
-      document.removeEventListener('visibilitychange', pauseOnHidden);
-      window.removeEventListener('pagehide', stopOnPageHide);
-    };
   }, []);
 
   const finish = () => {
@@ -215,8 +215,8 @@ export default function DailyPage() {
 
           <div className="flex gap-2">
             {state === 'running'
-              ? <button type="button" className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold" onClick={() => { stopSpeak(); setState('paused'); }}><Icon name="pause" size={14} /> 일시정지</button>
-              : <button type="button" className="rounded-full bg-brand px-4 py-2 text-sm font-semibold text-white" onClick={() => setState('running')}><Icon name="play" size={14} /> 계속</button>}
+              ? <button type="button" className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold" onClick={pauseSession}><Icon name="pause" size={14} /> 일시정지</button>
+              : <button type="button" className="rounded-full bg-brand px-4 py-2 text-sm font-semibold text-white" onClick={() => setState('running')}><Icon name="play" size={14} /> 이어서 듣기</button>}
             <button type="button" disabled={state === 'paused'} className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold disabled:opacity-50" onClick={() => setLeft(0)}>건너뛰기</button>
             <button type="button" className="ml-auto rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold" onClick={reset}>그만하기</button>
           </div>

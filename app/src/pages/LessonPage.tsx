@@ -1,4 +1,5 @@
-import { useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react';
+import { onPlaybackExit, playbackDelay } from '../lib/playbackLifecycle';
 import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom';
 import { loadLesson, loadMeta, loadVocabularyGroups } from '../lib/contentLoader';
 import type { ExpressionKind } from '../lib/expressionSearch';
@@ -31,7 +32,6 @@ type ListeningLine = { kind: 'basic' | 'applied' | 'required' | 'expanded' | 'vo
 type Playback =
   | { kind: ListeningLine['kind']; idx: number; sequence: { group: ListeningGroup; stage: number | null; recalling: boolean; position: number; total: number } }
   | { kind: string; idx: number; text: string; sequence?: undefined };
-const wait = (ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms));
 
 function listeningLines(lesson: Lesson, group: ListeningGroup, vocabulary: Vocab[]): ListeningLine[] {
   if (group === 'core') return CORE_SECTIONS.flatMap(([kind]) => lesson.core[kind].map((line, idx) => ({ kind, idx, text: line.text, translation: line.ko })));
@@ -54,7 +54,18 @@ export default function LessonPage() {
   const [listeningDone, setListeningDone] = useState(false);
   const [koreanUnavailable, setKoreanUnavailable] = useState(false);
   const [word, setWord] = useState<WordSelection | null>(null);
-  const token = useRef(0);
+  const session = useRef<AbortController | null>(null);
+  const checkpoint = useRef<{ group: ListeningGroup; guided: boolean; round: number; index: number } | null>(null);
+  const cancel = useCallback(() => {
+    session.current?.abort();
+    session.current = null;
+    stopSpeak();
+  }, []);
+  useEffect(() => onPlaybackExit(() => {
+    if (!session.current) return;
+    cancel();
+    setPlaying(null);
+  }), [cancel]);
   const settings = useSettingsStore();
   const isDone = useProgressStore((state) => !!state.done[id]);
   const markDone = useProgressStore((state) => state.markDone);
@@ -92,8 +103,8 @@ export default function LessonPage() {
     setListeningDone(false);
     setKoreanUnavailable(false);
     setWord(null);
-    return () => { stopSpeak(); token.current++; };
-  }, [id, focus, initialTab]);
+    return () => { checkpoint.current = null; cancel(); };
+  }, [id, focus, initialTab, cancel]);
 
   useEffect(() => {
     if (!focus || lesson?.id !== id || tab !== initialTab) return;
@@ -106,8 +117,8 @@ export default function LessonPage() {
   }, [focus, id, initialTab, lesson, tab]);
 
   const stopAll = () => {
-    token.current++;
-    stopSpeak();
+    checkpoint.current = null;
+    cancel();
     setPlaying(null);
     setListeningDone(false);
     setKoreanUnavailable(false);
@@ -116,48 +127,60 @@ export default function LessonPage() {
   const playSequence = async (group: ListeningGroup, lines: ListeningLine[], guided = false) => {
     const previous = playing?.sequence;
     const stop = previous?.group === group && guided === (previous.stage !== null);
+    const saved = checkpoint.current;
     stopAll();
-    if (stop || !lines.length) return;
-    const my = token.current;
+    if (document.hidden || stop || !lines.length) return;
+    const controller = new AbortController();
+    session.current = controller;
+    const { signal } = controller;
+    const run = saved?.group === group && saved.guided === guided ? saved : { group, guided, round: 0, index: 0 };
+    checkpoint.current = run;
     const stages = guided ? LISTENING_STAGES : [undefined];
     const readKorean = !guided && settings.readKoreanInLessons;
     try {
-      for (const [round, pass] of stages.entries()) {
-        for (const [index, line] of lines.entries()) {
-          if (my !== token.current) return;
+      for (let round = run.round; round < stages.length; round++) {
+        const pass = stages[round];
+        for (let index = round === run.round ? run.index : 0; index < lines.length; index++) {
+          const line = lines[index];
+          run.round = round;
+          run.index = index;
+          if (signal.aborted) return;
           const current = { kind: line.kind, idx: line.idx };
           const sequence = { group, stage: guided ? round : null, recalling: !!pass?.recall, position: index + 1, total: lines.length };
           setPlaying({ ...current, sequence });
           if (pass?.recall) {
-            await wait(Math.min(7000, 2600 + line.text.split(/\s+/).length * 250));
-            if (my !== token.current) return;
+            await playbackDelay(Math.min(7000, 2600 + line.text.split(/\s+/).length * 250), signal);
+            if (signal.aborted) return;
             setPlaying({ ...current, sequence: { ...sequence, recalling: false } });
           }
           const started = Date.now();
           await speakAsync(line.text, settings.rate, settings.voiceUri);
-          if (my !== token.current) return;
+          if (signal.aborted) return;
           if (readKorean && line.translation) {
-            await wait(250);
-            if (my !== token.current) return;
+            await playbackDelay(250, signal);
+            if (signal.aborted) return;
             const played = await speakKorean(line.translation);
-            if (my !== token.current) return;
+            if (signal.aborted) return;
             setKoreanUnavailable(!played);
           }
-          await wait(pass?.shadow ? Math.max(1200, Date.now() - started) : 350);
+          await playbackDelay(pass?.shadow ? Math.max(1200, Date.now() - started) : 350, signal);
         }
       }
-      if (guided && my === token.current) setListeningDone(true);
+      if (guided && !signal.aborted) setListeningDone(true);
     } finally {
-      if (my === token.current) setPlaying(null);
+      if (!signal.aborted) { session.current = null; checkpoint.current = null; setPlaying(null); }
     }
   };
 
   const playText = async (kind: string, idx: number, text: string) => {
     stopAll();
-    const my = token.current;
+    if (document.hidden) return;
+    const controller = new AbortController();
+    session.current = controller;
+    const { signal } = controller;
     setPlaying({ kind, idx, text });
     await speakAsync(text, settings.rate, settings.voiceUri);
-    if (my === token.current) setPlaying(null);
+    if (!signal.aborted) { session.current = null; setPlaying(null); }
   };
 
   const { prev, next } = useMemo(() => {

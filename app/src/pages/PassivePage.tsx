@@ -1,4 +1,5 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { onPlaybackExit, playbackDelay } from '../lib/playbackLifecycle';
 import { Link, useSearchParams } from 'react-router-dom';
 import { loadLesson, loadMeta } from '../lib/contentLoader';
 import { LISTENING_TARGETS, targetLines, type ListeningTarget } from '../lib/listeningTargets';
@@ -27,7 +28,9 @@ export default function PassivePage() {
   const rate = useSettingsStore((s) => s.rate);
   const voiceUri = useSettingsStore((s) => s.voiceUri);
   const readKorean = useSettingsStore((s) => s.readKoreanInPractice);
-  const token = useRef(0);
+  const session = useRef<AbortController | null>(null);
+  const checkpoint = useRef<{ id: string; selection: string; index: number } | null>(null);
+  const [paused, setPaused] = useState(false);
   const modeRef = useRef(mode);
   modeRef.current = mode;
 
@@ -42,47 +45,65 @@ export default function PassivePage() {
     });
     return () => { active = false; };
   }, [requestedId]);
-  useEffect(() => () => { token.current++; stopSpeak(); }, []);
+  useEffect(() => () => { session.current?.abort(); session.current = null; stopSpeak(); }, []);
 
   const vols = useMemo(() => [...new Set(meta.map((m) => m.vol))].sort((a, b) => a - b), [meta]);
   const shown = meta.filter((m) => m.vol === vol);
 
-  const stop = () => {
-    token.current++;
+  const stop = useCallback(() => {
+    session.current?.abort(); session.current = null;
     stopSpeak();
     setPlaying(false);
-  };
+  }, []);
 
-  const playFrom = async (startId: string) => {
-    const my = ++token.current;
+  useEffect(() => onPlaybackExit(() => {
+    if (!session.current) return;
+    stop();
+    setPaused(true);
+  }), [stop]);
+
+  const playFrom = async (startId: string, resume = false) => {
+    if (document.hidden || !startId) return;
+    session.current?.abort();
+    const controller = new AbortController();
+    session.current = controller;
+    const { signal } = controller;
     stopSpeak();
+    setPaused(false);
+    if (!resume) checkpoint.current = null;
     setPlaying(true);
     let id: string | null = startId;
-    while (id && token.current === my) {
+    while (id && !signal.aborted) {
       const lesson = await loadLesson(id);
       const m = meta.find((x) => x.id === id);
-      if (!lesson || !m || token.current !== my) break;
+      if (!lesson || !m || signal.aborted) break;
       setCur(id);
       setVol(m.vol);
-      for (const line of targetLines(lesson, target)) {
-        if (token.current !== my) return;
+      const lines = targetLines(lesson, target);
+      const position = checkpoint.current;
+      const offset = position?.id === id && position.selection === target ? position.index : 0;
+      for (let index = offset; index < lines.length; index++) {
+        const line = lines[index];
+        checkpoint.current = { id, selection: target, index };
+        if (signal.aborted) return;
         await speakAsync(line.en, rate, voiceUri);
-        if (token.current !== my) return;
+        if (signal.aborted) return;
         if (readKorean) {
-          await new Promise((r) => setTimeout(r, 250));
-          if (token.current !== my) return;
+          await playbackDelay(250, signal);
+          if (signal.aborted) return;
           await speakKorean(line.ko);
-          if (token.current !== my) return;
+          if (signal.aborted) return;
         }
-        await new Promise((r) => setTimeout(r, 600));
+        await playbackDelay(600, signal);
       }
-      if (token.current !== my) return;
+      if (signal.aborted) return;
+      checkpoint.current = null;
       const mo = modeRef.current;
       if (mo === 'one') id = id;
       else if (mo === 'shuffle') id = meta[Math.floor(Math.random() * meta.length)].id;
       else id = meta[(meta.findIndex((x) => x.id === id) + 1) % meta.length].id;
     }
-    if (token.current === my) setPlaying(false);
+    if (!signal.aborted) { session.current = null; setPlaying(false); }
   };
 
   const changeTarget = (next: ListeningTarget) => { if (next !== target) { stop(); setTarget(next); } };
@@ -112,7 +133,7 @@ export default function PassivePage() {
 
       <div className="flex items-center gap-2">
         {playing ? <button type="button" className={btnBrand} onClick={stop}><Icon name="pause" size={16} /> 멈춤</button>
-          : <button type="button" className={btnBrand} onClick={() => void playFrom(cur ?? shown[0]?.id ?? meta[0]?.id ?? '')}><Icon name="play" size={16} /> 재생</button>}
+          : <button type="button" className={btnBrand} onClick={() => void playFrom(cur ?? shown[0]?.id ?? meta[0]?.id ?? '', true)}><Icon name="play" size={16} /> {paused ? '이어서 듣기' : '재생'}</button>}
         <span className="text-xs text-slate-500">{meta.length}과</span>
       </div>
 
