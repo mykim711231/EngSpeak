@@ -132,3 +132,13 @@ export function speakAsync(text: string, rate = useSettingsStore.getState().rate
 export function speak(text: string, rate = useSettingsStore.getState().rate, voiceUri: string | null = useSettingsStore.getState().voiceUri) {
   void speakAsync(text, rate, voiceUri);
 }
+
+// 앱이 백그라운드로 가거나 닫히면 TTS와 편하게 듣기 오디오를 즉시 멈춘다.
+// 모바일 PWA는 백그라운드에서도 페이지가 살아 있어 재생이 남을 수 있다.
+if (typeof document !== 'undefined') {
+  const stopOnHide = () => {
+    if (document.visibilityState === 'hidden') stopSpeak();
+  };
+  document.addEventListener('visibilitychange', stopOnHide);
+  window.addEventListener('pagehide', stopSpeak);
+}

@@ -81,6 +81,22 @@ export function useShadowRecording(active: boolean) {
   }, [discardCapture, stopPlayback]);
 
   useEffect(() => {
+    const stopAll = () => {
+      stopPlayback();
+      discardCapture();
+    };
+    const onVisibility = () => {
+      if (document.visibilityState === 'hidden') stopAll();
+    };
+    document.addEventListener('visibilitychange', onVisibility);
+    window.addEventListener('pagehide', stopAll);
+    return () => {
+      document.removeEventListener('visibilitychange', onVisibility);
+      window.removeEventListener('pagehide', stopAll);
+    };
+  }, [discardCapture, stopPlayback]);
+
+  useEffect(() => {
     if (capture?.phase !== 'recording') return;
     const timer = window.setInterval(() => {
       const start = currentCapture.current?.startedAt;
