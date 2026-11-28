@@ -8,7 +8,7 @@ import { PLAYBACK_RATE_RANGE, STUDY_LEVELS, THEMES, useSettingsStore } from '../
 import { LEVEL_NAMES } from '../lib/contentLoader';
 import { isBasicMode } from '../lib/compatibility';
 import { isIOS } from '../lib/inapp';
-import { cleanVoices } from '../lib/voiceList';
+import { cleanVoices, watchVoices } from '../lib/voiceList';
 import Icon from '../components/Icon';
 import { Card, Row, SectionHeader, Segmented, Toggle } from '../components/ui';
 import AppUpdate from '../components/AppUpdate';
@@ -35,10 +35,9 @@ export default function SettingsPage() {
       setVoices(cleanVoices(deviceVoices('en-US'), 'en-US'));
       setKoreanVoices(cleanVoices(deviceVoices('ko-KR'), 'ko-KR'));
     };
-    load();
-    window.speechSynthesis?.addEventListener?.('voiceschanged', load);
+    const stopVoices = watchVoices(load);
     return () => {
-      window.speechSynthesis?.removeEventListener?.('voiceschanged', load);
+      stopVoices();
       previewRequest.current++;
       stopSpeak();
     };
@@ -185,7 +184,7 @@ export default function SettingsPage() {
               onChange={(event) => { clearPreview(); s.setVoiceUri(event.target.value || null); }}
               className="w-full max-w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm disabled:opacity-40 sm:max-w-64">
               <option value="">자동</option>
-              {voices.map((voice) => <option key={voice.voiceURI} value={voice.voiceURI}>{voice.name} · {voice.lang} · {voice.localService !== false ? '기기' : '온라인'}</option>)}
+              {voices.map((voice) => <option key={voice.voiceURI} value={voice.voiceURI}>{voice.name} · {voice.lang}{voice.localService === false ? ' · 온라인' : ''}</option>)}
             </select>
           </Row>
         </Card>
@@ -209,7 +208,7 @@ export default function SettingsPage() {
               onChange={(event) => { clearPreview(); s.setKoreanVoiceUri(event.target.value || null); }}
               className="w-full max-w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm sm:max-w-64">
               <option value="">자동</option>
-              {koreanVoices.map((voice) => <option key={voice.voiceURI} value={voice.voiceURI}>{voice.name} · {voice.lang} · {voice.localService !== false ? '기기' : '온라인'}</option>)}
+              {koreanVoices.map((voice) => <option key={voice.voiceURI} value={voice.voiceURI}>{voice.name} · {voice.lang}{voice.localService === false ? ' · 온라인' : ''}</option>)}
             </select>
           </Row>
           <Row label="음성 미리 듣기">
