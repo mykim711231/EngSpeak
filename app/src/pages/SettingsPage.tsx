@@ -7,6 +7,7 @@ import { useFlashcardStore } from '../stores/useFlashcardStore';
 import { PLAYBACK_RATE_RANGE, STUDY_LEVELS, THEMES, useSettingsStore } from '../stores/useSettingsStore';
 import { LEVEL_NAMES } from '../lib/contentLoader';
 import { isBasicMode } from '../lib/compatibility';
+import { openInChromeUrl } from '../lib/inapp';
 import { isIOS } from '../lib/inapp';
 import { cleanVoices, watchVoices } from '../lib/voiceList';
 import Icon from '../components/Icon';
@@ -14,6 +15,7 @@ import { Card, Row, SectionHeader, Segmented, Toggle } from '../components/ui';
 import AppUpdate from '../components/AppUpdate';
 import OfflineAudioSettings from '../components/OfflineAudioSettings';
 import OfflineStatus from '../components/OfflineStatus';
+import VoiceHelp from '../components/VoiceHelp';
 import BackupSettings from '../components/BackupSettings';
 
 const pill = 'inline-flex items-center gap-1.5 rounded-full border border-brand px-3 py-1.5 text-sm font-semibold text-brand';
@@ -190,6 +192,8 @@ export default function SettingsPage() {
         </Card>
       </section>
 
+      <VoiceHelp />
+
       <section id="korean-voice-settings" aria-labelledby="korean-voice-title" ref={koreanSection} tabIndex={-1} className="scroll-mt-20">
         <SectionHeader title="한국어 뜻 읽기" subtitle="영어를 읽은 뒤 한국어 뜻을 이어서 읽어요." />
         <Card className="divide-y divide-slate-200">
@@ -229,6 +233,7 @@ export default function SettingsPage() {
           </p>
           <p className="text-xs text-slate-500">구형 Android·Chrome에서는 교재·듣기 위주의 기본 학습 모드로 실행해요.</p>
           <a className="inline-block rounded-full border border-brand px-3 py-2 font-semibold text-brand" href={`${import.meta.env.BASE_URL}browser.html#/`}>브라우저 호환 모드 열기</a>
+            <a className="ml-2 inline-block rounded-full border border-brand px-3 py-2 font-semibold text-brand" href={openInChromeUrl(`${window.location.origin}${import.meta.env.BASE_URL}#/`)}>Chrome에서 열고 다시 설치</a>
         </Card>
       </section>
 

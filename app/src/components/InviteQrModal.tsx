@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { openInChromeUrl } from '../lib/inapp';
 
 /** 앱 주소 QR — 카메라가 인식해야 하므로 테마와 무관하게 흰 배경/검은 모듈 고정 */
 export default function InviteQrModal({ url, onClose }: { url: string; onClose: () => void }) {
@@ -49,6 +50,8 @@ export default function InviteQrModal({ url, onClose }: { url: string; onClose: 
             {copied ? '복사했어요' : '주소 복사'}
           </button>
         </div>
+        <a href={openInChromeUrl(url)} className="mt-4 block w-full rounded-full border border-brand px-3 py-2 text-center text-sm font-semibold text-brand">Chrome에서 열기</a>
+        <p className="mt-2 text-xs text-slate-500">QR 스캔은 휴대폰 기본 브라우저로 열립니다. Chrome에서 설치하려면 위 버튼을 사용하세요.</p>
         <button type="button" onClick={onClose} className="mt-5 w-full rounded-full bg-brand py-3 font-semibold text-white">닫기</button>
       </div>
     </div>
