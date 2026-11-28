@@ -3,7 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { deviceVoices, speak, speakKorean, stopSpeak } from '../lib/tts';
 import { useProgressStore } from '../stores/useProgressStore';
 import { useReviewStore } from '../stores/useReviewStore';
-import { useSettingsStore } from '../stores/useSettingsStore';
+import { PLAYBACK_RATE_RANGE, useSettingsStore } from '../stores/useSettingsStore';
 import OfflineAudioSettings from '../components/OfflineAudioSettings';
 import BackupSettings from '../components/BackupSettings';
 
@@ -11,13 +11,16 @@ const option = (active: boolean) => `rounded-full border px-3 py-1 text-xs font-
 const previewButton = 'rounded-full border border-brand px-3 py-1.5 text-sm font-semibold text-brand';
 
 function PlaybackRate({ label, rate, onChange }: { label: string; rate: number; onChange: (rate: number) => void }) {
+  const displayedRate = rate.toFixed(2);
   return (
-    <div role="group" aria-label={label} className="flex flex-wrap items-center justify-between gap-2">
-      <span className="text-sm">{label}</span>
-      <div className="flex gap-1">
-        {[0.8, 1, 1.2].map((value) => <button key={value} type="button" aria-pressed={rate === value} onClick={() => onChange(value)} className={option(rate === value)}>{value}×</button>)}
-      </div>
-    </div>
+    <label className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+      <span className="text-sm">
+        {label} <span className="tabular-nums">{displayedRate}×</span>
+        <span className="mt-1 block text-xs text-slate-500">처음 배울 때는 0.80× 정도를 권해요.</span>
+      </span>
+      <input type="range" {...PLAYBACK_RATE_RANGE} value={rate} aria-label={label} aria-valuetext={`${displayedRate}배`}
+        onChange={(event) => onChange(event.currentTarget.valueAsNumber)} className="h-6 w-36 max-w-full accent-brand" />
+    </label>
   );
 }
 
@@ -114,10 +117,10 @@ export default function SettingsPage() {
           영어 음성
           <select value={s.voiceUri ?? ''} onChange={(e) => { clearPreview(); s.setVoiceUri(e.target.value || null); }} className="mt-1 block w-full rounded-xl border border-slate-300 bg-white px-3 py-2 font-normal">
             <option value="">기본 음성</option>
-            {voices.map((v) => <option key={v.voiceURI} value={v.voiceURI}>{v.name} ({v.lang})</option>)}
+            {voices.map((voice) => <option key={voice.voiceURI} value={voice.voiceURI}>{voice.name} · {voice.lang} · {voice.localService ? '기기' : '온라인'}</option>)}
           </select>
         </label>
-        <p className="text-xs text-slate-500">기기 음성 모드와 녹음 음원을 사용할 수 없을 때 선택한 영어 음성으로 읽어요.</p>
+        <p className="text-xs text-slate-500">기기 음성 모드에서 브라우저가 제공하는 기기·온라인 음성을 선택할 수 있어요.</p>
         <button type="button" className={previewButton} onClick={() => { clearPreview(); speak('Could I get a latte?'); }}>영어 미리 듣기</button>
       </section>
 

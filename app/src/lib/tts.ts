@@ -42,13 +42,13 @@ export function deviceVoices(locale: VoiceLocale): SpeechSynthesisVoice[] {
 
 function speakOnDevice(text: string, locale: VoiceLocale, rate: number, voiceUri: string | null, done: (played: boolean) => void) {
   if (!ttsSupported()) return done(false);
-  const voices = deviceVoices(locale).filter((voice) => locale === 'en-US' || navigator.onLine || voice.localService);
+  const voices = deviceVoices(locale).filter((voice) => navigator.onLine || voice.localService);
   const selected = voices.find((v) => v.voiceURI === voiceUri);
   const matchesLocale = (voice: SpeechSynthesisVoice) => voice.lang.toLowerCase().replace('_', '-') === locale.toLowerCase();
   const voice = selected ?? voices.find((v) => matchesLocale(v) && v.localService) ?? voices.find(matchesLocale) ?? voices[0];
   if (locale === 'ko-KR' && !voice) return done(false);
   const u = new SpeechSynthesisUtterance(text);
-  u.lang = locale;
+  u.lang = voice?.lang.replace('_', '-') ?? locale;
   u.rate = rate;
   if (voice) u.voice = voice;
   u.onend = () => done(true);

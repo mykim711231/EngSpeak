@@ -1,16 +1,10 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { loadMeta } from '../lib/contentLoader';
+import { LEVEL_NAMES, loadMeta } from '../lib/contentLoader';
 import { useProgressStore } from '../stores/useProgressStore';
 import type { LessonMeta } from '../types/lesson';
 import Icon from '../components/Icon';
 
-const LEVEL_NAMES: Record<number, string> = {
-  1: '생활 영어',
-  2: '여행과 일상 문제 해결',
-  3: '직장과 실무 영어',
-  4: '자연스러운 표현과 고급 말하기',
-};
 const pickClass = (active: boolean) => `rounded-lg border px-2 py-2 text-sm font-semibold ${active ? 'border-brand bg-brand text-white' : 'border-slate-200 bg-white text-slate-600'}`;
 
 export default function PathPage() {

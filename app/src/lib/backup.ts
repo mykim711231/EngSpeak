@@ -1,6 +1,6 @@
 import { useProgressStore, type ProgressData } from '../stores/useProgressStore';
 import { REVIEW_MODES, useReviewStore, type ReviewItem } from '../stores/useReviewStore';
-import { KOREAN_AUDIO_DEFAULTS, useSettingsStore, type SettingsData } from '../stores/useSettingsStore';
+import { isPlaybackRate, KOREAN_AUDIO_DEFAULTS, useSettingsStore, type SettingsData } from '../stores/useSettingsStore';
 import { sentenceMarkVolume, type SentenceMark } from './sentenceMarks';
 
 const APP_ID = 'engspeak';
@@ -97,12 +97,12 @@ function readSettings(value: unknown): SettingsData {
   } = object(value);
   if (typeof showEn !== 'boolean' || typeof showKo !== 'boolean' || typeof showChunks !== 'boolean') invalid();
   if (fontSize !== 'md' && fontSize !== 'lg' && fontSize !== 'xl') invalid();
-  if (rate !== 0.8 && rate !== 1 && rate !== 1.2) invalid();
+  if (!isPlaybackRate(rate)) invalid();
   if (voiceMode !== 'device' && voiceMode !== 'recorded') invalid();
   if (voiceUri !== null && typeof voiceUri !== 'string') invalid();
   if (typeof readKoreanInLessons !== 'boolean' || typeof readKoreanInPractice !== 'boolean') invalid();
   if (koreanVoiceUri !== null && typeof koreanVoiceUri !== 'string') invalid();
-  if (koreanRate !== 0.8 && koreanRate !== 1 && koreanRate !== 1.2) invalid();
+  if (!isPlaybackRate(koreanRate)) invalid();
   return { showEn, showKo, showChunks, fontSize, rate, voiceMode, voiceUri, readKoreanInLessons, readKoreanInPractice, koreanVoiceUri, koreanRate };
 }
 

@@ -41,3 +41,10 @@ export async function loadVocabularyGroups(id: string): Promise<VocabularyGroup[
   }).catch((error) => { vocabularyGroups = undefined; throw error; });
   return (await vocabularyGroups)[id] ?? [];
 }
+
+export const LEVEL_NAMES: Record<number, string> = {
+  1: '생활 영어',
+  2: '여행과 일상 문제 해결',
+  3: '직장과 실무 영어',
+  4: '자연스러운 표현과 고급 말하기',
+};

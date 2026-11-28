@@ -1,114 +1,148 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { loadMeta } from '../lib/contentLoader';
-import { streak, useProgressStore } from '../stores/useProgressStore';
-import { useReviewStore } from '../stores/useReviewStore';
-import type { LessonMeta } from '../types/lesson';
 import Icon from '../components/Icon';
 import InviteQrModal from '../components/InviteQrModal';
+import { LEVEL_NAMES, loadMeta } from '../lib/contentLoader';
+import { streak, today, useProgressStore } from '../stores/useProgressStore';
+import { useReviewStore } from '../stores/useReviewStore';
+import type { LessonMeta } from '../types/lesson';
+
+const card = 'rounded-2xl border border-slate-200 bg-white shadow-sm';
+const cardLink = `${card} flex items-center gap-3 p-4`;
+const LEVEL_ICONS = ['book', 'map', 'target', 'mic'];
 
 export default function HomePage() {
   const [meta, setMeta] = useState<LessonMeta[]>([]);
   const [shareOpen, setShareOpen] = useState(false);
-  const prog = useProgressStore();
-  const reviewCount = useReviewStore((s) => s.items.length);
+  const progress = useProgressStore();
+  const reviewCount = useReviewStore((state) => state.items.length);
   useEffect(() => { void loadMeta().then(setMeta); }, []);
-  const next = useMemo(() => meta.find((m) => !prog.done[m.id]) ?? meta.find((m) => m.id === prog.last) ?? meta[0], [meta, prog.done, prog.last]);
-  const done = Object.keys(prog.done).length;
-  const pct = meta.length ? Math.round((done / meta.length) * 100) : 0;
+
+  const last = meta.find((lesson) => lesson.id === progress.last);
+  const next = meta.find((lesson) => !progress.done[lesson.id]) ?? meta[0];
+  const resume = last ?? next;
+  const level = resume?.level ?? 1;
+  const levelRows = meta.filter((lesson) => lesson.level === level);
+  const daily = levelRows.find((lesson) => !progress.done[lesson.id] && progress.dailyDone[lesson.id] !== today()) ?? resume;
+  const done = levelRows.filter((lesson) => progress.done[lesson.id]).length;
+  const completion = levelRows.length ? Math.round(done * 100 / levelRows.length) : 0;
+  const streakDays = streak(progress.days);
+  const marks = Object.values(progress.sentenceMarks);
+  const markGroups = [
+    { name: '이해했어요', value: 'understood', color: 'bg-green-600' },
+    { name: '헷갈려요', value: 'unsure', color: 'bg-yellow-500' },
+    { name: '다시 볼래요', value: 'review', color: 'bg-red-600' },
+  ].map((entry) => {
+    const count = marks.filter((mark) => mark === entry.value).length;
+    const percentage = marks.length ? count * 100 / marks.length : 0;
+    return { ...entry, percentage };
+  });
 
   return (
-    <main className="p-4 pb-28 space-y-4">
-      <section className="rounded-2xl bg-brand p-5 text-white">
-        <p className="text-xs opacity-80">매일 한 과, 영어로 말하기</p>
-        <h1 className="mt-1 text-2xl font-bold">대화로 익히는 영어</h1>
-        <p className="mt-2 text-sm opacity-90">상황별 대화를 듣고, 핵심 문장과 단어를 확인하고, 롤플레이로 말해 보세요.</p>
+    <main className="space-y-4 p-4 pb-28">
+      <div className="flex items-center gap-2">
+        <span aria-label={`연속 학습 ${streakDays}일`} className="inline-flex items-center gap-1.5 rounded-full border border-brand-200 bg-brand-50 px-3 py-1 text-sm font-semibold text-brand">
+          <Icon name="flame" size={16} /> 연속 학습 {streakDays}일
+        </span>
+      </div>
+
+      <section className="rounded-2xl bg-brand p-5 text-white shadow-sm">
+        <p className="text-xs opacity-80">현대 영어 회화</p>
+        <h1 className="mt-0.5 text-2xl font-extrabold">대화로 배우는 영어</h1>
+        <p className="mt-1 text-sm opacity-90">실제 대화를 듣고, 핵심 문장과 단어를 익히고, 롤플레이로 말해 보세요.</p>
         <div className="mt-4 flex flex-wrap gap-2">
-          {next && (
-            <Link to={`/lesson/${next.id}`} className="inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-2 text-sm font-semibold text-brand">
-              <Icon name="play" size={16} /> {done ? '이어서 학습' : '첫 과 시작'}
-            </Link>
-          )}
-          <Link to="/path" className="inline-flex items-center gap-1.5 rounded-full border border-white/40 px-4 py-2 text-sm font-semibold">
+          <Link to={resume ? `/lesson/${resume.id}` : '/path'} className="inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-2 text-sm font-semibold text-brand">
+            <Icon name="speaker" size={16} /> 이어서 학습 <Icon name="arrowRight" size={14} />
+          </Link>
+          <Link to="/path" className="inline-flex items-center gap-1.5 rounded-full border border-white/60 px-4 py-2 text-sm font-semibold text-white">
             <Icon name="map" size={16} /> 학습 경로
           </Link>
-          <button type="button" aria-haspopup="dialog" onClick={() => setShareOpen(true)} className="inline-flex items-center gap-1.5 rounded-full border border-white/40 px-4 py-2 text-sm font-semibold">
+          <button type="button" aria-haspopup="dialog" onClick={() => setShareOpen(true)} className="inline-flex items-center gap-1.5 rounded-full bg-white/20 px-4 py-2 text-sm font-semibold text-white sm:ml-auto">
             <Icon name="qr" size={16} /> QR 코드
           </button>
         </div>
       </section>
-      {shareOpen && <InviteQrModal onClose={() => setShareOpen(false)} />}
 
-      <section className="card flex items-center gap-3">
-        <span className="grid h-11 w-11 place-items-center rounded-full bg-brand-50 text-brand"><Icon name="flame" size={22} /></span>
-        <div className="min-w-0 flex-1">
-          <p className="text-sm font-semibold">연속 학습 {streak(prog.days)}일</p>
-          <p className="text-xs text-slate-500">오늘 한 과를 마치면 기록이 이어져요.</p>
-        </div>
-      </section>
-
-      {next && (
-        <Link to={`/lesson/${next.id}`} className="card flex items-center gap-3">
-          <span className="grid h-11 w-11 place-items-center rounded-full bg-brand-50 text-brand"><Icon name="headphones" size={22} /></span>
-          <div className="min-w-0 flex-1">
-            <p className="text-xs text-slate-500">오늘의 학습 · Vol.{next.vol} {next.no}과</p>
-            <p className="font-semibold truncate">{next.titleKo}</p>
-            <p className="text-xs text-slate-500 truncate">{next.titleEn}</p>
-          </div>
-          <Icon name="chevronRight" size={18} className="text-slate-400" />
-        </Link>
-      )}
-
-      {next && (
-        <Link to={`/daily?id=${next.id}`} className="card flex items-center gap-3">
-          <span className="grid h-11 w-11 place-items-center rounded-full bg-brand-50 text-brand"><Icon name="timer" size={22} /></span>
-          <div className="min-w-0 flex-1">
-            <p className="text-xs text-slate-500">10분 데일리</p>
-            <p className="font-semibold">6단계로 대화·표현 듣기</p>
-            <p className="text-xs text-slate-500">자막 없이 → 스크립트 → 따라 말하기</p>
-          </div>
-          <Icon name="chevronRight" size={18} className="text-slate-400" />
-        </Link>
-      )}
-
-      {next && (
-        <Link to={`/mastery?id=${next.id}`} className="card flex items-center gap-3">
-          <span className="grid h-11 w-11 place-items-center rounded-full bg-brand-50 text-brand"><Icon name="target" size={22} /></span>
-          <div className="min-w-0 flex-1">
-            <p className="text-xs text-slate-500">심화 학습</p>
-            <p className="font-semibold">듣고 이해 → 떠올리기 → 따라 말하기</p>
-          </div>
-          <Icon name="chevronRight" size={18} className="text-slate-400" />
-        </Link>
-      )}
-
-      <Link to="/review" className="card flex items-center gap-3">
-        <span className="grid h-11 w-11 place-items-center rounded-full bg-brand-50 text-brand"><Icon name="repeat" size={22} /></span>
-        <div className="min-w-0 flex-1">
-          <p className="text-xs text-slate-500">복습</p>
-          <p className="font-semibold">{reviewCount ? `틀린 문장 ${reviewCount}개` : '틀린 문장이 생기면 여기에 모여요'}</p>
-        </div>
-        <Icon name="chevronRight" size={18} className="text-slate-400" />
+      <Link to={daily ? `/daily?id=${daily.id}` : '/daily'} className={cardLink}>
+        <Icon name="timer" size={24} className="flex-none text-brand" />
+        <span className="min-w-0 flex-1">
+          <b className="block">오늘의 10분 데일리</b>
+          <span className="block truncate text-sm text-slate-500">{daily ? `추천: Vol.${daily.vol} · ${daily.no}과 · ${daily.titleKo}` : '불러오는 중…'}</span>
+        </span>
+        <Icon name="chevronRight" size={16} className="text-slate-400" />
       </Link>
 
-      <section className="card space-y-2">
-        <div className="flex items-baseline justify-between">
-          <h2 className="font-bold">학습 진도</h2>
-          <span className="text-sm text-slate-500">{done}/{meta.length}과 · {pct}%</span>
-        </div>
-        <div className="h-2 overflow-hidden rounded-full bg-slate-100">
-          <div className="h-full rounded-full bg-brand" style={{ width: `${pct}%` }} />
-        </div>
-        <div className="grid grid-cols-4 gap-2 pt-1 text-center">
-          {[1, 2, 3, 4].map((level) => {
-            const rows = meta.filter((m) => m.level === level);
-            const n = rows.filter((m) => prog.done[m.id]).length;
-            return <div key={level} className="rounded-xl bg-slate-50 p-2"><p className="text-xs text-slate-500">Level {level}</p><p className="font-semibold">{n}/{rows.length}</p></div>;
-          })}
-        </div>
+      {last && (
+        <Link to={`/mastery?id=${last.id}`} className={cardLink}>
+          <Icon name="target" size={24} className="flex-none text-brand" />
+          <span className="min-w-0 flex-1">
+            <b className="block">이어서 학습하기 (심화 학습)</b>
+            <span className="block truncate text-sm text-slate-500">{last.no}. {last.titleKo} · {last.titleEn}</span>
+          </span>
+          <Icon name="chevronRight" size={16} className="text-slate-400" />
+        </Link>
+      )}
+
+      {reviewCount > 0 && (
+        <Link to="/review" className={cardLink}>
+          <Icon name="repeat" size={24} className="flex-none text-brand" />
+          <span className="min-w-0 flex-1">
+            <b className="block">심화 학습 복습 {reviewCount}장</b>
+            <span className="block text-sm text-slate-500">심화 학습에서 못한 문장을 다시 확인해요.</span>
+          </span>
+          <Icon name="chevronRight" size={16} className="text-slate-400" />
+        </Link>
+      )}
+
+      <section className={`${card} p-4`} aria-label="이해도 달성률">
+        <h2 className="font-bold">이해도 달성률</h2>
+        {marks.length ? (
+          <>
+            <div className="mt-2 flex h-2.5 overflow-hidden rounded-full bg-slate-200" aria-hidden="true">
+              {markGroups.map((group) => <div key={group.value} className={group.color} style={{ width: `${group.percentage}%` }} />)}
+            </div>
+            <ul className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm">
+              {markGroups.map((group) => <li key={group.value}><span className={`mr-1 inline-block h-2.5 w-2.5 rounded-full ${group.color}`} />{group.name} {Math.round(group.percentage)}%</li>)}
+            </ul>
+          </>
+        ) : <p className="mt-1 text-sm text-slate-500">대화 카드에서 이해도를 표시하면 여기에 모여요.</p>}
       </section>
 
-      <p className="text-center text-xs text-slate-400">EngSpeak · 12권 240과</p>
+      <section className={`${card} p-4`}>
+        <div className="flex items-baseline justify-between gap-2">
+          <h2 className="font-bold">학습 진도</h2>
+          <span className="text-sm text-slate-500">{done}/{levelRows.length || 60}과 ({completion}%)</span>
+        </div>
+        <div className="mt-2 h-2 overflow-hidden rounded-full bg-slate-200">
+          <div className="h-full bg-brand" style={{ width: `${completion}%` }} />
+        </div>
+        <p className="mt-2 text-sm text-slate-500">
+          Lv.{level} {LEVEL_NAMES[level]}
+          {last && <> · 최근: <Link to={`/lesson/${last.id}`} className="text-brand underline">{last.titleKo}</Link></>}
+        </p>
+      </section>
+
+      <div className="grid grid-cols-2 gap-3" aria-label="레벨별 학습 경로">
+        {[1, 2, 3, 4].map((number) => {
+          const rows = meta.filter((lesson) => lesson.level === number);
+          const completed = rows.filter((lesson) => progress.done[lesson.id]).length;
+          return (
+            <Link key={number} to={`/path?level=${number}`} className={`${card} px-3 py-4 text-center`}>
+              <Icon name={LEVEL_ICONS[number - 1]} size={24} className="mx-auto mb-1 text-brand" />
+              <div className="font-bold">Lv.{number}</div>
+              <div className="text-xs leading-snug text-slate-500">{LEVEL_NAMES[number]}</div>
+              <div className="mt-0.5 text-xs text-slate-400">{completed}/{rows.length || 60}과</div>
+            </Link>
+          );
+        })}
+      </div>
+
+      <Link to="/passive" className={cardLink}>
+        <Icon name="headphones" size={24} className="flex-none text-brand" />
+        <span className="min-w-0 flex-1"><b className="block">편하게 듣기</b><span className="text-sm text-slate-500">바로 듣기 {meta.length || 240}과</span></span>
+        <Icon name="chevronRight" size={16} className="text-slate-400" />
+      </Link>
+      {shareOpen && <InviteQrModal onClose={() => setShareOpen(false)} />}
     </main>
   );
 }

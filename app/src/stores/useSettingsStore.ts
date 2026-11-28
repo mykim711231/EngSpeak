@@ -24,6 +24,15 @@ export const KOREAN_AUDIO_DEFAULTS = {
   koreanRate: 1,
 };
 
+export const PLAYBACK_RATE_RANGE = { min: 0.6, max: 1.4, step: 0.05 };
+
+export function isPlaybackRate(value: unknown): value is number {
+  const { min, max, step } = PLAYBACK_RATE_RANGE;
+  if (typeof value !== 'number' || value < min || value > max) return false;
+  const steps = (value - min) / step;
+  return Math.abs(steps - Math.round(steps)) < 1e-9;
+}
+
 type S = SettingsData & {
   setVoiceMode: (v: 'device' | 'recorded') => void;
   setVoiceUri: (v: string | null) => void;
