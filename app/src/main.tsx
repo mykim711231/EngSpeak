@@ -8,7 +8,9 @@ import { useSettingsStore } from './stores/useSettingsStore';
 import './index.css';
 import { startOfflineFeatures } from './lib/pwa';
 import { useOfflineStore } from './stores/useOfflineStore';
-import { isStandalone } from './lib/inapp';
+import { isStandalone, maybeOpenInChrome } from './lib/inapp';
+
+maybeOpenInChrome();
 
 // 기존 EngTalk 저장 키를 EngSpeak 키로 한 번만 옮긴다.
 const stores = { settings: useSettingsStore, progress: useProgressStore, review: useReviewStore };
