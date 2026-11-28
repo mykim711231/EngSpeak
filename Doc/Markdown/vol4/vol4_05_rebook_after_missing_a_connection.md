@@ -62,6 +62,7 @@ B가 지연된 첫 항공편 때문에 연결편을 놓쳤습니다. A는 항공
 - 문장 구조 · `I`(주어) + `missed`(놓쳤다) + `my connection to Seattle`(놓친 비행기)
 - 뜻과 어순 · `missed`는 이미 일어난 일을 말합니다. 이유를 덧붙일 때는 `My first flight was delayed.`라는 짧은 과거 문장을 이어 말할 수 있습니다.
 - 바꿔 말하기 · 목적지를 `Boston`으로 바꾸어 연결편을 놓쳤다고 직원에게 설명하세요.
+- 확인 예문 · `I missed my connection to Boston.`
 
 ## 주요 단어와 표현
 

@@ -66,6 +66,7 @@ A는 CFO Maya, B는 Sam(고객 환불 정책 책임자)입니다. Sam이 200달�
 - 문장 구조 · `If`(조건) + `we expanded to five hundred`(과거형 조건절) + `,` + `leakage would rise`(주어 + would + 동사원형) + `faster than savings`(비교)
 - 뜻과 어순 · G16의 가정법 과거로 기준을 바꿀 경우를 상상합니다. `If we expanded`는 현재 기준을 바꾼다는 가정이고, `would rise`가 그 결과입니다. G17과 함께 쓰면 같은 결론을 청중별 근거로 뒷받침합니다. 재무에는 `About two percent leaked, and that's less than the manual cost we remove`, 법무에는 `The rule is the same for every customer`, 운영에는 `Only exceptions get manual review`라고 말합니다. 표현은 달라도 `two hundred`와 `same rule`이라는 사실은 바뀌지 않아야 합니다. `Each stakeholder is asking a different version of the same question`은 이 원칙을 한 문장으로 보여 줍니다. `framing`은 같은 사실을 어떤 관점에서 말하는지, `case by case`는 건별로 따로 처리하는 방식입니다. 우려를 들으면 `That's a fair concern`으로 인정하고, `for finance, the number is ...`처럼 청중의 언어로 옮긴 뒤, 마지막은 공통 규칙으로 돌아오세요.
 - 바꿔 말하기 · 재무에게는 `The leakage is two percent, below the manual review cost`, 법무에게는 `The same published rule applies to every customer`, 운영에게는 `Only exceptions reach a person`이라고 해 보세요. 결론은 `So the threshold stays at two hundred`로 같게 유지합니다.
+- 확인 예문 · `The leakage is two percent, below the manual review cost.` `The same published rule applies to every customer.` `Only exceptions reach a person.` `So the threshold stays at two hundred.`
 
 ## 주요 단어와 표현
 

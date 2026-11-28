@@ -17,8 +17,8 @@ A는 수업 시간 때문에 담당자 Maya에게 전화했습니다. 전화를 
   - 지금은 전화를 받기 어려워요. 전할 말씀이 있나요?
 - **A** Yes, please. This is Mina Park.
   - 네, 부탁드려요. 박미나입니다.
-- **B** What is this about?
-  - 어떤 일로 전화하셨어요?
+- **B** May I ask what you're calling about?
+  - 어떤 일로 전화하셨는지 여쭤봐도 될까요?
 - **A** I'm calling about Thursday's class. Could she call me back?
   - 목요일 수업 때문에 전화했어요. 제게 다시 전화해 주실 수 있을까요?
 - **B** Sure. What's your callback number?
@@ -49,6 +49,8 @@ A는 수업 시간 때문에 담당자 Maya에게 전화했습니다. 전화를 
   - 전할 말씀이 있나요?
 - I'm calling about Thursday's class.
   - 목요일 수업 때문에 전화했어요.
+- May I ask what you're calling about?
+  - 어떤 일로 전화하셨는지 여쭤봐도 될까요?
 - What's your callback number?
   - 다시 연락드릴 번호가 어떻게 되나요?
 - I'll give her the message.

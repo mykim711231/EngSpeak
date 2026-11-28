@@ -32,6 +32,8 @@ jobs:
         run: npm run build
       - name: Verify content
         run: npm run verify:content
+      - name: Verify audio for every volume
+        run: npm run verify:tts -- --all
       - name: SPA 404 fallback
         run: cp dist/index.html dist/404.html
       - uses: actions/upload-pages-artifact@v3

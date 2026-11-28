@@ -154,8 +154,8 @@ B가 영사관에 연락하고, A가 상황을 확인합니다. B는 귀국편 �
   - 여권에 어떤 일이 있었나요?
 - **B** I've lost it. My flight home is on Friday.
   - 잃어버렸어요. 귀국편이 금요일이에요.
-- **A** I see. Let me check the information for your situation.
-  - 알겠습니다. 상황에 맞는 안내를 확인해 볼게요.
+- **A** I see. Let me check what you'll need to do.
+  - 알겠습니다. 어떤 절차를 밟으셔야 하는지 확인해 볼게요.
 - **B** Do I need an appointment? What documents should I bring?
   - 방문 예약이 필요한가요? 어떤 서류를 가져가야 하나요?
 - **A** I'll send you the current instructions for this office.
@@ -194,7 +194,7 @@ B가 영사관에 연락하고, A가 상황을 확인합니다. B는 귀국편 �
 
 ### 2. 공관에 방문 절차 묻기
 
-- 상대 음성 · Let me check the information for your situation.
+- 상대 음성 · Let me check what you'll need to do.
 - 힌트 · 귀국편이 금요일이라고 덧붙이고 예약 여부를 물으세요.
 - 예시 답변 · My flight home is on Friday. Do I need an appointment?
 - 확인 · 일정과 필요한 절차를 분명하게 전했나요?

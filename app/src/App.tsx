@@ -9,6 +9,9 @@ import DailyPage from './pages/DailyPage';
 import MasteryPage from './pages/MasteryPage';
 import ReviewPage from './pages/ReviewPage';
 import SettingsPage from './pages/SettingsPage';
+import StudyPage from './pages/StudyPage';
+import PassivePage from './pages/PassivePage';
+import SearchPage from './pages/SearchPage';
 import { useSettingsStore } from './stores/useSettingsStore';
 
 export default function App() {
@@ -26,6 +29,9 @@ export default function App() {
         <Route path="/daily" element={<DailyPage />} />
         <Route path="/mastery" element={<MasteryPage />} />
         <Route path="/review" element={<ReviewPage />} />
+        <Route path="/study" element={<StudyPage />} />
+        <Route path="/passive" element={<PassivePage />} />
+        <Route path="/search" element={<SearchPage />} />
         <Route path="/settings" element={<SettingsPage />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>

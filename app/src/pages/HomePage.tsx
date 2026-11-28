@@ -30,6 +30,9 @@ export default function HomePage() {
           <Link to="/path" className="inline-flex items-center gap-1.5 rounded-full border border-white/40 px-4 py-2 text-sm font-semibold">
             <Icon name="map" size={16} /> 학습 경로
           </Link>
+          <Link to="/search" className="inline-flex items-center gap-1.5 rounded-full border border-white/40 px-4 py-2 text-sm font-semibold">
+            <Icon name="search" size={16} /> 표현 검색
+          </Link>
         </div>
       </section>
 
@@ -58,7 +61,7 @@ export default function HomePage() {
           <span className="grid h-11 w-11 place-items-center rounded-full bg-brand-50 text-brand"><Icon name="timer" size={22} /></span>
           <div className="min-w-0 flex-1">
             <p className="text-xs text-slate-500">10분 데일리</p>
-            <p className="font-semibold">6단계로 대화 듣기</p>
+            <p className="font-semibold">6단계로 대화·표현 듣기</p>
             <p className="text-xs text-slate-500">자막 없이 → 스크립트 → 따라 말하기</p>
           </div>
           <Icon name="chevronRight" size={18} className="text-slate-400" />

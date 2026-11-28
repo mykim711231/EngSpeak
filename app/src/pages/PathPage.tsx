@@ -1,52 +1,91 @@
 import { useEffect, useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { loadMeta } from '../lib/contentLoader';
 import { useProgressStore } from '../stores/useProgressStore';
 import type { LessonMeta } from '../types/lesson';
 import Icon from '../components/Icon';
 
-const VOLS = Array.from({ length: 12 }, (_, i) => i + 1);
+const LEVEL_NAMES: Record<number, string> = {
+  1: '생활 영어',
+  2: '여행과 일상 문제 해결',
+  3: '직장과 실무 영어',
+  4: '자연스러운 표현과 고급 말하기',
+};
+const pickClass = (active: boolean) => `rounded-lg border px-2 py-2 text-sm font-semibold ${active ? 'border-brand bg-brand text-white' : 'border-slate-200 bg-white text-slate-600'}`;
 
 export default function PathPage() {
-  const [meta, setMeta] = useState<LessonMeta[]>([]);
-  const [vol, setVol] = useState(1);
-  const { done } = useProgressStore();
+  const [meta, setMeta] = useState<LessonMeta[] | null>(null);
+  const [params, setParams] = useSearchParams();
+  const done = useProgressStore((state) => state.done);
+  const last = useProgressStore((state) => state.last);
   useEffect(() => { void loadMeta().then(setMeta); }, []);
-  const rows = useMemo(() => meta.filter((m) => m.vol === vol), [meta, vol]);
+  const groups = useMemo(() => {
+    const levels = new Map<number, Map<number, LessonMeta[]>>();
+    for (const lesson of meta ?? []) {
+      const volumes = levels.get(lesson.level) ?? new Map<number, LessonMeta[]>();
+      const rows = volumes.get(lesson.vol) ?? [];
+      rows.push(lesson);
+      volumes.set(lesson.vol, rows);
+      levels.set(lesson.level, volumes);
+    }
+    return levels;
+  }, [meta]);
+  const recent = meta?.find((lesson) => lesson.id === last);
+  const wantedLevel = Number(params.get('level'));
+  const level = groups.has(wantedLevel) ? wantedLevel : recent?.level ?? groups.keys().next().value;
+  const volumes = level === undefined ? undefined : groups.get(level);
+  const wantedVol = Number(params.get('vol'));
+  const vol = volumes?.has(wantedVol) ? wantedVol : volumes?.has(recent?.vol ?? 0) ? recent?.vol : volumes?.keys().next().value;
+  const rows = vol === undefined ? [] : volumes?.get(vol) ?? [];
   const count = rows.filter((m) => done[m.id]).length;
+  const volumeCount = [...groups.values()].reduce((total, group) => total + group.size, 0);
 
   return (
     <main className="p-4 pb-28 space-y-4">
       <div className="flex items-center justify-between gap-2">
         <div>
           <h1 className="text-xl font-bold">학습 경로</h1>
-          <p className="text-xs text-slate-500">12권 · 240과</p>
+          {!!volumeCount && <p className="text-xs text-slate-500">{volumeCount}권 · {meta?.length}과</p>}
         </div>
         <Link to="/" className="text-sm text-slate-500">홈</Link>
       </div>
 
-      <div className="grid grid-cols-4 gap-1.5" role="tablist" aria-label="권 선택">
-        {VOLS.map((v) => (
+      {!meta && <p role="status" className="text-sm text-slate-600">학습 경로를 불러오는 중…</p>}
+      {meta?.length === 0 && <p role="status" className="text-sm text-slate-600">교재 목록을 불러오지 못했어요.</p>}
+      {!!volumeCount && (
+        <div className="grid grid-cols-4 gap-1.5" role="group" aria-label="레벨 선택">
+          {[...groups.keys()].map((value) => (
+            <button key={value} type="button" aria-pressed={value === level} onClick={() => setParams({ level: String(value) }, { replace: true })}
+              className={pickClass(value === level)}>
+              Lv.{value}
+            </button>
+          ))}
+        </div>
+      )}
+
+      {volumes && <div className="grid grid-cols-3 gap-1.5" role="group" aria-label="권 선택">
+        {[...volumes.entries()].map(([v, lessons]) => (
           <button
             key={v}
             type="button"
-            role="tab"
-            aria-selected={v === vol}
-            onClick={() => setVol(v)}
-            className={`rounded-lg px-2 py-2 text-sm font-semibold ${v === vol ? 'bg-brand text-white' : 'bg-white border border-slate-200 text-slate-600'}`}
+            aria-pressed={v === vol}
+            onClick={() => setParams({ level: String(level), vol: String(v) }, { replace: true })}
+            className={pickClass(v === vol)}
           >
             {v}권
+            <span className="block text-[11px] font-normal opacity-90">{lessons[0].no}~{lessons[lessons.length - 1].no}과</span>
           </button>
         ))}
-      </div>
+      </div>}
 
-      <section className="card flex items-center justify-between gap-3">
+      {vol !== undefined && <section className="card flex items-center justify-between gap-3">
         <div>
+          {level !== undefined && <p className="text-xs text-slate-600">{LEVEL_NAMES[level]}</p>}
           <p className="text-sm font-semibold">{vol}권 · {count}/{rows.length}과 완료</p>
           <p className="text-xs text-slate-500">과를 골라 대화·표현·단어·연습을 학습하세요.</p>
         </div>
         <span className="text-brand"><Icon name="map" size={26} /></span>
-      </section>
+      </section>}
 
       <ul className="space-y-2">
         {rows.map((m) => {
@@ -59,7 +98,7 @@ export default function PathPage() {
                 </span>
                 <span className="min-w-0 flex-1">
                   <span className="block truncate text-sm font-semibold">{m.titleKo}</span>
-                  <span className="block truncate text-xs text-slate-500">{m.titleEn}</span>
+                  <span lang="en" className="block truncate text-xs text-slate-500">{m.titleEn}</span>
                 </span>
                 <Icon name="chevronRight" size={18} className="text-slate-400" />
               </Link>

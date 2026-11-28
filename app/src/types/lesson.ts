@@ -1,11 +1,12 @@
 export type Turn = { speaker: 'A' | 'B'; en: string; ko: string; chunks: string[] };
-export type Dialog = { kind: 'basic' | 'applied'; turns: Turn[] };
+export type Dialog = { kind: 'basic' | 'applied'; turns: Turn[]; context?: string; usage?: string };
 export type CoreLine = { en: string; text: string; ko: string; chunks: string[] };
 export type Vocab = { term: string; ipa: string; meaning: string; example: string; translation: string };
 export type Question = { no: number; prompt: string; choices: { key: string; text: string }[] };
 export type Review = { questions: Question[]; answers: string[] };
 export type Roleplay = { title: string; partner: string; hint: string; example: string; check: string };
 export type Structure = Record<string, string>;
+export type StudyPractice = { model: string; answers: string[]; pronunciationTargets: string[] };
 
 export type Lesson = {
   id: string;
@@ -20,6 +21,7 @@ export type Lesson = {
   structure: Structure;
   vocab: Vocab[];
   pronunciation: string;
+  studyPractice?: StudyPractice;
   review: Review;
   roleplays: Roleplay[];
 };

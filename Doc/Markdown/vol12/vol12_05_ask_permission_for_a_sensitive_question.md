@@ -11,22 +11,22 @@
 
 A는 Priya, B는 화학 공장의 전 야간 관리자 Mr. Hall입니다. Priya는 사고가 있던 밤에 대해 묻기 전에 허락과 기록 범위를 확인합니다.
 
-- **A** Before we move on, there's a sensitive question I'd like to ask. / Is that okay?
-  - 넘어가기 전에, 조심스러운 질문을 하나 드리고 싶습니다. 괜찮으실까요?
-- **B** Go ahead.
-  - 물어보세요.
-- **A** It's about the night of the incident. / I'd understand if you'd rather not go into it.
-  - 사고가 있던 밤에 관한 겁니다. 말씀하고 싶지 않으시면 그럴 수 있다는 것도 이해합니다.
-- **B** I can talk about it. / I've told the story before.
-  - 이야기할 수 있어요. 전에도 말한 적이 있으니까.
-- **A** Thank you. / I'm asking because your account could help other plants. / Would you be comfortable describing what you saw?
-  - 감사합니다. 말씀해 주시면 다른 공장에도 도움이 될 수 있어서 여쭙니다. 보신 것을 설명해 주실 수 있으실까요?
-- **B** I can describe what I saw. / I won't name the people involved.
-  - 본 것은 설명할 수 있어요. 관련된 사람들 이름은 밝히지 않겠습니다.
-- **A** Of course. / And if you want to stop at any point, just say so. / Nothing you say has to be on the record.
-  - 물론입니다. 그리고 언제든 멈추고 싶으시면 말씀만 하세요. 하시는 말은 기록으로 남기지 않아도 됩니다.
-- **B** Then let's keep it on the record. / I want people to hear it.
-  - 그럼 기록으로 남깁시다. 사람들이 이 얘기를 들었으면 하니까.
+- **A** There's a sensitive question I'd like to ask about the night of the incident. / Your account could help other plants. / Is it okay if we talk about it?
+  - 사고가 있던 밤에 관해 조심스러운 질문을 드리고 싶습니다. 말씀해 주신 내용이 다른 공장에도 도움이 될 수 있습니다. 이 이야기를 해도 괜찮으실까요?
+- **B** I'm willing to talk about it. / I'd like to know what you plan to quote.
+  - 이야기할 수 있습니다. 어느 부분을 기사에 인용하실지 먼저 알고 싶습니다.
+- **A** Before we go on, let's agree on what I can quote. / If you'd rather skip this question, that's fine.
+  - 계속하기 전에 어디까지 인용할 수 있을지 먼저 정하죠. 이 질문은 건너뛰셔도 괜찮습니다.
+- **B** You can quote me by name. / I won't name anyone else involved.
+  - 제 이름을 밝히고 인용하셔도 됩니다. 다른 관계자들의 이름은 말씀드리지 않겠습니다.
+- **A** Understood. / If you want to stop at any point, just say so. / Would you be comfortable describing what you saw?
+  - 알겠습니다. 언제든 멈추고 싶으시면 말씀해 주세요. 보신 일을 말씀해 주실 수 있을까요?
+- **B** Yes. / I heard the alarm just after midnight. / Then I saw people leaving the floor.
+  - 네. 자정이 조금 지난 뒤에 경보음을 들었습니다. 그리고 사람들이 그 층을 빠져나가는 걸 봤습니다.
+- **A** Thank you. / Could you tell me what happened next?
+  - 감사합니다. 그다음에 무슨 일이 있었는지 말씀해 주시겠어요?
+- **B** I called the control room to report the alarm.
+  - 제어실에 전화해서 경보가 울렸다고 알렸습니다.
 
 ## 핵심 문장
 
@@ -53,8 +53,8 @@ A는 Priya, B는 화학 공장의 전 야간 관리자 Mr. Hall입니다. Priya�
   - 일반적인 수준에서 말씀하시는 편이 더 편하실까요?
 - Take your time—there's no rush.
   - 천천히 하세요. 서두를 필요 없습니다.
-- Is there anything you'd like me to leave out?
-  - 빼고 싶은 부분이 있으신가요?
+- Before we go on, let's agree on what I can quote.
+  - 계속하기 전에 어디까지 인용할 수 있을지 먼저 정하죠.
 - Thank you for trusting me with that.
   - 그 이야기를 믿고 해 주셔서 감사합니다.
 
@@ -62,8 +62,8 @@ A는 Priya, B는 화학 공장의 전 야간 관리자 Mr. Hall입니다. Priya�
 
 - 대화 문장 · Would you be comfortable describing what you saw?
 - 문장 구조 · `Would you be`(조동사 + 주어 + be동사) + `comfortable`(보어) + `describing`(동명사) + `what you saw`(간접 의문절: 의문사 + 주어 + 동사)
-- 뜻과 어순 · G11 간접 질문은 동명사나 전치사 뒤에도 올 수 있습니다. `What did you see?`를 `… what you saw`로 바꾸면 `describing`의 목적어가 되고, 안쪽 절에는 `did`가 없습니다. 예·아니오 질문은 `I'd like to ask whether you're comfortable talking about it.`처럼 `whether`로 만듭니다. 민감한 질문의 순서는 신호, 이유, 선택권, 감사입니다. `There's a sensitive question`으로 신호를 주고, `I'm asking because ...`로 이유를 밝히고, `You don't have to answer`와 `off the record`로 선택권을 주며, 답을 들은 뒤 `Thank you for trusting me`로 닫습니다. `consent`는 한 번 받았다고 끝이 아니라 범위를 계속 확인하는 과정입니다. 상대가 `pause`를 요청하면 멈추고, 거절하면 `That's completely fine`으로 받아들입니다. 질문을 반복해 압박하는 것은 허락이 아니라 압박입니다.
-- 바꿔 말하기 · 허락을 구할 때는 `Could I ask you something difficult?`, 비공개를 제안할 때는 `We can leave this out of the recording`, 범위를 확인할 때는 `Would you rather I didn't name anyone?`이라고 해 보세요.
+- 뜻과 어순 · G11 간접 질문은 동명사나 전치사 뒤에도 올 수 있습니다. `What did you see?`를 `… what you saw`로 바꾸면 `describing`의 목적어가 되고, 안쪽 절에는 `did`가 없습니다. 예·아니오 질문은 `I'd like to ask whether you're comfortable talking about it.`처럼 `whether`로 만듭니다. 민감한 질문 전에는 주제와 이유를 말하고, 건너뛸 수 있다고 알립니다. `Let's agree on what I can quote.`로 먼저 인용 범위를 합의한 뒤 본 질문을 합니다. `off the record`를 쓰면 공개하지 않기로 한 범위를 서로 확인합니다. 상대가 멈춰 달라고 하면 멈추고, 거절하면 `Of course. Let's move on.`으로 다른 주제로 넘어갑니다.
+- 바꿔 말하기 · 허락을 구할 때는 `Could I ask you something difficult?`, 공개 범위를 정할 때는 `Can I quote you by name?`, 답변을 건너뛰어도 된다고 할 때는 `We can skip that question if you prefer.`라고 해 보세요.
 
 ## 주요 단어와 표현
 
@@ -86,16 +86,16 @@ A는 Priya, B는 화학 공장의 전 야간 관리자 Mr. Hall입니다. Priya�
 ### off the record
 
 - 발음 (미국식 IPA) · /ˌɔːf ðə ˈrek.ɚd/
-- 뜻 · 공개하지 않기로 한 상태
+- 뜻 · 양측이 미리 합의해 보도에 사용하지 않는 조건
 - 예문 · We can keep this off the record if you prefer.
 - 번역 · 원하시면 이 이야기는 공개하지 않겠습니다.
 
 ### on the record
 
 - 발음 (미국식 IPA) · /ˌɑːn ðə ˈrek.ɚd/
-- 뜻 · 공개해도 된다고 밝힌 상태
-- 예문 · Let's keep it on the record.
-- 번역 · 기록으로 남깁시다.
+- 뜻 · 이름을 밝혀 인용하고 보도할 수 있는 조건
+- 예문 · Are you comfortable speaking on the record?
+- 번역 · 이름을 밝히고 인용해도 괜찮으신가요?
 
 ### comfortable
 
@@ -203,7 +203,7 @@ A는 Priya, B는 Mr. Hall입니다. 사고 이후 팀의 상황을 묻자 Hall �
 - 1번 · A
 - 2번 · 질문이 왜 중요한지 밝혀, 상대가 인터뷰에 응하는 의미를 이해하고 결정할 수 있게 하기 위해서입니다.
 - 3번 · `Of course`로 받아들이고, 선을 알려 준 데 감사한 뒤, `Would it help if we talked about the policy changes instead?`로 다른 주제를 제안했습니다. 나중에 연락해도 되고 오늘 결정하지 않아도 된다고 덧붙였습니다.
-- 4번 · `There's a sensitive question I'd like to ask—is that okay? We can keep this off the record if you prefer, and you don't have to answer.`
+- 4번 · `There's a sensitive question I'd like to ask—is that okay? Before we go on, let's agree on what I can quote. We can keep it off the record if you prefer.`
 
 ## 듣고 답하기
 
@@ -216,14 +216,14 @@ A는 Priya, B는 Mr. Hall입니다. 사고 이후 팀의 상황을 묻자 Hall �
 
 ### 2. 비공개와 범위를 제안하기
 
-- 상대 음성 · I'm not sure I want this in the article.
-- 힌트 · 비공개로 할 수 있다고 말하고, 이름이나 세부를 빼는 선택을 제안하세요.
-- 예시 답변 · We can keep this off the record if you prefer. Is there anything you'd like me to leave out?
-- 확인 · 기록 범위를 상대가 고를 수 있게 했나요?
+- 상대 음성 · Before I answer, can we talk about what you'll publish?
+- 힌트 · 답변을 듣기 전에 인용 범위를 합의하거나 비공개로 이야기할 수 있다고 제안하세요.
+- 예시 답변 · Of course. Before you answer, let's agree on what I can quote. We can keep your answer off the record if you prefer.
+- 확인 · 상대가 답하기 전에 공개 범위를 확인했나요?
 
 ### 3. 거절을 존중하고 대안으로 전환하기
 
 - 상대 음성 · I'd rather not talk about that.
-- 힌트 · 거절을 받아들이고, 일반적인 수준이나 다른 주제로 물을 수 있는지 확인하세요.
-- 예시 답변 · Of course. Thank you for telling me. Would it be easier to talk about it in general terms, or should we move to the policy changes?
+- 힌트 · 거절을 받아들이고, 정책 변화처럼 다른 주제로 넘어가세요.
+- 예시 답변 · Of course. Thanks for letting me know. Let's move on to the policy changes.
 - 확인 · 재촉하지 않고 선택지를 주었나요?

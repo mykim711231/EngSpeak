@@ -62,6 +62,7 @@ B는 오후에 공항에 갈 예정이라 체크아웃 뒤 여행 가방을 호�
 - 문장 구조 · `Could`(조동사) + `you`(주어) + `store`(맡아 두다) + `my bags`(가방) + `after checkout`(언제)
 - 뜻과 어순 · `after checkout`은 방을 비운 뒤라는 뜻입니다. 짐을 다시 가져가는 시각은 `Can I pick them up at three?`처럼 따로 말합니다.
 - 바꿔 말하기 · 가방을 여섯 시에 찾는 일정으로 바꾸어 물으세요.
+- 확인 예문 · `Could you store my bags until six?` `Could I pick up my bags at six?`
 
 ## 주요 단어와 표현
 

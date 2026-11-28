@@ -14,13 +14,13 @@ A는 데이터 분석가 Jisoo이고 B는 매니저 Daniel입니다. Jisoo가 �
 - **A** I'll walk you through the key metrics for last month.
   - 지난달 핵심 수치를 하나씩 설명드릴게요.
 - **B** Thanks. / How did sign-ups do?
-  - 고마워요. 가입자는 어땠나요?
+  - 고마워요. 가입 건수는 어땠나요?
 - **A** Sign-ups rose twelve percent from April to May. / The increase started after the new landing page went live.
-  - 가입자는 4월에서 5월 사이에 12퍼센트 올랐습니다. 증가는 새 랜딩 페이지가 공개된 뒤 시작됐어요.
+  - 가입 건수는 4월에서 5월 사이에 12퍼센트 늘었습니다. 증가는 새 랜딩 페이지가 공개된 뒤 시작됐어요.
 - **B** Good. / What about conversion?
   - 좋네요. 전환율은요?
-- **A** Conversion stayed flat at about three percent. / We've seen a small drop in mobile, / but it's not significant yet.
-  - 전환율은 약 3퍼센트로 유지됐습니다. 모바일에서 작은 하락이 있었지만 아직 뚜렷한 수준은 아니에요.
+- **A** Conversion stayed flat at about three percent. / Mobile conversion dipped slightly. / We'll need more data to tell if it's a trend.
+  - 전환율은 약 3퍼센트로 유지됐습니다. 모바일 전환율은 소폭 하락했습니다. 추세인지 판단하려면 데이터가 더 필요합니다.
 - **B** Any idea why?
   - 왜 그런지 짐작가는 게 있나요?
 - **A** The mobile checkout takes one extra step. / That may be the cause, / but we can't say for sure from this data. / I'd test a shorter checkout before we change the whole flow.
@@ -33,7 +33,7 @@ A는 데이터 분석가 Jisoo이고 B는 매니저 Daniel입니다. Jisoo가 �
 ### 필수 표현
 
 - Sign-ups rose twelve percent from April to May.
-  - 가입자는 4월에서 5월 사이에 12퍼센트 올랐습니다.
+  - 가입 건수는 4월에서 5월 사이에 12퍼센트 늘었습니다.
 - Conversion stayed flat at about three percent.
   - 전환율은 약 3퍼센트로 유지됐습니다.
 - That may be the cause, but we can't say for sure from this data.
@@ -46,13 +46,13 @@ A는 데이터 분석가 Jisoo이고 B는 매니저 Daniel입니다. Jisoo가 �
 - I'll walk you through the key metrics for last month.
   - 지난달 핵심 수치를 하나씩 설명드릴게요.
 - How did sign-ups do?
-  - 가입자는 어땠나요?
+  - 가입 건수는 어땠나요?
 - The increase started after the new landing page went live.
   - 증가는 새 랜딩 페이지가 공개된 뒤 시작됐습니다.
-- We've seen a small drop in mobile.
-  - 모바일에서 작은 하락이 있었습니다.
-- It's not significant yet.
-  - 아직 뚜렷한 수준은 아닙니다.
+- Mobile conversion dipped slightly.
+  - 모바일 전환율이 소폭 하락했습니다.
+- We'll need more data to tell if it's a trend.
+  - 추세인지 판단하려면 데이터가 더 필요합니다.
 - Any idea why?
   - 왜 그런지 짐작가는 게 있나요?
 - That sounds reasonable.
@@ -64,7 +64,7 @@ A는 데이터 분석가 Jisoo이고 B는 매니저 Daniel입니다. Jisoo가 �
 
 - 대화 문장 · Sign-ups rose twelve percent from April to May.
 - 문장 구조 · `Sign-ups`(주어) + `rose`(동사, 과거형) + `twelve percent`(변화 폭) + `from April to May`(비교 기간)
-- 뜻과 어순 · G10에서 지난 변화는 과거형 `rose`, `dropped`, `stayed flat`으로 말하고, 지금까지 이어진 결과는 `We've seen a small drop`처럼 현재완료로 말합니다. 추세를 해석할 때는 `may be`, `suggests`, `we can't say for sure`를 써서 데이터가 보여 주는 가능성과 확정된 사실을 구분합니다. 마지막에는 `I'd test...`처럼 다음 행동을 붙입니다.
+- 뜻과 어순 · G10에서 지난 변화는 과거형 `rose`, `dropped`, `stayed flat`으로 말하고, 지금까지 이어진 결과는 `We've seen a small drop in mobile conversion`처럼 현재완료로 말합니다. 추세를 해석할 때는 `may be`, `suggests`, `we can't say for sure`를 써서 데이터가 보여 주는 가능성과 확정된 사실을 구분합니다. 마지막에는 `I'd test...`처럼 다음 행동을 붙입니다.
 - 바꿔 말하기 · 3월과 4월을 비교해 매출이 8퍼센트 올랐다고 할 때는 `Revenue rose eight percent from March to April.`이라고 합니다. 변동이 없으면 `The rate stayed flat.`, 확실하지 않으면 `It may be related, but we need more data.`라고 해 보세요.
 
 ## 주요 단어와 표현
@@ -83,14 +83,14 @@ A는 데이터 분석가 Jisoo이고 B는 매니저 Daniel입니다. Jisoo가 �
 - 발음 (미국식 IPA) · /ˈsaɪn.ʌp/
 - 뜻 · 서비스에 가입하는 것
 - 예문 · Sign-ups rose twelve percent from April to May.
-- 번역 · 가입자 수가 4월에서 5월 사이에 12퍼센트 올랐습니다.
+- 번역 · 가입 건수가 4월에서 5월 사이에 12퍼센트 늘었습니다.
 
 ### rise
 
 - 발음 (미국식 IPA) · /raɪz/
 - 뜻 · 수치가 오르다
 - 예문 · Sign-ups rose twelve percent.
-- 번역 · 가입자 수가 12퍼센트 올랐습니다.
+- 번역 · 가입 건수가 12퍼센트 늘었습니다.
 
 ### conversion
 
@@ -110,15 +110,15 @@ A는 데이터 분석가 Jisoo이고 B는 매니저 Daniel입니다. Jisoo가 �
 
 - 발음 (미국식 IPA) · /drɑːp/
 - 뜻 · 수치가 떨어지다
-- 예문 · We've seen a small drop in mobile.
-- 번역 · 모바일에서 작은 하락이 있었습니다.
+- 예문 · We've seen a small drop in mobile conversion.
+- 번역 · 모바일 전환율이 소폭 하락했습니다.
 
-### significant
+### trend
 
-- 발음 (미국식 IPA) · /sɪɡˈnɪf.ə.kənt/
-- 뜻 · 우연이라 보기 어려울 만큼 뚜렷한
-- 예문 · It's not significant yet.
-- 번역 · 아직 뚜렷한 수준은 아닙니다.
+- 발음 (미국식 IPA) · /trend/
+- 뜻 · 일정 기간 동안 이어지는 변화 방향, 추세
+- 예문 · We'll need more data to tell if it's a trend.
+- 번역 · 추세인지 판단하려면 데이터가 더 필요합니다.
 
 ### cause
 
@@ -205,7 +205,7 @@ A는 고객지원 분석가 Jisoo이고 B는 운영 매니저 Daniel입니다. �
 
 ## 복습
 
-1. 4월에서 5월 사이에 가입자는 어떻게 변했나요?
+1. 4월에서 5월 사이에 가입 건수는 어떻게 변했나요?
    - A. 12퍼센트 올랐습니다.
    - B. 12퍼센트 내렸습니다.
    - C. 변화가 없었습니다.
@@ -233,13 +233,13 @@ A는 고객지원 분석가 Jisoo이고 B는 운영 매니저 Daniel입니다. �
 ### 2. 하락을 과장하지 않고 설명하기
 
 - 상대 음성 · What about conversion?
-- 힌트 · 약 3퍼센트로 유지됐고, 모바일에서 작은 하락이 있었지만 아직 뚜렷하지 않다고 말하세요.
-- 예시 답변 · Conversion stayed flat at about three percent. We've seen a small drop in mobile, but it's not significant yet.
+- 힌트 · 전체 전환율은 약 3퍼센트였고 모바일 전환율은 소폭 하락했다고 말하세요. 추세인지 판단하려면 데이터가 더 필요하다고 덧붙이세요.
+- 예시 답변 · Conversion stayed flat at about three percent. Mobile conversion dipped slightly. We'll need more data to tell if it's a trend.
 - 확인 · 사실과 아직 확정되지 않은 부분을 구분했나요?
 
 ### 3. 원인 해석과 다음 행동 제안하기
 
-- 상대 음성 · Any idea why mobile dropped?
+- 상대 음성 · Any idea why mobile conversion dropped?
 - 힌트 · 결제 단계가 하나 더 있어서일 수 있지만 데이터만으로 확정할 수 없다고 말하고, 더 짧은 결제 테스트를 제안하세요.
 - 예시 답변 · The mobile checkout takes one extra step. That may be the cause, but we can't say for sure from this data. I'd test a shorter checkout before we change the whole flow.
 - 확인 · 가능성과 확정 사실을 구분하고 다음 행동을 제안했나요?

@@ -146,6 +146,8 @@ A는 음식을 가져온 직원이고 B는 주문한 것과 다른 샌드위치�
 
 `I ordered the CHICKEN, but I got the TURKEY.`에서 음식 이름 두 가지를 대조해 말하세요. `but` 앞뒤의 어느 쪽이 주문인지 순서도 확인합니다.
 
+- 연습 음성 · `I ordered the chicken, but I got the turkey.`
+
 ## 응용 대화
 
 B가 포장 주문을 열어 보니 빼 달라고 했던 양파가 들어 있습니다. 직원 A에게 영수증을 보여 줍니다.

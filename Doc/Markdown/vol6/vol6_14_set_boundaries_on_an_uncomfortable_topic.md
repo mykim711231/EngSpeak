@@ -148,12 +148,12 @@ A는 명절에 만난 이모이고 B는 오랜만에 얼굴을 비춘 조카입�
 - 예문 · It's just something I keep to myself.
 - 번역 · 그냥 제가 속으로만 생각하는 부분이라서요.
 
-### deflect
+### keep that private
 
-- 발음 (미국식 IPA) · /dɪˈflekt/
-- 뜻 · 질문이나 화제를 다른 쪽으로 돌리다
-- 예문 · That's one I'm going to deflect, too.
-- 번역 · 그것도 넘어갈게요.
+- 발음 (미국식 IPA) · /kiːp ðæt ˈpraɪ.vət/
+- 뜻 · 그 일은 사적인 이야기로 남겨 두다
+- 예문 · I'd rather keep that private, too.
+- 번역 · 그 얘기도 개인적인 일이라 말씀드리지 않을게요.
 
 ### nosy
 
@@ -194,8 +194,8 @@ A는 같은 팀의 선배이고 B는 최근 승진한 동료입니다. 회식 �
   - 괜찮아요. 그냥 제가 속으로만 생각하는 부분이라서요.
 - **A** Fair enough. / And what about kids? / You two have been married a while.
   - 알겠어요. 그럼 아이 계획은요? 두 분 결혼한 지 꽤 됐잖아요.
-- **B** That's one I'm going to deflect, too. / We're happy with things as they are.
-  - 그것도 넘어갈게요. 저희는 지금 상태로 만족해요.
+- **B** I'd rather keep that private, too. / We're happy with things as they are.
+  - 그 얘기도 개인적인 일이라 말씀드리지 않을게요. 저희는 지금도 만족해요.
 - **A** Sorry, I'm being nosy.
   - 미안해요, 제가 괜히 참견했네요.
 - **B** It's okay. / I'm just trying to set a boundary, not shut you out. / Tell me about your trip instead.

@@ -21,12 +21,12 @@ A는 파일럿 결과를 발표하는 매니저 Daniel이고 B는 참석자 Jiso
   - 그 숫자에 내부 테스터가 포함되는지 알려 주시겠어요?
 - **A** Good question. / No, it's external users only.
   - 좋은 질문입니다. 아니요, 외부 사용자만 포함됩니다.
-- **B** Thanks. / And could you tell me what percentage of them were active in week two?
-  - 감사합니다. 그리고 그중 몇 퍼센트가 둘째 주에 활성 상태였는지 알려 주시겠어요?
+- **B** Thanks. / And what percentage were active in week two?
+  - 감사합니다. 그중 몇 퍼센트가 둘째 주에도 활동했나요?
 - **A** About sixty percent. / We're still checking the exact figure.
   - 약 60퍼센트입니다. 정확한 수치는 아직 확인 중이에요.
-- **B** That's helpful. / Thanks for taking the question. / Sorry for the interruption—please continue.
-  - 도움이 됐습니다. 질문을 받아 주셔서 감사해요. 끼어들어 죄송합니다. 계속해 주세요.
+- **B** Thanks, that helps. / Go ahead.
+  - 감사합니다. 이해됐어요. 계속 말씀하세요.
 
 ## 핵심 문장
 
@@ -36,10 +36,10 @@ A는 파일럿 결과를 발표하는 매니저 Daniel이고 B는 참석자 Jiso
   - 끼어들어 죄송한데, 짧게 하나만 여쭤봐도 될까요?
 - Could you tell me if that number includes internal testers?
   - 그 숫자에 내부 테스터가 포함되는지 알려 주시겠어요?
-- Could you tell me what percentage of them were active in week two?
-  - 그중 몇 퍼센트가 둘째 주에 활성 상태였는지 알려 주시겠어요?
-- Sorry for the interruption—please continue.
-  - 끼어들어 죄송합니다. 계속해 주세요.
+- What percentage were active in week two?
+  - 그중 몇 퍼센트가 둘째 주에도 활동했나요?
+- Thanks, that helps. Go ahead.
+  - 감사합니다. 이해됐어요. 계속 말씀하세요.
 
 ### 확장 표현
 
@@ -57,14 +57,14 @@ A는 파일럿 결과를 발표하는 매니저 Daniel이고 B는 참석자 Jiso
   - 정확한 수치는 아직 확인 중입니다.
 - That's helpful.
   - 도움이 됐습니다.
-- Thanks for taking the question.
-  - 질문을 받아 주셔서 감사합니다.
+- Does that affect payments?
+  - 그게 결제에도 영향을 주나요?
 
 ## 문장 구조와 바꿔 말하기
 
 - 대화 문장 · Could you tell me if that number includes internal testers?
 - 문장 구조 · `Could you tell me`(정중한 요청) + `if`(예·아니오 연결) + `that number`(주어) + `includes`(동사) + `internal testers`(목적어)
-- 뜻과 어순 · G11에서 예·아니오로 답하는 질문은 `if`(또는 `whether`)를 써서 `Could you tell me if ...`로 만듭니다. 의문사가 있는 질문은 `Could you tell me what percentage of them were active in week two?`처럼 의문사절을 그대로 붙이고, 절 안에서는 `were`가 주어 뒤에 옵니다. `Could I ask ...?`와 `Sorry to jump in`을 함께 쓰면 발표를 끊을 때도 정중하게 들립니다.
+- 뜻과 어순 · G11에서 예·아니오로 답하는 질문은 `if`(또는 `whether`)를 써서 `Could you tell me if ...`로 만듭니다. 첫 질문에 간접 질문을 쓴 뒤에는 `What percentage were active in week two?`처럼 짧게 이어갈 수 있습니다. 여기서는 `what percentage`가 주어라 바로 뒤에 `were`가 옵니다. `Could I ask ...?`와 `Sorry to jump in`을 함께 쓰면 발표를 끊을 때도 정중하게 들립니다.
 - 바꿔 말하기 · 숫자에 내부 인원이 포함되는지 확인할 때는 `Could you tell me if the figure includes internal users?`, 파일럿 기간을 물을 때는 `Could you tell me when the pilot ended?`라고 해 보세요. 끼어들 때는 `Sorry to jump in, but could I ask a quick question?`로 시작합니다.
 
 ## 주요 단어와 표현
@@ -131,8 +131,8 @@ A는 파일럿 결과를 발표하는 매니저 Daniel이고 B는 참석자 Jiso
 
 - 발음 (미국식 IPA) · /ˌɪn.t̬əˈrʌp.ʃən/
 - 뜻 · 하던 말이나 발표를 중간에 끊는 것
-- 예문 · Sorry for the interruption—please continue.
-- 번역 · 끼어들어 죄송합니다. 계속해 주세요.
+- 예문 · Sorry for the interruption. Could I ask a quick question?
+- 번역 · 끼어들어 죄송합니다. 짧게 하나만 여쭤봐도 될까요?
 
 ### downtime
 
@@ -183,16 +183,16 @@ A는 시스템 개선안을 발표하는 리드 Daniel이고 B는 책임자 Mina
   - 끼어들어 죄송한데, '중단 없음'이 실제로 무슨 뜻인지 여쭤봐도 될까요?
 - **A** Sure. / Users won't see an outage, / but the system will be slower for about ten minutes.
   - 물론입니다. 사용자에게는 장애가 보이지 않지만, 시스템이 10분 정도 느려집니다.
-- **B** Okay. / Could you tell me if that slowdown affects payments?
-  - 알겠습니다. 그 지연이 결제에 영향을 주는지 알려 주시겠어요?
+- **B** I see. / Does that affect payments?
+  - 그렇군요. 그게 결제에도 영향을 주나요?
 - **A** It doesn't. / Payments run on a separate server.
   - 영향을 주지 않습니다. 결제는 별도 서버에서 돌아가요.
 - **B** Good. / And do you know when we'll see the test results?
   - 다행이네요. 그리고 테스트 결과는 언제 볼 수 있는지 아세요?
 - **A** By Friday. / I'll send them as soon as they're in.
   - 금요일까지요. 결과가 들어오는 대로 보내 드릴게요.
-- **B** Thanks. / Sorry again—please go on.
-  - 감사합니다. 다시 한번 죄송합니다. 계속해 주세요.
+- **B** Thanks. / Please go on.
+  - 감사합니다. 계속 말씀하세요.
 
 발표 중 끼어들 때는 `Sorry to jump in`으로 시작하고, 질문이 끝나면 `Please continue`나 `Please go on`으로 발표자에게 발언권을 돌려줍니다.
 
@@ -220,14 +220,14 @@ A는 시스템 개선안을 발표하는 리드 Daniel이고 B는 책임자 Mina
 
 - 상대 음성 · The pilot reached about two hundred users in the first month.
 - 힌트 · 정중히 끼어들어 그 숫자에 내부 테스터가 포함되는지 G11로 물어보세요.
-- 예시 답변 · Sorry to jump in, but could I ask a quick question? Could you tell me if that number includes internal testers?
+- 예시 답변 · Sorry to jump in. Could you tell me if that number includes internal testers?
 - 확인 · 끼어드는 표현과 간접 질문을 함께 썼나요?
 
-### 2. 후속 질문하고 발언권 돌려주기
+### 2. 답을 듣고 발언권 돌려주기
 
-- 상대 음성 · No, it's external users only.
-- 힌트 · 둘째 주에 몇 퍼센트가 활성 상태였는지 묻고, 끼어들어 죄송하다고 말한 뒤 계속해 달라고 하세요.
-- 예시 답변 · Thanks. Could you tell me what percentage of them were active in week two? Sorry for the interruption—please continue.
+- 상대 음성 · About sixty percent were active in week two. We're still checking the exact figure.
+- 힌트 · 답을 들은 뒤 도움이 됐다고 짧게 말하고 발표자에게 발언권을 돌려주세요.
+- 예시 답변 · Thanks, that helps. Go ahead.
 - 확인 · 후속 질문 뒤에 발언권을 발표자에게 돌려주었나요?
 
 ### 3. 발표 중 주장 확인하기

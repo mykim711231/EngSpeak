@@ -62,6 +62,7 @@
 - 문장 구조 · `We`(주어) + `are now leaving`(이제 출발한다) + `from Gate B twelve`(새로 출발하는 탑승구)
 - 뜻과 어순 · `from Gate B twelve`는 출발하는 탑승구입니다. `Please proceed to Gate C seven.`에서 `to` 다음에는 이동할 새 탑승구가 나옵니다.
 - 바꿔 말하기 · 새 탑승구를 `C seven`으로 바꿔 다른 승객에게 알려 주세요.
+- 확인 예문 · `We're now leaving from Gate C seven.`
 
 ## 주요 단어와 표현
 

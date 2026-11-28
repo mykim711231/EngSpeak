@@ -64,6 +64,7 @@ A와 B는 친구가 연 저녁 모임에서 만났습니다. A는 디자이너�
 - 문장 구조 · `I`(주어) + `study`(동사) + `computer science`(목적어)
 - 뜻과 어순 · `I study computer science.`는 현재 공부하는 분야를 말합니다. `I work as a designer.`에서는 `as` 다음에 맡은 역할을, `I work at a bookstore.`에서는 `at` 다음에 일하는 곳을 말합니다.
 - 바꿔 말하기 · `computer science`를 `English`로 바꾸고, `designer`를 `teacher`로 바꿔 각각 한 문장씩 말해 보세요.
+- 확인 예문 · `I study English.` `I'm a teacher.`
 
 ## 주요 단어와 표현
 

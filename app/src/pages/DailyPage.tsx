@@ -1,10 +1,10 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { loadLesson, loadMeta } from '../lib/contentLoader';
 import { speakAsync, stopSpeak } from '../lib/tts';
-import { useProgressStore } from '../stores/useProgressStore';
+import { today, useProgressStore } from '../stores/useProgressStore';
 import { useSettingsStore } from '../stores/useSettingsStore';
-import type { Dialog, Lesson, LessonMeta } from '../types/lesson';
+import type { Lesson, LessonMeta, Turn } from '../types/lesson';
 import Icon from '../components/Icon';
 
 const STEPS = [
@@ -16,14 +16,27 @@ const STEPS = [
   { sec: 120, name: '마무리', desc: '자막 없이 최종 듣기', mask: true },
 ] as const;
 
-const mmss = (s: number) => `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(Math.max(0, Math.ceil(s)) % 60).padStart(2, '0')}`;
+const mmss = (seconds: number) => {
+  const whole = Math.max(0, Math.ceil(seconds));
+  return `${String(Math.floor(whole / 60)).padStart(2, '0')}:${String(whole % 60).padStart(2, '0')}`;
+};
+type DailyLine = { en: string; ko: string; chunks: string[]; speaker?: Turn['speaker'] };
+type DailyTarget = 'basic' | 'applied' | 'core' | 'combined';
+const TARGETS: { value: DailyTarget; label: string }[] = [
+  { value: 'basic', label: '기본 대화' },
+  { value: 'applied', label: '응용 대화' },
+  { value: 'core', label: '표현' },
+  { value: 'combined', label: '기본/응용 대화 + 표현' },
+];
+const targetClass = (active: boolean) => `flex-1 rounded-full border px-3 py-2 text-sm font-semibold disabled:opacity-40 ${active ? 'border-brand bg-brand text-white' : 'border-slate-200 bg-white text-slate-600'}`;
 
 export default function DailyPage() {
   const [params, setParams] = useSearchParams();
   const [meta, setMeta] = useState<LessonMeta[]>([]);
-  const [id, setId] = useState<string | null>(params.get('id'));
+  const routeId = params.get('id');
+  const [id, setId] = useState<string | null>(routeId);
   const [lesson, setLesson] = useState<Lesson | null>(null);
-  const [target, setTarget] = useState<'basic' | 'applied'>('basic');
+  const [target, setTarget] = useState<DailyTarget>('basic');
   const [state, setState] = useState<'idle' | 'running' | 'paused' | 'done'>('idle');
   const [step, setStep] = useState(0);
   const [left, setLeft] = useState<number>(STEPS[0].sec);
@@ -47,8 +60,13 @@ export default function DailyPage() {
     return () => { active = false; };
   }, [curId]);
 
-  const dialog: Dialog | undefined = lesson?.dialogs.find((d) => d.kind === target);
-  const lines = dialog?.turns ?? [];
+  const lines = useMemo<DailyLine[]>(() => {
+    if (!lesson) return [];
+    const expressions = [...lesson.core.required, ...lesson.core.expanded].map((line) => ({ en: line.text, ko: line.ko, chunks: line.chunks }));
+    if (target === 'core') return expressions;
+    if (target === 'combined') return [...lesson.dialogs.flatMap((dialog) => dialog.turns), ...expressions];
+    return lesson.dialogs.find((dialog) => dialog.kind === target)?.turns ?? [];
+  }, [lesson, target]);
 
   useEffect(() => {
     if (state !== 'running') return;
@@ -104,16 +122,21 @@ export default function DailyPage() {
     setState('running');
   };
 
-  const reset = () => {
+  const reset = useCallback(() => {
     stopSpeak();
     cursor.current = 0;
     setIdx(0);
     setStep(0);
     setLeft(STEPS[0].sec);
     setState('idle');
-  };
+  }, []);
 
-  const changeTarget = (next: 'basic' | 'applied') => {
+  useEffect(() => {
+    setId(routeId);
+    reset();
+  }, [routeId, reset]);
+
+  const changeTarget = (next: DailyTarget) => {
     if (next === target) return;
     reset();
     setTarget(next);
@@ -123,7 +146,8 @@ export default function DailyPage() {
   const cur = STEPS[step];
   const line = lines[idx];
   const total = STEPS.reduce((a, s) => a + s.sec, 0);
-  const isDone = lesson ? !!prog.dailyDone[lesson.id] : false;
+  const isDone = lesson ? prog.dailyDone[lesson.id] === today() : false;
+  const targetLabel = TARGETS.find(({ value }) => value === target)?.label;
 
   return (
     <main className="p-4 pb-28 space-y-4">
@@ -133,27 +157,25 @@ export default function DailyPage() {
         {state === 'running' || state === 'paused' ? <span className="font-mono text-lg">{mmss(remaining)}</span> : null}
       </div>
 
-      <div role="group" aria-label="학습 대상" className="flex flex-wrap gap-2">
-        <span className="w-full text-sm font-semibold">학습 대상</span>
-        {(['basic', 'applied'] as const).map((k) => (
-          <button key={k} type="button" aria-pressed={target === k} onClick={() => changeTarget(k)}
-            disabled={!lesson?.dialogs.some((d) => d.kind === k && d.turns.length)}
-            className={`flex-1 rounded-full border px-3 py-2 text-sm font-semibold disabled:opacity-40 ${target === k ? 'border-brand bg-brand text-white' : 'border-slate-200 bg-white text-slate-600'}`}>
-            {k === 'basic' ? '기본 대화' : '응용 대화'}
-          </button>
-        ))}
+      <div className="space-y-2">
+        <p id="daily-target-heading" className="text-sm font-semibold">학습 대상</p>
+        <div role="group" aria-labelledby="daily-target-heading" className="grid grid-cols-2 gap-2">
+          {TARGETS.map(({ value, label }) => (
+            <button key={value} type="button" aria-pressed={target === value} onClick={() => changeTarget(value)} className={targetClass(target === value)}>
+              {label}
+            </button>
+          ))}
+        </div>
       </div>
-      <p className="text-xs text-slate-500">{target === 'basic' ? '기본 대화' : '응용 대화'} · {lines.length}문장 {isDone ? '· 오늘 완료' : ''}</p>
+      <p className="text-xs text-slate-500">{targetLabel} · {lines.length}문장 {isDone ? '· 오늘 완료' : ''}</p>
 
       {state === 'idle' && (
         <section className="space-y-3">
-          <p className="text-sm text-slate-600">출퇴근·자투리 시간 10분, 대화 소리에 매일 노출되는 습관을 만들어요. 6단계가 타이머로 자동 전환됩니다.</p>
+          <p className="text-sm text-slate-600">선택한 대화나 표현을 10분 동안 듣고 따라 말해요. 6단계가 타이머로 자동 전환됩니다.</p>
           <label className="block text-sm font-semibold">
             오늘의 과
             <select value={curId ?? ''} onChange={(e) => {
-              setId(e.target.value);
               const q = new URLSearchParams(params); q.set('id', e.target.value); setParams(q, { replace: true });
-              reset();
             }} className="mt-1 block w-full rounded-xl border border-slate-300 bg-white px-3 py-2 font-normal">
               {meta.map((m) => <option key={m.id} value={m.id}>Vol.{m.vol} · {m.no}과 · {m.titleKo}{m.id === rec?.id ? ' (추천)' : ''}</option>)}
             </select>
@@ -181,7 +203,7 @@ export default function DailyPage() {
           <div className="min-h-40 rounded-2xl border border-slate-200 bg-white p-4">
             {line && (
               <div className={cur.mask ? 'select-none blur-md' : ''} aria-hidden={cur.mask}>
-                <p className="mb-2 text-xs text-slate-500">{line.speaker}</p>
+                {line.speaker && <p className="mb-2 text-xs text-slate-500">{line.speaker}</p>}
                 <p lang="en" className="font-en text-xl leading-snug">{cur.name === '리듬 따라가기' ? line.chunks.join(' / ') : line.chunks.join(' ')}</p>
                 {!('hideKo' in cur && cur.hideKo) && <p className="mt-1 text-base text-slate-600">{line.ko}</p>}
               </div>
@@ -192,8 +214,8 @@ export default function DailyPage() {
             {state === 'running'
               ? <button type="button" className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold" onClick={() => { stopSpeak(); setState('paused'); }}><Icon name="pause" size={14} /> 일시정지</button>
               : <button type="button" className="rounded-full bg-brand px-4 py-2 text-sm font-semibold text-white" onClick={() => setState('running')}><Icon name="play" size={14} /> 계속</button>}
-            <button type="button" className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold" onClick={() => setLeft(0)}>건너뛰기</button>
-            <button type="button" className="ml-auto rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold" onClick={finish}>끝내기</button>
+            <button type="button" disabled={state === 'paused'} className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold disabled:opacity-50" onClick={() => setLeft(0)}>건너뛰기</button>
+            <button type="button" className="ml-auto rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold" onClick={reset}>그만하기</button>
           </div>
         </section>
       )}
@@ -202,7 +224,7 @@ export default function DailyPage() {
         <section role="status" className="space-y-3 rounded-2xl border border-green-300 bg-green-50 p-5 text-center">
           <Icon name="check" size={40} className="mx-auto text-brand" />
           <h2 className="text-xl font-bold">오늘의 10분 완료!</h2>
-          <p className="text-sm"><b>{lesson.no}. {lesson.titleKo}</b> 대화를 6단계로 들었어요.</p>
+          <p className="text-sm"><b>{lesson.no}. {lesson.titleKo}</b> · {targetLabel} 학습을 마쳤어요.</p>
           <div className="flex justify-center gap-2">
             <Link to={`/lesson/${lesson.id}`} className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold">과 다시 보기</Link>
             <button type="button" onClick={reset} className="rounded-full bg-brand px-4 py-2 text-sm font-semibold text-white">다시 시작</button>

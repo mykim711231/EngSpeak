@@ -62,6 +62,7 @@ A는 항공사 상담원입니다. B는 예약하기 전에 화면에 나온 여
 - 문장 구조 · `Can`(조동사) + `I`(주어) + `change`(동사원형) + `this ticket`(변경할 대상)
 - 뜻과 어순 · 항공권 날짜를 바꿀 수 있는지 `Can I change this ticket?`으로 묻습니다. 비용이 드는지는 `Is there a change fee?`로 별도로 확인합니다.
 - 바꿔 말하기 · `this ticket` 대신 `the return flight`를 넣어 돌아오는 편을 바꿀 수 있는지 물으세요.
+- 확인 예문 · `Can I change the return flight?`
 
 ## 주요 단어와 표현
 

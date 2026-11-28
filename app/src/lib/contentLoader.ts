@@ -15,7 +15,10 @@ export function loadVolume(vol: number): Promise<Lesson[]> {
   const cached = cache.get(vol);
   if (cached) return Promise.resolve(cached);
   return fetch(`${B}data/lessons-vol${vol}.json`)
-    .then((r) => (r.ok ? (r.json() as Promise<Lesson[]>) : []))
+    .then((r) => {
+      if (!r.ok) throw new Error(`Could not load volume ${vol}`);
+      return r.json() as Promise<Lesson[]>;
+    })
     .then((rows) => {
       cache.set(vol, rows);
       return rows;

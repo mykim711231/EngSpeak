@@ -4,6 +4,8 @@ import { englishVoices } from '../lib/tts';
 import { useProgressStore } from '../stores/useProgressStore';
 import { useReviewStore } from '../stores/useReviewStore';
 import { useSettingsStore } from '../stores/useSettingsStore';
+import OfflineAudioSettings from '../components/OfflineAudioSettings';
+import BackupSettings from '../components/BackupSettings';
 
 export default function SettingsPage() {
   const s = useSettingsStore();
@@ -18,8 +20,8 @@ export default function SettingsPage() {
   }, []);
 
   const reset = () => {
-    if (!window.confirm('학습 진도를 모두 지울까요?')) return;
-    useProgressStore.setState({ done: {}, dailyDone: {}, mastered: {}, days: {}, last: undefined });
+    if (!window.confirm('학습 진도와 문장 이해도, 복습 목록을 모두 지울까요?')) return;
+    useProgressStore.setState({ done: {}, dailyDone: {}, mastered: {}, days: {}, last: null, sentenceMarks: {} });
     useReviewStore.getState().clear();
   };
 
@@ -50,11 +52,11 @@ export default function SettingsPage() {
           <span className="text-sm">재생 방식</span>
           <div className="flex gap-1">
             {([['device', '기기 음성'], ['recorded', '녹음 음성']] as const).map(([v, label]) => (
-              <button key={v} type="button" onClick={() => s.setVoiceMode(v)} className={`rounded-full border px-3 py-1 text-xs font-semibold ${s.voiceMode === v ? 'border-brand bg-brand text-white' : 'border-slate-200 text-slate-600'}`}>{label}</button>
+              <button key={v} type="button" aria-pressed={s.voiceMode === v} onClick={() => s.setVoiceMode(v)} className={`rounded-full border px-3 py-1 text-xs font-semibold ${s.voiceMode === v ? 'border-brand bg-brand text-white' : 'border-slate-200 text-slate-600'}`}>{label}</button>
             ))}
           </div>
         </div>
-        <p className="text-xs text-slate-500">녹음 음성은 저장된 음원이 있는 문장만 재생하고, 없으면 기기 음성으로 대체합니다.</p>
+        <p className="text-xs text-slate-500">녹음 음성 모드에서는 저장한 MP3를 먼저 재생해요. 온라인에서는 아직 저장하지 않은 MP3도 들을 수 있어요.</p>
         <div className="flex items-center justify-between gap-2">
           <span className="text-sm">속도</span>
           <div className="flex gap-1">
@@ -73,9 +75,12 @@ export default function SettingsPage() {
         <p className="text-xs text-slate-500">음성은 기기에 설치된 영어 음성을 사용합니다. 목록이 비어 있으면 잠시 후 다시 열어 보세요.</p>
       </section>
 
+      <OfflineAudioSettings />
+
       <section className="card space-y-2">
         <h2 className="font-bold">학습 기록</h2>
         <p className="text-sm text-slate-600">완료 {Object.keys(prog.done).length}과</p>
+        <BackupSettings />
         <button type="button" onClick={reset} className="rounded-full border border-red-200 px-3 py-1.5 text-sm font-semibold text-red-700">진도 초기화</button>
       </section>
 

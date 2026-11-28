@@ -21,12 +21,12 @@ A는 Harbor Market의 매장 운영 관리자 Karen이고, B는 Pinecrest의 담
   - 감사합니다. 주문은 몇 건이나 영향을 받았나요?
 - **A** About forty in total. / Two customers canceled, / and the staff stayed an hour late both days— / that's overtime we didn't plan for.
   - 모두 약 40건입니다. 고객 두 명이 취소했고, 이틀 모두 직원이 한 시간씩 늦게까지 일했습니다. 계획에 없던 초과근무입니다.
-- **B** I understand. / Here's what we can do. / We can add dedicated monitoring for those stores at no cost, live in a week. / Or set up SMS backup alerts, immediate but a one-time twenty-four hundred. / Or have our support team do a manual check during rush hours, temporary and fifteen hundred.
-  - 알겠습니다. 저희가 할 수 있는 일은 이렇습니다. 해당 매장 전용 모니터링을 비용 없이 일주일 안에 가동할 수 있습니다. 또는 SMS 보조 알림을 설정할 수 있는데, 즉시 적용되지만 2,400달러의 일회성 비용이 듭니다. 아니면 혼잡 시간에 지원팀이 직접 확인하는 임시 조치를 1,500달러에 진행할 수 있습니다.
-- **A** The manual check sounds fastest. / Which would you start with?
-  - 수동 확인이 가장 빠를 것 같습니다. 어느 것부터 시작하시겠어요?
-- **B** I'd recommend the manual check plus dedicated monitoring. / That covers you now and fixes the cause this week. / I'll start Monday and send the schedule by Wednesday.
-  - 수동 확인과 전용 모니터링을 함께 권합니다. 지금을 막아 주고 이번 주에 원인도 고칩니다. 월요일에 시작하고 수요일까지 일정을 보내겠습니다.
+- **B** I understand. / Here's what we can do. / We can set up dedicated monitoring for those stores within a week at no extra cost. / We can turn on SMS backup alerts right away for a one-time fee of twenty-four hundred dollars. / Or we can start temporary manual checks during rush hours on Monday for fifteen hundred dollars.
+  - 알겠습니다. 가능한 조치는 다음과 같습니다. 해당 매장 전용 모니터링을 추가 비용 없이 일주일 안에 가동할 수 있습니다. SMS 보조 알림은 즉시 켤 수 있고, 비용은 2,400달러 한 번만 청구됩니다. 또는 월요일부터 혼잡 시간대에 임시로 직접 확인할 수 있고, 비용은 1,500달러입니다.
+- **A** The SMS backup sounds fastest, but it costs more. / Which would you start with?
+  - SMS 보조 알림이 가장 빠르지만 비용이 더 드는군요. 어느 것부터 시작하시겠어요?
+- **B** I'd recommend manual checks plus dedicated monitoring. / We can start manual checks on Monday. / Monitoring will help us spot delays earlier while we investigate the cause. / I'll send the schedule by Wednesday.
+  - 수동 확인과 전용 모니터링을 함께 권합니다. 수동 확인은 월요일에 시작할 수 있습니다. 원인을 조사하는 동안 모니터링으로 지연을 더 일찍 발견할 수 있습니다. 수요일까지 일정을 보내겠습니다.
 
 ## 핵심 문장
 
@@ -38,7 +38,7 @@ A는 Harbor Market의 매장 운영 관리자 Karen이고, B는 Pinecrest의 담
   - 어느 매장이 영향을 받았는지 알려 주시겠어요?
 - Here's what we can do.
   - 저희가 할 수 있는 일은 이렇습니다.
-- I'd recommend the manual check plus dedicated monitoring.
+- I'd recommend manual checks plus dedicated monitoring.
   - 수동 확인과 전용 모니터링을 함께 권합니다.
 
 ### 확장 표현
@@ -53,17 +53,17 @@ A는 Harbor Market의 매장 운영 관리자 Karen이고, B는 Pinecrest의 담
   - 주문은 몇 건이나 영향을 받았는가요?
 - Two customers canceled.
   - 고객 두 명이 취소했습니다.
-- SMS backup alerts are immediate, with a one-time cost of twenty-four hundred.
-  - SMS 보조 알림은 즉시 적용되지만 2,400달러입니다.
-- We can revisit SMS in two weeks.
-  - SMS는 2주 후에 다시 논의할 수 있습니다.
+- We can turn on SMS backup alerts right away for a one-time fee of twenty-four hundred dollars.
+  - SMS 보조 알림은 즉시 켤 수 있고, 비용은 2,400달러 한 번만 청구됩니다.
+- Monitoring will help us spot delays earlier while we investigate the cause.
+  - 원인을 조사하는 동안 모니터링으로 지연을 더 일찍 발견할 수 있습니다.
 
 ## 문장 구조와 바꿔 말하기
 
 - 대화 문장 · Could you tell me which stores were affected?
-- 문장 구조 · `Could you tell me`(정중한 도입) + `which stores`(의문사 + 명사) + `were affected`(주어 + 동사, 수동)
-- 뜻과 어순 · G11에서 불만의 범위를 확인할 때는 `Could you tell me which stores were affected?`처럼 간접 질문을 씁니다. `which stores` 뒤에 `were`가 바로 오고 `did`를 넣지 않습니다. 감정을 먼저 인정한 뒤 `How many orders were affected?`로 영향을 수치로 확인하면 대응을 구체화할 수 있습니다. 선택지는 G13으로 `at no cost`, `immediate but ...`, `temporary`처럼 조건과 절충을 붙여 제시하고, `I'd recommend ...`로 하나를 고릅니다.
-- 바꿔 말하기 · 시작 시점을 물을 때는 `Could you tell me when the delays started?`, 임시 조치의 효과를 확인할 때는 `Would a temporary manual check help?`, 조건부 연장은 `If the monitoring fix slips, we'll extend the manual check.`라고 해 보세요.
+- 문장 구조 · `Could you tell me`(정중한 도입) + `which stores`(간접 질문의 주어) + `were affected`(과거 수동태)
+- 뜻과 어순 · G11에서 불만의 범위를 확인할 때는 `Could you tell me which stores were affected?`처럼 간접 질문을 씁니다. `which stores`가 주어이므로 뒤에 `were affected`를 붙입니다. 감정을 먼저 인정한 뒤 `How many orders were affected?`로 영향의 규모를 확인합니다. 선택지를 제시할 때는 `within a week`나 `right away`로 시작 시점을, `for a one-time fee`로 비용 조건을 설명합니다. `I'd recommend ...`로 권하는 조치를 제시하고 이유를 덧붙입니다.
+- 바꿔 말하기 · 시작 시점을 물을 때는 `Could you tell me when the delays started?`, 임시 조치의 효과를 확인할 때는 `Would temporary manual checks help?`, 조건부 연장은 `If monitoring goes live later than planned, we'll extend the manual checks.`라고 해 보세요.
 
 ## 주요 단어와 표현
 
@@ -122,22 +122,22 @@ A는 Harbor Market의 매장 운영 관리자 Karen이고, B는 Pinecrest의 담
 
 - 발음 (미국식 IPA) · /ˈtem.pə.rer.i/
 - 뜻 · 일정 기간만 쓰는
-- 예문 · The manual check is temporary.
+- 예문 · The manual checks are temporary.
 - 번역 · 수동 확인은 임시 조치입니다.
 
 ### immediate
 
 - 발음 (미국식 IPA) · /ɪˈmiː.di.ət/
 - 뜻 · 바로 적용되는
-- 예문 · SMS backup alerts are immediate but cost twenty-four hundred.
-- 번역 · SMS 보조 알림은 즉시 적용되지만 2,400달러입니다.
+- 예문 · SMS backup alerts are available for immediate use.
+- 번역 · SMS 보조 알림은 바로 사용할 수 있습니다.
 
 ### one-time
 
 - 발음 (미국식 IPA) · /ˈwʌn.taɪm/
 - 뜻 · 한 번만 내는
-- 예문 · The SMS setup is a one-time cost.
-- 번역 · SMS 설정은 한 번만 내는 비용입니다.
+- 예문 · There's a one-time fee to set up SMS backup alerts.
+- 번역 · SMS 보조 알림 설정비는 한 번만 내면 됩니다.
 
 ### at no cost
 
@@ -153,12 +153,12 @@ A는 Harbor Market의 매장 운영 관리자 Karen이고, B는 Pinecrest의 담
 - 예문 · I'll send the schedule by Wednesday.
 - 번역 · 수요일까지 일정을 보내겠습니다.
 
-### revisit
+### investigate
 
-- 발음 (미국식 IPA) · /riːˈvɪz.ɪt/
-- 뜻 · 나중에 다시 논의하다
-- 예문 · We can revisit SMS in two weeks.
-- 번역 · SMS는 2주 후에 다시 논의할 수 있습니다.
+- 발음 (미국식 IPA) · /ɪnˈves.tə.ɡeɪt/
+- 뜻 · 원인이나 경위를 조사하다
+- 예문 · We're investigating what caused the delays.
+- 번역 · 지연의 원인을 조사하고 있습니다.
 
 ## 발음 포인트
 
@@ -178,8 +178,8 @@ A는 Harbor Market의 매장 운영 관리자 Karen이고, B는 Pinecrest의 담
   - 저희 책임입니다. 직접 사과와 소액 보상이 도움이 될까요?
 - **A** Maybe. / What can you offer without a long approval process?
   - 아마도요. 긴 승인 절차 없이 제공할 수 있는 것은 무엇인가요?
-- **B** We can cover the next delivery fee for that customer, / and add a ten-dollar credit. / If the review stays up, we can also offer a follow-up call from our support lead.
-  - 그 고객의 다음 배송비를 대신 부담하고, 10달러 크레딧을 추가할 수 있습니다. 후기가 그대로 남아 있으면 지원팀 리드가 후속 전화를 드릴 수도 있습니다.
+- **B** We can cover the next delivery fee for that customer, / and add a ten-dollar credit. / Our support lead can also call her directly to apologize.
+  - 그 고객의 다음 배송비를 대신 부담하고, 10달러 크레딧을 추가할 수 있습니다. 고객 지원 팀장이 직접 전화로 사과드릴 수도 있습니다.
 - **A** The call would matter more than the credit. / Can you do both?
   - 전화가 크레딧보다 더 중요할 것 같습니다. 둘 다 가능한가요?
 - **B** Yes. / If you send me the order number by noon, / we'll call her today and confirm the credit in writing.
@@ -195,15 +195,15 @@ A는 Harbor Market의 매장 운영 관리자 Karen이고, B는 Pinecrest의 담
    - C. 앱 속도 저하
    - D. 직원 교육 부족
 2. 피해 규모를 숫자로 말해 보세요.
-3. 제시된 세 가지 선택지는 무엇인가요?
-4. 선택한 조합과 후속 결정은 무엇인가요?
+3. 제시된 세 가지 선택지와 각각의 시작 시점은 무엇인가요?
+4. 어떤 조치를 함께 제안했고, 수요일까지 무엇을 하기로 했나요?
 
 ### 정답과 예시 답변
 
 - 1번 · B
 - 2번 · 약 40건의 주문, 취소 2건, 이틀간 직원 1시간 초과근무입니다.
-- 3번 · 전용 모니터링, SMS 보조 알림, 혼잡 시간 수동 확인입니다.
-- 4번 · 수동 확인과 전용 모니터링을 함께 시작하고, SMS는 2주 후 다시 논의하기로 했습니다.
+- 3번 · 전용 모니터링은 일주일 안에, SMS 보조 알림은 즉시, 혼잡 시간대 수동 확인은 월요일에 시작할 수 있습니다.
+- 4번 · 월요일에 임시 수동 확인을 시작하고 일주일 안에 전용 모니터링을 가동합니다. 모니터링으로 지연을 더 일찍 발견하면서 원인을 조사하고, 수요일까지 일정을 공유합니다.
 
 ## 듣고 답하기
 
@@ -218,12 +218,12 @@ A는 Harbor Market의 매장 운영 관리자 Karen이고, B는 Pinecrest의 담
 
 - 상대 음성 · How many orders were affected?
 - 힌트 · 피해 규모를 확인한 뒤, 전용 모니터링·SMS 보조·수동 확인의 세 가지 선택지를 절충과 함께 제시하세요.
-- 예시 답변 · About forty orders, two cancellations, and unplanned overtime. We have three options: dedicated monitoring at no cost, SMS backup alerts at twenty-four hundred, or a temporary manual check at fifteen hundred.
+- 예시 답변 · About forty orders were affected. Two customers canceled, and staff worked overtime. We can set up dedicated monitoring within a week at no extra cost, turn on SMS backup alerts right away for twenty-four hundred dollars, or start temporary manual checks on Monday for fifteen hundred dollars.
 - 확인 · 영향과 선택지의 비용·기간을 함께 말했나요?
 
 ### 3. 선택한 조합과 다음 조치 확인하기
 
 - 상대 음성 · Which would you start with?
 - 힌트 · 수동 확인과 전용 모니터링을 함께 시작하고, 월요일 시작과 수요일 일정 공유를 약속하세요.
-- 예시 답변 · I'd recommend the manual check plus dedicated monitoring. That covers you now and fixes the cause this week. I'll start Monday and send the schedule by Wednesday.
+- 예시 답변 · I'd start manual checks on Monday and set up dedicated monitoring within a week. That'll help us spot delays earlier while we investigate the cause. I'll send the schedule by Wednesday.
 - 확인 · 선택 이유와 다음 조치를 분명히 말했나요?

@@ -62,6 +62,7 @@ A는 카페로 가는 중에 늦을 것 같아 먼저 도착한 B에게 전화�
 - 문장 구조 · `I`(주어) + `will`(조동사) + `be`(동사원형) + `there`(도착할 곳) + `around three ten`(예상 시각)
 - 뜻과 어순 · `I'll`은 `I will`을 줄인 말입니다. `around`를 붙이면 대략의 시각이라는 뜻입니다. 정확히 언제 도착할지 모르면 `I'll text you when I'm closer.`처럼 다음 연락을 약속합니다.
 - 바꿔 말하기 · `three ten`을 `four twenty`로 바꿔 4시 20분쯤 도착한다고 말해 보세요.
+- 확인 예문 · `I'll be there around four twenty.`
 
 ## 주요 단어와 표현
 

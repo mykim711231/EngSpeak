@@ -21,8 +21,8 @@ A는 아파트 관리사무소 직원이고 B는 이달 말에 이사하는 세�
   - 이사업체가 아홉 시에 와서 열 시부터 열두 시까지가 좋겠어요.
 - **A** I'll put you down for ten to twelve. / Will you need a final walkthrough?
   - 열 시부터 열두 시로 잡아 둘게요. 최종 점검이 필요한지 아세요?
-- **B** Yes, I'd like to be there for it. / Could you tell me / how the key handover works?
-  - 네, 점검에 직접 있고 싶어요. 열쇠 인계는 어떻게 진행되는지 알려 주시겠어요?
+- **B** Yes, I'd like to be there for it. / How do I return the keys?
+  - 네, 점검에 직접 있고 싶어요. 열쇠는 어떻게 반납하면 되나요?
 - **A** At the walkthrough, or by five that day. / Please also close your utility accounts that afternoon.
   - 점검할 때 하거나 그날 다섯 시까지 하시면 돼요. 그날 오후에 공과금도 마감해 주세요.
 - **B** Got it. / I'll confirm everything by email.
@@ -36,8 +36,8 @@ A는 아파트 관리사무소 직원이고 B는 이달 말에 이사하는 세�
   - 계약이 삼십 일에 끝나서 그날 이사해요.
 - Could you tell me how I reserve the elevator?
   - 엘리베이터를 어떻게 예약하는지 알려 주시겠어요?
-- Could you tell me how the key handover works?
-  - 열쇠 인계는 어떻게 진행되는지 알려 주시겠어요?
+- How do I return the keys?
+  - 열쇠는 어떻게 반납하면 되나요?
 - Do you know if I need to be there for the final walkthrough?
   - 최종 점검에 제가 있어야 하는지 아세요?
 
@@ -165,12 +165,12 @@ B는 이사업체가 늦어져 엘리베이터 예약 시간을 오후로 옮기
   - 안녕하세요, 4B 세입자예요. 이사업체가 늦어져서 엘리베이터 예약을 오후로 옮길 수 있을까요?
 - **A** Let me check. / I have one to four open. / Would that work?
   - 확인해 볼게요. 한 시부터 네 시까지 비어 있어요. 괜찮으세요?
-- **B** One to four is perfect. / Could you tell me / if the walkthrough can happen right after?
-  - 한 시부터 네 시까지 딱 좋아요. 바로 이어서 최종 점검을 할 수 있는지 알려 주시겠어요?
+- **B** One to four is perfect. / Could we do the walkthrough right after?
+  - 한 시부터 네 시까지 딱 좋아요. 바로 이어서 최종 점검을 할 수 있을까요?
 - **A** It can. / I'll meet you in the lobby at four. / Do you know how long you'll need?
   - 가능합니다. 네 시에 로비에서 만나요. 시간이 얼마나 필요하신지 아세요?
-- **B** About twenty minutes. / Also, could you tell me / where the moving truck can park?
-  - 이십 분 정도요. 그리고 이사 트럭을 어디에 세울 수 있는지도 알려 주시겠어요?
+- **B** About twenty minutes. / Where can the moving truck park?
+  - 이십 분 정도요. 이사 트럭은 어디에 세울 수 있나요?
 - **A** In the loading zone by the side door. / It's free for thirty minutes.
   - 옆문 옆 상하차 구역에 세우면 돼요. 삼십 분까지는 무료예요.
 - **B** Great. / I'll see you at four.
@@ -209,7 +209,7 @@ B는 이사업체가 늦어져 엘리베이터 예약 시간을 오후로 옮기
 
 - 상대 음성 · I'll put you down for ten to twelve. Will you need a final walkthrough?
 - 힌트 · 점검에 참석하고 싶다고 하고 열쇠 인계 방법을 물으세요.
-- 예시 답변 · Yes, I'd like to be there for it. Could you tell me how the key handover works?
+- 예시 답변 · Yes, I'd like to be there for it. How do I return the keys?
 - 확인 · 점검 참석 의사와 인계 방법을 모두 말했나요?
 
 ### 3. 공과금 마감과 보증금 확인하기

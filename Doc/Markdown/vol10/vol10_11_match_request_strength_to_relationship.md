@@ -61,7 +61,7 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 친한 친구이고, Jisoo가 Eth
 - 대화 문장 · Would you mind turning your music down a little?
 - 문장 구조 · `Would you mind`(정중한 요청) + `turning`(동명사) + `your music`(목적어) + `down`(불변화사) + `a little`(정도)
 - 뜻과 어순 · G04에서 부탁은 조동사에 따라 강도가 달라집니다. 친구에게는 `Can you turn it down?`처럼 짧고 직접적으로 말해도 자연스럽습니다. 동료에게는 `Could you turn it down a bit?`처럼 `Could`를 써서 한 단계 부드럽게 합니다. 낯선 사람에게는 `Sorry to bother you—would you mind turning it down?`처럼 사과로 시작하고 `Would you mind + -ing`를 씁니다. `Would you mind`는 "괜찮으시다면 ~해 주시겠어요?"라는 뜻이라 상대가 거절할 여지를 남깁니다. 부탁을 들어줄 때는 `No, of course not.`이나 `Of course.`라고 답합니다. 관계가 멀수록 말이 길어지고, 직접적인 명령은 줄어듭니다.
-- 바꿔 말하기 · 동료에게는 `Could you keep it down a little?`, 낯선 사람에게는 `I hate to ask, but could you turn it down?`, 친구에게는 `Hey, mind turning that down?`이라고 해 보세요.
+- 바꿔 말하기 · 같은 부탁도 상대와 부담에 따라 달라집니다. 친구에게는 `Can you send me the slides?`, 마감이 없는 동료 요청에는 `Could you send me the slides when you get a chance?`, 고객에게 파일이 필요한 시한이 있으면 `Could you send me the slides by Friday?`라고 해 보세요. 외부 이메일에서 납품일을 확인할 때도 `Could you confirm the delivery date by Friday?`처럼 필요한 답과 기한을 함께 적습니다.
 
 ## 주요 단어와 표현
 

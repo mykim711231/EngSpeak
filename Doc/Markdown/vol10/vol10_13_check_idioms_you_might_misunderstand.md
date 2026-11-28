@@ -38,8 +38,8 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 같은 팀에서 일합니다. Et
   - "break the ice"가 무슨 뜻인지 설명해 줄래?
 - Let's make sure we're on the same page.
   - 우리가 같은 생각인지 확인하자.
-- Let's do a quick icebreaker to break the ice.
-  - 짧게 아이스브레이커를 해서 분위기를 풀자.
+- Let's start with a quick icebreaker.
+  - 분위기도 풀 겸 짧은 활동으로 시작하자.
 
 ### 확장 표현
 
@@ -113,8 +113,8 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 같은 팀에서 일합니다. Et
 
 - 발음 (미국식 IPA) · /ˌbreɪk ði ˈaɪs/
 - 뜻 · 어색한 분위기를 풀다
-- 예문 · Let's do a quick icebreaker to break the ice.
-- 번역 · 짧게 아이스브레이커를 해서 분위기를 풀자.
+- 예문 · A quick round of introductions can help break the ice.
+- 번역 · 짧게 돌아가며 자기소개를 하면 어색한 분위기를 푸는 데 도움이 돼요.
 
 ### icebreaker
 
@@ -157,16 +157,16 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 같은 팀에서 일합니다. Et
 
 ## 응용 대화
 
-A는 Jisoo, B는 Ethan입니다. 두 사람은 팀 워크숍을 시작하려는데 참석자들이 어색하게 앉아 있습니다. Jisoo가 `break the ice`의 뜻을 묻고, Ethan이 설명합니다.
+A는 Jisoo, B는 Ethan입니다. 두 사람은 팀 워크숍을 시작하려는데 참석자들이 어색하게 앉아 있습니다. Jisoo가 `icebreaker`가 뭔지 묻고, Ethan이 `break the ice`와 연결해 설명합니다.
 
 - **A** Everyone's just sitting there. / Should we say something?
   - 다들 그냥 앉아 있네. 우리가 뭐라고 말해 볼까?
-- **B** Yeah, let's do a quick icebreaker to break the ice.
-  - 응, 짧게 아이스브레이커를 해서 분위기를 풀자.
-- **A** Sorry—could you explain what "break the ice" means exactly?
-  - 미안—"break the ice"가 정확히 무슨 뜻이야?
-- **B** It means to get people talking and make the room less awkward.
-  - 사람들이 말을 시작하게 하고 방 안을 덜 어색하게 만든다는 뜻이야.
+- **B** Yeah, let's start with a quick icebreaker.
+  - 응, 분위기도 풀 겸 짧은 활동으로 시작하자.
+- **A** What do you mean by "icebreaker"?
+  - "icebreaker"가 뭐야?
+- **B** A short activity to help people break the ice. / It gets everyone talking.
+  - 어색한 분위기를 풀어 주는 짧은 활동이야. 다들 이야기를 시작하게 해 주지.
 - **A** Oh, got it. / So something simple, like everyone saying one thing they're excited about?
   - 아, 알겠어. 그럼 다들 기대하는 걸 하나씩 말하는 정도?
 - **B** Exactly. / That should loosen things up.
@@ -176,7 +176,7 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 팀 워크숍을 시작하려는�
 - **B** Yep. / Icebreaker first, then the schedule.
   - 응. 아이스브레이커 먼저, 그다음 일정.
 
-관용 표현을 들으면 `Sorry—could you explain what ... means?`로 바로 물어도 괜찮습니다. 설명을 들은 뒤에는 `So something simple, like ...?`처럼 내 말로 바꿔 확인하면 오해를 줄일 수 있습니다.
+`break the ice`는 어색한 분위기를 풀고 대화를 시작하게 한다는 뜻입니다. `icebreaker`는 그때 쓰는 짧은 활동이나 질문을 가리킵니다. 관용 표현을 들으면 `Sorry—could you explain what ... means?`로 바로 물어도 괜찮습니다. 설명을 들은 뒤에는 `So something simple, like ...?`처럼 내 말로 바꿔 확인하면 오해를 줄일 수 있습니다.
 
 ## 복습
 
@@ -214,7 +214,7 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 팀 워크숍을 시작하려는�
 
 ### 3. 설명을 듣고 내 말로 바꾸기
 
-- 상대 음성 · We need a quick icebreaker to break the ice.
+- 상대 음성 · Before we get into the schedule, let's break the ice.
 - 힌트 · `break the ice`의 뜻을 확인한 뒤, 간단한 활동을 예로 들어 다시 말하세요.
 - 예시 답변 · So "break the ice" means to get people talking? Maybe everyone shares one thing they're excited about?
 - 확인 · 뜻을 자기 말로 바꿔 확인했나요?

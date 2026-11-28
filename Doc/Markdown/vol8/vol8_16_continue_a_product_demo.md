@@ -23,8 +23,8 @@ A는 제품 매니저 Maya이고 B는 고객 Daniel입니다. Maya가 승인 흐
   - 감사합니다. 로딩되는 동안, 핵심 변경인 승인 단계로 넘어가겠습니다.
 - **B** Okay. / What's different there?
   - 알겠습니다. 거기는 무엇이 다른가요?
-- **A** Approvals are now completed on one screen. / We've already tested this with three teams, / and it cut approval time by about thirty percent. / So to summarize, I've shown the request screen and the new approval step, and the main value is speed. / That's the value I want you to see.
-  - 승인은 이제 한 화면에서 완료됩니다. 세 팀으로 이미 시험했고, 승인 시간이 약 30퍼센트 줄었습니다. 정리하면 요청 화면과 새 승인 단계를 보여 드렸고, 핵심 가치는 속도입니다. 그게 제가 보여 드리고 싶은 가치예요.
+- **A** Approvals are now completed on one screen. / We've already tested this with three teams, / and it cut approval time by about thirty percent. / To summarize, I've shown you how requests and approvals work. / The main benefit is faster approvals.
+  - 이제 한 화면에서 승인을 마칠 수 있습니다. 세 팀에서 시험해 보니 승인 시간이 약 30퍼센트 줄었습니다. 지금까지 요청과 승인 과정을 보여 드렸고, 가장 큰 장점은 승인 시간이 짧아진다는 점입니다.
 - **B** That's helpful. / The speed is what we need. / Let's come back to the request screen at the end.
   - 도움이 됐습니다. 우리에게 필요한 게 속도예요. 마지막에 요청 화면으로 다시 돌아오죠.
 
@@ -38,8 +38,8 @@ A는 제품 매니저 Maya이고 B는 고객 Daniel입니다. Maya가 승인 흐
   - 죄송합니다. 데모 데이터가 느리게 로딩되네요.
 - I'll move to the approval step, which is the main change.
   - 핵심 변경인 승인 단계로 넘어가겠습니다.
-- That's the value I want you to see.
-  - 그게 제가 보여 드리고 싶은 가치입니다.
+- The main benefit is faster approvals.
+  - 가장 큰 장점은 승인 시간이 짧아진다는 점입니다.
 
 ### 확장 표현
 
@@ -64,7 +64,7 @@ A는 제품 매니저 Maya이고 B는 고객 Daniel입니다. Maya가 승인 흐
 
 - 대화 문장 · We've already tested this with three teams, and it cut approval time by about thirty percent.
 - 문장 구조 · `We`(주어) + `'ve already tested`(현재완료) + `this`(목적어) + `and` + `it`(주어) + `cut`(과거형) + `approval time`(목적어) + `by about thirty percent`(변화 폭)
-- 뜻과 어순 · G10에서 이미 끝난 시험 결과는 `have/has + 과거분사`로, 그 결과로 생긴 변화는 과거형 `cut`으로 말합니다. 데모가 막히면 `is loading`처럼 지금 상태를 짧게 알리고, `I'll move to ...`로 다음 단계를 제시합니다. 마지막에는 `To summarize, I've shown ...`으로 지금까지 보여 준 내용을 정리하고 `the value is ...`로 핵심 가치를 다시 말합니다.
+- 뜻과 어순 · G10에서 이미 끝난 시험 결과는 `have/has + 과거분사`로, 그 결과로 생긴 변화는 과거형 `cut`으로 말합니다. 데모가 막히면 `is loading`처럼 지금 상태를 짧게 알리고, `I'll move to ...`로 다음 단계를 제시합니다. 마지막에는 `To summarize, I've shown ...`으로 지금까지 보여 준 내용을 정리하고 `The main benefit is faster approvals.`처럼 고객이 얻는 이점을 짚습니다.
 - 바꿔 말하기 · 시험을 마쳤다고 말할 때는 `We've completed the pilot.`이라고 합니다. 결과가 좋으면 `It reduced errors by twenty percent.`, 핵심 가치를 말할 때는 `The value is speed without extra errors.`라고 해 보세요.
 
 ## 주요 단어와 표현
@@ -117,8 +117,8 @@ A는 제품 매니저 Maya이고 B는 고객 Daniel입니다. Maya가 승인 흐
 
 - 발음 (미국식 IPA) · /ˈvæl.juː/
 - 뜻 · 제품이 주는 핵심 가치
-- 예문 · That's the value I want you to see.
-- 번역 · 그게 제가 보여 드리고 싶은 가치입니다.
+- 예문 · The value comes from saving time on every approval.
+- 번역 · 승인할 때마다 시간을 절약할 수 있다는 점이 핵심 가치입니다.
 
 ### checkout flow
 
@@ -227,7 +227,7 @@ A는 제품 매니저 Jisoo이고 B는 운영 책임자 Daniel입니다. 남은 
 
 - 상대 음성 · What's the main value here?
 - 힌트 · 요청 화면과 승인 단계를 보여 줬고, 승인 시간이 30퍼센트 줄었다고 요약하세요.
-- 예시 답변 · To summarize, I've shown the request screen and the new approval step. It cut approval time by about thirty percent, so the value is speed.
+- 예시 답변 · To summarize, I've shown you how requests and approvals work. In our tests, the new process cut approval time by about thirty percent.
 - 확인 · 요약과 핵심 가치를 함께 말했나요?
 
 ### 3. 시간이 부족할 때 핵심으로 돌아오기

@@ -11,8 +11,8 @@
 
 A는 Jisoo, B는 Ethan입니다. Jisoo가 사촌에게 자전거를 빌려준 이야기를 하다가 `borrow`와 `lend`를 헷갈립니다.
 
-- **A** So I borrowed my bike from my cousin—sorry, I lent my bike to my cousin last week.
-  - 그래서 내가 사촌한테 자전거를 빌렸—아니, 지난주에 빌려줬어.
+- **A** Last week I borrowed a bike from my cousin—I mean, I lent him mine.
+  - 지난주에 사촌한테 자전거를 빌렸어. 아니, 내가 내 자전거를 빌려줬어.
 - **B** Got it. / You lent him your bike.
   - 알겠어. 사촌한테 자전거를 빌려줬구나.
 - **A** Right. / And he returned it with a flat tire.
@@ -32,8 +32,8 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 사촌에게 자전거를 빌려준 �
 
 ### 필수 표현
 
-- Sorry, I lent my bike to my cousin.
-  - 아니, 사촌한테 자전거를 빌려줬어.
+- I borrowed a bike from my cousin—I mean, I lent him mine.
+  - 사촌한테 자전거를 빌렸어. 아니, 내가 내 자전거를 빌려줬어.
 - What I'm trying to say is, I wasn't angry—just disappointed.
   - 내가 말하려는 건, 화난 건 아니고 그냥 서운했어.
 - I said "email," but I meant the press release.
@@ -153,7 +153,7 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 사촌에게 자전거를 빌려준 �
 
 ## 발음 포인트
 
-말을 고칠 때는 고친 단어에 짧게 강세를 주고 바로 이어 갑니다. `I borrowed my bike from my cousin—sorry, I LENT my bike to my cousin.`에서 `LENT`만 또렷하게 말하고, 사과는 길게 늘어놓지 않습니다. `I said "EMAIL," but I meant the PRESS RELEASE.`는 두 핵심어를 대조하고 `but I meant`는 낮게 지나갑니다. `What I'm trying to say is ...`는 `wha-taim-TRY-ing-tuh-say`처럼 붙여 말하고, 뒤에 핵심 문장을 천천히 붙입니다. `So the launch date is the same?`은 끝을 올려 확인합니다.
+말을 고칠 때는 고친 단어에 짧게 강세를 주고 바로 이어 갑니다. `I borrowed a bike from my cousin—I mean, I LENT him mine.`에서 `I mean`은 짧고 가볍게 말하고 고친 단어 `LENT`를 또렷하게 발음합니다. `I said "EMAIL," but I meant the PRESS RELEASE.`는 두 핵심어를 대조하고 `but I meant`는 낮게 지나갑니다. `What I'm trying to say is ...`는 `wha-taim-TRY-ing-tuh-say`처럼 붙여 말하고, 뒤에 핵심 문장을 천천히 붙입니다. `So the launch date is the same?`은 끝을 올려 확인합니다.
 
 ## 응용 대화
 
@@ -200,9 +200,9 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 같은 팀에서 일합니다. Ji
 
 ### 1. 잘못 쓴 단어 바로잡기
 
-- 상대 음성 · So you borrowed him your bike?
-- 힌트 · `sorry`로 짧게 시작하고, `I lent him my bike`로 고친 뒤 계속 이야기하세요.
-- 예시 답변 · Sorry—I lent him my bike. And he returned it with a flat tire.
+- 상대 음성 · Wait, you borrowed a bike from your cousin?
+- 힌트 · `I mean`으로 방금 한 말을 스스로 고치고, 자전거를 돌려받았을 때의 상태를 말하세요.
+- 예시 답변 · Sorry, I mean I lent him mine. He returned it with a flat tire.
 - 확인 · 사과를 길게 하지 않고 바로 고쳐 이어 갔나요?
 
 ### 2. 업무 용어를 정정하기

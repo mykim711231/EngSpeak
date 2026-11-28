@@ -62,6 +62,7 @@ B는 책을 담은 소포를 국내 다른 도시로 보냅니다. A는 우체�
 - 문장 구조 · `I`(주어) + `would like`(하고 싶다) + `to send`(보내다) + `this package`(보낼 것) + `to Denver`(보낼 곳)
 - 뜻과 어순 · 도시는 `to Denver`, 도착 희망 기한은 `by Friday`라고 합니다. 목적지와 기한을 함께 먼저 알려 주면 배송 옵션을 좁히기 쉽습니다.
 - 바꿔 말하기 · 이 소포를 시카고로 보내고 가능하다면 목요일까지 도착하면 좋겠다고 말하세요.
+- 확인 예문 · `I'd like to send this package to Chicago.` `Can it get there by Thursday?`
 
 ## 주요 단어와 표현
 

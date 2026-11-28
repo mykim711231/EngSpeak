@@ -62,6 +62,7 @@ B가 예약한 보트 투어가 강풍으로 취소됐습니다. A는 일정 변
 - 문장 구조 · `Today's boat tour`(주어) + `is canceled`(취소됐다) + `because of strong winds`(취소 원인)
 - 뜻과 어순 · `because of` 뒤에는 `strong winds`처럼 이유를 말하는 명사나 명사구가 옵니다. 대안을 묻고 싶으면 `If the tour is canceled, what are my options?`처럼 조건을 붙입니다.
 - 바꿔 말하기 · 강풍 대신 폭우 때문에 취소됐다는 문장을 `because of heavy rain`을 써서 만들어 보세요.
+- 확인 예문 · `Today's boat tour is canceled because of heavy rain.`
 
 ## 주요 단어와 표현
 

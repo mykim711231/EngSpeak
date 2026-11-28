@@ -22,9 +22,9 @@ A는 사회자, B는 패널 Dr. Chen입니다. 채용 자동화에 관한 세션
 - **A** We have time for one more. / "Who audits the model after launch?"
   - 한 질문 더 받을 시간이 있습니다. "출시 후 누가 모델을 감사하나요?"
 - **B** An external firm, annually. / And we review any flagged decisions monthly.
-  - 외부 업체가 매년 감사합니다. 표시된 결정은 매달 검토합니다.
-- **A** Thank you. / We'll take the rest offline and close there.
-  - 감사합니다. 나머지는 별도로 다루고 여기서 마치겠습니다.
+  - 외부 업체에서 매년 감사 절차를 진행합니다. 별도 표시된 결정은 저희가 매달 검토합니다.
+- **A** Thank you. / We'll follow up in writing on the questions we didn't get to.
+  - 감사합니다. 오늘 답하지 못한 질문은 서면으로 답변드리겠습니다.
 - **B** Happy to follow up in writing. / Thank you for having us.
   - 서면으로 후속 답변을 드리겠습니다. 초대해 주셔서 감사합니다.
 
@@ -57,14 +57,14 @@ A는 사회자, B는 패널 Dr. Chen입니다. 채용 자동화에 관한 세션
   - 약 3분 남았습니다.
 - Let's take one question from the online audience.
   - 온라인 청중에게서 한 질문을 받겠습니다.
-- We'll follow up in writing on the rest.
+- We'll follow up in writing on the questions we didn't get to.
   - 나머지는 서면으로 후속 답변하겠습니다.
 
 ## 문장 구조와 바꿔 말하기
 
 - 대화 문장 · The question is how you prevent bias, not just how you measure it.
 - 문장 구조 · `The question is`(주어 + be동사) + `how you prevent bias`(간접 의문절: 의문사 + 주어 + 동사) + `not just how you measure it`(대조를 이루는 간접 의문절)
-- 뜻과 어순 · G11 간접 질문에서 `How do you prevent bias?`는 `how you prevent bias`로 바뀌며 `do`가 사라집니다. 사회자는 질문을 그대로 읽지 않고 `The question is ...`로 핵심을 다시 말해, 청중과 패널이 같은 것을 이해하게 합니다. 이때 `not just how you measure it`을 붙이면 질문의 초점이 어디인지 분명해집니다. 질문을 패널에게 넘길 때는 `Dr. Chen, would you take that one?`처럼 이름과 요청을 함께 말합니다. 시간 관리는 `We have about three minutes left`, `We have time for one more`, `We'll take the rest offline`으로 신호를 줍니다. `That's a fair challenge; can you answer it directly?`는 적대적인 질문을 중립적으로 바꾸는 표현입니다. 마무리는 `Let's wrap up there`나 `We'll follow up in writing`으로 하고, 답하지 못한 질문을 어떻게 처리할지 반드시 밝힙니다.
+- 뜻과 어순 · G11 간접 질문에서 `How do you prevent bias?`는 `how you prevent bias`로 바뀌며 `do`가 사라집니다. 사회자는 질문을 그대로 읽지 않고 `The question is ...`로 핵심을 다시 말해, 청중과 패널이 같은 것을 이해하게 합니다. 이때 `not just how you measure it`을 붙이면 질문의 초점이 어디인지 분명해집니다. 질문을 패널에게 넘길 때는 `Dr. Chen, would you take that one?`처럼 이름과 요청을 함께 말합니다. 시간 관리는 `We have about three minutes left`, `We have time for one more`로 신호를 줍니다. `That's a fair challenge; can you answer it directly?`는 적대적인 질문을 중립적으로 바꾸는 표현입니다. 마무리는 `Let's wrap up there`나 `We'll follow up in writing`으로 하고, 답하지 못한 질문을 어떻게 처리할지 반드시 밝힙니다.
 - 바꿔 말하기 · 질문을 정리할 때는 `So the question is whether the model can explain its decisions.`, 패널에게 넘길 때는 `That's for you, Dr. Chen.`, 시간을 알릴 때는 `We have time for one last question.`이라고 해 보세요.
 
 ## 주요 단어와 표현
@@ -220,5 +220,5 @@ A는 사회자, B는 패널입니다. 적대적인 질문이 나오자 사회자
 
 - 상대 음성 · There are five more questions online.
 - 힌트 · 남은 질문을 어떻게 처리할지 밝히고 마무리하세요.
-- 예시 답변 · We'll follow up in writing on the rest. Let's wrap up there—thank you for the questions.
+- 예시 답변 · We'll follow up in writing on the questions we didn't get to. Let's wrap up there—thank you for the questions.
 - 확인 · 후속 처리와 마무리를 분명히 했나요?

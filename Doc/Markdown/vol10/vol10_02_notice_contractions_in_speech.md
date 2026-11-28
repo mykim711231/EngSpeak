@@ -60,7 +60,7 @@ A는 Hannah, B는 Leo입니다. Hannah가 친구의 송별 모임을 준비하�
 
 - 대화 문장 · I'd love to, but I'm gonna be out of town.
 - 문장 구조 · `I`(주어) + `'d love to`(would + 동사) + `but`(연결) + `I`(주어) + `'m gonna be`(be going to) + `out of town`(보어)
-- 뜻과 어순 · G02의 축약형은 말할 때 훨씬 짧게 들립니다. `I'd`는 여기서 `I would`이고, `I'm gonna`는 `I am going to`입니다. `gonna`는 `going to`를, `wanna`는 `want to`를 빠르게 말한 형태입니다. `they're`는 /ðer/로 "데어"에 가깝게 들리고, `she's`는 /ʃiz/로 붙습니다. 들을 때는 모든 단어를 하나씩 잡으려 하지 말고 `대명사 + 축약 + 핵심어` 순서로 듣습니다. 예를 들어 `She's picking me up at six`는 `she's ... picking ... six`만 잡아도 뜻이 통합니다. 확인할 때는 `You're gonna be out of town?`처럼 들은 부분만 올려 되물으면 대화를 길게 끊지 않습니다.
+- 뜻과 어순 · `I'd`는 여기서 `I would`입니다. `gonna`는 미래나 계획을 말하는 `going to + 동사`가 격의 없는 대화에서 줄어든 형태입니다. `I'm gonna call her.`에서 `call`이 바로 뒤에 옵니다. 목적지로 이동한다고 말할 때는 `I'm going to the airport.`처럼 `going to + 장소`를 씁니다. `wanna`는 `want to + 동사`의 구어 형태입니다. 먼저 축약형과 의미를 전하는 단어를 함께 들어 보세요. `She's picking me up at six.`에서는 `she's`, `picking me up`, `six`로 누가 무엇을 언제 하는지 파악합니다. 일부가 잘 들렸다면 `You're gonna be out of town?`처럼 확인할 부분을 되물으세요.
 - 바꿔 말하기 · 약속을 거절할 때는 `I'd love to, but I'm working that day.`라고 합니다. 일정을 확인할 때는 `So they're leaving at six?`, 차를 묻는 말에는 `She's gonna pick you up, right?`라고 해 보세요.
 
 ## 주요 단어와 표현
@@ -132,8 +132,8 @@ A는 Hannah, B는 Leo입니다. Hannah가 친구의 송별 모임을 준비하�
 
 ### gonna
 
-- 발음 (미국식 IPA) · /ˈɡʌn.ə/
-- 뜻 · `going to`의 구어 축약
+- 발음 (미국식 IPA) · /ˈɡɑː.nə/
+- 뜻 · 미래나 계획을 말할 때 쓰는 `going to + 동사`의 구어 형태
 - 예문 · You're gonna miss it?
 - 번역 · 그럼 못 오는 거야?
 
@@ -160,22 +160,22 @@ A는 Hannah, B는 Leo입니다. Hannah가 친구의 송별 모임을 준비하�
 
 ## 발음 포인트
 
-`I'd love to, but I'm gonna be out of town.`은 세 덩어리로 들립니다. `I'd love to`는 `I'd LOVE-ta`처럼 /aɪd ˈlʌv tə/로 붙고, `I'm gonna`는 `I'm GUN-na` /aɪm ˈɡʌn.ə/입니다. `out of town`은 `outta town` /ˈaʊ.tə taʊn/처럼 `of`가 거의 사라집니다. `they're`는 "데이-어"가 아니라 /ðer/ 한 음절에 가깝고, `what'd you say?`는 `wha-ja say?` /ˈwʌdʒə seɪ/처럼 뭉갭니다. 먼저 축약형만 듣고, 이어서 `so you're ...?`로 짧게 확인하는 연습을 하세요.
+`I'd love to, but I'm gonna be out of town.`을 `I'd love to / but I'm gonna be / out of town`으로 나누어 들어 보세요. `love to`의 `to`는 /tə/처럼 약해질 수 있습니다. `gonna`의 대표적인 미국식 발음은 /ˈɡɑː.nə/이며, 강세를 받지 않으면 /ɡə.nə/처럼 더 약하게 들릴 수도 있습니다. `out of`는 빠른 말에서 /ˈaʊ.t̬ə/처럼 이어질 수 있습니다. 응용 대화의 `what'd you say?`도 들어 보세요. `what'd you`가 /ˈwʌdʒə/처럼 붙을 수 있으니, 문장 끝의 `say`까지 한 덩어리로 들어 보세요.
 
 ## 응용 대화
 
-같은 토요일 아침, A는 Hannah, B는 Leo입니다. 전화 연결이 좋지 않은 가운데 Hannah가 차를 구한다고 말합니다.
+다른 날, Hannah(A)가 Leo(B)에게 전화를 겁니다. 토요일 모임이 끝나면 집에 갈 차가 필요한데, 전화 연결이 좋지 않습니다.
 
-- **A** Hey, it's me. / Quick question about Saturday.
-  - 어, 나야. 토요일 관련해서 잠깐 물어볼 게 있어.
+- **A** Hey, it's me. / On Saturday, I'm gonna need a—
+  - 어, 나야. 토요일에 나 좀…
 - **B** Sorry, what'd you say? / You're breaking up.
   - 미안, 뭐라고? 전화가 끊기고 있어.
-- **A** I said I'm gonna need a ride. / My car's in the shop.
-  - 나 차 좀 얻어 타야 한다고. 내 차가 정비소에 있어.
-- **B** Got it—you're gonna need a ride. / What time?
-  - 알겠어, 차가 필요하다는 거지. 몇 시에?
-- **A** Around seven. / My brother's gonna drop me off, but I need a way back.
-  - 7시쯤. 오빠가 데려다주긴 하는데, 돌아올 차가 필요해.
+- **A** I said I'm gonna need a ride home. / My car's in the shop.
+  - 집에 갈 때 태워 줄 사람이 필요하다고. 내 차가 정비소에 있어.
+- **B** Got it. / When do you need a ride?
+  - 알겠어. 언제 태워 주면 돼?
+- **A** After the party. / My brother's gonna drop me off.
+  - 모임 끝나고. 갈 때는 오빠가 데려다줄 거야.
 - **B** Okay, so I'm picking you up after?
   - 알겠어, 그럼 내가 끝나고 데리러 가는 거지?
 - **A** If you don't mind. / I'd really appreciate it.
@@ -183,7 +183,7 @@ A는 Hannah, B는 Leo입니다. Hannah가 친구의 송별 모임을 준비하�
 - **B** No problem. / Just text me when you're done.
   - 문제없어. 끝나면 문자해.
 
-전화가 잘 안 들리면 `Sorry, what'd you say?`로 짧게 끊고, 들은 내용을 `Got it—you're gonna need a ride.`처럼 되짚습니다. 상대의 말을 전부 반복하지 말고 축약형과 핵심어만 확인하면 대화가 빨리 제자리로 돌아옵니다.
+전화가 잘 안 들리면 `Sorry, what'd you say?`로 다시 말해 달라고 요청하세요. 상대가 말을 반복하면 `Got it.`으로 반응하고, `You need a ride home, right?`처럼 들은 내용을 짧게 확인하세요.
 
 ## 복습
 
@@ -201,27 +201,29 @@ A는 Hannah, B는 Leo입니다. Hannah가 친구의 송별 모임을 준비하�
 - 1번 · B
 - 2번 · `You're gonna be out of town?`
 - 3번 · 모임이 끝난 뒤 집에 돌아갈 차를 부탁했습니다.
-- 4번 · Leo가 데리러 옵니다. (시각은 미정)
+- 4번 · Hannah가 끝나면 Leo에게 문자하고, Leo가 데리러 옵니다.
 
 ## 듣고 답하기
 
-### 1. 축약형을 듣고 이유 확인하기
+### 1. 축약형을 듣고 목적지 묻기
 
 - 상대 음성 · I'd love to, but I'm gonna be out of town.
-- 힌트 · 아쉽다고 반응하고, 왜 외지에 가는지 물어보세요. `I'd`와 `gonna`를 자연스럽게 이어 말하세요.
-- 예시 답변 · Oh, that's too bad. Why are you gonna be out of town?
-- 확인 · 축약형을 알아듣고 이유를 물었나요?
+- 힌트 · `gonna be out of town`을 듣고, 아쉽다고 반응한 뒤 어디에 가는지 물어보세요.
+- 예시 답변 · Oh, that's too bad. Where are you headed?
+- 확인 · 축약형을 알아듣고 어디에 가는지 물었나요?
 
-### 2. 연결이 나쁠 때 짧게 되묻기
+### 2. 전화가 끊길 때 1단계 · 다시 말해 달라고 하기
 
-- 상대 음성 · I'm gonna need a ride. My car's in the shop.
-- 힌트 · 못 들은 척 `Sorry, what'd you say?`라고 한 뒤, 들은 내용을 `Got it—you're gonna ...`로 확인하세요.
-- 예시 답변 · Sorry, what'd you say? Got it—you're gonna need a ride.
-- 확인 · 짧게 되묻고 핵심만 확인했나요?
+- 상대 음성 · Hey, it's me. On Saturday, I'm gonna need a—
+- 힌트 · 상대의 말이 중간에 끊겼습니다. 다시 말해 달라고 요청한 뒤 다음 단계에서 상대의 답을 들으세요.
+- 예시 답변 · Sorry, what'd you say? You're breaking up.
+- 확인 · 안 들린 부분을 다시 말해 달라고 요청했나요?
 
-### 3. 일정과 픽업 시간 확인하기
+### 3. 전화가 끊길 때 2단계 · 반복을 듣고 확인하기
 
-- 상대 음성 · My sister's picking me up at six.
-- 힌트 · 누가, 몇 시에 데리러 오는지 `so`로 확인하세요.
-- 예시 답변 · So your sister's picking you up at six?
-- 확인 · 사람과 시간을 함께 확인했나요?
+- 상대 음성 · I said I'm gonna need a ride home. My car's in the shop.
+- 힌트 · 상대가 다시 말했습니다. `Got it.`으로 반응하고 어떤 차편이 필요한지 짧게 확인하세요.
+- 예시 답변 · Got it. You need a ride home, right?
+- 확인 · 상대가 말을 반복한 뒤 핵심 요청을 확인했나요?
+
+발음과 용법 참고 자료 [Cambridge Dictionary의 gonna 발음](https://dictionary.cambridge.org/us/dictionary/english/gonna), [Cambridge Grammar의 going to 용법](https://dictionary.cambridge.org/us/grammar/british-grammar/going-to)

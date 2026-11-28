@@ -1,6 +1,9 @@
 import { readFileSync, readdirSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { toSearchLesson } from './search-index.mjs';
+import { buildAudioCatalog } from './audio-catalog.mjs';
+import { studyPractice } from './study-practice.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, '..', '..');
@@ -58,15 +61,21 @@ function pairs(lines) {
 
 function dialogue(lines) {
   const turns = [];
+  const context = [];
+  const usage = [];
   for (let i = 0; i < lines.length; i++) {
     const m = lines[i].match(/^-\s+\*\*([AB])\*\*\s+(.+?)\s*$/);
-    if (!m) continue;
+    if (!m) {
+      const note = lines[i].trim();
+      if (note) (turns.length ? usage : context).push(note);
+      continue;
+    }
     const ko = lines[i + 1]?.match(/^\s{2}-\s+(.+?)\s*$/);
     if (!ko) throw new Error(`missing dialogue translation after: ${lines[i]}`);
     turns.push({ speaker: m[1], en: m[2].trim(), ko: ko[1].trim(), chunks: chunks(m[2]) });
     i++;
   }
-  return turns;
+  return { turns, context: context.join(' '), usage: usage.join(' ') };
 }
 
 function goals(lines) {
@@ -196,7 +205,9 @@ function parseLesson(vol, file) {
   const basic = dialogue(requireSection(parsed.out, '기본 대화'));
   const applied = dialogue(requireSection(parsed.out, '응용 대화'));
   const c = core(requireSection(parsed.out, '핵심 문장'));
-  return {
+  const pronunciationLines = requireSection(parsed.out, '발음 포인트');
+  const explicitPronunciation = pronunciationLines.filter((line) => /^- 연습 음성 · /.test(line)).map((line) => value(line)).join(' ');
+  const lesson = {
     id,
     vol,
     no: parsed.no,
@@ -205,27 +216,37 @@ function parseLesson(vol, file) {
     titleEn: parsed.titleEn,
     goals: g,
     dialogs: [
-      { kind: 'basic', turns: basic },
-      { kind: 'applied', turns: applied },
+      { kind: 'basic', ...basic },
+      { kind: 'applied', ...applied },
     ],
     core: c,
     structure: structure(requireSection(parsed.out, '문장 구조와 바꿔 말하기')),
     vocab: vocab(requireSection(parsed.out, '주요 단어와 표현')),
-    pronunciation: requireSection(parsed.out, '발음 포인트').join(' ').trim(),
+    pronunciation: pronunciationLines.filter((line) => !/^- 연습 음성 · /.test(line)).join(' ').trim(),
     review: review(requireSection(parsed.out, '복습')),
     roleplays: roleplays(requireSection(parsed.out, '듣고 답하기')),
   };
+  return { ...lesson, studyPractice: studyPractice(lesson, explicitPronunciation) };
 }
 
 mkdirSync(OUT, { recursive: true });
 const meta = [];
+const words = new Map();
+const search = [];
+const volumes = [];
 let total = 0;
 for (let vol = 1; vol <= 12; vol++) {
   const dir = join(SRC, `vol${vol}`);
   const files = readdirSync(dir).filter((f) => f.endsWith('.md')).sort();
   const lessons = files.map((f) => parseLesson(vol, join(dir, f)));
+  volumes.push(lessons);
   writeFileSync(join(OUT, `lessons-vol${vol}.json`), JSON.stringify(lessons));
   for (const l of lessons) {
+    search.push(toSearchLesson(l));
+    l.vocab.forEach(({ term }, vocabIndex) => {
+      if (!words.has(term)) words.set(term, []);
+      words.get(term).push({ lessonId: l.id, vocabIndex });
+    });
     meta.push({
       id: l.id,
       vol: l.vol,
@@ -239,4 +260,8 @@ for (let vol = 1; vol <= 12; vol++) {
   console.log(`vol${vol}: ${lessons.length} lessons`);
 }
 writeFileSync(join(OUT, 'lessons-meta.json'), JSON.stringify(meta));
+writeFileSync(join(OUT, 'word-index.json'), JSON.stringify(Object.fromEntries(words)));
+writeFileSync(join(OUT, 'expression-index.json'), JSON.stringify(search));
+const audioCatalog = buildAudioCatalog(volumes, OUT, join(OUT, '..', 'tts'));
+writeFileSync(join(OUT, 'offline-audio.json'), JSON.stringify(audioCatalog));
 console.log(`total: ${total} lessons, meta: ${meta.length}`);

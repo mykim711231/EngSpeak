@@ -62,6 +62,7 @@ A와 B는 회사 점심시간에 아침 일과와 퇴근 시간을 비교합니�
 - 문장 구조 · `I`(주어) + `usually`(얼마나 자주) + `get`(동사) + `home`(어디에) + `around six`(몇 시쯤)
 - 뜻과 어순 · 반복하는 행동은 현재형으로 말합니다. `usually`는 이 문장의 일반동사 `get` 앞에 놓입니다. `at six`는 여섯 시에, `around six`는 여섯 시쯤이라는 뜻입니다.
 - 바꿔 말하기 · 집에 오는 시간인 `around six`를 `around seven`으로 바꿔 보세요. 정확히 일곱 시에 온다면 `at seven`이라고 말합니다.
+- 확인 예문 · `I usually get home around seven.` `I usually get home at seven.`
 
 ## 주요 단어와 표현
 

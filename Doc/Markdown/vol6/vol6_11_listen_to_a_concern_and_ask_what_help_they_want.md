@@ -21,8 +21,8 @@ A는 최근 연락이 뜸했던 친구 B에게 전화를 건 사람이고, B는 
   - 맞아. 겨우겨우 버티고 있는데, 다들 간병인을 구하라고만 해.
 - **A** I can see why that advice doesn't help. / What kind of help would actually make a difference?
   - 그 조언이 도움이 안 되는 이유를 알 것 같아. 어떤 도움이 실제로 도움이 될까?
-- **B** Honestly, meals. / I keep skipping dinner / because I'm too tired to cook.
-  - 솔직히, 밥. 너무 지쳐서 요리를 못 하니까 저녁을 자꾸 거르게 돼.
+- **B** Honestly, meals. / I mean, even one dinner would help. / I'm too tired to cook most nights.
+  - 솔직히 말하면 식사야. 저녁 한 끼만 챙겨 줘도 도움이 된다는 말이야. 보통 저녁에는 요리할 힘이 없어.
 - **A** I can do that. / I'll make extra on Sundays / and drop off a few containers.
   - 그건 내가 할 수 있어. 일요일에 넉넉히 만들어서 몇 통 갖다 줄게.
 - **B** That would take so much off my plate. / Thanks for asking instead of assuming.
@@ -178,7 +178,7 @@ A는 최근 연락이 뜸했던 친구 B에게 전화를 건 사람이고, B는 
 
 ## 발음 포인트
 
-`What kind of help would actually make a difference?`에서 `what kind of`는 `whad-kinda`처럼 붙여 말하고, `would actually`는 `wood-ak-chu-uh-lee`처럼 이어 말합니다. `actually`와 `difference`에 강세를 두고, 진심으로 묻는 느낌이 나도록 문장 끝을 살짝 올렸다가 내리세요. `make a`는 `may-kuh`로 부드럽게 연결합니다.
+`I mean, even one dinner would help.`의 `I mean`은 방금 말한 ‘식사’를 저녁 한 끼로 구체화합니다. `I'm kind of overwhelmed.`에서는 `kind of`가 ‘좀’이라는 뜻으로 말의 강도를 낮추며, 편한 말투에서는 `kinda`처럼 들릴 수 있습니다. `What kind of help would actually make a difference?`에서 `what kind of`는 `whad-kinda`처럼 붙여 말하고, `would actually`는 `wood-ak-chu-uh-lee`처럼 이어 말합니다. `actually`와 `difference`에 강세를 두고, 진심으로 묻는 느낌이 나도록 문장 끝을 살짝 올렸다가 내리세요. `make a`는 `may-kuh`로 부드럽게 연결합니다.
 
 ## 응용 대화
 
@@ -190,8 +190,8 @@ A와 B는 여전히 친구 사이입니다. 이번에는 B가 가족과 도움�
   - 별로. 내 근무 시간을 줄이라고 하더라, 그게 그렇게 간단한 것처럼.
 - **A** That's easy for him to say. / Did you tell him what you actually need?
   - 그 사람 입장에서는 쉽겠지. 너한테 실제로 뭐가 필요한지는 말했어?
-- **B** I didn't. / I'm already juggling too much, / and I didn't want to sound ungrateful.
-  - 못 했어. 나는 이미 너무 많은 걸 동시에 하고 있고, 고맙지 않은 사람처럼 보이고 싶지 않았거든.
+- **B** I didn't. / I'm kind of overwhelmed already, / and I didn't want to sound ungrateful.
+  - 못 했어. 지금도 좀 벅차고, 고마운 줄 모르는 것처럼 들리고 싶지 않았거든.
 - **A** I get that. / Want to figure out what to ask for? / We can make a short list.
   - 이해해. 뭘 요청할지 같이 정리해 볼래? 짧게 목록을 만들 수 있어.
 - **B** That would help. / I need someone to cover Tuesday and Thursday evenings.

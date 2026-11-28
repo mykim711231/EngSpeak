@@ -62,6 +62,7 @@
 - 문장 구조 · `Go`(동사원형) + `straight`(방향) + `for two blocks`(이동할 거리)
 - 뜻과 어순 · 길 안내에서 `Go straight.`나 `Turn right.`처럼 동사원형을 첫머리에 두고 해야 할 일을 알려 줍니다. `at the bank`는 방향을 바꿀 지점입니다.
 - 바꿔 말하기 · 직진하는 거리를 세 블록으로, 방향을 바꾸는 쪽을 왼쪽으로 바꿔 안내하세요.
+- 확인 예문 · `Go straight for three blocks.` `Turn left.`
 
 ## 주요 단어와 표현
 

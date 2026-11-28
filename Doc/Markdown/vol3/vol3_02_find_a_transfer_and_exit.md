@@ -62,6 +62,7 @@ B는 박물관에 가려고 역 직원 A에게 갈아타는 곳과 나올 출구
 - 문장 구조 · `Take`(동사원형) + `the train`(탈 것) + `toward River Park`(가는 방향)
 - 뜻과 어순 · `toward` 뒤에는 열차가 향하는 곳을 말합니다. `transfer to the Green Line at Central Station`에서는 `to` 뒤가 새 노선이고 `at` 뒤가 갈아타는 역입니다.
 - 바꿔 말하기 · 노선을 `Orange Line`, 환승역을 `Union Station`으로 바꾸어 안내하세요.
+- 확인 예문 · `Take the Orange Line.` `Transfer at Union Station.`
 
 ## 주요 단어와 표현
 

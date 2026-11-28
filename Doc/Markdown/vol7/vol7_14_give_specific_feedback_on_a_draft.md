@@ -204,7 +204,7 @@ A는 표를 넣으면 페이지가 복잡해질까 걱정합니다. B는 부록�
 
 - 상대 음성 · What did you think of my proposal?
 - 힌트 · 구조와 도입부가 좋다고 말하고, 바꿀 부분이 있는지 물어보세요.
-- 예시 답변 · The structure works well. The opening is clear and direct. Is there anything you'd change?
+- 예시 답변 · The opening is clear. I'd add a short cost table on page two so the client can find the numbers quickly.
 - 확인 · 좋은 점을 먼저 말한 뒤 수정 의견을 물었나요?
 
 ### 2. 구체적인 수정 요청하기

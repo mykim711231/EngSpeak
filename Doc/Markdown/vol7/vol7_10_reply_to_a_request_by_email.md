@@ -51,10 +51,10 @@ A는 매니저 Daniel이고 B는 고객 Laura의 요청에 답장한 Jisoo입니
   - 빠진 정보도 요청했나요?
 - I asked for the launch date and the approval contact.
   - 출시일과 승인 담당자를 요청했어요.
-- I'll copy her manager on the reply.
-  - 답장에 그녀의 매니저를 참조로 넣을게요.
-- The draft schedule is attached.
-  - 일정 초안을 첨부했습니다.
+- Could you confirm the launch date / and let me know who should approve the schedule?
+  - 출시일을 확인해 주시고 최종 승인 담당자가 누구인지 알려 주시겠어요?
+- Thanks for your email. / I've attached the draft schedule.
+  - 이메일 감사합니다. 일정 초안을 첨부했습니다.
 - I'll follow up on Friday if I don't hear back.
   - 회신이 없으면 금요일에 후속 연락할게요.
 - Let me know if you need anything else.
@@ -182,8 +182,8 @@ Laura가 출시일이 아직 정해지지 않았다는 답장을 보냅니다. A
 
 ## 복습
 
-1. 이메일 답장에서 수신 확인을 나타내는 문장을 고르세요.
-   - A. I've confirmed receipt.
+1. 고객에게 보내는 답장 첫 문장으로 알맞은 표현을 고르세요.
+   - A. Thanks for your email. I've attached the draft schedule.
    - B. I'll call you later.
    - C. The file is large.
    - D. Who is Laura?
@@ -214,9 +214,9 @@ Laura가 출시일이 아직 정해지지 않았다는 답장을 보냅니다. A
 - 예시 답변 · I attached what's ready. The final numbers are still pending.
 - 확인 · 첨부한 것과 아직 안 된 것을 구분했나요?
 
-### 3. 빠진 정보와 다음 단계 말하기
+### 3. 고객에게 보낼 실제 답장 작성하기
 
-- 상대 음성 · Did you ask her for the missing information?
-- 힌트 · 출시일과 승인 담당자를 요청했고, 금요일까지 최종본을 보내겠다고 하세요.
-- 예시 답변 · Yes. I asked for the launch date and the approval contact. I've told her I'll send the final version by Friday.
-- 확인 · 요청한 정보와 다음 단계를 모두 말했나요?
+- 상대 음성 · Could you send me the latest schedule and let me know what's still pending?
+- 힌트 · 고객에게 직접 답장하세요. 일정 초안을 첨부하고, 최종 수치는 아직 확정되지 않았다고 알리세요. 출시일, 승인 담당자, 최종본을 보낼 시점을 밝혀 주세요.
+- 예시 답변 · Thanks for your email. I've attached the draft schedule. The final numbers are still pending. Could you confirm the launch date and let me know who should approve the schedule? I'll send the final version by Friday.
+- 확인 · 고객이 첨부 내용, 확인할 사항, 다음 연락 시점을 바로 알 수 있나요?

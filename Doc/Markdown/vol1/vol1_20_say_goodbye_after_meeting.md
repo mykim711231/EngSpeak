@@ -62,6 +62,7 @@ A와 B는 동네 모임에서 처음 이야기했습니다. A는 먼저 자리�
 - 문장 구조 · `It`(주어) + `was`(be동사 과거형) + `nice`(좋았다는 말) + `meeting you`(어떤 일이 좋았는지)
 - 뜻과 어순 · 대화를 시작할 때 배운 `Nice to meet you.`를 떠올려 보세요. 헤어질 때는 `It was nice meeting you.`처럼 대화를 나눈 일이 좋았다고 말할 수 있습니다.
 - 바꿔 말하기 · `meeting you` 대신 `talking with you`를 넣어 이야기 나눠서 좋았다고 작별 인사를 해 보세요.
+- 확인 예문 · `It was nice talking with you.`
 
 ## 주요 단어와 표현
 

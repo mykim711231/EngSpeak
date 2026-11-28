@@ -17,16 +17,16 @@ A는 병원 접수처 직원이고 B는 처음 방문한 환자입니다. B가 �
   - 네, 처음 방문이에요. 어떤 보험을 받아 주시는지 알려 주시겠어요?
 - **A** We take most major plans. / Which one do you have?
   - 대부분의 주요 보험을 받습니다. 어떤 보험을 가지고 계세요?
-- **B** Blue Shield through my employer. / I'd like to know / if it covers this visit.
-  - 직장을 통해 가입한 블루 실드예요. 이번 진료에 적용되는지 알고 싶어요.
-- **A** It should. / Please fill out these registration forms / and show me your ID and insurance card.
-  - 적용될 거예요. 이 등록 서류들을 작성하시고 신분증과 보험 카드를 보여 주세요.
-- **B** Sure. / Do you know / if I need a referral from my primary doctor?
-  - 네. 주치의의 진료 의뢰서가 필요한지 아세요?
-- **A** Not for this visit. / Your co-pay will be twenty dollars.
-  - 이번 진료에는 필요 없어요. 본인 부담금은 이십 달러입니다.
-- **B** Okay. / Could you tell me / where I should return the forms?
-  - 알겠습니다. 서류를 어디에 내야 하는지 알려 주시겠어요?
+- **B** Blue Shield through my employer. / Here's my insurance card.
+  - 직장에서 가입한 블루 실드예요. 여기 보험 카드가 있어요.
+- **A** Thanks. / Let me check whether we're in network for your specific plan. / Please fill out these registration forms while I check.
+  - 감사합니다. 가입하신 상품의 제휴 의료기관에 저희 병원이 포함되는지 확인해 볼게요. 그동안 등록 서류를 작성해 주세요.
+- **B** Sure. / Who can confirm whether today's visit is covered? / Do I need a referral from my primary doctor?
+  - 네. 오늘 진료에 보험이 적용되는지는 누가 확인해 주실 수 있나요? 주치의 의뢰서도 필요한가요?
+- **A** I can check your benefits. / According to your plan, today's visit is covered. / You don't need a referral, and your co-pay is twenty dollars.
+  - 제가 보장 내용을 확인해 드릴게요. 가입하신 상품을 확인해 보니 오늘 진료에 보험이 적용됩니다. 의뢰서는 필요 없고 본인 부담금은 20달러예요.
+- **B** Thanks. / Where should I hand these in?
+  - 감사합니다. 이 서류는 어디에 내면 되나요?
 
 ## 핵심 문장
 
@@ -36,8 +36,8 @@ A는 병원 접수처 직원이고 B는 처음 방문한 환자입니다. B가 �
   - 처음 방문이에요.
 - Could you tell me which insurance plans you accept?
   - 어떤 보험을 받아 주시는지 알려 주시겠어요?
-- I'd like to know if my insurance covers this visit.
-  - 제 보험이 이번 진료에 적용되는지 알고 싶어요.
+- Who can confirm whether today's visit is covered?
+  - 오늘 진료에 보험이 적용되는지는 누가 확인해 주실 수 있나요?
 - Do you know if I need a referral from my primary doctor?
   - 주치의의 진료 의뢰서가 필요한지 아세요?
 
@@ -47,14 +47,14 @@ A는 병원 접수처 직원이고 B는 처음 방문한 환자입니다. B가 �
   - 대부분의 주요 보험을 받습니다.
 - Please fill out these registration forms.
   - 이 등록 서류들을 작성해 주세요.
-- Please show me your ID and insurance card.
-  - 신분증과 보험 카드를 보여 주세요.
-- Not for this visit.
-  - 이번 진료에는 필요 없어요.
+- Let me check whether we're in network for your specific plan.
+  - 가입하신 상품의 제휴 의료기관에 저희 병원이 포함되는지 확인해 볼게요.
+- According to your plan, today's visit is covered.
+  - 가입하신 상품을 확인해 보니 오늘 진료에 보험이 적용됩니다.
 - Your co-pay will be twenty dollars.
   - 본인 부담금은 이십 달러입니다.
-- Could you tell me where I should return the forms?
-  - 서류를 어디에 내야 하는지 알려 주시겠어요?
+- Where should I hand these in?
+  - 이 서류는 어디에 내면 되나요?
 - The nurse will call your name when it's your turn.
   - 순서가 되면 간호사가 이름을 부를 거예요.
 
@@ -63,7 +63,7 @@ A는 병원 접수처 직원이고 B는 처음 방문한 환자입니다. B가 �
 - 대화 문장 · Could you tell me which insurance plans you accept?
 - 문장 구조 · `Could you tell me`(정중한 요청) + `which`(의문사) + `insurance plans`(의문사가 꾸미는 목적어) + `you`(주어) + `accept`(동사)
 - 뜻과 어순 · G11 간접 질문에서는 의문사 뒤에 `do you accept`가 아니라 `you accept`처럼 평서문 어순을 씁니다. `do`, `does`, `did`를 넣지 않고, 예·아니오로 답하는 내용은 `if`나 `whether`로 이어 붙입니다.
-- 바꿔 말하기 · 어떤 서류를 작성해야 하는지 묻고 싶다면 `Could you tell me which forms I need to fill out?`이라고 말해 보세요. 보험이 신분증을 요구하는지 묻는 문장은 `Do you know if my insurance requires an ID?`입니다.
+- 바꿔 말하기 · 어떤 서류를 작성해야 하는지 묻고 싶다면 `Could you tell me which forms I need to fill out?`이라고 말해 보세요. 짧게 서류 내는 곳을 물을 때는 `Where should I hand these in?`이라고 할 수 있습니다. `in network`는 가입한 상품의 제휴 의료기관에 해당한다는 뜻이고, `covered`는 해당 진료에 보험이 적용된다는 뜻입니다.
 
 ## 주요 단어와 표현
 
@@ -144,12 +144,12 @@ A는 병원 접수처 직원이고 B는 처음 방문한 환자입니다. B가 �
 - 예문 · Registration takes about five minutes.
 - 번역 · 등록에는 오 분 정도 걸려요.
 
-### major
+### in network
 
-- 발음 (미국식 IPA) · /ˈmeɪ.dʒɚ/
-- 뜻 · 규모가 크고 널리 쓰이는
-- 예문 · We take most major insurance plans.
-- 번역 · 대부분의 주요 보험을 받습니다.
+- 발음 (미국식 IPA) · /ɪn ˈnet.wɝːk/
+- 뜻 · 특정 보험 상품의 제휴 의료기관에 속하는
+- 예문 · Are you in network for my plan?
+- 번역 · 제 보험 상품의 제휴 의료기관인가요?
 
 ## 발음 포인트
 
@@ -157,26 +157,26 @@ A는 병원 접수처 직원이고 B는 처음 방문한 환자입니다. B가 �
 
 ## 응용 대화
 
-B는 이번 달에 보험을 바꾸었지만 새 카드가 아직 활성화되지 않았을까 걱정합니다. A는 보험 확인 방법과 보험 없이 진료할 때의 비용을 안내합니다.
+B는 이번 달에 보험을 바꾸고 새 상품의 적용 시작일을 확인하려 합니다. A는 제휴 여부, 보험 확인 방법, 보험 없이 진료할 때의 비용을 안내합니다.
 
 - **A** Hi again. / Are you ready to check in?
   - 다시 오셨네요. 접수하실 준비되셨나요?
-- **B** Yes, but I have a question first. / Could you tell me / if you take the new plan I switched to?
-  - 네, 그런데 먼저 물어볼 게 있어요. 제가 바꾼 새 보험을 받아 주시는지 알려 주시겠어요?
-- **A** Let me see the card. / We do, / but it started this month, / so it may not be active yet.
-  - 카드를 볼까요. 받기는 하는데 이번 달부터 시작이라 아직 활성화되지 않았을 수 있어요.
+- **B** Yes, but I switched plans this month. / Are you in network for my new plan?
+  - 네, 그런데 이번 달에 보험을 바꿨어요. 새 보험 상품의 제휴 의료기관인가요?
+- **A** Let me see the card. / We're in network for that plan. / You'll need to confirm when your coverage starts.
+  - 카드를 볼까요. 저희는 그 상품의 제휴 의료기관입니다. 보험 적용이 언제 시작되는지는 확인해 보셔야 해요.
 - **B** I was afraid of that. / Do you know / how much the visit costs without insurance?
   - 그럴까 봐 걱정했어요. 보험 없이 진료하면 얼마인지 아세요?
-- **A** The self-pay rate is ninety dollars. / If the plan is active, / your co-pay is twenty-five.
-  - 비보험 진료비는 구십 달러예요. 보험이 활성화되어 있으면 본인 부담금은 이십오 달러입니다.
-- **B** Okay. / Could you tell me / who I can call to check my coverage?
-  - 알겠습니다. 보험 적용 여부를 확인하려면 어디로 전화해야 하는지 알려 주시겠어요?
+- **A** The self-pay rate is ninety dollars. / If your plan covers today's visit, / your estimated co-pay is twenty-five dollars.
+  - 보험 없이 내는 진료비는 90달러예요. 오늘 진료에 보험이 적용되면 예상 본인 부담금은 25달러입니다.
+- **B** Okay. / Who should I call to check that?
+  - 알겠습니다. 그건 어디로 전화해서 확인하면 되나요?
 - **A** The number is on the back of your card. / You can also ask the billing office down the hall.
   - 카드 뒷면에 번호가 있어요. 복도 끝 수납 사무실에 물어보셔도 됩니다.
 - **B** Thanks. / I'll call now / and come back with an answer.
   - 감사합니다. 지금 전화해서 확인하고 다시 올게요.
 
-보험이 바뀐 직후에는 카드의 시작일과 활성화 여부를 먼저 확인하세요. 보험이 적용되지 않으면 비보험 진료비와 이후 환급 가능성까지 함께 물어보는 것이 좋습니다.
+보험이 바뀌었을 때는 의료기관이 제휴되어 있는지, 새 보험이 언제 시작되는지, 오늘 받을 진료가 보장되는지를 따로 확인하세요. 이 대화의 본인 부담금은 연습용 예시입니다. [HealthCare.gov의 보험과 의료기관 안내](https://www.healthcare.gov/using-marketplace-coverage/getting-medical-care/)
 
 ## 복습
 
@@ -209,12 +209,12 @@ B는 이번 달에 보험을 바꾸었지만 새 카드가 아직 활성화되�
 
 - 상대 음성 · We take most major plans. Which one do you have?
 - 힌트 · 직장 보험이라고 말하고 이번 진료에 적용되는지, 의뢰서가 필요한지 물으세요.
-- 예시 답변 · Blue Shield through my employer. I'd like to know if it covers this visit. Do you know if I need a referral?
+- 예시 답변 · Blue Shield through my employer. Who can confirm whether today's visit is covered? Do I need a referral?
 - 확인 · 보험 이름과 두 가지 확인 사항을 말했나요?
 
 ### 3. 서류 제출 위치 확인하기
 
 - 상대 음성 · Please fill out these registration forms and show me your ID.
 - 힌트 · 서류를 어디에 내야 하는지 정중하게 물으세요.
-- 예시 답변 · Sure. Could you tell me where I should return the forms?
+- 예시 답변 · Sure. Where should I hand these in?
 - 확인 · 서류 작성에 동의하고 제출 위치를 물었나요?

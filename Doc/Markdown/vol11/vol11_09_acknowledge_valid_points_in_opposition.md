@@ -15,8 +15,8 @@ A는 Priya, B는 Marcus입니다. 학군의 등교 시간을 8시 30분으로 �
   - 학군이 등교 시간을 8시 30분으로 늦춰야 한다고 생각해.
 - **B** I get the sleep research. / My concern is what it does to practice and games.
   - 수면 연구는 이해해. 내 걱정은 훈련과 경기 일정에 어떤 영향을 주느냐야.
-- **A** That's a fair point. / You'd lose an hour of daylight in the fall.
-  - 타당한 지적이야. 가을에는 해가 지는 시간이 한 시간 빨라지니까.
+- **A** That's a fair point. / You'd lose an hour of daylight for practice in the fall.
+  - 타당한 지적이야. 가을에는 해가 떠 있을 때 연습할 수 있는 시간이 한 시간 줄겠네.
 - **B** Right. / And some students already work after school.
   - 맞아. 그리고 방과 후에 아르바이트하는 학생들도 있고.
 - **A** True—that's a real cost, not just an inconvenience.
@@ -34,8 +34,8 @@ A는 Priya, B는 Marcus입니다. 학군의 등교 시간을 8시 30분으로 �
 
 - That's a fair point.
   - 타당한 지적입니다.
-- You'd lose an hour of daylight in the fall.
-  - 가을에는 해가 지는 시간이 한 시간 빨라집니다.
+- You'd lose an hour of daylight for practice in the fall.
+  - 가을에는 해가 떠 있을 때 연습할 수 있는 시간이 한 시간 줄겠네요.
 - That's a real cost, not just an inconvenience.
   - 그것은 단순한 불편이 아니라 실제 비용입니다.
 - I weigh the health evidence more heavily than the field time.
@@ -55,8 +55,8 @@ A는 Priya, B는 Marcus입니다. 학군의 등교 시간을 8시 30분으로 �
   - 우리가 다른 지점은 각 비용에 얼마나 무게를 두는가입니다.
 - We agree on the facts; we disagree on the priority.
   - 사실에는 동의하고, 우선순위에서 갈립니다.
-- I acknowledge the daylight cost—it's not imaginary.
-  - 해가 짧아지는 비용을 인정합니다. 상상이 아닙니다.
+- I agree that we'd lose practice time before dark.
+  - 해가 지기 전에 연습할 시간이 줄어든다는 점은 저도 동의합니다.
 - That's a value judgment, and reasonable people can land differently.
   - 그것은 가치 판단이고, 합리적인 사람도 다르게 판단할 수 있습니다.
 
@@ -75,8 +75,8 @@ A는 Priya, B는 Marcus입니다. 학군의 등교 시간을 8시 30분으로 �
 
 - 발음 (미국식 IPA) · /əkˈnɑː.lɪdʒ/
 - 뜻 · 상대의 지적이 맞다고 인정하다
-- 예문 · I acknowledge the daylight cost.
-- 번역 · 해가 짧아지는 비용을 인정합니다.
+- 예문 · I acknowledge that practice time would be affected.
+- 번역 · 연습 시간에 영향이 있다는 점은 인정합니다.
 
 ### valid
 
@@ -131,8 +131,8 @@ A는 Priya, B는 Marcus입니다. 학군의 등교 시간을 8시 30분으로 �
 
 - 발음 (미국식 IPA) · /ˈdeɪ.laɪt/
 - 뜻 · 해가 떠 있는 동안의 빛
-- 예문 · You'd lose an hour of daylight in the fall.
-- 번역 · 가을에는 해가 지는 시간이 한 시간 빨라집니다.
+- 예문 · You'd lose an hour of daylight for practice in the fall.
+- 번역 · 가을에는 해가 떠 있을 때 연습할 수 있는 시간이 한 시간 줄겠네요.
 
 ### push back
 
@@ -183,8 +183,8 @@ A는 Priya, B는 Marcus입니다. 공개 회의에서 한 참석자가 "등교 �
   - 그건 공정하지 않고, 네가 한 말도 아니야.
 - **A** Right. / I want to answer it and be clear about what's at stake.
   - 맞아. 그 질문에 답하면서 무엇이 걸려 있는지도 분명히 하고 싶어.
-- **B** Start by naming the real cost. / "The coach is right that we lose daylight."
-  - 실제 비용을 먼저 말해. "코치 말대로 우리는 해가 짧아지는 손실을 겪습니다."
+- **B** Start by naming the real cost. / "The coach is right that we'd have less time to practice before dark."
+  - 어떤 어려움이 생기는지 먼저 말해. "코치 말대로 해가 지기 전에 연습할 시간이 줄어듭니다."
 - **A** Then what?
   - 그다음엔?
 - **B** Then separate the fact from the value. / You agree on the schedule cost; you disagree on what should outweigh it.
@@ -200,7 +200,7 @@ A는 Priya, B는 Marcus입니다. 공개 회의에서 한 참석자가 "등교 �
 
 1. Priya가 인정한 상대의 타당한 점은 무엇인가요?
    - A. 수면 연구가 틀렸다는 점
-   - B. 가을에 해가 짧아져 훈련 시간이 줄어들 수 있다는 점
+   - B. 등교 시간이 늦어지면 가을에 해가 떠 있을 때 훈련할 시간이 줄어든다는 점
    - C. 학생들이 아르바이트를 하지 않는다는 점
    - D. 등교 시간을 늦추면 성적이 오른다는 점
 2. 두 사람이 사실에는 동의하지만 갈리는 지점은 무엇인가요?
@@ -220,7 +220,7 @@ A는 Priya, B는 Marcus입니다. 공개 회의에서 한 참석자가 "등교 �
 
 - 상대 음성 · If we start later, we lose an hour of daylight for practice in the fall.
 - 힌트 · 그 지적이 맞다고 구체적으로 인정하고, 단순한 불편이 아니라고 말하세요.
-- 예시 답변 · That's a fair point. You'd lose an hour of daylight, and that's a real cost, not just an inconvenience.
+- 예시 답변 · That's a fair point. You'd have an hour less to practice before dark. That's a real concern.
 - 확인 · 상대 우려를 구체적으로 인정했나요?
 
 ### 2. 사실과 가치 구분하기
@@ -234,5 +234,5 @@ A는 Priya, B는 Marcus입니다. 공개 회의에서 한 참석자가 "등교 �
 
 - 상대 음성 · People who support later starts don't care about sports.
 - 힌트 · 그 주장이 공정하지 않다고 말하고, 실제 입장을 다시 설명하세요.
-- 예시 답변 · That's not what I've said. I acknowledge the daylight cost—I just think the district can protect field time where it can while still moving the start time.
+- 예시 답변 · That's not what I've said. I agree that practice time matters. I think the district can still move the start time and look for ways to protect field time.
 - 확인 · 상대를 공격하지 않고 자기 입장을 다시 세웠나요?

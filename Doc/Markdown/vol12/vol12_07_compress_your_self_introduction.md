@@ -177,8 +177,8 @@ A는 채용 담당자 Ms. Chen, B는 Alex입니다. 행사장에서 Alex가 30�
   - 두 분기 동안입니다. 기존 모델과 비교해 측정했습니다.
 - **A** Good. / So you're looking for a supply chain team. / Any particular size?
   - 좋습니다. 그럼 공급망 팀을 찾고 계시는군요. 특정 규모가 있나요?
-- **B** Mid-size, ideally. / I like being close enough to see the decisions land.
-  - 가능하면 중견 규모요. 결정이 실제로 어떻게 적용되는지 볼 수 있을 만큼 가까운 게 좋습니다.
+- **B** Mid-size, ideally. / I like being close enough to the team to see how my analysis gets used.
+  - 가능하면 중견 규모요. 팀과 가까이 일하면서 제 분석이 실제로 어떻게 쓰이는지 볼 수 있는 곳이 좋습니다.
 
 30초 소개 뒤에 질문이 오면 소개를 처음부터 다시 하지 않습니다. `What made it work?`에는 `We stopped ... and did ...`로 행동을, `Was that over a year?`에는 `Over two quarters`로 기간을 짧게 답합니다. 소개는 문을 여는 열쇠이고, 대화는 그다음 질문에서 깊어집니다.
 

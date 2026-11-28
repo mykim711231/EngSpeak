@@ -3,15 +3,18 @@ import { persist } from 'zustand/middleware';
 
 type FontSize = 'md' | 'lg' | 'xl';
 
-type S = {
+export type SettingsData = {
   showEn: boolean;
   showKo: boolean;
   showChunks: boolean;
   fontSize: FontSize;
   rate: number;
   voiceMode: 'device' | 'recorded';
-  setVoiceMode: (v: 'device' | 'recorded') => void;
   voiceUri: string | null;
+};
+
+type S = SettingsData & {
+  setVoiceMode: (v: 'device' | 'recorded') => void;
   setVoiceUri: (v: string | null) => void;
   toggle: (k: 'showEn' | 'showKo' | 'showChunks') => void;
   setFontSize: (v: FontSize) => void;

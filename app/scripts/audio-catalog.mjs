@@ -1,0 +1,70 @@
+import { createHash } from 'node:crypto';
+import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
+import { join } from 'node:path';
+
+export const normalizeAudioText = (text) => text.replace(/\s+/g, ' ').trim();
+export const audioFilename = (text) => `${createHash('sha1').update(normalizeAudioText(text)).digest('hex').slice(0, 12)}.mp3`;
+
+export function selectAudioVolumes(dataDirectory, options, positionals) {
+  if (positionals.length > 1 || (options.vol && positionals.length) || (options.all && (options.vol || positionals.length))) {
+    throw new Error('Specify either --all or a single volume number.');
+  }
+  const available = readdirSync(dataDirectory).flatMap((file) => {
+    const match = /^lessons-vol([1-9]\d*)\.json$/.exec(file);
+    return match ? [Number(match[1])] : [];
+  }).sort((a, b) => a - b);
+  if (!available.length) throw new Error('Build the lesson data before preparing audio.');
+  if (options.all) return available;
+  const volume = Number(options.vol ?? positionals[0] ?? 1);
+  if (!available.includes(volume)) throw new Error(`Unknown volume: ${volume}`);
+  return [volume];
+}
+
+export function audioTexts(lessons) {
+  const texts = new Set();
+  const add = (text) => {
+    const normalized = normalizeAudioText(text);
+    if (normalized) texts.add(normalized);
+  };
+  for (const lesson of lessons) {
+    for (const dialog of lesson.dialogs) for (const turn of dialog.turns) add(turn.en);
+    for (const line of [...lesson.core.required, ...lesson.core.expanded]) add(line.text);
+    for (const word of lesson.vocab) { add(word.term); add(word.example); }
+    for (const role of lesson.roleplays) { add(role.partner); add(role.example); }
+    if (lesson.studyPractice) {
+      add(lesson.studyPractice.model);
+      lesson.studyPractice.answers.forEach(add);
+      lesson.studyPractice.pronunciationTargets.forEach(add);
+    }
+  }
+  return texts;
+}
+
+export function buildAudioCatalog(volumes, dataDirectory, audioDirectory) {
+  const path = join(dataDirectory, 'en-tts-manifest.json');
+  const manifest = existsSync(path) ? JSON.parse(readFileSync(path, 'utf8')) : {};
+  const sizes = new Map();
+  return volumes.map((lessons, index) => {
+    const texts = audioTexts(lessons);
+    const files = new Set();
+    let available = 0;
+    for (const text of texts) {
+      const file = manifest[text];
+      if (typeof file !== 'string' || !/^[a-f0-9]+\.mp3$/.test(file)) continue;
+      if (!sizes.has(file)) {
+        const stats = statSync(join(audioDirectory, file), { throwIfNoEntry: false });
+        sizes.set(file, stats?.isFile() ? stats.size : 0);
+      }
+      if (!sizes.get(file)) continue;
+      available++;
+      files.add(file);
+    }
+    return {
+      vol: index + 1,
+      total: texts.size,
+      available,
+      files: [...files],
+      bytes: [...files].reduce((sum, file) => sum + sizes.get(file), 0),
+    };
+  });
+}

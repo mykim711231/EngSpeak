@@ -62,6 +62,7 @@ B는 공항 안내 데스크에서 호텔 셔틀을 찾습니다.
 - 문장 구조 · `What's`(무엇인가요) + `the best way`(가장 적합한 방법) + `to get to my hotel`(호텔에 도착하기 위한) + `now`(지금)
 - 뜻과 어순 · `get to my hotel`은 호텔에 도착한다는 뜻입니다. 어디부터 어디까지인지 말하려면 `from the airport to the hotel`처럼 표현합니다.
 - 바꿔 말하기 · 목적지를 `the train station`으로 바꾸어 지금 기차역까지 어떻게 가는 게 좋은지 물으세요.
+- 확인 예문 · `What's the best way to get to the train station now?`
 
 ## 주요 단어와 표현
 

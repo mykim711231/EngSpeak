@@ -160,7 +160,7 @@ A와 B는 사진 워크숍에서 만난 사이입니다. 수업이 끝난 뒤 �
 
 ## 발음 포인트
 
-`I'm going to check out the night market this weekend.`에서 `going to`는 일상 대화에서 `gonna`처럼 붙어 들립니다. `night market`과 `this weekend`를 한 덩어리로 말하고, `check out`과 `weekend`에 강세를 두세요.
+기본 대화의 `I'm going to check out ...`와 응용 대화의 `I'm gonna check ...`를 비교해서 들어 보세요. 편한 말투에서 미래의 `going to + 동사`는 `gonna`로, `want to + 동사`는 `wanna`로 들릴 수 있습니다. `Do you wanna meet at six?`의 기본형은 `Do you want to meet at six?`입니다. `night market`과 `this weekend`를 한 덩어리로 말하고, `check out`과 `weekend`에 강세를 두세요.
 
 ## 응용 대화
 
@@ -170,10 +170,10 @@ A와 B는 사진 워크숍에서 만난 사이입니다. 수업이 끝난 뒤 �
   - 저기, 예보에 토요일 내내 비가 온대요.
 - **B** Really? / Then the night market will be a mess.
   - 정말요? 그럼 야시장은 엉망이겠네요.
-- **A** Yeah. / I'm going to check if the indoor market is open. / It's under the station.
+- **A** Yeah. / I'm gonna check if the indoor market is open. / It's under the station.
   - 네. 실내 시장이 여는지 확인해 볼게요. 역 아래에 있어요.
-- **B** Good idea. / If it is, / are we still meeting at six?
-  - 좋은 생각이에요. 열면 여섯 시에 그대로 만나요?
+- **B** Good idea. / If it's open, do you wanna meet at six?
+  - 좋은 생각이에요. 문을 열면 여섯 시에 만날래요?
 - **A** Let's make it five. / The market closes at eight.
   - 다섯 시로 하죠. 시장이 여덟 시에 문을 닫아요.
 - **B** Five works. / Where exactly should we meet?

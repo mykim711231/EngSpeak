@@ -21,8 +21,8 @@ A는 카운티 민원실 직원이고 B는 지난달 사업자 허가를 신청�
   - 네, BL-2048입니다. 빠진 서류가 있는지 알고 싶어요.
 - **A** Let me look it up. / We received your application, / and it's still being processed, / but we need proof of address.
   - 조회해 볼게요. 신청서는 접수됐고 아직 심사 중인데, 주소 증명 서류가 필요해요.
-- **B** I see. / Could you tell me / when the review will be finished?
-  - 그렇군요. 심사가 언제 끝나는지 알려 주시겠어요?
+- **B** I see. / Do you know when I'll hear back?
+  - 그렇군요. 언제 답을 받을 수 있을까요?
 - **A** Once we get that document, / the review usually takes five business days.
   - 그 서류를 받으면 보통 영업일 기준 닷새가 걸려요.
 - **B** Okay. / Can I submit it online, / or should I bring it in person?
@@ -38,8 +38,8 @@ A는 카운티 민원실 직원이고 B는 지난달 사업자 허가를 신청�
   - 진행 상태를 어떻게 확인할 수 있는지 알려 주시겠어요?
 - I'd like to know if anything is missing.
   - 빠진 서류가 있는지 알고 싶어요.
-- Could you tell me when the review will be finished?
-  - 심사가 언제 끝나는지 알려 주시겠어요?
+- Do you know when I'll hear back?
+  - 언제 답을 받을 수 있을까요?
 
 ### 확장 표현
 
@@ -60,8 +60,8 @@ A는 카운티 민원실 직원이고 B는 지난달 사업자 허가를 신청�
 
 ## 문장 구조와 바꿔 말하기
 
-- 대화 문장 · Could you tell me when the review will be finished?
-- 문장 구조 · `Could you tell me`(정중한 요청) + `when`(의문사) + `the review`(주어) + `will be finished`(동사)
+- 대화 문장 · Do you know when I'll hear back?
+- 문장 구조 · `Do you know`(질문의 시작) + `when`(의문사) + `I`(주어) + `'ll hear back`(동사구)
 - 뜻과 어순 · G11에서 의문사가 들어간 간접 질문은 `when will the review be finished`가 아니라 `when the review will be finished`처럼 주어 다음에 동사를 둡니다. `can`, `will` 같은 조동사도 주어 뒤로 갑니다. 예·아니오로 답하는 내용은 `if`나 `whether`로 이어 붙입니다.
 - 바꿔 말하기 · 어디로 서류를 내야 하는지 묻고 싶다면 `Could you tell me where I should submit the document?`이라고 말해 보세요. 언제 답을 받는지 묻는 문장은 `Do you know when I'll hear back?`입니다.
 
@@ -153,7 +153,7 @@ A는 카운티 민원실 직원이고 B는 지난달 사업자 허가를 신청�
 
 ## 발음 포인트
 
-`Could you tell me when the review will be finished?`에서 `Could you`는 `cou-joo`, `tell me`는 `tel-me`로 붙여 말합니다. `reVIEW`와 `FINished`를 강조하고 문장 끝은 내려 말하세요. `reference`는 첫 음절 `REF`, `proof of address`는 `PROOF`와 `ADDRESS`에 강세를 두고 `proof of`를 한 덩어리로 이어 말합니다.
+`Do you know when I'll hear back?`에서 `Do you`는 빠르게 말할 때 /dʒə/처럼 들릴 수 있습니다. `when I'll`은 붙여 말하고, 답을 받는다는 뜻의 `hear back`을 또렷하게 말해 보세요. `reference`는 첫 음절 `REF`, `proof of address`는 `PROOF`와 `ADDRESS`에 강세를 두고 `proof of`를 한 덩어리로 이어 말합니다.
 
 ## 응용 대화
 
@@ -161,16 +161,16 @@ B는 이메일을 잃어버려 접수번호 없이 민원실을 직접 찾아갑
 
 - **A** County Services Office. / What can I do for you today?
   - 카운티 민원실입니다. 오늘 무엇을 도와드릴까요?
-- **B** Hi, I'm here about my business license application. / Could you tell me / if it's still being reviewed?
-  - 안녕하세요, 사업자 허가 신청 건 때문에 왔어요. 아직 심사 중인지 알려 주시겠어요?
+- **B** Hi, I'm here about my business license application. / Is it still under review?
+  - 안녕하세요, 사업자 허가 신청 건 때문에 왔어요. 아직 심사 중인가요?
 - **A** I can check. / What's the reference number?
   - 확인해 볼게요. 접수번호가 어떻게 되세요?
 - **B** I lost the email, / but my name is Daniel Cho. / Can you look it up by name?
   - 이메일을 잃어버렸는데, 제 이름은 대니얼 조예요. 이름으로 조회할 수 있나요?
 - **A** I found it. / The address on the form is different from your current one, / so the notice may have gone to your old apartment.
   - 찾았습니다. 신청서의 주소가 현재 주소와 달라서 안내문이 예전 집으로 갔을 수 있어요.
-- **B** That explains it. / I moved last month. / Could you tell me what I need to update it?
-  - 그렇군요. 지난달에 이사했어요. 주소를 바꾸려면 무엇이 필요한지 알려 주시겠어요?
+- **B** That explains it. / I moved last month. / What do I need to show to update my address?
+  - 그렇군요. 지난달에 이사했어요. 주소를 바꾸려면 어떤 서류를 보여 드려야 하나요?
 - **A** Bring a utility bill with your new address. / Once we scan it, / I'll note the change on your file.
   - 새 주소가 적힌 공과금 고지서를 가져오세요. 스캔하면 파일에 변경 사항을 기록할게요.
 - **B** I have one right here. / Does that mean the review can continue?
@@ -209,7 +209,7 @@ B는 이메일을 잃어버려 접수번호 없이 민원실을 직접 찾아갑
 
 - 상대 음성 · We received your application, but we need proof of address.
 - 힌트 · 빠진 서류가 더 있는지, 심사가 언제 끝나는지 물으세요.
-- 예시 답변 · I'd like to know if anything else is missing. Could you tell me when the review will be finished?
+- 예시 답변 · I'd like to know if anything else is missing. Do you know when I'll hear back?
 - 확인 · 보완 서류와 완료 예정일을 모두 물었나요?
 
 ### 3. 제출 방법 확인하기

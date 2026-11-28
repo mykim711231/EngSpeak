@@ -1,9 +1,10 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { speak } from '../lib/tts';
+import { speak, stopSpeak } from '../lib/tts';
 import { useReviewStore } from '../stores/useReviewStore';
 import { useSettingsStore } from '../stores/useSettingsStore';
 import Icon from '../components/Icon';
+import ReviewSentenceMarks from '../components/ReviewSentenceMarks';
 
 export default function ReviewPage() {
   const { items, remove, clear } = useReviewStore();
@@ -12,6 +13,7 @@ export default function ReviewPage() {
   const [i, setI] = useState(0);
   const [flipped, setFlipped] = useState(false);
   const cur = items.length ? items[i % items.length] : null;
+  useEffect(() => () => stopSpeak(), [cur]);
 
   const next = () => { setFlipped(false); setI((n) => (items.length ? (n + 1) % items.length : 0)); };
   const correct = () => { if (!cur) return; remove(cur.en); setFlipped(false); setI(0); };
@@ -21,12 +23,12 @@ export default function ReviewPage() {
       <Link to="/" className="text-sm text-slate-500">← 홈</Link>
       <div className="flex items-end justify-between">
         <div><h1 className="text-xl font-bold">복습</h1><p className="text-xs text-slate-500">심화 학습에서 틀린 문장 {items.length}개</p></div>
-        {items.length > 0 && <button type="button" onClick={clear} className="text-xs text-slate-500 underline">모두 지우기</button>}
+        {items.length > 0 && <button type="button" onClick={clear} className="text-xs text-slate-500 underline">오답 목록 지우기</button>}
       </div>
 
       {!cur && (
         <section className="card space-y-2 text-sm text-slate-600">
-          <p>복습할 문장이 없어요.</p>
+          <p>심화 학습에서 틀린 문장이 없어요.</p>
           <Link to="/path" className="inline-block text-brand underline">학습 경로로</Link>
         </section>
       )}
@@ -48,6 +50,7 @@ export default function ReviewPage() {
           <p className="text-center text-xs text-slate-400">맞음은 목록에서 제거되고, 못함은 다시 나옵니다.</p>
         </section>
       )}
+      <ReviewSentenceMarks />
     </main>
   );
 }

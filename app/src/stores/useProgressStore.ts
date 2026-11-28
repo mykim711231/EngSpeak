@@ -1,22 +1,30 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
+import type { SentenceMark } from '../lib/sentenceMarks';
 
-const today = () => {
+export const today = () => {
   const d = new Date();
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 };
 
-type P = {
+export type ProgressData = {
   done: Record<string, true>;
   dailyDone: Record<string, string>;
   mastered: Record<string, { score: number; at: string }>;
-  last?: string;
+  last: string | null;
   days: Record<string, true>;
+  sentenceMarks: Record<string, SentenceMark>;
+};
+
+type P = ProgressData & {
   markDone: (id: string) => void;
   markDaily: (id: string) => void;
   markMastered: (id: string, score: number) => void;
   setLast: (id: string) => void;
+  cycleSentenceMark: (id: string) => void;
 };
+
+const NEXT_MARK: Record<SentenceMark, SentenceMark | undefined> = { understood: 'unsure', unsure: 'review', review: undefined };
 
 export const useProgressStore = create<P>()(
   persist(
@@ -25,10 +33,20 @@ export const useProgressStore = create<P>()(
       dailyDone: {},
       mastered: {},
       days: {},
+      sentenceMarks: {},
+      last: null,
       markDone: (id) => set((s) => ({ done: { ...s.done, [id]: true }, days: { ...s.days, [today()]: true }, last: id })),
       markDaily: (id) => set((s) => ({ dailyDone: { ...s.dailyDone, [id]: today() }, days: { ...s.days, [today()]: true }, last: id })),
       markMastered: (id, score) => set((s) => ({ mastered: { ...s.mastered, [id]: { score, at: today() } }, done: { ...s.done, [id]: true }, days: { ...s.days, [today()]: true }, last: id })),
       setLast: (last) => set({ last }),
+      cycleSentenceMark: (id) => set((s) => {
+        const sentenceMarks = { ...s.sentenceMarks };
+        const previous = sentenceMarks[id];
+        const next = previous ? NEXT_MARK[previous] : 'understood';
+        if (next) sentenceMarks[id] = next;
+        else delete sentenceMarks[id];
+        return { sentenceMarks };
+      }),
     }),
     { name: 'engspeak-progress' },
   ),

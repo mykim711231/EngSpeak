@@ -11,18 +11,18 @@
 
 A는 목요일 이른 비행기를 타야 하는 사람이고, B는 차를 가진 친구입니다. A는 공항까지 태워 달라는 부탁을 하면서 상대의 부담을 인정하고, 거절해도 괜찮다고 먼저 말합니다.
 
-- **A** Hey, can I ask you a big favor? / Please feel free to say no.
-  - 저기, 큰 부탁 하나 해도 될까? 편하게 거절해도 정말 괜찮아.
+- **A** Hey, can I ask you a big favor?
+  - 저기, 큰 부탁 하나 해도 될까?
 - **B** Sure. / What's going on?
   - 그래. 무슨 일이야?
-- **A** I have a 7 a.m. flight on Thursday, / and I can't get a ride that early. / Would you be able to drive me to the airport?
-  - 목요일에 아침 일곱 시 비행기인데, 그렇게 일찍 차를 구할 수가 없어. 공항까지 태워 줄 수 있을까?
+- **A** I have a 7 a.m. flight on Thursday, / and I can't get a ride that early. / Would you be able to drive me to the airport? / No pressure if you can't.
+  - 목요일 아침 일곱 시 비행기인데 그렇게 일찍 차를 구하기가 어려워. 공항까지 태워 줄 수 있을까? 어려우면 괜찮아.
 - **B** That's a big ask. / What time would you need me?
   - 그건 좀 큰 부탁인데. 몇 시에 필요해?
 - **A** Around five. / I know that's a lot to ask, / and I don't want to put you out. / It's completely okay if you can't.
   - 다섯 시쯤. 많이 부탁하는 건 아는데, 너에게 폐 끼치고 싶지 않아. 정말 안 돼도 괜찮아.
-- **B** Let me check with my family. / We're supposed to have breakfast that morning.
-  - 집에 확인해 볼게. 그날 아침에 가족과 아침을 먹기로 했거든.
+- **B** Well, let me check with my family. / We're supposed to have breakfast that morning.
+  - 음, 가족한테 먼저 물어볼게. 그날 아침에 같이 밥을 먹기로 했거든.
 - **A** Of course. / Take your time. / And I'd be happy to cover for you anytime.
   - 그럼. 천천히 해. 그리고 언제든 네 일을 대신해 줄 수 있어.
 - **B** Okay. / I can do it if we leave at five fifteen. / I'll let you know tonight.
@@ -43,8 +43,8 @@ A는 목요일 이른 비행기를 타야 하는 사람이고, B는 차를 가�
 
 ### 확장 표현
 
-- Please feel free to say no.
-  - 편하게 거절해도 정말 괜찮아.
+- No pressure if you can't.
+  - 어려우면 괜찮아.
 - I have a 7 a.m. flight on Thursday.
   - 목요일 아침 일곱 시 비행기야.
 - I can't get a ride that early.
@@ -178,7 +178,7 @@ A는 목요일 이른 비행기를 타야 하는 사람이고, B는 차를 가�
 
 ## 발음 포인트
 
-`Would you be able to drive me to the airport?`에서 `Would you`는 `wood-joo`처럼 붙여 말하고, `be able to`는 `bee-able-tuh`로 이어 말합니다. `drive me`는 `drive-mee`처럼 연결하고, `airport`의 첫 음절에 강세를 두세요. 큰 부탁을 꺼내는 말이니 문장 끝을 부드럽게 내려 말합니다.
+`Would you be able to drive me to the airport?`에서 `Would you`는 `wood-joo`처럼 붙여 말하고, `be able to`는 `bee-able-tuh`로 이어 말합니다. 답을 생각할 때는 `Well, let me check.`처럼 `Well`을 짧게 쓸 수 있습니다. `drive me`는 `drive-mee`처럼 연결하고, `airport`의 첫 음절에 강세를 두세요. 큰 부탁을 꺼내는 말이니 문장 끝을 부드럽게 내려 말합니다.
 
 ## 응용 대화
 
@@ -217,7 +217,7 @@ A는 목요일 이른 비행기를 타야 하는 사람이고, B는 차를 가�
 ### 정답과 예시 답변
 
 - 1번 · A
-- 2번 · `Can I ask you a big favor? Would you be able to drive me to the airport?`
+- 2번 · `Can I ask you a big favor? Would you be able to drive me to the airport? No pressure if you can't.`
 - 3번 · `I know that's a lot to ask, and it's completely okay if you can't.`
 - 4번 · 여섯 시간 근무 중 오전 시간대입니다.
 
@@ -226,9 +226,9 @@ A는 목요일 이른 비행기를 타야 하는 사람이고, B는 차를 가�
 ### 1. 큰 부탁 조심스럽게 꺼내기
 
 - 상대 음성 · Sure. What's going on?
-- 힌트 · 큰 부탁이라고 말하고, 공항까지 태워 줄 수 있는지 정중하게 물어보세요.
-- 예시 답변 · Can I ask you a big favor? Would you be able to drive me to the airport?
-- 확인 · 부탁의 크기를 밝히고 Would you be able to로 물었나요?
+- 힌트 · 큰 부탁이라고 말하고, 공항까지 태워 줄 수 있는지 물은 뒤 어려우면 괜찮다고 덧붙이세요.
+- 예시 답변 · Can I ask you a big favor? Would you be able to drive me to the airport? No pressure if you can't.
+- 확인 · 부탁을 구체적으로 말한 뒤 상대가 부담 없이 거절할 여지를 주었나요?
 
 ### 2. 부담 인정하고 거절 허용하기
 

@@ -6,6 +6,7 @@
 - 핵심 문법 · G17 근거와 결론으로 두 출처의 주장을 비교하고 지지되는 결론 정하기
 - 상황 검색어 · 출처 비교, 상반된 주장, 표본과 시점, 측정 방식, 결론의 범위
 - 말하기 목표 · 서로 달라 보이는 두 출처의 주장을 나란히 놓고, 표본과 시점, 측정 방식이 어떻게 다른지 확인한 뒤, 자료가 실제로 뒷받침하는 결론을 좁혀서 말합니다.
+- 자료 성격 · 이 과에 나오는 연구, 회사 보고서, 기사와 수치는 회화 연습용으로 만든 가상 사례입니다.
 
 ## 기본 대화
 
@@ -25,8 +26,8 @@ A는 Priya, B는 Tom입니다. 두 사람은 팀 보고서에 넣을 원격 근�
   - 범위 차이가 크네. 그리고 산출을 같은 방식으로 재지 않았을 수도 있어.
 - **A** Right—one counts completed tasks, the other uses manager ratings.
   - 맞아. 하나는 완료한 과제를 세고, 다른 하나는 관리자 평가를 써.
-- **B** So they don't actually contradict each other. / At most, they suggest the effect depends on the job and how you measure it.
-  - 그럼 실제로는 모순이 아니네. 기껏해야 업무 종류와 측정 방식에 따라 결과가 달라진다는 정도를 시사해.
+- **B** They measure different things, / so we can't draw one overall conclusion about productivity.
+  - 두 자료의 측정 대상이 다르니 생산성에 대해 하나의 결론을 내리기는 어려워.
 
 ## 핵심 문장
 
@@ -53,8 +54,8 @@ A는 Priya, B는 Tom입니다. 두 사람은 팀 보고서에 넣을 원격 근�
   - 산출을 같은 방식으로 재지 않았을 수 있습니다.
 - One counts completed tasks; the other uses manager ratings.
   - 하나는 완료한 과제를 세고, 다른 하나는 관리자 평가를 씁니다.
-- At most, they suggest the effect depends on the job.
-  - 기껏해야 업무 종류에 따라 결과가 달라진다는 정도를 시사합니다.
+- We can't draw one overall conclusion about productivity.
+  - 생산성에 대해 하나의 결론을 내리기는 어렵습니다.
 - Given how different the samples are, I wouldn't pool the numbers.
   - 표본이 이렇게 다르니 수치를 합산하지 않겠습니다.
 - The dates matter too—one is from 2023, the other from 2024, so they aren't directly comparable.
@@ -187,8 +188,8 @@ A는 Priya, B는 Tom입니다. 이제 한 뉴스 사이트가 대학 연구를 �
   - 맞아. 8퍼센트 평균이 한 직무에서는 15퍼센트, 다른 직무에서는 0일 수 있어.
 - **A** The article also dropped the year. / It makes the finding sound current.
   - 기사는 연도도 뺐어. 그러면 그 결과가 최신인 것처럼 들려.
-- **B** So the supported claim is much narrower. / "In one 2023 study, some workers completed more tasks remotely."
-  - 그럼 뒷받침되는 주장은 훨씬 좁아. "2023년 한 연구에서 일부 근로자가 원격으로 더 많은 과제를 완료했다."
+- **B** So the supported claim is much narrower. / "In one 2023 study, remote workers completed about eight percent more tasks on average."
+  - 그럼 뒷받침되는 주장은 훨씬 좁아. "2023년 한 연구에서 원격 근무자가 평균적으로 과제를 약 8퍼센트 더 완료했다."
 - **A** That's not a headline, though.
   - 그건 제목이 안 되네.
 - **B** No, but it's what the evidence actually says. / Let's write the summary that way.
@@ -210,7 +211,7 @@ A는 Priya, B는 Tom입니다. 이제 한 뉴스 사이트가 대학 연구를 �
 ### 정답과 예시 답변
 
 - 1번 · B
-- 2번 · 연구는 2023년 여러 업종 1,200명의 과제 완료를, 회사 보고서는 2024년 한 사업부 90명의 관리자 평가를 다루므로, 대상과 측정 방식이 달라 서로 반대되는 결과가 아닙니다.
+- 2번 · 연구는 2023년 여러 업종 1,200명의 과제 완료를, 회사 보고서는 2024년 한 사업부 90명의 관리자 평가를 다루므로, 대상과 측정 방식이 달라 생산성에 대해 하나의 결론을 내리기 어렵습니다.
 - 3번 · 연구는 과제 완료를 측정했고 여러 업종의 평균이라 전체 생산성으로 일반화할 수 없으며, 연도도 빠져 최신 연구처럼 보이기 때문입니다.
 - 4번 · `Given the different samples and measures, the evidence supports only a narrow conclusion.`
 
@@ -227,12 +228,12 @@ A는 Priya, B는 Tom입니다. 이제 한 뉴스 사이트가 대학 연구를 �
 
 - 상대 음성 · So which source is right?
 - 힌트 · 둘 다 틀리지 않았을 수 있다고 말하고, 어디서 일치하고 어디서 갈라지는지 정리하세요.
-- 예시 답변 · They may both be right for their own samples. They differ on scope and on how output is measured. At most, they suggest the effect depends on the job.
+- 예시 답변 · They may both be right for their own samples. They measure different things, so we can't draw one overall conclusion about productivity.
 - 확인 · 한쪽 편을 들지 않고 일치점과 차이점을 나눴나요?
 
 ### 3. 기사 제목의 과장 바로잡기
 
 - 상대 음성 · The news headline says remote work boosts productivity by eight percent.
 - 힌트 · 연구가 무엇을 측정했는지 밝히고, 뒷받침되는 더 좁은 주장으로 바꿔 말하세요.
-- 예시 답변 · The study measured task completion in 2023, not overall productivity. So the supported claim is that some workers completed more tasks remotely in one study.
+- 예시 답변 · The study measured task completion in 2023, not overall productivity. The narrower claim is that remote workers in that study completed about eight percent more tasks on average.
 - 확인 · 근거의 범위에 맞춰 결론을 좁혔나요?

@@ -4,7 +4,7 @@ import { APP_NAME } from '../types/brand';
 
 export default function TopBar() {
   return (
-    <header className="sticky top-0 z-30 flex items-center justify-between gap-3 border-b border-slate-200 bg-paper/95 backdrop-blur px-4 py-2.5">
+    <header data-app-header className="sticky top-0 z-30 flex items-center justify-between gap-3 border-b border-slate-200 bg-paper/95 backdrop-blur px-4 py-2.5">
       <Link to="/" className="flex items-center gap-2 min-w-0" aria-label="EngSpeak 홈">
         <span className="grid h-9 w-9 flex-none place-items-center rounded-lg bg-brand text-white text-[9px] font-extrabold leading-[1.05] text-center">
           Eng<br />Speak

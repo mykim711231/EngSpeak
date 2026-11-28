@@ -1,28 +1,76 @@
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { isDeepStrictEqual } from 'node:util';
+import { toSearchLesson } from './search-index.mjs';
+import { buildAudioCatalog } from './audio-catalog.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const DATA = join(HERE, '..', 'public', 'data');
+const DOC = join(HERE, '..', '..', 'Doc');
 const errors = [];
 const lessons = [];
+const volumes = [];
+const sourcePaths = new Set();
 
 for (let vol = 1; vol <= 12; vol++) {
   const file = join(DATA, `lessons-vol${vol}.json`);
   const rows = JSON.parse(readFileSync(file, 'utf8'));
+  volumes.push(rows);
   if (rows.length !== 20) errors.push(`vol${vol}: ${rows.length} lessons`);
-  for (const l of rows) lessons.push(l);
+  const sources = readdirSync(join(DOC, 'Markdown', `vol${vol}`)).filter((name) => name.endsWith('.md'));
+  for (const name of sources) sourcePaths.add(`Markdown/vol${vol}/${name}`);
+  rows.forEach((lesson, index) => {
+    const no = String(index + 1).padStart(2, '0');
+    const id = `vol${vol}-${no}`;
+    if (lesson.id !== id || lesson.vol !== vol || lesson.no !== index + 1 || lesson.level !== Math.ceil(vol / 3)) errors.push(`${id}: invalid lesson identity or level`);
+    if (sources.filter((name) => name.startsWith(`vol${vol}_${no}_`)).length !== 1) errors.push(`${id}: invalid source filename`);
+    lessons.push(lesson);
+  });
 }
 
+const curriculum = readFileSync(join(DOC, 'curriculum.md'), 'utf8');
+const referencedPaths = Array.from(curriculum.matchAll(/\((Markdown\/vol\d+\/[^)#]+\.md)(?:#[^)]*)?\)/g), (match) => match[1]);
+if (referencedPaths.length !== 240 || new Set(referencedPaths).size !== 240 || sourcePaths.size !== 240) errors.push('curriculum: expected 240 unique lesson links and sources');
+for (const path of referencedPaths) if (!sourcePaths.has(path)) errors.push(`curriculum: missing ${path}`);
+for (const path of sourcePaths) if (!referencedPaths.includes(path)) errors.push(`curriculum: missing link for ${path}`);
+
+const grammar = readFileSync(join(DOC, 'Grammar', 'README.md'), 'utf8');
+const grammarIds = new Set(Array.from(grammar.matchAll(/^\|\s*(G\d{2})\s*\|/gm), (match) => match[1]));
 const meta = JSON.parse(readFileSync(join(DATA, 'lessons-meta.json'), 'utf8'));
 if (meta.length !== 240) errors.push(`meta: ${meta.length} entries`);
+const expectedMeta = lessons.map(({ id, vol, no, level, titleKo, titleEn }) => ({ id, vol, no, level, titleKo, titleEn }));
+if (!isDeepStrictEqual(meta, expectedMeta)) errors.push('meta: differs from lesson index');
+
+const words = JSON.parse(readFileSync(join(DATA, 'word-index.json'), 'utf8'));
+const byId = new Map(lessons.map((lesson) => [lesson.id, lesson]));
+const indexed = new Set();
+for (const [term, references] of Object.entries(words)) {
+  for (const { lessonId, vocabIndex } of references) {
+    const key = `${lessonId}:${vocabIndex}`;
+    if (indexed.has(key) || byId.get(lessonId)?.vocab?.[vocabIndex]?.term !== term) errors.push(`word index: ${term} at ${key}`);
+    indexed.add(key);
+  }
+}
+const vocabCount = lessons.reduce((sum, lesson) => sum + (lesson.vocab?.length ?? 0), 0);
+if (indexed.size !== vocabCount) errors.push(`word index: ${indexed.size} of ${vocabCount} references`);
+
+const search = JSON.parse(readFileSync(join(DATA, 'expression-index.json'), 'utf8'));
+if (!isDeepStrictEqual(search, lessons.map(toSearchLesson))) errors.push('expression index: lesson metadata, text, or location differs from the generated lessons');
+
+const audio = JSON.parse(readFileSync(join(DATA, 'offline-audio.json'), 'utf8'));
+if (!isDeepStrictEqual(audio, buildAudioCatalog(volumes, DATA, join(DATA, '..', 'tts')))) errors.push('offline audio catalog: differs from the available lesson audio');
 
 const requiredGoals = ['과 ID', '핵심 문법', '상황 검색어', '말하기 목표'];
 for (const l of lessons) {
   const at = `${l.id}`;
   for (const k of requiredGoals) if (!l.goals?.[k]) errors.push(`${at}: goal ${k} missing`);
+  const referencedGrammar = (l.goals?.['핵심 문법'] ?? '').match(/\bG\d{2}\b/g);
+  if (!referencedGrammar?.length || referencedGrammar.some((id) => !grammarIds.has(id))) errors.push(`${at}: invalid grammar ID`);
   if (!Array.isArray(l.dialogs) || l.dialogs.length !== 2) { errors.push(`${at}: dialogs != 2`); continue; }
+  if (l.dialogs[0].kind !== 'basic' || l.dialogs[1].kind !== 'applied') errors.push(`${at}: invalid dialogue order`);
   for (const d of l.dialogs) {
+    if (!d.context) errors.push(`${at}: ${d.kind} context missing`);
     if (d.turns.length < 6 || d.turns.length > 8) errors.push(`${at}: ${d.kind} turns ${d.turns.length}`);
     d.turns.forEach((t, i) => {
       const first = d.turns[0].speaker;
@@ -46,6 +94,7 @@ for (const l of lessons) {
     if (!l.structure?.[key]) errors.push(`${at}: structure ${key} missing`);
   }
   if (!l.pronunciation) errors.push(`${at}: pronunciation missing`);
+  if (!l.studyPractice?.model || !l.studyPractice.answers?.length || !l.studyPractice.pronunciationTargets?.length) errors.push(`${at}: independent structure or pronunciation practice missing`);
   if (l.review?.questions?.length !== 4) errors.push(`${at}: review questions ${l.review?.questions?.length}`);
   if (l.review?.questions?.[0]?.choices?.length !== 4) errors.push(`${at}: first review choices`);
   if (l.review?.answers?.length !== 4) errors.push(`${at}: review answers ${l.review?.answers?.length}`);

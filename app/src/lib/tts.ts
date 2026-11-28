@@ -1,4 +1,5 @@
 import { useSettingsStore } from '../stores/useSettingsStore';
+import { readStoredAudio } from './offlineAudio';
 
 const B = import.meta.env.BASE_URL;
 const normalize = (s: string) => s.replace(/\s+/g, ' ').trim();
@@ -6,8 +7,14 @@ const normalize = (s: string) => s.replace(/\s+/g, ' ').trim();
 let manifestP: Promise<Record<string, string>> | null = null;
 const loadManifest = (): Promise<Record<string, string>> =>
   (manifestP ??= fetch(`${B}data/en-tts-manifest.json`)
-    .then((r) => (r.ok ? (r.json() as Promise<Record<string, string>>) : {}))
-    .catch(() => ({})));
+    .then((r) => {
+      if (!r.ok) throw new Error('Could not load the audio manifest.');
+      return r.json() as Promise<Record<string, string>>;
+    })
+    .catch(() => {
+      manifestP = null;
+      return {};
+    }));
 
 export async function enMp3Url(text: string): Promise<string | null> {
   const f = (await loadManifest())[normalize(text)];
@@ -35,7 +42,7 @@ function fallback(text: string, rate: number, voiceUri: string | null, done: () 
   if (!ttsSupported()) return done();
   const voices = englishVoices();
   const selected = voices.find((v) => v.voiceURI === voiceUri);
-  const u = new SpeechSynthesisUtterance(text);
+  const u = new SpeechSynthesisUtterance(normalize(text.replace(/\s+\/\s+/g, ' ')));
   u.lang = 'en-US';
   u.rate = rate;
   u.voice = selected ?? voices.find((v) => /en-US/i.test(v.lang) && v.localService) ?? voices.find((v) => /en-US/i.test(v.lang)) ?? voices[0];
@@ -49,28 +56,36 @@ export function speakAsync(text: string, rate = useSettingsStore.getState().rate
   const my = token;
   return new Promise((resolve) => {
     let done = false;
+    let objectUrl: string | undefined;
     const finish = () => {
       if (done) return;
       done = true;
+      if (objectUrl) URL.revokeObjectURL(objectUrl);
       if (settle === finish) settle = null;
       resolve();
     };
     settle = finish;
     const device = useSettingsStore.getState().voiceMode === 'device';
     if (device) return fallback(text, rate, voiceUri, finish);
-    void enMp3Url(text).then((url) => {
+    void enMp3Url(text).then(async (url) => {
       if (my !== token) return finish();
       if (!url) return fallback(text, rate, voiceUri, finish);
-      const a = new Audio(url);
+      const stored = await readStoredAudio(url);
+      if (my !== token) return finish();
+      if (stored?.size) objectUrl = URL.createObjectURL(stored);
+      const a = new Audio();
+      if (!objectUrl) a.crossOrigin = 'anonymous';
+      a.src = objectUrl ?? url;
       a.playbackRate = rate;
       audio = a;
       a.onended = () => { if (audio === a) audio = null; finish(); };
-      a.onerror = () => { if (audio === a) audio = null; fallback(text, rate, voiceUri, finish); };
-      a.play().catch(() => {
-        if (my !== token) return finish();
-        if (audio === a) audio = null;
+      const useDeviceVoice = () => {
+        if (my !== token || audio !== a) return;
+        audio = null;
         fallback(text, rate, voiceUri, finish);
-      });
+      };
+      a.onerror = useDeviceVoice;
+      a.play().catch(useDeviceVoice);
     });
   });
 }

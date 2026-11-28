@@ -62,6 +62,7 @@ B가 비행기 안에서 추워 A 승무원에게 담요를 부탁합니다.
 - 문장 구조 · `Could`(조동사) + `I`(주어) + `have`(동사원형) + `a blanket`(받고 싶은 것) + `please`(정중하게 부탁하는 말)
 - 뜻과 어순 · 물건을 원할 때 `a blanket`이나 `some water`를 뒤에 넣습니다. 자리 자체를 바꾸고 싶다면 `Is it possible to move …?`라고 승무원에게 물을 수 있습니다.
 - 바꿔 말하기 · `a blanket`을 `some water`로 바꿔 물을 부탁합니다.
+- 확인 예문 · `Could I have some water, please?`
 
 ## 주요 단어와 표현
 

@@ -14,7 +14,7 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 - **A** I've sent the support renewal for next year. / Before we go through it, / is there anything you'd like to adjust?
   - 내년 지원 갱신서를 보냈습니다. 검토에 들어가기 전에 조정하고 싶은 부분이 있으신가요?
 - **B** One thing. / Twenty-four thousand is more than we budgeted. / Can you do better on the price?
-  - 한 가지요. 2만 4천 달러는 예산보다 많습니다. 가격을 더 좋게 해 주실 수 있나요?
+  - 한 가지요. 2만 4천 달러는 예산보다 많습니다. 가격을 조금 더 낮춰 주실 수 있나요?
 - **A** I can, if we change the terms. / If you commit to twenty-four months, / I can take eight percent off. / The rate would be locked for both years.
   - 조건을 바꾸면 가능합니다. 24개월을 약정하시면 8퍼센트를 빼 드릴 수 있습니다. 단가는 2년 동안 고정됩니다.
 - **B** What do you need from us in return?
@@ -26,7 +26,7 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 - **A** Then the discount is four percent, not eight. / Either way, the price holds for the full term. / I can hold the eight percent until Friday.
   - 그러면 할인은 8퍼센트가 아니라 4퍼센트입니다. 어느 쪽이든 가격은 계약 기간 내내 유지됩니다. 금요일까지 8퍼센트를 유지해 드릴 수 있습니다.
 - **B** Let's do that. / If finance approves the quarterly schedule, / we'll sign the twenty-four-month option by Friday.
-  - 그렇게 하죠. 재무팀이 분기 일정을 승인하면 금요일까지 24개월 안에 서명하겠습니다.
+  - 그렇게 하죠. 재무팀에서 분기 결제 일정을 승인하면 금요일까지 24개월 계약안에 서명하겠습니다.
 
 ## 핵심 문장
 
@@ -46,7 +46,7 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 - Twenty-four thousand is more than we budgeted.
   - 2만 4천 달러는 예산보다 많습니다.
 - Can you do better on the price?
-  - 가격을 더 좋게 해 주실 수 있나요?
+  - 가격을 조금 더 낮춰 주실 수 있나요?
 - The rate would be locked for both years.
   - 단가는 2년 동안 고정됩니다.
 - A twenty-four-month term, and quarterly payments in advance.

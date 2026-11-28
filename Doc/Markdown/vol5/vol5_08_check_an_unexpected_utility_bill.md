@@ -11,8 +11,8 @@
 
 A는 통신사 청구 상담원이고 B는 이번 달 요금이 예상보다 많이 나온 손님입니다.
 
-- **A** Thanks for calling billing. / What's the issue?
-  - 청구 상담에 전화해 주셔서 감사합니다. 어떤 문제인가요?
+- **A** Thanks for calling billing. / How can I help you with your bill today?
+  - 청구 상담에 전화해 주셔서 감사합니다. 요금과 관련해 무엇을 도와드릴까요?
 - **B** I was charged twice / for the same internet service / this month.
   - 이번 달에 같은 인터넷 서비스 요금이 두 번 청구됐어요.
 - **A** Let me look. / I see two charges / on June third.
@@ -173,8 +173,8 @@ B는 이번 달 데이터 초과 요금도 발견합니다. A는 초과 요금�
   - 감사합니다. 더 큰 요금제로 바꾸는 게 좋을까요?
 - **A** If you often use hotspot data, / the unlimited plan may be cheaper.
   - 핫스팟 데이터를 자주 쓴다면 무제한 요금제가 더 저렴할 수 있어요.
-- **B** Good point. / Could you compare the two plans / on my next bill?
-  - 좋은 지적이에요. 다음 청구서에서 두 요금제를 비교해 주시겠어요?
+- **B** Good point. / Based on my recent usage, / which plan would cost less?
+  - 그렇군요. 제 최근 사용량을 기준으로 보면 어느 요금제가 더 저렴할까요?
 
 중복 청구와 데이터 초과 요금은 원인과 처리 방법이 다릅니다. 환불·면제 요청은 접수 번호와 처리 기간을 함께 확인하세요.
 
@@ -200,7 +200,7 @@ B는 이번 달 데이터 초과 요금도 발견합니다. A는 초과 요금�
 
 ### 1. 중복 청구 설명하기
 
-- 상대 음성 · What's the issue with your bill?
+- 상대 음성 · How can I help you with your bill today?
 - 힌트 · 같은 인터넷 요금이 두 번 청구됐다고 말하세요.
 - 예시 답변 · I was charged twice for the same internet service this month.
 - 확인 · 문제의 원인과 시점을 말했나요?

@@ -25,8 +25,8 @@ A는 차량 호출 기사이고 B는 호텔 입구에서 기다리는 승객입�
   - 감사합니다. 차는 무슨 색인가요?
 - **A** It's gray. The license plate ends in four-two.
   - 회색이에요. 차량 번호판 끝 두 자리가 42예요.
-- **B** Got it. I'll check the plate against the app.
-  - 알겠습니다. 번호판을 앱 정보와 대조해 볼게요.
+- **B** Got it—the plate ends in four-two. / I'll make sure it matches the one in the app.
+  - 알겠습니다. 번호판 끝 두 자리가 42라는 거죠. 앱의 번호판 정보와 같은지 확인할게요.
 
 ## 핵심 문장
 
@@ -38,8 +38,8 @@ A는 차량 호출 기사이고 B는 호텔 입구에서 기다리는 승객입�
   - 호텔 입구에서 만날 수 있나요?
 - I'm at the pickup spot.
   - 픽업 지점에 있어요.
-- I'll check the plate against the app.
-  - 번호판을 앱 정보와 대조해 볼게요.
+- I'll make sure the plate matches the one in the app.
+  - 번호판이 앱에 나온 번호와 같은지 확인할게요.
 
 ### 확장 표현
 
@@ -62,6 +62,7 @@ A는 차량 호출 기사이고 B는 호텔 입구에서 기다리는 승객입�
 - 문장 구조 · `Can`(조동사) + `you`(주어) + `meet`(동사원형) + `me`(목적어) + `at the hotel entrance`(만날 지점)
 - 뜻과 어순 · 장소를 설명할 때 `by the entrance`는 입구 옆, `in front of the hotel`은 호텔 앞을 뜻합니다. `at the entrance`는 만날 지점을 지정합니다.
 - 바꿔 말하기 · `the hotel entrance`를 `the west entrance`로 바꿔 서쪽 입구에서 만나자고 말하세요.
+- 확인 예문 · `Can you meet me at the west entrance?`
 
 ## 주요 단어와 표현
 
