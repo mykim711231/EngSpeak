@@ -1,14 +1,15 @@
 import { useEffect, useRef, useState } from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { deviceVoices, speak, speakKorean, stopSpeak } from '../lib/tts';
 import { useProgressStore } from '../stores/useProgressStore';
 import { useReviewStore } from '../stores/useReviewStore';
 import { useFlashcardStore } from '../stores/useFlashcardStore';
-import { PLAYBACK_RATE_RANGE, STUDY_LEVELS, WARMTH_LEVELS, useSettingsStore } from '../stores/useSettingsStore';
+import { PLAYBACK_RATE_RANGE, STUDY_LEVELS, THEMES, WARMTH_LEVELS, useSettingsStore } from '../stores/useSettingsStore';
 import { LEVEL_NAMES } from '../lib/contentLoader';
 import Icon from '../components/Icon';
 import AppUpdate from '../components/AppUpdate';
 import OfflineAudioSettings from '../components/OfflineAudioSettings';
+import OfflineStatus from '../components/OfflineStatus';
 import BackupSettings from '../components/BackupSettings';
 
 const option = (active: boolean) => `rounded-full border px-3 py-1 text-xs font-semibold ${active ? 'border-brand bg-brand text-white' : 'border-slate-200 text-slate-600'}`;
@@ -31,6 +32,7 @@ function PlaybackRate({ label, rate, onChange }: { label: string; rate: number; 
 
 export default function SettingsPage() {
   const s = useSettingsStore();
+  const navigate = useNavigate();
   const prog = useProgressStore();
   const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
   const [koreanVoices, setKoreanVoices] = useState<SpeechSynthesisVoice[]>([]);
@@ -98,6 +100,12 @@ export default function SettingsPage() {
 
       <section className="card space-y-3">
         <h2 className="font-bold">화면</h2>
+        <div className="space-y-1.5" role="group" aria-labelledby="theme-label">
+          <p id="theme-label" className="text-sm font-semibold">화면 테마</p>
+          <div className="flex flex-wrap gap-1">
+            {THEMES.map((value) => <button key={value} type="button" aria-pressed={s.theme === value} onClick={() => s.setTheme(value)} className={option(s.theme === value)}>{value === 'light' ? '라이트' : value === 'sepia' ? '세피아' : value === 'dark' ? '다크' : '시스템'}</button>)}
+          </div>
+        </div>
         <div className="flex items-center justify-between gap-2">
           <span className="text-sm">글자 크기</span>
           <div className="flex gap-1">
@@ -120,6 +128,10 @@ export default function SettingsPage() {
               onClick={() => s.setBlueLight(level)} className={option(s.blueLight === level)}>{warmthLabels[level]}</button>)}
           </div>
         </div>
+        <button type="button" role="switch" aria-checked={s.keepAwake} onClick={() => s.setKeepAwake(!s.keepAwake)} className={option(s.keepAwake)}>
+          재생 중 화면 꺼짐 방지
+        </button>
+        <p className="text-xs text-slate-600">듣기 학습 중 화면이 자동으로 꺼지지 않게 해요.</p>
       </section>
 
       <section className="card space-y-3">
@@ -161,6 +173,10 @@ export default function SettingsPage() {
         <p className="text-xs text-slate-500">기기 음성 모드에서 브라우저가 제공하는 기기·온라인 음성을 선택할 수 있어요.</p>
         <PlaybackRate label="영어 속도" rate={s.rate} onChange={(rate) => { clearPreview(); s.setRate(rate); }} />
         <label className="block text-sm">
+          TTS 음량 <span className="tabular-nums">{Math.round(s.ttsVolume * 100)}%</span>
+          <input type="range" min={0.3} max={1} step={0.05} value={s.ttsVolume} aria-label="TTS 음량" className="mt-1 block w-40" onChange={(event) => s.setTtsVolume(Number(event.target.value))} />
+        </label>
+        <label className="block text-sm">
           영어 음성
           <select value={s.voiceUri ?? ''} onChange={(e) => { clearPreview(); s.setVoiceUri(e.target.value || null); }} className="mt-1 block w-full rounded-xl border border-slate-300 bg-white px-3 py-2 font-normal">
             <option value="">기본 음성</option>
@@ -194,6 +210,17 @@ export default function SettingsPage() {
       <AppUpdate />
       <OfflineAudioSettings />
 
+      <section className="card space-y-3">
+        <h2 className="font-bold">자동 설치·오프라인 저장</h2>
+        <OfflineStatus />
+        {s.voiceMode === 'recorded' ? (
+          <div className="flex items-center justify-between gap-3">
+            <span className="text-sm">녹음 음원 자동 저장</span>
+            <button type="button" role="switch" aria-checked={s.autoDownload} onClick={() => s.setAutoDownload(!s.autoDownload)} className={option(s.autoDownload)}>자동 저장</button>
+          </div>
+        ) : <p className="text-sm text-slate-500">기기 음성 사용 중에는 녹음 음원을 자동으로 받지 않아요.</p>}
+      </section>
+
       <section className="card space-y-2">
         <h2 className="font-bold">학습 진행상황 백업</h2>
         <p className="text-sm text-slate-600">완료 {Object.keys(prog.done).length}과</p>
@@ -222,6 +249,13 @@ export default function SettingsPage() {
           <span className="inline-flex items-center gap-2"><Icon name="help" size={16} className="text-brand" /> 도움말 · 설치·음성 안내</span>
           <Icon name="chevronRight" size={16} className="text-slate-400" />
         </Link>
+        <button type="button" onClick={() => { s.setOnboarded(false); navigate('/onboarding'); }} className="flex w-full items-center justify-between gap-3 rounded-xl border border-slate-200 px-3 py-2 text-left text-sm">
+          <span className="inline-flex items-center gap-2"><Icon name="refresh" size={16} className="text-brand" /> 온보딩 다시 보기</span>
+          <Icon name="chevronRight" size={16} className="text-slate-400" />
+        </button>
+        <button type="button" onClick={() => { if (window.confirm('화면·음성·학습 설정만 기본값으로 되돌릴까요? 학습 진도와 기록은 유지됩니다.')) s.resetSettings(); }} className="w-full rounded-xl border border-red-200 px-3 py-2 text-left text-sm font-semibold text-red-700">
+          설정만 초기화
+        </button>
       </section>
 
       <div className="text-center text-xs text-slate-400">

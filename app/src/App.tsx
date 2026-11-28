@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { Navigate, Route, Routes } from 'react-router-dom';
+import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import TopBar from './components/TopBar';
 import BottomNav from './components/BottomNav';
 import HomePage from './pages/HomePage';
@@ -16,30 +16,72 @@ import PassivePage from './pages/PassivePage';
 import SearchPage from './pages/SearchPage';
 import HelpPage from './pages/HelpPage';
 import AboutPage from './pages/AboutPage';
-import AppUpdate from './components/AppUpdate';
+import OnboardingPage from './pages/OnboardingPage';
+import Footer from './components/Footer';
+import InstallModal from './components/InstallModal';
+import OfflineStatus from './components/OfflineStatus';
+import { BasicModeNotice, BasicModeUnavailable } from './components/BasicMode';
+import { isBasicMode } from './lib/compatibility';
 import { useSettingsStore } from './stores/useSettingsStore';
 
 export default function App() {
   const fontSize = useSettingsStore((s) => s.fontSize);
   const blueLight = useSettingsStore((s) => s.blueLight);
+  const theme = useSettingsStore((s) => s.theme);
+  const keepAwake = useSettingsStore((s) => s.keepAwake);
+  const onboarded = useSettingsStore((s) => s.onboarded);
+  const { pathname } = useLocation();
+  const bare = pathname === '/onboarding';
+  const basic = isBasicMode();
   useEffect(() => {
     const root = document.documentElement;
-    root.style.setProperty('--fs', fontSize === 'xl' ? '1.3' : fontSize === 'lg' ? '1.15' : '1');
+    root.style.setProperty('--fs', fontSize === 'xl' ? '1.4' : fontSize === 'lg' ? '1.2' : '1');
     if (blueLight) root.dataset.bluelight = String(blueLight);
     else delete root.dataset.bluelight;
   }, [fontSize, blueLight]);
+  useEffect(() => {
+    const media = window.matchMedia('(prefers-color-scheme: dark)');
+    const apply = () => { document.documentElement.dataset.theme = theme === 'system' ? (media.matches ? 'dark' : 'light') : theme; };
+    apply();
+    media.addEventListener('change', apply);
+    return () => media.removeEventListener('change', apply);
+  }, [theme]);
+  useEffect(() => {
+    if (!keepAwake || typeof navigator === 'undefined') return;
+    const wakeLock = (navigator as Navigator & { wakeLock?: { request: (type: 'screen') => Promise<{ release: () => Promise<void> }> } }).wakeLock;
+    if (!wakeLock) return;
+    let lock: { release: () => Promise<void> } | null = null;
+    let active = true;
+    const request = async () => {
+      if (!active || document.visibilityState !== 'visible') return;
+      try { lock = await wakeLock.request('screen'); } catch { /* unsupported */ }
+    };
+    void request();
+    const onVisibility = () => { if (document.visibilityState === 'visible') void request(); };
+    document.addEventListener('visibilitychange', onVisibility);
+    return () => {
+      active = false;
+      document.removeEventListener('visibilitychange', onVisibility);
+      void lock?.release().catch(() => undefined);
+    };
+  }, [keepAwake]);
+  useEffect(() => { window.scrollTo(0, 0); }, [pathname]);
+  const home = onboarded ? <HomePage /> : <Navigate to="/onboarding" replace />;
   return (
     <div className="mx-auto max-w-xl min-h-screen min-h-[100dvh]">
-      <TopBar />
-      <AppUpdate compact />
+      {!bare && <TopBar />}
+      <OfflineStatus compact />
+      {!bare && basic && <BasicModeNotice />}
       <Routes>
-        <Route path="/" element={<HomePage />} />
+        <Route path="/" element={home} />
+        <Route path="/onboarding" element={<OnboardingPage />} />
         <Route path="/path" element={<PathPage />} />
         <Route path="/lesson/:id" element={<LessonPage />} />
         <Route path="/lesson/:id/practice" element={<PracticePage />} />
-        <Route path="/daily" element={<DailyPage />} />
-        <Route path="/mastery" element={<MasteryPage />} />
-        <Route path="/review" element={<ReviewPage />} />
+        <Route path="/daily" element={basic ? <BasicModeUnavailable feature="10분 데일리" /> : <DailyPage />} />
+        <Route path="/mastery" element={basic ? <BasicModeUnavailable feature="심화 학습" /> : <MasteryPage />} />
+        <Route path="/lesson/:id/mastery" element={basic ? <BasicModeUnavailable feature="심화 학습" /> : <MasteryPage />} />
+        <Route path="/review" element={basic ? <BasicModeUnavailable feature="심화 학습 복습" /> : <ReviewPage />} />
         <Route path="/study" element={<StudyPage />} />
         <Route path="/flashcards" element={<FlashcardsPage />} />
         <Route path="/passive" element={<PassivePage />} />
@@ -47,9 +89,11 @@ export default function App() {
         <Route path="/help" element={<HelpPage />} />
         <Route path="/settings/about" element={<AboutPage />} />
         <Route path="/settings" element={<SettingsPage />} />
-        <Route path="*" element={<Navigate to="/" replace />} />
+        <Route path="*" element={home} />
       </Routes>
-      <BottomNav />
+      {!bare && <Footer />}
+      {!bare && <BottomNav />}
+      <InstallModal />
     </div>
   );
 }

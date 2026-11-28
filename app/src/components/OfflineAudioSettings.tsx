@@ -21,6 +21,8 @@ export default function OfflineAudioSettings() {
   const supported = offlineAudioSupported();
   const voiceMode = useSettingsStore((state) => state.voiceMode);
   const setVoiceMode = useSettingsStore((state) => state.setVoiceMode);
+  const wifiOnly = useSettingsStore((state) => state.wifiOnlyDownloads);
+  const setWifiOnly = useSettingsStore((state) => state.setWifiOnlyDownloads);
   const [volumes, setVolumes] = useState<AudioVolume[]>();
   const [counts, setCounts] = useState<Record<number, number>>({});
   const [selected, setSelected] = useState<number>();
@@ -60,6 +62,11 @@ export default function OfflineAudioSettings() {
 
   const run = async (row: AudioVolume, kind: Job['kind']) => {
     if (current.current) return;
+    const connection = (navigator as Navigator & { connection?: { type?: string } }).connection;
+    if (kind === 'download' && wifiOnly && connection?.type === 'cellular') {
+      setNotice('Wi-Fi에서만 받기 설정이 켜져 있어요. Wi-Fi에 연결한 뒤 다시 시도해 주세요.');
+      return;
+    }
     const job: Job = { kind, controller: new AbortController() };
     current.current = job;
     setBusy(kind);
@@ -113,6 +120,10 @@ export default function OfflineAudioSettings() {
         <p role="status" className="text-sm text-slate-600">음원 목록을 불러오는 중…</p>
       ) : (
         <>
+          <label className="flex items-center gap-2 text-sm">
+            <input type="checkbox" checked={wifiOnly} onChange={(event) => setWifiOnly(event.target.checked)} className="accent-brand" />
+            Wi-Fi에서만 음원 받기
+          </label>
           <label className="block text-sm font-medium">
             저장할 권
             <select

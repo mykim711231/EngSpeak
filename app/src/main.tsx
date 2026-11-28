@@ -6,6 +6,9 @@ import { useProgressStore } from './stores/useProgressStore';
 import { useReviewStore } from './stores/useReviewStore';
 import { useSettingsStore } from './stores/useSettingsStore';
 import './index.css';
+import { startOfflineFeatures } from './lib/pwa';
+import { useOfflineStore } from './stores/useOfflineStore';
+import { isStandalone } from './lib/inapp';
 
 // 기존 EngTalk 저장 키를 EngSpeak 키로 한 번만 옮긴다.
 const stores = { settings: useSettingsStore, progress: useProgressStore, review: useReviewStore };
@@ -20,6 +23,13 @@ try {
   // In a browser with blocked storage, keep the current session usable.
 }
 
+// 설치 앱이 설정 딥링크로 다시 열려도 새 실행은 홈에서 시작한다.
+if (isStandalone() && /^#\/settings(?:[/?]|$)/.test(window.location.hash)) {
+  const base = import.meta.env.BASE_URL;
+  const entry = window.location.pathname === `${base}browser.html` ? `${base}browser.html` : base;
+  window.history.replaceState(window.history.state, '', new URL(entry, window.location.origin).href);
+}
+
 createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
     <HashRouter>
@@ -27,3 +37,5 @@ createRoot(document.getElementById('root')!).render(
     </HashRouter>
   </React.StrictMode>,
 );
+
+void Promise.resolve().then(startOfflineFeatures).catch(() => useOfflineStore.setState({ core: 'error' }));

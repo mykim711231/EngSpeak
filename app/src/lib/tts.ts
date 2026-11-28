@@ -50,6 +50,7 @@ function speakOnDevice(text: string, locale: VoiceLocale, rate: number, voiceUri
   const u = new SpeechSynthesisUtterance(text);
   u.lang = voice?.lang.replace('_', '-') ?? locale;
   u.rate = rate;
+  u.volume = useSettingsStore.getState().ttsVolume;
   if (voice) u.voice = voice;
   u.onend = () => done(true);
   u.onerror = () => done(false);
@@ -102,6 +103,7 @@ export function speakAsync(text: string, rate = useSettingsStore.getState().rate
       if (!objectUrl) a.crossOrigin = 'anonymous';
       a.src = objectUrl ?? url;
       a.playbackRate = rate;
+      a.volume = useSettingsStore.getState().ttsVolume;
       audio = a;
       a.onended = () => { if (audio === a) audio = null; finish(); };
       const useDeviceVoice = () => {

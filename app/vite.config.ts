@@ -3,14 +3,33 @@ import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 import tailwindcss from 'tailwindcss';
 import autoprefixer from 'autoprefixer';
+import pkg from './package.json';
 
 export default defineConfig({
   base: '/EngSpeak/',
+  define: {
+    __APP_VERSION__: JSON.stringify(pkg.version),
+    __APP_BUILD__: JSON.stringify(process.env.GITHUB_SHA?.slice(0, 7) ?? `local-${new Date().toISOString().slice(0, 19)}`),
+  },
   css: { postcss: { plugins: [tailwindcss(), autoprefixer()] } },
   plugins: [
     react(),
+    {
+      name: 'engspeak-browser-entry',
+      enforce: 'post',
+      generateBundle(_, bundle) {
+        const index = bundle['index.html'];
+        if (!index || index.type !== 'asset') return;
+        const source = typeof index.source === 'string' ? index.source : Buffer.from(index.source).toString('utf8');
+        const html = source
+          .replace(/<link\b[^>]*rel=["']manifest["'][^>]*>/gi, '')
+          .replace('<title>EngSpeak</title>', '<title>EngSpeak · 브라우저</title>');
+        this.emitFile({ type: 'asset', fileName: 'browser.html', source: html });
+      },
+    },
     VitePWA({
-      registerType: 'autoUpdate',
+      registerType: 'prompt',
+      injectRegister: false,
       includeAssets: ['icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'],
       manifest: {
         id: '/EngSpeak/',
@@ -30,13 +49,14 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,webmanifest}', 'data/*.json'],
+        maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
         cleanupOutdatedCaches: true,
         skipWaiting: true,
         clientsClaim: true,
         runtimeCaching: [{
           urlPattern: /\/tts\/[0-9a-f]+\.mp3$/,
           handler: 'CacheFirst',
-          options: { cacheName: 'engspeak-tts', rangeRequests: true, expiration: { maxEntries: 1200 } },
+          options: { cacheName: 'engspeak-tts-audio', rangeRequests: true, cacheableResponse: { statuses: [0, 200] }, expiration: { maxEntries: 1200 } },
         }],
       },
     }),

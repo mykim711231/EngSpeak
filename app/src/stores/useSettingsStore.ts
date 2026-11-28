@@ -2,6 +2,8 @@ import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 
 type FontSize = 'md' | 'lg' | 'xl';
+export const THEMES = ['light', 'sepia', 'dark', 'system'] as const;
+type Theme = typeof THEMES[number];
 export const WARMTH_LEVELS = [0, 1, 2, 3] as const;
 export const STUDY_LEVELS = [0, 1, 2, 3, 4] as const;
 type BlueLight = typeof WARMTH_LEVELS[number];
@@ -12,6 +14,13 @@ export type SettingsData = {
   showKo: boolean;
   showChunks: boolean;
   showIpa: boolean;
+  theme: Theme;
+  keepAwake: boolean;
+  ttsVolume: number;
+  wifiOnlyDownloads: boolean;
+  autoDownload: boolean;
+  onboarded: boolean;
+  installDismissedAt: number;
   fontSize: FontSize;
   blueLight: BlueLight;
   level: StudyLevel;
@@ -34,6 +43,13 @@ export const KOREAN_AUDIO_DEFAULTS = {
 
 export const STUDY_SETTING_DEFAULTS = {
   showIpa: true,
+  theme: 'system' as Theme,
+  keepAwake: false,
+  ttsVolume: 1,
+  wifiOnlyDownloads: false,
+  autoDownload: true,
+  onboarded: false,
+  installDismissedAt: 0,
   blueLight: 0 as BlueLight,
   level: 0 as StudyLevel,
   flashcardAutoPlay: false,
@@ -57,6 +73,14 @@ type S = SettingsData & {
   setFontSize: (v: FontSize) => void;
   setBlueLight: (v: BlueLight) => void;
   setLevel: (v: StudyLevel) => void;
+  setTheme: (v: Theme) => void;
+  setKeepAwake: (v: boolean) => void;
+  setTtsVolume: (v: number) => void;
+  setWifiOnlyDownloads: (v: boolean) => void;
+  setAutoDownload: (v: boolean) => void;
+  setOnboarded: (v: boolean) => void;
+  dismissInstall: () => void;
+  resetSettings: () => void;
   setRate: (v: number) => void;
 };
 
@@ -80,6 +104,14 @@ export const useSettingsStore = create<S>()(
       setFontSize: (fontSize) => set({ fontSize }),
       setBlueLight: (blueLight) => set({ blueLight }),
       setLevel: (level) => set({ level }),
+      setTheme: (theme) => set({ theme }),
+      setKeepAwake: (keepAwake) => set({ keepAwake }),
+      setTtsVolume: (ttsVolume) => set({ ttsVolume }),
+      setWifiOnlyDownloads: (wifiOnlyDownloads) => set({ wifiOnlyDownloads }),
+      setAutoDownload: (autoDownload) => set({ autoDownload }),
+      setOnboarded: (onboarded) => set({ onboarded }),
+      dismissInstall: () => set({ installDismissedAt: Date.now() }),
+      resetSettings: () => set((state) => ({ showEn: true, showKo: true, showChunks: true, fontSize: 'md', ...STUDY_SETTING_DEFAULTS, ...KOREAN_AUDIO_DEFAULTS, rate: 1, voiceMode: 'device', voiceUri: null, onboarded: state.onboarded, installDismissedAt: state.installDismissedAt, autoDownload: state.autoDownload })),
       setRate: (rate) => set({ rate }),
     }),
     { name: 'engspeak-settings' },
