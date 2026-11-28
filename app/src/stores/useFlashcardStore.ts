@@ -1,9 +1,9 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 
-type Entry = { box: number; due: number };
-const REVIEW_DAYS = [0, 1, 3, 7, 14, 30];
-type State = { cards: Record<string, Entry>; grade: (id: string, known: boolean) => void };
+export type FlashcardEntry = { box: number; due: number };
+export const REVIEW_DAYS = [0, 1, 3, 7, 14, 30];
+type State = { cards: Record<string, FlashcardEntry>; grade: (id: string, known: boolean) => void };
 
 export const useFlashcardStore = create<State>()(persist((set) => ({
   cards: {},
@@ -14,4 +14,4 @@ export const useFlashcardStore = create<State>()(persist((set) => ({
   }),
 }), { name: 'engspeak-flashcards', version: 1 }));
 
-export const flashcardIsDue = (entry?: Entry) => !entry || entry.due <= Date.now();
+export const flashcardIsDue = (entry?: FlashcardEntry) => !entry || entry.due <= Date.now();

@@ -214,7 +214,7 @@ export default function LessonPage() {
               <div className="flex items-start gap-2">
                 <button type="button" aria-label="듣기" onClick={() => void playText(tab, i, v.term)} className="grid h-8 w-8 flex-none place-items-center rounded-full bg-brand text-white"><Icon name="speaker" size={14} /></button>
                 <div className="min-w-0">
-                  {showTerm && <p className="font-en text-lg font-semibold"><button lang="en" type="button" aria-haspopup="dialog" className="cursor-pointer rounded-sm text-left hover:bg-brand-50 hover:underline focus-visible:bg-brand-50" onClick={(event) => openWord({ entry: v, trigger: event.currentTarget })}>{v.term}</button> {v.ipa && <span className="font-sans text-xs text-slate-500">/{v.ipa}/</span>} {v.pos && <span className="font-sans text-xs text-slate-500">{v.pos}</span>}</p>}
+                  {showTerm && <p className="font-en text-lg font-semibold"><button lang="en" type="button" aria-haspopup="dialog" className="cursor-pointer rounded-sm text-left hover:bg-brand-50 hover:underline focus-visible:bg-brand-50" onClick={(event) => openWord({ entry: v, trigger: event.currentTarget })}>{v.term}</button> {settings.showIpa && v.ipa && <span className="font-sans text-xs text-slate-500">/{v.ipa}/</span>} {v.pos && <span className="font-sans text-xs text-slate-500">{v.pos}</span>}</p>}
                   {showKorean && <p className="text-sm text-slate-700">{v.meaning}</p>}
                   {!stage && v.example && (
                     <>

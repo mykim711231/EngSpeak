@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 import type { Lesson } from '../types/lesson';
 import { lookupWordSenses, type WordSense } from '../lib/dictionary';
 import { createLexicon, findWord, wordKey } from '../lib/wordLookup';
+import { useSettingsStore } from '../stores/useSettingsStore';
 import Icon from './Icon';
 import type { WordSelection } from './WordText';
 
@@ -17,6 +18,7 @@ export default function WordSheet({ lesson, selection, playingText, onPlay, onCl
   onClose: () => void;
 }) {
   const { trigger } = selection;
+  const showIpa = useSettingsStore((state) => state.showIpa);
   const context = 'text' in selection ? selection : null;
   const nativeDialog = typeof window.HTMLDialogElement?.prototype.showModal === 'function';
   const dialog = useRef<HTMLDialogElement>(null);
@@ -91,7 +93,7 @@ export default function WordSheet({ lesson, selection, playingText, onPlay, onCl
 
   const renderSense = ({ entry, lesson: source }: WordSense, first: boolean) => (
     <div key={entry.meaning} className="space-y-2">
-      {!first && entry.ipa !== main?.entry.ipa && <p className="text-sm text-slate-600">/{entry.ipa}/</p>}
+      {showIpa && !first && entry.ipa && entry.ipa !== main?.entry.ipa && <p className="text-sm text-slate-600">/{entry.ipa}/</p>}
       <p className="font-medium text-slate-900">{entry.meaning}</p>
       {source && <p className="text-xs text-slate-600">다른 과의 용례 · <Link to={`/lesson/${source.id}`} onClick={onClose} className="font-medium text-brand underline">{source.vol}권 {source.no}과</Link></p>}
       {first && !local && !source && <p className="text-xs text-slate-600">공통 단어장의 기본 뜻</p>}
@@ -108,7 +110,7 @@ export default function WordSheet({ lesson, selection, playingText, onPlay, onCl
           <div className="min-w-0">
             <h2 id={heading} className="text-sm font-semibold text-brand">단어장</h2>
             <p lang="en" className="mt-1 break-words font-en text-2xl font-semibold text-slate-900">{term}</p>
-            {main?.entry.ipa && <p className="mt-1 text-sm text-slate-600">/{main.entry.ipa}/</p>}
+            {showIpa && main?.entry.ipa && <p className="mt-1 text-sm text-slate-600">/{main.entry.ipa}/</p>}
           </div>
           <button ref={closeButton} type="button" onClick={onClose} className="shrink-0 rounded-full border border-slate-200 px-4 py-2 text-sm font-medium">닫기</button>
         </div>

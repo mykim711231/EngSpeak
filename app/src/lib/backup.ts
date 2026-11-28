@@ -2,6 +2,7 @@ import { useProgressStore, type ProgressData } from '../stores/useProgressStore'
 import { REVIEW_MODES, useReviewStore, type ReviewItem } from '../stores/useReviewStore';
 import { isPlaybackRate, KOREAN_AUDIO_DEFAULTS, STUDY_SETTING_DEFAULTS, useSettingsStore, type SettingsData } from '../stores/useSettingsStore';
 import { sentenceMarkVolume, type SentenceMark } from './sentenceMarks';
+import { REVIEW_DAYS, useFlashcardStore, type FlashcardEntry } from '../stores/useFlashcardStore';
 
 const APP_ID = 'engspeak';
 const BACKUP_VERSION = 1;
@@ -12,6 +13,7 @@ export type Backup = {
   exportedAt: string;
   progress: ProgressData;
   review: ReviewItem[];
+  flashcards?: Record<string, FlashcardEntry>;
   settings: SettingsData;
 };
 
@@ -123,6 +125,15 @@ function readSettings(value: unknown): SettingsData {
   return { showEn, showKo, showChunks, showIpa, theme: theme as SettingsData['theme'], keepAwake, ttsVolume, wifiOnlyDownloads, autoDownload, onboarded, installDismissedAt, fontSize, blueLight: blueLight as SettingsData['blueLight'], level: level as SettingsData['level'], flashcardAutoPlay, rate, voiceMode, voiceUri, readKoreanInLessons, readKoreanInPractice, koreanVoiceUri, koreanRate };
 }
 
+function readFlashcards(value: unknown) {
+  return readRecord(value, (id) => !!id, (entry) => {
+    const { box, due } = object(entry);
+    if (typeof box !== 'number' || !Number.isInteger(box) || box < 1 || box >= REVIEW_DAYS.length) invalid();
+    if (typeof due !== 'number' || !Number.isFinite(due) || due < 0) invalid();
+    return { box, due };
+  });
+}
+
 export function createBackup(): Backup {
   const { done, dailyDone, mastered, last, days, sentenceMarks } = useProgressStore.getState();
   const settings = readSettings(useSettingsStore.getState());
@@ -132,6 +143,7 @@ export function createBackup(): Backup {
     exportedAt: new Date().toISOString(),
     progress: { done, dailyDone, mastered, last: last ?? null, days, sentenceMarks },
     review: useReviewStore.getState().items,
+    flashcards: useFlashcardStore.getState().cards,
     settings,
   };
 }
@@ -143,7 +155,7 @@ export function parseBackup(text: string): Backup {
   } catch {
     throw new Error('JSON 백업 파일을 읽을 수 없어요.');
   }
-  const { app, version, exportedAt, progress, review, settings } = object(parsed);
+  const { app, version, exportedAt, progress, review, settings, flashcards } = object(parsed);
   if (app !== APP_ID) throw new Error('EngSpeak 백업 파일을 선택해 주세요.');
   if (version !== BACKUP_VERSION) throw new Error('이 버전의 백업 파일을 복원할 수 없어요.');
   if (typeof exportedAt !== 'string' || !Number.isFinite(Date.parse(exportedAt))) invalid();
@@ -153,6 +165,7 @@ export function parseBackup(text: string): Backup {
     exportedAt,
     progress: readProgress(progress),
     review: readReview(review),
+    flashcards: flashcards === undefined ? undefined : readFlashcards(flashcards),
     settings: readSettings(settings),
   };
 }
@@ -163,6 +176,7 @@ export async function restoreBackup(backup: Backup): Promise<void> {
       [useProgressStore.persist, backup.progress],
       [useReviewStore.persist, { items: backup.review }],
       [useSettingsStore.persist, backup.settings],
+      ...(backup.flashcards ? [[useFlashcardStore.persist, { cards: backup.flashcards }] as const] : []),
     ] as const;
     if (groups.some(([persist]) => !persist)) throw new Error('브라우저에서 학습 기록을 저장할 수 없어요.');
 
