@@ -114,6 +114,13 @@ export const useSettingsStore = create<S>()(
       resetSettings: () => set((state) => ({ showEn: true, showKo: true, showChunks: true, fontSize: 'md', ...STUDY_SETTING_DEFAULTS, ...KOREAN_AUDIO_DEFAULTS, rate: 1, voiceMode: 'device', voiceUri: null, onboarded: state.onboarded, installDismissedAt: state.installDismissedAt, autoDownload: state.autoDownload })),
       setRate: (rate) => set({ rate }),
     }),
-    { name: 'engspeak-settings' },
+    {
+      name: 'engspeak-settings',
+      version: 1,
+      migrate: (persisted) => {
+        const state = (persisted ?? {}) as Partial<S>;
+        return { ...state, theme: state.theme === 'system' || !state.theme ? 'light' : state.theme } as S;
+      },
+    },
   ),
 );
