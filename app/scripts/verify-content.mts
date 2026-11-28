@@ -2,8 +2,8 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { isDeepStrictEqual } from 'node:util';
-import { toSearchLesson } from './search-index.mjs';
-import { buildAudioCatalog } from './audio-catalog.mjs';
+import { toSearchLesson } from './search-index.mts';
+import { buildAudioCatalog } from './audio-catalog.mts';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const DATA = join(HERE, '..', 'public', 'data');

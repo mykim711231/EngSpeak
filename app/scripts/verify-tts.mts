@@ -2,7 +2,7 @@ import { readFileSync, statSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
-import { audioFilename, audioTexts, selectAudioVolumes } from './audio-catalog.mjs';
+import { audioFilename, audioTexts, selectAudioVolumes } from './audio-catalog.mts';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const DATA = join(HERE, '..', 'public', 'data');

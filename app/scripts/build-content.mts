@@ -1,9 +1,9 @@
 import { readFileSync, readdirSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { toSearchLesson } from './search-index.mjs';
-import { buildAudioCatalog } from './audio-catalog.mjs';
-import { studyPractice } from './study-practice.mjs';
+import { toSearchLesson } from './search-index.mts';
+import { buildAudioCatalog } from './audio-catalog.mts';
+import { studyPractice } from './study-practice.mts';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, '..', '..');

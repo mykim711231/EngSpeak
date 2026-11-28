@@ -4,7 +4,7 @@ import { setTimeout as delay } from 'node:timers/promises';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 import { MsEdgeTTS, OUTPUT_FORMAT } from 'msedge-tts';
-import { audioFilename, audioTexts, normalizeAudioText, selectAudioVolumes } from './audio-catalog.mjs';
+import { audioFilename, audioTexts, normalizeAudioText, selectAudioVolumes } from './audio-catalog.mts';
 
 const APP = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = join(APP, 'public', 'data');

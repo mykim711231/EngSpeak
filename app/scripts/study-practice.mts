@@ -1,4 +1,4 @@
-import { audioTexts, normalizeAudioText } from './audio-catalog.mjs';
+import { audioTexts, normalizeAudioText } from './audio-catalog.mts';
 
 const quoted = (text) => Array.from(text.matchAll(/`([^`]+)`/g), (match) => match[1]);
 const plain = (text) => normalizeAudioText(text.replace(/[`*]/g, '').replace(/\s+\/\s+/g, ' '));
