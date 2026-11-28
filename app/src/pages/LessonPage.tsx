@@ -13,10 +13,11 @@ import SentenceMarkButton from '../components/SentenceMarkButton';
 import WordSheet from '../components/WordSheet';
 import WordText, { type WordSelection } from '../components/WordText';
 
-type Tab = 'dialog' | 'core' | 'vocab' | 'practice';
-const TABS: [Tab, string][] = [['dialog', '대화'], ['core', '표현'], ['vocab', '단어'], ['practice', '연습']];
-const EXPRESSION_TABS: Record<ExpressionKind, Tab> = { basic: 'dialog', applied: 'dialog', required: 'core', expanded: 'core', vocab: 'vocab', practice: 'practice' };
-const DIALOG_KINDS = ['basic', 'applied'] as const;
+type ListeningGroup = Dialog['kind'] | 'core' | 'vocab';
+type Tab = ListeningGroup | 'practice';
+const TABS: Tab[] = ['basic', 'applied', 'core', 'vocab', 'practice'];
+const TAB_NAMES: Record<Tab, string> = { basic: '기본 대화', applied: '응용 대화', core: '표현', vocab: '단어', practice: '연습' };
+const EXPRESSION_TABS: Record<ExpressionKind, Tab> = { basic: 'basic', applied: 'applied', required: 'core', expanded: 'core', vocab: 'vocab', practice: 'practice' };
 const CORE_SECTIONS = [['required', '필수 표현'], ['expanded', '확장 표현']] as const;
 const chip = (on: boolean) => `rounded-full border px-3 py-1.5 text-sm font-semibold ${on ? 'border-brand bg-brand text-white' : 'border-slate-200 bg-white text-slate-600'}`;
 const LISTENING_STAGES: { label: string; showEn: boolean; showKo: boolean; shadow?: boolean; recall?: boolean }[] = [
@@ -25,13 +26,11 @@ const LISTENING_STAGES: { label: string; showEn: boolean; showKo: boolean; shado
   { label: '영어를 보며 따라 말하기', showEn: true, showKo: false, shadow: true },
   { label: '한국어를 보고 영어 떠올리기', showEn: true, showKo: true, recall: true },
 ];
-type ListeningGroup = Dialog['kind'] | 'core' | 'vocab';
 type ListeningLine = { kind: 'basic' | 'applied' | 'required' | 'expanded' | 'vocab'; idx: number; text: string };
 type Playback =
   | { kind: ListeningLine['kind']; idx: number; sequence: { group: ListeningGroup; stage: number | null; recalling: boolean; position: number; total: number } }
   | { kind: string; idx: number; sequence?: undefined };
 const wait = (ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms));
-const LISTENING_NAMES: Record<ListeningGroup, string> = { basic: '기본 대화', applied: '응용 대화', core: '표현', vocab: '단어' };
 
 function listeningLines(lesson: Lesson, group: ListeningGroup): ListeningLine[] {
   if (group === 'core') return CORE_SECTIONS.flatMap(([kind]) => lesson.core[kind].map((line, idx) => ({ kind, idx, text: line.text })));
@@ -45,12 +44,10 @@ export default function LessonPage() {
   const [params] = useSearchParams();
   const focusMatch = /^(basic|applied|required|expanded|vocab|practice)-\d+$/.exec(params.get('focus') ?? '');
   const focus = focusMatch?.[0];
-  const initialTab = focus ? EXPRESSION_TABS[focus.split('-')[0] as ExpressionKind] : 'dialog';
-  const initialDialog = focus?.startsWith('applied-') ? 'applied' : 'basic';
+  const initialTab = focus ? EXPRESSION_TABS[focus.split('-')[0] as ExpressionKind] : 'basic';
   const [lesson, setLesson] = useState<Lesson | null | undefined>(undefined);
   const [meta, setMeta] = useState<LessonMeta[]>([]);
-  const [tab, setTab] = useState<Tab>('dialog');
-  const [dialogKind, setDialogKind] = useState<Dialog['kind']>(initialDialog);
+  const [tab, setTab] = useState<Tab>(initialTab);
   const [showAnswers, setShowAnswers] = useState(false);
   const [playing, setPlaying] = useState<Playback | null>(null);
   const [listeningDone, setListeningDone] = useState(false);
@@ -72,15 +69,17 @@ export default function LessonPage() {
   useEffect(() => {
     let active = true;
     setLesson(undefined);
+    if (id) void loadLesson(id).then((l) => { if (active) { setLesson(l ?? null); if (l) setLast(l.id); } });
+    return () => { active = false; };
+  }, [id, setLast]);
+  useEffect(() => {
     setTab(initialTab);
-    setDialogKind(initialDialog);
     setShowAnswers(false);
     setPlaying(null);
     setListeningDone(false);
     setWord(null);
-    if (id) void loadLesson(id).then((l) => { if (active) { setLesson(l ?? null); if (l) setLast(l.id); } });
-    return () => { active = false; stopSpeak(); token.current++; };
-  }, [id, initialTab, initialDialog, setLast]);
+    return () => { stopSpeak(); token.current++; };
+  }, [id, focus, initialTab]);
 
   useEffect(() => {
     if (!focus || lesson?.id !== id || tab !== initialTab) return;
@@ -90,7 +89,7 @@ export default function LessonPage() {
       item?.scrollIntoView({ block: 'center' });
     });
     return () => cancelAnimationFrame(frame);
-  }, [focus, id, initialTab, lesson, tab, dialogKind]);
+  }, [focus, id, initialTab, lesson, tab]);
 
   useEffect(() => {
     if (!playingLine) return;
@@ -162,26 +161,28 @@ export default function LessonPage() {
   if (lesson === undefined) return <main className="p-4">불러오는 중…</main>;
   if (lesson === null) return <main className="p-4">과를 찾을 수 없습니다. <Link to="/path" className="text-brand">목록으로</Link></main>;
 
-  const dialog = lesson.dialogs.find((entry) => entry.kind === dialogKind);
-  const listeningGroup = tab === 'dialog' ? dialogKind : tab === 'practice' ? null : tab;
+  const dialog = lesson.dialogs.find((entry) => entry.kind === tab);
+  const listeningGroup = tab === 'practice' ? null : tab;
   const lines = listeningGroup ? listeningLines(lesson, listeningGroup) : [];
   const sequencePlaying = listeningGroup !== null && playing?.sequence?.group === listeningGroup && playing.sequence.stage === null;
   const playCurrent = (guided = false) => { if (listeningGroup) void playSequence(listeningGroup, lines, guided); };
-  const guidedControl = (
-    <button type="button" disabled={!lines.length} className={chip(!!stage)} onClick={() => playCurrent(true)}>
-      {stage ? '학습 듣기 멈추기' : `${LISTENING_STAGES.length}단계 학습 듣기`}
-    </button>
-  );
   const selectTab = (t: Tab) => { if (t !== tab) { stopAll(); setTab(t); } };
-  const selectDialog = (kind: Dialog['kind']) => { if (kind !== dialogKind) { stopAll(); setDialogKind(kind); } };
-  const moveDialogTab = (event: KeyboardEvent<HTMLButtonElement>) => {
-    if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
-    const next = event.key === 'Home' ? 'basic' : event.key === 'End' ? 'applied' : dialogKind === 'basic' ? 'applied' : 'basic';
-    if (!lesson.dialogs.some((entry) => entry.kind === next)) return;
+  const moveTab = (event: KeyboardEvent<HTMLButtonElement>) => {
+    const current = TABS.indexOf(tab);
+    let index: number;
+    switch (event.key) {
+      case 'ArrowLeft': index = (current + TABS.length - 1) % TABS.length; break;
+      case 'ArrowRight': index = (current + 1) % TABS.length; break;
+      case 'Home': index = 0; break;
+      case 'End': index = TABS.length - 1; break;
+      default: return;
+    }
     event.preventDefault();
-    selectDialog(next);
-    document.getElementById(`dialog-tab-${next}`)?.focus();
+    const nextTab = TABS[index];
+    selectTab(nextTab);
+    document.getElementById(`lesson-tab-${nextTab}`)?.focus();
   };
+  const panelProps = { role: 'tabpanel', id: `lesson-panel-${tab}`, 'aria-labelledby': `lesson-tab-${tab}` };
   const openWord = (selection: WordSelection) => { stopAll(); setWord(selection); };
   const closeWord = () => { stopAll(); setWord(null); };
   const location = (kind: ExpressionKind, index: number) => {
@@ -202,93 +203,86 @@ export default function LessonPage() {
         {lesson.goals['자료 성격'] && <p className="mt-2 text-sm text-slate-600">{lesson.goals['자료 성격']}</p>}
       </header>
 
-      <div className="flex flex-wrap gap-2">
-        <Link to={`/daily?id=${lesson.id}`} className="inline-flex items-center gap-1.5 rounded-full bg-brand px-3 py-1.5 text-sm font-semibold text-white">
+      <div role="group" aria-label="학습 도구" className="flex flex-wrap items-center gap-1.5">
+        <Link to={`/daily?id=${lesson.id}`} className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-full bg-brand px-2.5 py-1.5 text-sm font-semibold text-white">
           <Icon name="timer" size={14} /> 10분 데일리
         </Link>
-        <Link to={`/mastery?id=${lesson.id}`} className="inline-flex items-center gap-1.5 rounded-full border border-brand px-3 py-1.5 text-sm font-semibold text-brand">
+        <Link to={`/mastery?id=${lesson.id}`} className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border border-brand px-2.5 py-1.5 text-sm font-semibold text-brand">
           <Icon name="target" size={14} /> 심화 학습
         </Link>
         {listeningGroup && (
-          <button type="button" onClick={() => playCurrent()} className={chip(sequencePlaying)} aria-pressed={sequencePlaying} disabled={!lines.length}>
-            <span className="inline-flex items-center gap-1"><Icon name={sequencePlaying ? 'stop' : 'play'} size={14} /> {LISTENING_NAMES[listeningGroup]} 듣기</span>
-          </button>
+          <>
+            <button type="button" onClick={() => playCurrent()} className={`${chip(sequencePlaying)} whitespace-nowrap`} aria-pressed={sequencePlaying} disabled={!lines.length}>
+              <span className="inline-flex items-center gap-1"><Icon name={sequencePlaying ? 'stop' : 'play'} size={14} /> {TAB_NAMES[listeningGroup]} 듣기</span>
+            </button>
+            <button type="button" onClick={() => playCurrent(true)} className={`${chip(!!stage)} whitespace-nowrap`} aria-pressed={!!stage} disabled={!lines.length}>
+              {stage ? '학습 듣기 멈추기' : `${LISTENING_STAGES.length}단계 학습 듣기`}
+            </button>
+          </>
         )}
         <button
           type="button"
           onClick={() => { if (!isDone) markDone(lesson.id); }}
-          className={`ml-auto rounded-full px-3 py-1.5 text-sm font-semibold ${isDone ? 'bg-green-100 text-green-800' : 'border border-brand text-brand'}`}
+          className={`ml-auto whitespace-nowrap rounded-full px-2.5 py-1.5 text-sm font-semibold ${isDone ? 'bg-green-100 text-green-800' : 'border border-brand text-brand'}`}
         >
           {isDone ? '완료됨' : '학습 완료'}
         </button>
       </div>
 
       <div role="tablist" aria-label="학습 영역" className="flex gap-1 overflow-x-auto overflow-y-hidden border-b border-slate-200">
-        {TABS.map(([k, label]) => (
-          <button key={k} type="button" role="tab" aria-selected={tab === k} onClick={() => selectTab(k)}
-            className={`-mb-px whitespace-nowrap border-b-2 px-3 py-2 text-sm font-semibold ${tab === k ? 'border-brand text-brand' : 'border-transparent text-slate-500'}`}>
-            {label}
+        {TABS.map((kind) => (
+          <button key={kind} type="button" role="tab" id={`lesson-tab-${kind}`} aria-controls={`lesson-panel-${kind}`} aria-selected={tab === kind}
+            tabIndex={tab === kind ? 0 : -1} onClick={() => selectTab(kind)} onKeyDown={moveTab}
+            className={`-mb-px min-h-10 flex-1 whitespace-nowrap border-b-2 px-1.5 py-2 text-sm font-semibold sm:px-3 ${tab === kind ? 'border-brand text-brand' : 'border-transparent text-slate-600'}`}>
+            {TAB_NAMES[kind]}
           </button>
         ))}
       </div>
+      {TABS.filter((kind) => kind !== tab).map((kind) => (
+        <div key={kind} role="tabpanel" id={`lesson-panel-${kind}`} aria-labelledby={`lesson-tab-${kind}`} hidden />
+      ))}
 
-      <div className="flex flex-wrap gap-2">
+      {listeningGroup && <div className="flex flex-wrap gap-2">
         <button type="button" disabled={!!stage} aria-pressed={showEnglish} className={chip(showEnglish)} onClick={() => settings.toggle('showEn')}>영어</button>
         <button type="button" disabled={!!stage} aria-pressed={showKorean} className={chip(showKorean)} onClick={() => settings.toggle('showKo')}>한글</button>
-        <button type="button" aria-pressed={settings.showChunks} className={chip(settings.showChunks)} onClick={() => settings.toggle('showChunks')}>의미단위</button>
+        {tab !== 'vocab' && <button type="button" aria-pressed={settings.showChunks} className={chip(settings.showChunks)} onClick={() => settings.toggle('showChunks')}>의미단위</button>}
         {playing && !playing.sequence && <span className="self-center text-xs text-slate-500">재생 중</span>}
-      </div>
-      {!stage && settings.showEn && (tab === 'dialog' || tab === 'core' || tab === 'vocab') && (
+      </div>}
+      {!stage && settings.showEn && listeningGroup && (
         <p className="text-xs text-slate-600">영어 단어를 누르면 뜻과 발음을 볼 수 있어요.</p>
       )}
-      {!stage && (tab === 'dialog' || tab === 'core') && (
+      {!stage && (dialog || tab === 'core') && (
         <p className="text-xs text-slate-600">이해도 표시를 누르면 ✓ 이해했어요, ? 헷갈려요, ! 다시 볼래요 순서로 바뀌어요. !에서 한 번 더 누르면 표시가 지워져요. <Link to="/review#sentence-marks-heading" className="font-semibold text-brand underline">표시한 문장 보기</Link></p>
       )}
 
-      {tab === 'dialog' && (
-        <div className="space-y-4">
+      {dialog && (
+        <div {...panelProps} className="space-y-4">
           <section className="card">
             <h2 className="text-sm font-bold text-brand">학습 목표</h2>
             <p className="mt-1 text-sm text-slate-700">{lesson.goals['말하기 목표']}</p>
             <p className="mt-1 text-xs text-slate-500">{lesson.goals['핵심 문법']}</p>
           </section>
-          <div role="tablist" aria-label="대화 유형" className="flex gap-2">
-            {DIALOG_KINDS.map((kind) => (
-              <button key={kind} type="button" role="tab" id={`dialog-tab-${kind}`} aria-selected={kind === dialogKind}
-                aria-controls={`dialog-panel-${kind}`} disabled={!lesson.dialogs.some((entry) => entry.kind === kind)}
-                tabIndex={kind === dialogKind ? 0 : -1} className={chip(kind === dialogKind)} onClick={() => selectDialog(kind)} onKeyDown={moveDialogTab}>
-                {LISTENING_NAMES[kind]}
-              </button>
-            ))}
+          <div key={dialog.kind} className="space-y-2">
+            {!stage && dialog.context && <p className="rounded-lg bg-brand-50 p-2 text-sm text-slate-700"><NoteText text={dialog.context} /></p>}
+            {dialog.turns.map((t, i) => {
+              const current = playing?.kind === dialog.kind && playing.idx === i;
+              const showEn = showEnglish && (!stage?.recall || current);
+              return (
+                <DialogueLine key={i} turn={t} markId={sentenceMarkId(lesson.id, dialog.kind, t.en)} playing={current} showEn={showEn} showKo={showKorean} showChunks={settings.showChunks} onPlay={() => void playText(dialog.kind, i, t.en)} onWord={openWord} location={location(dialog.kind, i)} />
+              );
+            })}
+            {!stage && dialog.usage && (
+              <details className="card text-sm text-slate-700">
+                <summary className="cursor-pointer font-semibold text-brand">대화에서 표현 쓰는 법</summary>
+                <p className="mt-2 leading-relaxed"><NoteText text={dialog.usage} /></p>
+              </details>
+            )}
           </div>
-          {dialog && (
-            <section key={dialogKind} role="tabpanel" id={`dialog-panel-${dialogKind}`} aria-labelledby={`dialog-tab-${dialogKind}`} className="space-y-2">
-              {guidedControl}
-              {!stage && dialog.context && <p className="rounded-lg bg-brand-50 p-2 text-sm text-slate-700"><NoteText text={dialog.context} /></p>}
-              {dialog.turns.map((t, i) => {
-                const current = playing?.kind === dialogKind && playing.idx === i;
-                const showEn = showEnglish && (!stage?.recall || current);
-                return (
-                  <DialogueLine key={i} turn={t} markId={sentenceMarkId(lesson.id, dialogKind, t.en)} playing={current} showEn={showEn} showKo={showKorean} showChunks={settings.showChunks} onPlay={() => void playText(dialogKind, i, t.en)} onWord={openWord} location={location(dialogKind, i)} />
-                );
-              })}
-              {!stage && dialog.usage && (
-                <details className="card text-sm text-slate-700">
-                  <summary className="cursor-pointer font-semibold text-brand">대화에서 표현 쓰는 법</summary>
-                  <p className="mt-2 leading-relaxed"><NoteText text={dialog.usage} /></p>
-                </details>
-              )}
-            </section>
-          )}
-          {DIALOG_KINDS.filter((kind) => kind !== dialogKind).map((kind) => (
-            <section key={kind} role="tabpanel" id={`dialog-panel-${kind}`} aria-labelledby={`dialog-tab-${kind}`} hidden />
-          ))}
         </div>
       )}
 
       {tab === 'core' && (
-        <div className="space-y-4">
-          {guidedControl}
+        <div {...panelProps} className="space-y-4">
           {CORE_SECTIONS.map(([kind, title]) => (
             <section key={kind} className="space-y-2">
               <h2 className="text-sm font-bold text-brand">{title}</h2>
@@ -317,8 +311,7 @@ export default function LessonPage() {
       )}
 
       {tab === 'vocab' && (
-        <div className="space-y-3">
-          {guidedControl}
+        <div {...panelProps} className="space-y-3">
           <ul className="space-y-2" aria-label="이 과의 단어와 표현">
             {lesson.vocab.map((v, i) => {
               const playingExample = playing?.kind === 'vocab-example' && playing.idx === i;
@@ -350,7 +343,7 @@ export default function LessonPage() {
       )}
 
       {tab === 'practice' && (
-        <div className="space-y-4">
+        <div {...panelProps} className="space-y-4">
           <section className="card space-y-3">
             <div className="flex items-center justify-between">
               <h2 className="text-sm font-bold text-brand">복습</h2>
@@ -415,7 +408,7 @@ export default function LessonPage() {
             <p role="status" className="min-w-0 text-sm text-brand">
               {playing?.sequence ? (
                 <>
-                  {stage && activeStage != null ? `${activeStage + 1}/${LISTENING_STAGES.length}단계 · ${stage.label}` : `${LISTENING_NAMES[playing.sequence.group]} 재생 중`}
+                  {stage && activeStage != null ? `${activeStage + 1}/${LISTENING_STAGES.length}단계 · ${stage.label}` : `${TAB_NAMES[playing.sequence.group]} 재생 중`}
                   <span className="block text-xs text-slate-600">{playing.sequence.position}/{playing.sequence.total}{playing.sequence.group === 'vocab' ? '단어' : '문장'}</span>
                 </>
               ) : `${LISTENING_STAGES.length}단계 학습 듣기를 마쳤어요.`}
