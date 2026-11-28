@@ -19,7 +19,7 @@ const TABS: Tab[] = ['basic', 'applied', 'core', 'vocab', 'practice'];
 const TAB_NAMES: Record<Tab, string> = { basic: '기본 대화', applied: '응용 대화', core: '표현', vocab: '단어', practice: '연습' };
 const EXPRESSION_TABS: Record<ExpressionKind, Tab> = { basic: 'basic', applied: 'applied', required: 'core', expanded: 'core', vocab: 'vocab', practice: 'practice' };
 const CORE_SECTIONS = [['required', '필수 표현'], ['expanded', '확장 표현']] as const;
-const chip = (on: boolean) => `rounded-full border px-3 py-1.5 text-sm font-semibold ${on ? 'border-brand bg-brand text-white' : 'border-slate-200 bg-white text-slate-600'}`;
+const chip = (on: boolean, padding = 'px-3') => `rounded-full border ${padding} py-1.5 text-sm font-semibold ${on ? 'border-brand bg-brand text-white' : 'border-slate-200 bg-white text-slate-600'}`;
 const LISTENING_STAGES: { label: string; showEn: boolean; showKo: boolean; shadow?: boolean; recall?: boolean }[] = [
   { label: '영어와 뜻 보기', showEn: true, showKo: true },
   { label: '소리만 듣기', showEn: false, showKo: false },
@@ -204,26 +204,26 @@ export default function LessonPage() {
       </header>
 
       <div role="group" aria-label="학습 도구" className="flex flex-wrap items-center gap-1.5">
-        <Link to={`/daily?id=${lesson.id}`} className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-full bg-brand px-2.5 py-1.5 text-sm font-semibold text-white">
-          <Icon name="timer" size={14} /> 10분 데일리
-        </Link>
-        <Link to={`/mastery?id=${lesson.id}`} className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border border-brand px-2.5 py-1.5 text-sm font-semibold text-brand">
-          <Icon name="target" size={14} /> 심화 학습
+        <Link to={`/daily?id=${lesson.id}`} className="whitespace-nowrap rounded-full border border-brand bg-brand px-2 py-1.5 text-sm font-semibold text-white">
+          10분 데일리
         </Link>
         {listeningGroup && (
           <>
-            <button type="button" onClick={() => playCurrent()} className={`${chip(sequencePlaying)} whitespace-nowrap`} aria-pressed={sequencePlaying} disabled={!lines.length}>
+            <button type="button" onClick={() => playCurrent()} className={`${chip(sequencePlaying, 'px-2')} whitespace-nowrap`} aria-pressed={sequencePlaying} disabled={!lines.length}>
               <span className="inline-flex items-center gap-1"><Icon name={sequencePlaying ? 'stop' : 'play'} size={14} /> {TAB_NAMES[listeningGroup]} 듣기</span>
             </button>
-            <button type="button" onClick={() => playCurrent(true)} className={`${chip(!!stage)} whitespace-nowrap`} aria-pressed={!!stage} disabled={!lines.length}>
+            <button type="button" onClick={() => playCurrent(true)} className={`${chip(!!stage, 'px-2')} whitespace-nowrap`} aria-pressed={!!stage} disabled={!lines.length}>
               {stage ? '학습 듣기 멈추기' : `${LISTENING_STAGES.length}단계 학습 듣기`}
             </button>
           </>
         )}
+        <Link to={`/mastery?id=${lesson.id}`} className="inline-flex items-center gap-1 whitespace-nowrap rounded-full border border-brand px-2 py-1.5 text-sm font-semibold text-brand">
+          <Icon name="target" size={14} /> 심화 학습
+        </Link>
         <button
           type="button"
           onClick={() => { if (!isDone) markDone(lesson.id); }}
-          className={`ml-auto whitespace-nowrap rounded-full px-2.5 py-1.5 text-sm font-semibold ${isDone ? 'bg-green-100 text-green-800' : 'border border-brand text-brand'}`}
+          className={`ml-auto whitespace-nowrap rounded-full px-2 py-1.5 text-sm font-semibold ${isDone ? 'bg-green-100 text-green-800' : 'border border-brand text-brand'}`}
         >
           {isDone ? '완료됨' : '학습 완료'}
         </button>
