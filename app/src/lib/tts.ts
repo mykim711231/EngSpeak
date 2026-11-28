@@ -46,7 +46,7 @@ function speakOnDevice(text: string, locale: VoiceLocale, rate: number, voiceUri
   const voices = deviceVoices(locale).filter((voice) => navigator.onLine || voice.localService !== false);
   const selected = voices.find((v) => v.voiceURI === voiceUri);
   const matchesLocale = (voice: SpeechSynthesisVoice) => voice.lang.toLowerCase().replace('_', '-') === locale.toLowerCase();
-  const voice = selected ?? voices.find((v) => matchesLocale(v) && v.localService) ?? voices.find(matchesLocale) ?? voices[0];
+  const voice = selected ?? voices.find((v) => matchesLocale(v) && v.localService !== false) ?? voices.find(matchesLocale) ?? voices[0];
   if (locale === 'ko-KR' && !voice) return done(false);
   const u = new SpeechSynthesisUtterance(text);
   u.lang = voice?.lang.replace('_', '-') ?? locale;
