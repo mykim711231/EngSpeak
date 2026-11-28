@@ -53,9 +53,20 @@ function speakOnDevice(text: string, locale: VoiceLocale, rate: number, voiceUri
   u.rate = rate;
   u.volume = useSettingsStore.getState().ttsVolume;
   if (voice) u.voice = voice;
-  u.onend = () => done(true);
-  u.onerror = () => done(false);
-  try { window.speechSynthesis.speak(u); } catch { done(false); }
+  let finished = false;
+  let started = false;
+  let watchdog: ReturnType<typeof setTimeout> | undefined;
+  const finish = (played: boolean) => {
+    if (finished) return;
+    finished = true;
+    if (watchdog !== undefined) clearTimeout(watchdog);
+    done(played);
+  };
+  u.onstart = () => { started = true; if (watchdog !== undefined) clearTimeout(watchdog); };
+  u.onend = () => finish(true);
+  u.onerror = () => finish(false);
+  watchdog = setTimeout(() => { if (!started) finish(false); }, 4000);
+  try { window.speechSynthesis.speak(u); } catch { finish(false); }
 }
 
 export function speakKorean(translation: string): Promise<boolean> {
