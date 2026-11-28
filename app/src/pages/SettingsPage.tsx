@@ -7,6 +7,8 @@ import { useFlashcardStore } from '../stores/useFlashcardStore';
 import { PLAYBACK_RATE_RANGE, STUDY_LEVELS, THEMES, useSettingsStore } from '../stores/useSettingsStore';
 import { LEVEL_NAMES } from '../lib/contentLoader';
 import { isBasicMode } from '../lib/compatibility';
+import { isIOS } from '../lib/inapp';
+import { cleanVoices } from '../lib/voiceList';
 import Icon from '../components/Icon';
 import { Card, Row, SectionHeader, Segmented, Toggle } from '../components/ui';
 import AppUpdate from '../components/AppUpdate';
@@ -30,8 +32,8 @@ export default function SettingsPage() {
 
   useEffect(() => {
     const load = () => {
-      setVoices(deviceVoices('en-US'));
-      setKoreanVoices(deviceVoices('ko-KR'));
+      setVoices(cleanVoices(deviceVoices('en-US'), 'en-US'));
+      setKoreanVoices(cleanVoices(deviceVoices('ko-KR'), 'ko-KR'));
     };
     load();
     window.speechSynthesis?.addEventListener?.('voiceschanged', load);
@@ -178,12 +180,12 @@ export default function SettingsPage() {
               <Icon name="speaker" size={16} /> 들어보기
             </button>
           </Row>
-          <Row label="영어 음성 선택" stack description={voices.length ? '기기 음성은 오프라인 사용 가능 여부가 음성팩에 따라 달라요.' : '영어 음성이 보이지 않으면 스마트폰의 음성 설정에서 영어 음성팩을 설치해 주세요.'}>
+          <Row label="영어 음성 선택" stack description={voices.length ? `기기 음성은 오프라인 사용 가능 여부가 음성팩에 따라 달라요.${isIOS() ? ' iPhone/Safari에서는 Google 온라인 음성이 제공되지 않아요.' : ''}` : '영어 음성이 보이지 않으면 스마트폰의 음성 설정에서 영어 음성팩을 설치해 주세요.'}>
             <select aria-label="영어 음성 선택" value={s.voiceUri ?? ''} disabled={s.voiceMode !== 'device'}
               onChange={(event) => { clearPreview(); s.setVoiceUri(event.target.value || null); }}
               className="w-full max-w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm disabled:opacity-40 sm:max-w-64">
               <option value="">자동</option>
-              {voices.map((voice) => <option key={voice.voiceURI} value={voice.voiceURI}>{voice.name} · {voice.lang} · {voice.localService ? '기기' : '온라인'}</option>)}
+              {voices.map((voice) => <option key={voice.voiceURI} value={voice.voiceURI}>{voice.name} · {voice.lang} · {voice.localService !== false ? '기기' : '온라인'}</option>)}
             </select>
           </Row>
         </Card>
@@ -202,12 +204,12 @@ export default function SettingsPage() {
             <input type="range" {...PLAYBACK_RATE_RANGE} value={s.koreanRate} className="h-6 w-36 max-w-full accent-brand" aria-label="한국어 속도"
               onChange={(event) => s.setKoreanRate(event.currentTarget.valueAsNumber)} />
           </Row>
-          <Row label="한국어 음성 선택" stack description={koreanVoices.length ? 'Google 한국어·온라인 음성도 선택할 수 있어요.' : '한국어 음성이 보이지 않으면 스마트폰의 음성 설정에서 한국어 음성팩을 설치해 주세요.'}>
+          <Row label="한국어 음성 선택" stack description={koreanVoices.length ? `Google 한국어·온라인 음성도 선택할 수 있어요.${isIOS() ? ' iPhone/Safari에서는 Google 온라인 음성이 제공되지 않아요.' : ''}` : '한국어 음성이 보이지 않으면 스마트폰의 음성 설정에서 한국어 음성팩을 설치해 주세요.'}>
             <select aria-label="한국어 음성 선택" value={s.koreanVoiceUri ?? ''}
               onChange={(event) => { clearPreview(); s.setKoreanVoiceUri(event.target.value || null); }}
               className="w-full max-w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm sm:max-w-64">
               <option value="">자동</option>
-              {koreanVoices.map((voice) => <option key={voice.voiceURI} value={voice.voiceURI}>{voice.name} · {voice.localService ? '기기' : '온라인'}</option>)}
+              {koreanVoices.map((voice) => <option key={voice.voiceURI} value={voice.voiceURI}>{voice.name} · {voice.localService !== false ? '기기' : '온라인'}</option>)}
             </select>
           </Row>
           <Row label="음성 미리 듣기">

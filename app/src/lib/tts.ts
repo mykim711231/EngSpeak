@@ -1,5 +1,6 @@
 import { useSettingsStore } from '../stores/useSettingsStore';
 import { readStoredAudio } from './offlineAudio';
+import { cleanVoices } from './voiceList';
 
 const B = import.meta.env.BASE_URL;
 const normalize = (s: string) => s.replace(/\s+/g, ' ').trim();
@@ -37,12 +38,12 @@ type VoiceLocale = 'en-US' | 'ko-KR';
 
 export function deviceVoices(locale: VoiceLocale): SpeechSynthesisVoice[] {
   if (!ttsSupported()) return [];
-  return window.speechSynthesis.getVoices().filter((v) => v.lang.toLowerCase().startsWith(locale.slice(0, 2)));
+  return cleanVoices(window.speechSynthesis.getVoices(), locale);
 }
 
 function speakOnDevice(text: string, locale: VoiceLocale, rate: number, voiceUri: string | null, done: (played: boolean) => void) {
   if (!ttsSupported()) return done(false);
-  const voices = deviceVoices(locale).filter((voice) => navigator.onLine || voice.localService);
+  const voices = deviceVoices(locale).filter((voice) => navigator.onLine || voice.localService !== false);
   const selected = voices.find((v) => v.voiceURI === voiceUri);
   const matchesLocale = (voice: SpeechSynthesisVoice) => voice.lang.toLowerCase().replace('_', '-') === locale.toLowerCase();
   const voice = selected ?? voices.find((v) => matchesLocale(v) && v.localService) ?? voices.find(matchesLocale) ?? voices[0];
