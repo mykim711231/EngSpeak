@@ -11,6 +11,14 @@
 html { font-size: calc(16px * var(--fs)); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body { @apply bg-paper text-slate-900 antialiased; padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
 
+html[data-bluelight] body::after {
+  content: ""; position: fixed; inset: 0; z-index: 2147483647;
+  pointer-events: none; mix-blend-mode: multiply;
+}
+html[data-bluelight="1"] body::after { background: rgb(255 242 226); }
+html[data-bluelight="2"] body::after { background: rgb(255 230 204); }
+html[data-bluelight="3"] body::after { background: rgb(255 214 172); }
+
 @layer components {
   .reading-en { @apply font-en text-xl sm:text-2xl leading-snug; overflow-wrap: anywhere; }
   .reading-ko { @apply text-base leading-relaxed text-slate-700; }

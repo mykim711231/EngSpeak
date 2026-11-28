@@ -2,9 +2,11 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import Icon from '../components/Icon';
 import InviteQrModal from '../components/InviteQrModal';
+import { isInAppBrowser, isIOS, isStandalone } from '../lib/inapp';
 import { LEVEL_NAMES, loadMeta } from '../lib/contentLoader';
 import { streak, today, useProgressStore } from '../stores/useProgressStore';
 import { useReviewStore } from '../stores/useReviewStore';
+import { useSettingsStore } from '../stores/useSettingsStore';
 import type { LessonMeta } from '../types/lesson';
 
 const card = 'rounded-2xl border border-slate-200 bg-white shadow-sm';
@@ -14,19 +16,30 @@ const LEVEL_ICONS = ['book', 'map', 'target', 'mic'];
 export default function HomePage() {
   const [meta, setMeta] = useState<LessonMeta[]>([]);
   const [shareOpen, setShareOpen] = useState(false);
+  const [copied, setCopied] = useState(false);
+  const appUrl = `${window.location.origin}${import.meta.env.BASE_URL}`;
+  const inApp = isInAppBrowser();
   const progress = useProgressStore();
   const reviewCount = useReviewStore((state) => state.items.length);
+  const preferredLevel = useSettingsStore((state) => state.level);
   useEffect(() => { void loadMeta().then(setMeta); }, []);
 
   const last = meta.find((lesson) => lesson.id === progress.last);
   const next = meta.find((lesson) => !progress.done[lesson.id]) ?? meta[0];
   const resume = last ?? next;
-  const level = resume?.level ?? 1;
+  const level = preferredLevel || resume?.level || 1;
   const levelRows = meta.filter((lesson) => lesson.level === level);
-  const daily = levelRows.find((lesson) => !progress.done[lesson.id] && progress.dailyDone[lesson.id] !== today()) ?? resume;
+  const daily = levelRows.find((lesson) => !progress.done[lesson.id] && progress.dailyDone[lesson.id] !== today()) ?? levelRows[0] ?? resume;
   const done = levelRows.filter((lesson) => progress.done[lesson.id]).length;
   const completion = levelRows.length ? Math.round(done * 100 / levelRows.length) : 0;
   const streakDays = streak(progress.days);
+  const copyUrl = async () => {
+    try {
+      await navigator.clipboard.writeText(appUrl);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2500);
+    } catch { /* ignore */ }
+  };
   const marks = Object.values(progress.sentenceMarks);
   const markGroups = [
     { name: '이해했어요', value: 'understood', color: 'bg-green-600' },
@@ -40,6 +53,24 @@ export default function HomePage() {
 
   return (
     <main className="space-y-4 p-4 pb-28">
+      {inApp.kind && (
+        <div role="alert" className="space-y-2 rounded-2xl border border-amber-300 bg-amber-50 p-3 text-sm">
+          <p className="inline-flex items-center gap-1.5 font-bold"><Icon name="help" size={16} /> {inApp.label} 안의 브라우저로 열렸어요</p>
+          <p className="text-slate-700">음성 재생과 설치가 제한될 수 있어요. 주소를 복사해 Chrome 또는 Safari에서 열어 주세요.</p>
+          <button type="button" onClick={() => void copyUrl()} className="rounded-full bg-brand px-3 py-1.5 text-sm font-semibold text-white">
+            {copied ? '복사했어요' : '주소 복사'}
+          </button>
+        </div>
+      )}
+
+      {!isStandalone() && !inApp.kind && (
+        <Link to="/help" className={`${card} flex items-center gap-3 p-3 text-sm`}>
+          <Icon name="download" size={20} className="flex-none text-brand" />
+          <span className="flex-1"><b>앱으로 설치하세요.</b>{' '}<span className="text-slate-500">{isIOS() ? 'Safari 공유 → 홈 화면에 추가' : '브라우저 메뉴 → 홈 화면에 추가'}</span></span>
+          <Icon name="chevronRight" size={16} className="text-slate-400" />
+        </Link>
+      )}
+
       <div className="flex items-center gap-2">
         <span aria-label={`연속 학습 ${streakDays}일`} className="inline-flex items-center gap-1.5 rounded-full border border-brand-200 bg-brand-50 px-3 py-1 text-sm font-semibold text-brand">
           <Icon name="flame" size={16} /> 연속 학습 {streakDays}일
@@ -142,7 +173,7 @@ export default function HomePage() {
         <span className="min-w-0 flex-1"><b className="block">편하게 듣기</b><span className="text-sm text-slate-500">바로 듣기 {meta.length || 240}과</span></span>
         <Icon name="chevronRight" size={16} className="text-slate-400" />
       </Link>
-      {shareOpen && <InviteQrModal onClose={() => setShareOpen(false)} />}
+      {shareOpen && <InviteQrModal url={appUrl} onClose={() => setShareOpen(false)} />}
     </main>
   );
 }

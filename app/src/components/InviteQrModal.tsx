@@ -1,48 +1,56 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 
-const url = 'https://mykim711231.github.io/EngSpeak/';
-
-export default function InviteQrModal({ onClose }: { onClose: () => void }) {
-  const dialog = useRef<HTMLDialogElement>(null);
-  const [copyStatus, setCopyStatus] = useState('');
+/** 앱 주소 QR — 카메라가 인식해야 하므로 테마와 무관하게 흰 배경/검은 모듈 고정 */
+export default function InviteQrModal({ url, onClose }: { url: string; onClose: () => void }) {
+  const [copied, setCopied] = useState(false);
 
   useEffect(() => {
-    const element = dialog.current;
-    const opener = document.activeElement;
-    element?.showModal();
-    return () => {
-      if (element?.open) element.close();
-      if (opener instanceof HTMLElement) opener.focus();
-    };
-  }, []);
+    const onKey = (event: KeyboardEvent) => event.key === 'Escape' && onClose();
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [onClose]);
 
   const copy = async () => {
     try {
       await navigator.clipboard.writeText(url);
-      setCopyStatus('주소를 복사했어요.');
-    } catch {
-      setCopyStatus('아래 주소를 선택해 복사해 주세요.');
-    }
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2500);
+    } catch { /* ignore */ }
   };
 
   return (
-    <dialog ref={dialog} aria-labelledby="qr-title"
-      onCancel={(event) => { event.preventDefault(); onClose(); }}
-      onClick={(event) => { if (event.target === event.currentTarget) onClose(); }}
-      className="fixed inset-x-0 bottom-0 top-auto m-0 mx-auto max-h-[calc(100%-2rem)] w-[calc(100%-2rem)] max-w-md rounded-2xl border bg-white p-0 text-slate-800 shadow-xl backdrop:bg-black/50 sm:inset-y-0 sm:my-auto">
-      <div className="space-y-4 p-5">
-        <div className="flex items-center justify-between gap-2">
-          <h2 id="qr-title" className="text-xl font-bold">QR 코드로 공유하기</h2>
-          <button type="button" onClick={onClose} className="rounded-full border border-slate-200 px-3 py-1 text-sm">닫기</button>
+    <div
+      className="fixed inset-0 z-50 flex items-end justify-center bg-black/50 p-4 sm:items-center"
+      role="dialog" aria-modal="true" aria-labelledby="qr-title" onClick={onClose}
+    >
+      <div className="max-h-full w-full max-w-md overflow-y-auto rounded-2xl bg-paper p-6 shadow-xl" onClick={(event) => event.stopPropagation()}>
+        <div className="mb-3 flex items-center justify-between">
+          <h3 id="qr-title" className="text-xl font-bold">QR 코드로 공유하기</h3>
+          <button type="button" onClick={onClose} aria-label="닫기" className="text-2xl leading-none text-slate-500">×</button>
         </div>
-        <p className="text-sm">휴대폰 카메라로 QR 코드를 비추면 EngSpeak가 열려요.</p>
-        <img src={`${import.meta.env.BASE_URL}icons/engspeak-qr.svg`} width={224} height={224} alt="EngSpeak 주소 QR 코드" className="mx-auto w-56 max-w-full" />
-        <div className="space-y-2 border-t border-slate-200 pt-3">
-          <p className="select-all break-all text-sm">{url}</p>
-          <button type="button" onClick={() => void copy()} className="rounded-full border border-brand px-3 py-1.5 text-sm font-semibold text-brand">주소 복사</button>
-          {copyStatus && <p role="status" className="text-sm text-slate-600">{copyStatus}</p>}
+        <p className="font-semibold">휴대폰 카메라로 아래 그림을 비추면 EngSpeak가 열려요.</p>
+        <div className="mt-4 flex justify-center">
+          <div className="rounded-2xl border border-slate-200 bg-white p-4">
+            <img src={`${import.meta.env.BASE_URL}icons/engspeak-qr.svg`} width={224} height={224} alt="EngSpeak 주소 QR 코드" className="h-56 w-56 max-w-full" />
+          </div>
         </div>
+        <ol className="mt-5 space-y-2 text-sm">
+          {['상대방 휴대폰의 카메라 앱을 켭니다.', 'QR 그림을 비춥니다.', '화면에 뜨는 링크를 누르면 열립니다. 열린 뒤 "홈 화면에 추가"로 설치하세요.'].map((text, index) => (
+            <li key={text} className="flex gap-3">
+              <span className="grid h-6 w-6 flex-none place-items-center rounded-full bg-brand text-xs font-bold text-white">{index + 1}</span>
+              <span>{text}</span>
+            </li>
+          ))}
+        </ol>
+        <div className="mt-4 border-t border-slate-200 pt-3">
+          <p className="text-xs text-slate-500">QR이 잘 안 되면 이 주소를 알려 주세요</p>
+          <p className="mt-1 select-all break-all text-sm font-medium">{url}</p>
+          <button type="button" onClick={() => void copy()} className="mt-2 rounded-full border border-slate-200 bg-white px-3 py-1.5 text-sm font-semibold">
+            {copied ? '복사했어요' : '주소 복사'}
+          </button>
+        </div>
+        <button type="button" onClick={onClose} className="mt-5 w-full rounded-full bg-brand py-3 font-semibold text-white">닫기</button>
       </div>
-    </dialog>
+    </div>
   );
 }

@@ -1,0 +1,52 @@
+import type { ReactNode } from 'react';
+import { Link } from 'react-router-dom';
+import Icon from '../components/Icon';
+import { isIOS } from '../lib/inapp';
+
+const L = ({ to, children }: { to: string; children: ReactNode }) => (
+  <Link to={to} className="text-brand font-semibold underline">{children}</Link>
+);
+
+function Section({ title, icon, children }: { title: string; icon: string; children: ReactNode }) {
+  return (
+    <section className="card space-y-2">
+      <h2 className="font-bold inline-flex items-center gap-2"><Icon name={icon} size={18} className="text-brand" />{title}</h2>
+      <div className="space-y-2 text-sm text-slate-700">{children}</div>
+    </section>
+  );
+}
+
+export default function HelpPage() {
+  return (
+    <main className="p-4 pb-24 space-y-3">
+      <Link to="/" className="text-sm text-slate-500">← 홈</Link>
+      <h1 className="text-xl font-bold">도움말</h1>
+
+      <Section title="앱 설치" icon="download">
+        <p>브라우저 메뉴에서 <b>홈 화면에 추가</b>를 선택하면 앱처럼 열 수 있어요.</p>
+        <p>{isIOS() ? 'Safari 하단의 공유(↑) → 홈 화면에 추가를 선택하세요.' : 'Chrome 메뉴 → 홈 화면에 추가를 선택하세요.'}</p>
+        <p className="text-xs text-slate-500">카카오톡·네이버 같은 앱 내부 브라우저에서는 설치와 음성 재생이 제한될 수 있어요.</p>
+      </Section>
+
+      <Section title="학습 방법" icon="book">
+        <p>과를 열어 대화를 듣고, 핵심 문장과 단어를 익힌 뒤 롤플레이로 말해 보세요.</p>
+        <ul className="list-disc pl-5 space-y-1">
+          <li><L to="/path">학습 경로</L>에서 권·과를 고릅니다.</li>
+          <li><L to="/study">학습</L>에서 10분 데일리·심화 학습·복습을 이어갑니다.</li>
+          <li><L to="/flashcards">플래시카드</L>로 단어와 문장을 반복합니다.</li>
+        </ul>
+      </Section>
+
+      <Section title="음성" icon="speaker">
+        <p><L to="/settings">설정</L>에서 기기 음성과 녹음 음성을 고를 수 있어요.</p>
+        <p><b>Google ... · 온라인</b> 음성은 브라우저가 제공하며 인터넷 연결이 필요해요. 오프라인에서는 기기에 설치된 음성팩만 사용할 수 있어요.</p>
+        <p>음성이 들리지 않으면 기기 설정에서 영어 음성팩을 설치한 뒤 앱을 다시 열어 주세요.</p>
+      </Section>
+
+      <Section title="업데이트·저장" icon="settings">
+        <p>새 버전은 자동으로 확인해요. 준비되면 화면 위에 업데이트 안내가 나타납니다.</p>
+        <p>학습 기록은 이 기기에만 저장돼요. 기기를 바꾸기 전에 <L to="/settings">설정</L>에서 백업해 두세요.</p>
+      </Section>
+    </main>
+  );
+}

@@ -14,16 +14,24 @@ import StudyPage from './pages/StudyPage';
 import FlashcardsPage from './pages/FlashcardsPage';
 import PassivePage from './pages/PassivePage';
 import SearchPage from './pages/SearchPage';
+import HelpPage from './pages/HelpPage';
+import AboutPage from './pages/AboutPage';
+import AppUpdate from './components/AppUpdate';
 import { useSettingsStore } from './stores/useSettingsStore';
 
 export default function App() {
   const fontSize = useSettingsStore((s) => s.fontSize);
+  const blueLight = useSettingsStore((s) => s.blueLight);
   useEffect(() => {
-    document.documentElement.style.setProperty('--fs', fontSize === 'xl' ? '1.3' : fontSize === 'lg' ? '1.15' : '1');
-  }, [fontSize]);
+    const root = document.documentElement;
+    root.style.setProperty('--fs', fontSize === 'xl' ? '1.3' : fontSize === 'lg' ? '1.15' : '1');
+    if (blueLight) root.dataset.bluelight = String(blueLight);
+    else delete root.dataset.bluelight;
+  }, [fontSize, blueLight]);
   return (
     <div className="mx-auto max-w-xl min-h-screen min-h-[100dvh]">
       <TopBar />
+      <AppUpdate compact />
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/path" element={<PathPage />} />
@@ -36,6 +44,8 @@ export default function App() {
         <Route path="/flashcards" element={<FlashcardsPage />} />
         <Route path="/passive" element={<PassivePage />} />
         <Route path="/search" element={<SearchPage />} />
+        <Route path="/help" element={<HelpPage />} />
+        <Route path="/settings/about" element={<AboutPage />} />
         <Route path="/settings" element={<SettingsPage />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>

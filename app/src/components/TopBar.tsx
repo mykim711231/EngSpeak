@@ -12,9 +12,10 @@ export default function TopBar() {
         <span className="font-bold text-brand text-lg">{APP_NAME}</span>
         <span className="text-sm text-slate-500 truncate">영어 회화</span>
       </Link>
-      <Link to="/settings" aria-label="설정" className="rounded-full p-2 text-slate-700 hover:bg-slate-100">
-        <Icon name="settings" size={22} />
-      </Link>
+      <nav className="flex items-center gap-1">
+        <Link to="/help" aria-label="도움말" className="rounded-full p-2 text-slate-700 hover:bg-slate-100"><Icon name="help" size={22} /></Link>
+        <Link to="/settings" aria-label="설정" className="rounded-full p-2 text-slate-700 hover:bg-slate-100"><Icon name="settings" size={22} /></Link>
+      </nav>
     </header>
   );
 }

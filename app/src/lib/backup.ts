@@ -1,6 +1,6 @@
 import { useProgressStore, type ProgressData } from '../stores/useProgressStore';
 import { REVIEW_MODES, useReviewStore, type ReviewItem } from '../stores/useReviewStore';
-import { isPlaybackRate, KOREAN_AUDIO_DEFAULTS, useSettingsStore, type SettingsData } from '../stores/useSettingsStore';
+import { isPlaybackRate, KOREAN_AUDIO_DEFAULTS, STUDY_SETTING_DEFAULTS, useSettingsStore, type SettingsData } from '../stores/useSettingsStore';
 import { sentenceMarkVolume, type SentenceMark } from './sentenceMarks';
 
 const APP_ID = 'engspeak';
@@ -90,12 +90,18 @@ function readReview(value: unknown): ReviewItem[] {
 function readSettings(value: unknown): SettingsData {
   const {
     showEn, showKo, showChunks, fontSize, rate, voiceMode, voiceUri,
+    showIpa = STUDY_SETTING_DEFAULTS.showIpa,
+    blueLight = STUDY_SETTING_DEFAULTS.blueLight,
+    level = STUDY_SETTING_DEFAULTS.level,
+    flashcardAutoPlay = STUDY_SETTING_DEFAULTS.flashcardAutoPlay,
     readKoreanInLessons = KOREAN_AUDIO_DEFAULTS.readKoreanInLessons,
     readKoreanInPractice = KOREAN_AUDIO_DEFAULTS.readKoreanInPractice,
     koreanVoiceUri = KOREAN_AUDIO_DEFAULTS.koreanVoiceUri,
     koreanRate = KOREAN_AUDIO_DEFAULTS.koreanRate,
   } = object(value);
-  if (typeof showEn !== 'boolean' || typeof showKo !== 'boolean' || typeof showChunks !== 'boolean') invalid();
+  if (typeof showEn !== 'boolean' || typeof showKo !== 'boolean' || typeof showChunks !== 'boolean' || typeof showIpa !== 'boolean' || typeof flashcardAutoPlay !== 'boolean') invalid();
+  if (typeof blueLight !== 'number' || !Number.isInteger(blueLight) || blueLight < 0 || blueLight > 3) invalid();
+  if (typeof level !== 'number' || !Number.isInteger(level) || level < 0 || level > 4) invalid();
   if (fontSize !== 'md' && fontSize !== 'lg' && fontSize !== 'xl') invalid();
   if (!isPlaybackRate(rate)) invalid();
   if (voiceMode !== 'device' && voiceMode !== 'recorded') invalid();
@@ -103,7 +109,7 @@ function readSettings(value: unknown): SettingsData {
   if (typeof readKoreanInLessons !== 'boolean' || typeof readKoreanInPractice !== 'boolean') invalid();
   if (koreanVoiceUri !== null && typeof koreanVoiceUri !== 'string') invalid();
   if (!isPlaybackRate(koreanRate)) invalid();
-  return { showEn, showKo, showChunks, fontSize, rate, voiceMode, voiceUri, readKoreanInLessons, readKoreanInPractice, koreanVoiceUri, koreanRate };
+  return { showEn, showKo, showChunks, showIpa, fontSize, blueLight: blueLight as SettingsData['blueLight'], level: level as SettingsData['level'], flashcardAutoPlay, rate, voiceMode, voiceUri, readKoreanInLessons, readKoreanInPractice, koreanVoiceUri, koreanRate };
 }
 
 export function createBackup(): Backup {
