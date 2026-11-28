@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { loadLesson, loadMeta } from '../lib/contentLoader';
-import { speakAsync, stopSpeak } from '../lib/tts';
+import { LISTENING_TARGETS, targetLines, type ListeningTarget } from '../lib/listeningTargets';
+import { speakAsync, speakKorean, stopSpeak } from '../lib/tts';
 import { useSettingsStore } from '../stores/useSettingsStore';
 import type { LessonMeta } from '../types/lesson';
 import Icon from '../components/Icon';
@@ -15,19 +16,32 @@ const MODES: { v: Mode; l: string; icon: string }[] = [
 const btnBrand = 'inline-flex items-center gap-1.5 rounded-full bg-brand px-4 py-2 text-sm font-semibold text-white';
 
 export default function PassivePage() {
+  const [params] = useSearchParams();
+  const requestedId = params.get('id');
   const [meta, setMeta] = useState<LessonMeta[]>([]);
-  const [target, setTarget] = useState<'basic' | 'applied'>('basic');
+  const [target, setTarget] = useState<ListeningTarget>('basic');
   const [mode, setMode] = useState<Mode>('all');
   const [vol, setVol] = useState(1);
   const [cur, setCur] = useState<string | null>(null);
   const [playing, setPlaying] = useState(false);
   const rate = useSettingsStore((s) => s.rate);
   const voiceUri = useSettingsStore((s) => s.voiceUri);
+  const readKorean = useSettingsStore((s) => s.readKoreanInPractice);
   const token = useRef(0);
   const modeRef = useRef(mode);
   modeRef.current = mode;
 
-  useEffect(() => { void loadMeta().then((m) => { setMeta(m); if (m[0]) setVol(m[0].vol); }); }, []);
+  useEffect(() => {
+    let active = true;
+    void loadMeta().then((lessons) => {
+      if (!active) return;
+      const selected = lessons.find((lesson) => lesson.id === requestedId);
+      setMeta(lessons);
+      setVol(selected?.vol ?? lessons[0]?.vol ?? 1);
+      setCur(selected?.id ?? null);
+    });
+    return () => { active = false; };
+  }, [requestedId]);
   useEffect(() => () => { token.current++; stopSpeak(); }, []);
 
   const vols = useMemo(() => [...new Set(meta.map((m) => m.vol))].sort((a, b) => a - b), [meta]);
@@ -50,14 +64,17 @@ export default function PassivePage() {
       if (!lesson || !m || token.current !== my) break;
       setCur(id);
       setVol(m.vol);
-      const dialog = lesson.dialogs.find((d) => d.kind === target);
-      if (dialog) {
-        for (const turn of dialog.turns) {
+      for (const line of targetLines(lesson, target)) {
+        if (token.current !== my) return;
+        await speakAsync(line.en, rate, voiceUri);
+        if (token.current !== my) return;
+        if (readKorean) {
+          await new Promise((r) => setTimeout(r, 250));
           if (token.current !== my) return;
-          await speakAsync(turn.en, rate, voiceUri);
+          await speakKorean(line.ko);
           if (token.current !== my) return;
-          await new Promise((r) => setTimeout(r, 600));
         }
+        await new Promise((r) => setTimeout(r, 600));
       }
       if (token.current !== my) return;
       const mo = modeRef.current;
@@ -68,20 +85,21 @@ export default function PassivePage() {
     if (token.current === my) setPlaying(false);
   };
 
-  const changeTarget = (next: 'basic' | 'applied') => { stop(); setTarget(next); };
+  const changeTarget = (next: ListeningTarget) => { if (next !== target) { stop(); setTarget(next); } };
 
   return (
     <main className="p-4 pb-28 space-y-4">
       <h1 className="inline-flex items-center gap-2 text-xl font-bold"><Icon name="headphones" size={22} className="text-brand" /> 편하게 듣기</h1>
-      <div role="group" aria-label="학습 대상" className="flex gap-2">
-        {(['basic', 'applied'] as const).map((k) => (
+      <div role="group" aria-label="학습 대상" className="grid grid-cols-2 gap-2">
+        <p className="col-span-2 text-sm font-semibold">학습 대상</p>
+        {LISTENING_TARGETS.map(([k, label]) => (
           <button key={k} type="button" aria-pressed={target === k} onClick={() => changeTarget(k)}
             className={`flex-1 rounded-full border px-3 py-2 text-sm font-semibold ${target === k ? 'border-brand bg-brand text-white' : 'border-slate-200 bg-white text-slate-600'}`}>
-            {k === 'basic' ? '기본 대화' : '응용 대화'}
+            {label}
           </button>
         ))}
       </div>
-      <p className="text-sm text-slate-600">대화를 반복·연속·랜덤으로 들으며 소리에 익숙해져요. 화면을 켜 둔 상태에서 사용해 주세요.</p>
+      <p className="text-sm text-slate-600">선택한 대화나 표현을 반복·순차·랜덤으로 들어요. 화면을 켜 둔 상태에서 사용해 주세요.</p>
 
       <div className="flex flex-wrap gap-2" role="radiogroup" aria-label="반복 모드">
         {MODES.map((m) => (

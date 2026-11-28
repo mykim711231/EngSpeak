@@ -1,9 +1,11 @@
 import { readFileSync, readdirSync, writeFileSync, mkdirSync } from 'node:fs';
+import { writeVocabularyTopics } from './vocabulary-topics.mts';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { toSearchLesson } from './search-index.mts';
 import { buildAudioCatalog } from './audio-catalog.mts';
 import { studyPractice } from './study-practice.mts';
+import { readCommonWords } from './common-words.mts';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, '..', '..');
@@ -259,8 +261,10 @@ for (let vol = 1; vol <= 12; vol++) {
   total += lessons.length;
   console.log(`vol${vol}: ${lessons.length} lessons`);
 }
+writeVocabularyTopics(ROOT, meta);
 writeFileSync(join(OUT, 'lessons-meta.json'), JSON.stringify(meta));
 writeFileSync(join(OUT, 'word-index.json'), JSON.stringify(Object.fromEntries(words)));
+writeFileSync(join(OUT, 'common-words.json'), JSON.stringify(readCommonWords(join(ROOT, 'Doc', 'Dictionary', 'common-words.md'))));
 writeFileSync(join(OUT, 'expression-index.json'), JSON.stringify(search));
 const audioCatalog = buildAudioCatalog(volumes, OUT, join(OUT, '..', 'tts'));
 writeFileSync(join(OUT, 'offline-audio.json'), JSON.stringify(audioCatalog));

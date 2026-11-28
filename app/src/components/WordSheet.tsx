@@ -1,19 +1,18 @@
-import { useEffect, useId, useRef, useState, type KeyboardEvent } from 'react';
+import { useEffect, useId, useMemo, useRef, useState, type KeyboardEvent } from 'react';
 import { createPortal } from 'react-dom';
 import { Link } from 'react-router-dom';
-import type { Lesson, Vocab } from '../types/lesson';
-import { lookupOtherLesson } from '../lib/dictionary';
-import { createLexicon, findWord } from '../lib/wordLookup';
+import type { Lesson } from '../types/lesson';
+import { lookupWordSenses, type WordSense } from '../lib/dictionary';
+import { createLexicon, findWord, wordKey } from '../lib/wordLookup';
 import Icon from './Icon';
 import type { WordSelection } from './WordText';
 
-type Reference = NonNullable<Awaited<ReturnType<typeof lookupOtherLesson>>>;
-type Fallback = { status: 'loading' | 'missing' | 'error' } | { status: 'found'; reference: Reference };
+type Lookup = { status: 'loading' | 'error' } | { status: 'ready'; senses: WordSense[] };
 
-export default function WordSheet({ lesson, selection, playing, onPlay, onClose }: {
+export default function WordSheet({ lesson, selection, playingText, onPlay, onClose }: {
   lesson: Lesson;
   selection: WordSelection;
-  playing: boolean;
+  playingText: string | undefined;
   onPlay: (text: string) => void;
   onClose: () => void;
 }) {
@@ -23,8 +22,8 @@ export default function WordSheet({ lesson, selection, playing, onPlay, onClose 
   const dialog = useRef<HTMLDialogElement>(null);
   const closeButton = useRef<HTMLButtonElement>(null);
   const heading = useId();
-  const [fallback, setFallback] = useState<Fallback>({ status: 'loading' });
-  const lexicon = createLexicon(lesson.vocab.map((entry) => [entry.term, entry] as const));
+  const [lookup, setLookup] = useState<Lookup>({ status: 'loading' });
+  const lexicon = useMemo(() => createLexicon(lesson.vocab.map((entry) => [entry.term, entry] as const)), [lesson.vocab]);
   const local = 'entry' in selection ? selection.entry : findWord(lexicon, selection.text, selection.words, selection.index);
 
   useEffect(() => {
@@ -54,65 +53,82 @@ export default function WordSheet({ lesson, selection, playing, onPlay, onClose 
   }, [nativeDialog, trigger]);
 
   useEffect(() => {
-    if (local || !context) return;
     let active = true;
-    void lookupOtherLesson(context.text, context.words, context.index, lesson.id).then(
-      (value) => { if (active) setFallback(value ? { status: 'found', reference: value } : { status: 'missing' }); },
-      () => { if (active) setFallback({ status: 'error' }); },
+    void lookupWordSenses(lesson.id, context, local?.term).then(
+      (senses) => { if (active) setLookup({ status: 'ready', senses }); },
+      () => { if (active) setLookup({ status: 'error' }); },
     );
     return () => { active = false; };
   }, [local, context, lesson.id]);
 
-  const reference = fallback.status === 'found' ? fallback.reference : undefined;
-  const entry: Vocab | undefined = local ?? reference?.entry;
-  const term = entry?.term ?? context?.words[context.index].text ?? '';
+  const matchingLocal = local ? lesson.vocab.filter((entry) => entry !== local && wordKey(entry.term) === wordKey(local.term)) : [];
+  const candidates: WordSense[] = [...matchingLocal.map((entry) => ({ entry })), ...(lookup.status === 'ready' ? lookup.senses : [])];
+  if (local) candidates.unshift({ entry: local });
+  const unique = new Map<string, WordSense>();
+  for (const sense of candidates) {
+    const key = wordKey(sense.entry.meaning).replace(/\s+/g, ' ').trim();
+    if (!unique.has(key)) unique.set(key, sense);
+  }
+  const [main, ...others] = [...unique.values()].slice(0, 4);
+  const term = main?.entry.term ?? context?.words[context.index].text ?? '';
   const handleFallbackKeys = (event: KeyboardEvent<HTMLDivElement>) => {
     if (event.key === 'Escape') { event.preventDefault(); onClose(); }
     if (event.key !== 'Tab') return;
-    const controls = event.currentTarget.querySelectorAll<HTMLElement>('button, a[href]');
+    const controls = [...event.currentTarget.querySelectorAll<HTMLElement>('button, a[href], summary')].filter((control) => control.getClientRects().length);
     const first = controls[0];
     const last = controls[controls.length - 1];
     if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last?.focus(); }
     if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first?.focus(); }
   };
+
+  const audioButton = (text: string, label: string, primary = false) => (
+    <button type="button" onClick={() => onPlay(text)} aria-pressed={playingText === text}
+      className={primary ? 'inline-flex items-center gap-2 rounded-full bg-brand px-4 py-2 text-sm font-semibold text-white' : 'inline-flex items-center gap-1 text-sm font-semibold text-brand'}>
+      <Icon name={playingText === text ? 'stop' : 'speaker'} size={15} />
+      {label} {playingText === text ? '멈추기' : '듣기'}
+    </button>
+  );
+
+  const renderSense = ({ entry, lesson: source }: WordSense, first: boolean) => (
+    <div key={entry.meaning} className="space-y-2">
+      {!first && entry.ipa !== main?.entry.ipa && <p className="text-sm text-slate-600">/{entry.ipa}/</p>}
+      <p className="font-medium text-slate-900">{entry.meaning}</p>
+      {source && <p className="text-xs text-slate-600">다른 과의 용례 · <Link to={`/lesson/${source.id}`} onClick={onClose} className="font-medium text-brand underline">{source.vol}권 {source.no}과</Link></p>}
+      {first && !local && !source && <p className="text-xs text-slate-600">공통 단어장의 기본 뜻</p>}
+      <div className="space-y-1 rounded-xl bg-slate-50 p-3">
+        <p lang="en" className="font-en text-lg">{entry.example}</p>
+        <p className="text-sm text-slate-600">{entry.translation}</p>
+        {audioButton(entry.example, '예문')}
+      </div>
+    </div>
+  );
   const content = (
       <section className="absolute inset-x-0 bottom-0 mx-auto max-h-[80vh] max-w-xl space-y-3 overflow-auto overscroll-contain rounded-t-3xl bg-white p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] shadow-xl supports-[height:100dvh]:max-h-[80dvh]">
         <div className="flex items-start justify-between gap-3">
           <div className="min-w-0">
             <h2 id={heading} className="text-sm font-semibold text-brand">단어장</h2>
             <p lang="en" className="mt-1 break-words font-en text-2xl font-semibold text-slate-900">{term}</p>
-            {entry && <p className="mt-1 text-sm text-slate-600">/{entry.ipa}/</p>}
+            {main && <p className="mt-1 text-sm text-slate-600">/{main.entry.ipa}/</p>}
           </div>
           <button ref={closeButton} type="button" onClick={onClose} className="shrink-0 rounded-full border border-slate-200 px-4 py-2 text-sm font-medium">닫기</button>
         </div>
 
-        <button
-          type="button"
-          className="inline-flex items-center gap-2 rounded-full bg-brand px-4 py-2 text-sm font-semibold text-white"
-          onClick={() => onPlay(term)}
-        >
-          <Icon name={playing ? 'stop' : 'speaker'} size={16} />
-          {playing ? '발음 멈추기' : '발음 듣기'}
-        </button>
+        {audioButton(term, '발음', true)}
 
-        {entry ? (
-          <div className="space-y-2">
-            {reference && (
-              <div className="text-sm text-slate-600">
-                <p>다른 과의 용례 · <Link to={`/lesson/${reference.id}`} onClick={onClose} className="font-medium text-brand underline">{reference.vol}권 {reference.no}과</Link></p>
-                <p>현재 문장의 뜻과 다를 수 있어요.</p>
-              </div>
-            )}
-            <p className="font-medium text-slate-900">{entry.meaning}</p>
-            <div className="rounded-xl bg-slate-50 p-3">
-              <p lang="en" className="font-en text-lg">{entry.example}</p>
-              <p className="text-sm text-slate-600">{entry.translation}</p>
-            </div>
-          </div>
-        ) : (
+        {main ? renderSense(main, true) : (
           <p role="status" className="text-sm text-slate-600">
-            {fallback.status === 'loading' ? '단어장을 확인하고 있어요…' : fallback.status === 'error' ? '다른 과의 단어장을 불러오지 못했어요.' : '이 단어의 뜻은 아직 등록되지 않았어요.'}
+            {lookup.status === 'loading' ? '단어장을 확인하고 있어요…' : lookup.status === 'error' ? '공통 단어장을 불러오지 못했어요.' : '교재와 공통 단어장에 이 단어의 뜻이 아직 없어요.'}
           </p>
+        )}
+        {others.length > 0 && (
+          <details className="space-y-3 rounded-xl border border-slate-200 p-3"
+            onToggle={(event) => { if (!event.currentTarget.open && playingText && others.some((sense) => sense.entry.example === playingText)) onPlay(playingText); }}>
+            <summary className="cursor-pointer text-sm font-semibold text-brand">다른 뜻 {others.length}개</summary>
+            <div className="space-y-3">{others.map((sense) => renderSense(sense, false))}</div>
+          </details>
+        )}
+        {main && !local && main.lesson && (
+          <p className="text-xs text-slate-600">다른 과의 뜻은 현재 문장의 쓰임과 다를 수 있어요.</p>
         )}
       </section>
   );

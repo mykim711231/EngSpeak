@@ -18,6 +18,7 @@ export type ProgressData = {
 
 type P = ProgressData & {
   markDone: (id: string) => void;
+  markUndone: (id: string) => void;
   markDaily: (id: string) => void;
   markMastered: (id: string, score: number) => void;
   setLast: (id: string) => void;
@@ -36,6 +37,11 @@ export const useProgressStore = create<P>()(
       sentenceMarks: {},
       last: null,
       markDone: (id) => set((s) => ({ done: { ...s.done, [id]: true }, days: { ...s.days, [today()]: true }, last: id })),
+      markUndone: (id) => set((s) => {
+        const done = { ...s.done };
+        delete done[id];
+        return { done };
+      }),
       markDaily: (id) => set((s) => ({ dailyDone: { ...s.dailyDone, [id]: today() }, days: { ...s.days, [today()]: true }, last: id })),
       markMastered: (id, score) => set((s) => ({ mastered: { ...s.mastered, [id]: { score, at: today() } }, done: { ...s.done, [id]: true }, days: { ...s.days, [today()]: true }, last: id })),
       setLast: (last) => set({ last }),

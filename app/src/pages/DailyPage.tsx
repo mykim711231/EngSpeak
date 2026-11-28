@@ -1,10 +1,11 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { loadLesson, loadMeta } from '../lib/contentLoader';
-import { speakAsync, stopSpeak } from '../lib/tts';
+import { LISTENING_TARGETS, targetLines, type ListeningTarget } from '../lib/listeningTargets';
+import { speakAsync, speakKorean, stopSpeak } from '../lib/tts';
 import { today, useProgressStore } from '../stores/useProgressStore';
 import { useSettingsStore } from '../stores/useSettingsStore';
-import type { Lesson, LessonMeta, Turn } from '../types/lesson';
+import type { Lesson, LessonMeta } from '../types/lesson';
 import Icon from '../components/Icon';
 
 const STEPS = [
@@ -20,14 +21,6 @@ const mmss = (seconds: number) => {
   const whole = Math.max(0, Math.ceil(seconds));
   return `${String(Math.floor(whole / 60)).padStart(2, '0')}:${String(whole % 60).padStart(2, '0')}`;
 };
-type DailyLine = { en: string; ko: string; chunks: string[]; speaker?: Turn['speaker'] };
-type DailyTarget = 'basic' | 'applied' | 'core' | 'combined';
-const TARGETS: { value: DailyTarget; label: string }[] = [
-  { value: 'basic', label: '기본 대화' },
-  { value: 'applied', label: '응용 대화' },
-  { value: 'core', label: '표현' },
-  { value: 'combined', label: '기본/응용 대화 + 표현' },
-];
 const targetClass = (active: boolean) => `flex-1 rounded-full border px-3 py-2 text-sm font-semibold disabled:opacity-40 ${active ? 'border-brand bg-brand text-white' : 'border-slate-200 bg-white text-slate-600'}`;
 
 export default function DailyPage() {
@@ -36,7 +29,7 @@ export default function DailyPage() {
   const routeId = params.get('id');
   const [id, setId] = useState<string | null>(routeId);
   const [lesson, setLesson] = useState<Lesson | null>(null);
-  const [target, setTarget] = useState<DailyTarget>('basic');
+  const [target, setTarget] = useState<ListeningTarget>('basic');
   const [state, setState] = useState<'idle' | 'running' | 'paused' | 'done'>('idle');
   const [step, setStep] = useState(0);
   const [left, setLeft] = useState<number>(STEPS[0].sec);
@@ -45,6 +38,7 @@ export default function DailyPage() {
   const prog = useProgressStore();
   const rate = useSettingsStore((s) => s.rate);
   const voiceUri = useSettingsStore((s) => s.voiceUri);
+  const readKorean = useSettingsStore((s) => s.readKoreanInPractice);
   const stepRef = useRef(0);
   const cursor = useRef(0);
   stepRef.current = step;
@@ -60,13 +54,7 @@ export default function DailyPage() {
     return () => { active = false; };
   }, [curId]);
 
-  const lines = useMemo<DailyLine[]>(() => {
-    if (!lesson) return [];
-    const expressions = [...lesson.core.required, ...lesson.core.expanded].map((line) => ({ en: line.text, ko: line.ko, chunks: line.chunks }));
-    if (target === 'core') return expressions;
-    if (target === 'combined') return [...lesson.dialogs.flatMap((dialog) => dialog.turns), ...expressions];
-    return lesson.dialogs.find((dialog) => dialog.kind === target)?.turns ?? [];
-  }, [lesson, target]);
+  const lines = useMemo(() => lesson ? targetLines(lesson, target) : [], [lesson, target]);
 
   useEffect(() => {
     if (state !== 'running') return;
@@ -95,13 +83,19 @@ export default function DailyPage() {
         await speakAsync(lines[i].en, rate, voiceUri);
         const spent = Date.now() - started;
         if (!alive) break;
+        if (readKorean && step !== 4) {
+          await new Promise((r) => setTimeout(r, 250));
+          if (!alive) break;
+          await speakKorean(lines[i].ko);
+          if (!alive) break;
+        }
         await new Promise((r) => setTimeout(r, stepRef.current === 4 ? Math.min(6000, Math.max(1200, spent + 500)) : 450));
         if (!alive) break;
         cursor.current = (i + 1) % lines.length;
       }
     })();
     return () => { alive = false; stopSpeak(); };
-  }, [state, step, lines, rate, voiceUri]);
+  }, [state, step, lines, rate, voiceUri, readKorean]);
 
   useEffect(() => () => stopSpeak(), []);
 
@@ -136,7 +130,7 @@ export default function DailyPage() {
     reset();
   }, [routeId, reset]);
 
-  const changeTarget = (next: DailyTarget) => {
+  const changeTarget = (next: ListeningTarget) => {
     if (next === target) return;
     reset();
     setTarget(next);
@@ -147,7 +141,7 @@ export default function DailyPage() {
   const line = lines[idx];
   const total = STEPS.reduce((a, s) => a + s.sec, 0);
   const isDone = lesson ? prog.dailyDone[lesson.id] === today() : false;
-  const targetLabel = TARGETS.find(({ value }) => value === target)?.label;
+  const targetLabel = LISTENING_TARGETS.find(([value]) => value === target)?.[1];
 
   return (
     <main className="p-4 pb-28 space-y-4">
@@ -160,7 +154,7 @@ export default function DailyPage() {
       <div className="space-y-2">
         <p id="daily-target-heading" className="text-sm font-semibold">학습 대상</p>
         <div role="group" aria-labelledby="daily-target-heading" className="grid grid-cols-2 gap-2">
-          {TARGETS.map(({ value, label }) => (
+          {LISTENING_TARGETS.map(([value, label]) => (
             <button key={value} type="button" aria-pressed={target === value} onClick={() => changeTarget(value)} className={targetClass(target === value)}>
               {label}
             </button>

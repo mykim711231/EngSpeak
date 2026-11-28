@@ -5,6 +5,7 @@ import BottomNav from './components/BottomNav';
 import HomePage from './pages/HomePage';
 import PathPage from './pages/PathPage';
 import LessonPage from './pages/LessonPage';
+import PracticePage from './pages/PracticePage';
 import DailyPage from './pages/DailyPage';
 import MasteryPage from './pages/MasteryPage';
 import ReviewPage from './pages/ReviewPage';
@@ -26,6 +27,7 @@ export default function App() {
         <Route path="/" element={<HomePage />} />
         <Route path="/path" element={<PathPage />} />
         <Route path="/lesson/:id" element={<LessonPage />} />
+        <Route path="/lesson/:id/practice" element={<PracticePage />} />
         <Route path="/daily" element={<DailyPage />} />
         <Route path="/mastery" element={<MasteryPage />} />
         <Route path="/review" element={<ReviewPage />} />

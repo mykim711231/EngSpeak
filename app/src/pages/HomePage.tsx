@@ -5,9 +5,11 @@ import { streak, useProgressStore } from '../stores/useProgressStore';
 import { useReviewStore } from '../stores/useReviewStore';
 import type { LessonMeta } from '../types/lesson';
 import Icon from '../components/Icon';
+import InviteQrModal from '../components/InviteQrModal';
 
 export default function HomePage() {
   const [meta, setMeta] = useState<LessonMeta[]>([]);
+  const [shareOpen, setShareOpen] = useState(false);
   const prog = useProgressStore();
   const reviewCount = useReviewStore((s) => s.items.length);
   useEffect(() => { void loadMeta().then(setMeta); }, []);
@@ -30,11 +32,12 @@ export default function HomePage() {
           <Link to="/path" className="inline-flex items-center gap-1.5 rounded-full border border-white/40 px-4 py-2 text-sm font-semibold">
             <Icon name="map" size={16} /> 학습 경로
           </Link>
-          <Link to="/search" className="inline-flex items-center gap-1.5 rounded-full border border-white/40 px-4 py-2 text-sm font-semibold">
-            <Icon name="search" size={16} /> 표현 검색
-          </Link>
+          <button type="button" aria-haspopup="dialog" onClick={() => setShareOpen(true)} className="inline-flex items-center gap-1.5 rounded-full border border-white/40 px-4 py-2 text-sm font-semibold">
+            <Icon name="qr" size={16} /> QR 코드
+          </button>
         </div>
       </section>
+      {shareOpen && <InviteQrModal onClose={() => setShareOpen(false)} />}
 
       <section className="card flex items-center gap-3">
         <span className="grid h-11 w-11 place-items-center rounded-full bg-brand-50 text-brand"><Icon name="flame" size={22} /></span>

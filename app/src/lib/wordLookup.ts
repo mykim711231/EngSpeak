@@ -12,7 +12,7 @@ export function tokenizeWords(text: string): WordToken[] {
   }));
 }
 
-function wordKey(text: string): string {
+export function wordKey(text: string): string {
   return text.normalize('NFC').toLowerCase().replace(/[’ʼ]/g, "'").replace(/[‐‑]/g, '-');
 }
 

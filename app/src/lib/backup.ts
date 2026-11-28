@@ -1,6 +1,6 @@
 import { useProgressStore, type ProgressData } from '../stores/useProgressStore';
 import { useReviewStore, type ReviewItem } from '../stores/useReviewStore';
-import { useSettingsStore, type SettingsData } from '../stores/useSettingsStore';
+import { KOREAN_AUDIO_DEFAULTS, useSettingsStore, type SettingsData } from '../stores/useSettingsStore';
 import { sentenceMarkVolume, type SentenceMark } from './sentenceMarks';
 
 const APP_ID = 'engspeak';
@@ -83,25 +83,34 @@ function readReview(value: unknown): ReviewItem[] {
 }
 
 function readSettings(value: unknown): SettingsData {
-  const { showEn, showKo, showChunks, fontSize, rate, voiceMode, voiceUri } = object(value);
+  const {
+    showEn, showKo, showChunks, fontSize, rate, voiceMode, voiceUri,
+    readKoreanInLessons = KOREAN_AUDIO_DEFAULTS.readKoreanInLessons,
+    readKoreanInPractice = KOREAN_AUDIO_DEFAULTS.readKoreanInPractice,
+    koreanVoiceUri = KOREAN_AUDIO_DEFAULTS.koreanVoiceUri,
+    koreanRate = KOREAN_AUDIO_DEFAULTS.koreanRate,
+  } = object(value);
   if (typeof showEn !== 'boolean' || typeof showKo !== 'boolean' || typeof showChunks !== 'boolean') invalid();
   if (fontSize !== 'md' && fontSize !== 'lg' && fontSize !== 'xl') invalid();
   if (rate !== 0.8 && rate !== 1 && rate !== 1.2) invalid();
   if (voiceMode !== 'device' && voiceMode !== 'recorded') invalid();
   if (voiceUri !== null && typeof voiceUri !== 'string') invalid();
-  return { showEn, showKo, showChunks, fontSize, rate, voiceMode, voiceUri };
+  if (typeof readKoreanInLessons !== 'boolean' || typeof readKoreanInPractice !== 'boolean') invalid();
+  if (koreanVoiceUri !== null && typeof koreanVoiceUri !== 'string') invalid();
+  if (koreanRate !== 0.8 && koreanRate !== 1 && koreanRate !== 1.2) invalid();
+  return { showEn, showKo, showChunks, fontSize, rate, voiceMode, voiceUri, readKoreanInLessons, readKoreanInPractice, koreanVoiceUri, koreanRate };
 }
 
 export function createBackup(): Backup {
   const { done, dailyDone, mastered, last, days, sentenceMarks } = useProgressStore.getState();
-  const { showEn, showKo, showChunks, fontSize, rate, voiceMode, voiceUri } = useSettingsStore.getState();
+  const settings = readSettings(useSettingsStore.getState());
   return {
     app: APP_ID,
     version: BACKUP_VERSION,
     exportedAt: new Date().toISOString(),
     progress: { done, dailyDone, mastered, last: last ?? null, days, sentenceMarks },
     review: useReviewStore.getState().items,
-    settings: { showEn, showKo, showChunks, fontSize, rate, voiceMode, voiceUri },
+    settings,
   };
 }
 

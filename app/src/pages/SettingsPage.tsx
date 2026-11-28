@@ -1,23 +1,69 @@
-import { useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
-import { englishVoices } from '../lib/tts';
+import { useEffect, useRef, useState } from 'react';
+import { Link, useLocation } from 'react-router-dom';
+import { deviceVoices, speak, speakKorean, stopSpeak } from '../lib/tts';
 import { useProgressStore } from '../stores/useProgressStore';
 import { useReviewStore } from '../stores/useReviewStore';
 import { useSettingsStore } from '../stores/useSettingsStore';
 import OfflineAudioSettings from '../components/OfflineAudioSettings';
 import BackupSettings from '../components/BackupSettings';
 
+const option = (active: boolean) => `rounded-full border px-3 py-1 text-xs font-semibold ${active ? 'border-brand bg-brand text-white' : 'border-slate-200 text-slate-600'}`;
+const previewButton = 'rounded-full border border-brand px-3 py-1.5 text-sm font-semibold text-brand';
+
+function PlaybackRate({ label, rate, onChange }: { label: string; rate: number; onChange: (rate: number) => void }) {
+  return (
+    <div role="group" aria-label={label} className="flex flex-wrap items-center justify-between gap-2">
+      <span className="text-sm">{label}</span>
+      <div className="flex gap-1">
+        {[0.8, 1, 1.2].map((value) => <button key={value} type="button" aria-pressed={rate === value} onClick={() => onChange(value)} className={option(rate === value)}>{value}×</button>)}
+      </div>
+    </div>
+  );
+}
+
 export default function SettingsPage() {
   const s = useSettingsStore();
   const prog = useProgressStore();
   const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
+  const [koreanVoices, setKoreanVoices] = useState<SpeechSynthesisVoice[]>([]);
+  const [previewNotice, setPreviewNotice] = useState('');
+  const previewRequest = useRef(0);
+  const koreanSection = useRef<HTMLElement>(null);
+  const { hash } = useLocation();
 
   useEffect(() => {
-    const load = () => setVoices(englishVoices());
+    const load = () => {
+      setVoices(deviceVoices('en-US'));
+      setKoreanVoices(deviceVoices('ko-KR'));
+    };
     load();
     window.speechSynthesis?.addEventListener?.('voiceschanged', load);
-    return () => window.speechSynthesis?.removeEventListener?.('voiceschanged', load);
+    return () => {
+      window.speechSynthesis?.removeEventListener?.('voiceschanged', load);
+      previewRequest.current++;
+      stopSpeak();
+    };
   }, []);
+
+  useEffect(() => {
+    if (hash !== '#korean-voice-settings') return;
+    koreanSection.current?.scrollIntoView();
+    koreanSection.current?.focus({ preventScroll: true });
+  }, [hash]);
+
+  const clearPreview = () => {
+    const request = ++previewRequest.current;
+    stopSpeak();
+    setPreviewNotice('');
+    return request;
+  };
+
+  const previewKorean = async () => {
+    const request = clearPreview();
+    const played = await speakKorean('라테 한 잔 주실 수 있을까요?');
+    if (previewRequest.current !== request) return;
+    setPreviewNotice(played ? '한국어 음성을 재생했어요.' : '한국어 음성을 재생할 수 없어요. 기기의 한국어 음성팩과 연결 상태를 확인해 주세요.');
+  };
 
   const reset = () => {
     if (!window.confirm('학습 진도와 문장 이해도, 복습 목록을 모두 지울까요?')) return;
@@ -47,38 +93,57 @@ export default function SettingsPage() {
       </section>
 
       <section className="card space-y-3">
-        <h2 className="font-bold">음성</h2>
+        <h2 className="font-bold">학습</h2>
+        <button type="button" aria-pressed={s.readKoreanInPractice} onClick={() => s.toggle('readKoreanInPractice')} className={option(s.readKoreanInPractice)}>10분 데일리·편하게 듣기 한글 음성</button>
+        <p className="text-xs text-slate-600">영어 뒤에 한국어 뜻을 읽어요. 데일리의 따라 말하기 단계는 영어만 재생해요.</p>
+      </section>
+
+      <section className="card space-y-3">
+        <h2 className="font-bold">음성 재생 방식</h2>
         <div className="flex items-center justify-between gap-2">
           <span className="text-sm">재생 방식</span>
           <div className="flex gap-1">
             {([['device', '기기 음성'], ['recorded', '녹음 음성']] as const).map(([v, label]) => (
-              <button key={v} type="button" aria-pressed={s.voiceMode === v} onClick={() => s.setVoiceMode(v)} className={`rounded-full border px-3 py-1 text-xs font-semibold ${s.voiceMode === v ? 'border-brand bg-brand text-white' : 'border-slate-200 text-slate-600'}`}>{label}</button>
+              <button key={v} type="button" aria-pressed={s.voiceMode === v} onClick={() => { clearPreview(); s.setVoiceMode(v); }} className={option(s.voiceMode === v)}>{label}</button>
             ))}
           </div>
         </div>
         <p className="text-xs text-slate-500">녹음 음성 모드에서는 저장한 MP3를 먼저 재생해요. 온라인에서는 아직 저장하지 않은 MP3도 들을 수 있어요.</p>
-        <div className="flex items-center justify-between gap-2">
-          <span className="text-sm">속도</span>
-          <div className="flex gap-1">
-            {[0.8, 1, 1.2].map((r) => (
-              <button key={r} type="button" onClick={() => s.setRate(r)} className={`rounded-full border px-3 py-1 text-xs font-semibold ${s.rate === r ? 'border-brand bg-brand text-white' : 'border-slate-200 text-slate-600'}`}>{r}×</button>
-            ))}
-          </div>
-        </div>
+        <PlaybackRate label="영어 속도" rate={s.rate} onChange={(rate) => { clearPreview(); s.setRate(rate); }} />
         <label className="block text-sm">
           영어 음성
-          <select value={s.voiceUri ?? ''} onChange={(e) => s.setVoiceUri(e.target.value || null)} className="mt-1 block w-full rounded-xl border border-slate-300 bg-white px-3 py-2 font-normal">
+          <select value={s.voiceUri ?? ''} onChange={(e) => { clearPreview(); s.setVoiceUri(e.target.value || null); }} className="mt-1 block w-full rounded-xl border border-slate-300 bg-white px-3 py-2 font-normal">
             <option value="">기본 음성</option>
             {voices.map((v) => <option key={v.voiceURI} value={v.voiceURI}>{v.name} ({v.lang})</option>)}
           </select>
         </label>
-        <p className="text-xs text-slate-500">음성은 기기에 설치된 영어 음성을 사용합니다. 목록이 비어 있으면 잠시 후 다시 열어 보세요.</p>
+        <p className="text-xs text-slate-500">기기 음성 모드와 녹음 음원을 사용할 수 없을 때 선택한 영어 음성으로 읽어요.</p>
+        <button type="button" className={previewButton} onClick={() => { clearPreview(); speak('Could I get a latte?'); }}>영어 미리 듣기</button>
+      </section>
+
+      <section id="korean-voice-settings" aria-labelledby="korean-voice-title" ref={koreanSection} tabIndex={-1} className="card scroll-mt-20 space-y-3">
+        <h2 id="korean-voice-title" className="font-bold">한국어 뜻 읽기</h2>
+        <div className="space-y-2">
+          <button type="button" aria-pressed={s.readKoreanInLessons} onClick={() => s.toggle('readKoreanInLessons')} className={option(s.readKoreanInLessons)}>교재 전체 듣기</button>
+          <p className="text-xs text-slate-600">기본·응용 대화, 표현, 단어를 한 번 들을 때 영어 뒤에 한국어 뜻을 읽어요.</p>
+        </div>
+        <PlaybackRate label="한국어 속도" rate={s.koreanRate} onChange={(rate) => { clearPreview(); s.setKoreanRate(rate); }} />
+        <label className="block text-sm">
+          한국어 음성
+          <select value={s.koreanVoiceUri ?? ''} onChange={(e) => { clearPreview(); s.setKoreanVoiceUri(e.target.value || null); }} className="mt-1 block w-full rounded-xl border border-slate-300 bg-white px-3 py-2 font-normal">
+            <option value="">기본 음성</option>
+            {koreanVoices.map((voice) => <option key={voice.voiceURI} value={voice.voiceURI}>{voice.name} · {voice.localService ? '기기' : '온라인'}</option>)}
+          </select>
+        </label>
+        <p className="text-xs text-slate-500">한국어는 기기 음성을 사용해요. 오프라인에서 들으려면 한국어 음성팩이 필요해요.</p>
+        <button type="button" className={previewButton} onClick={() => void previewKorean()}>한국어 미리 듣기</button>
+        {previewNotice && <p role="status" className="text-sm text-slate-700">{previewNotice}</p>}
       </section>
 
       <OfflineAudioSettings />
 
       <section className="card space-y-2">
-        <h2 className="font-bold">학습 기록</h2>
+        <h2 className="font-bold">학습 진행상황 백업</h2>
         <p className="text-sm text-slate-600">완료 {Object.keys(prog.done).length}과</p>
         <BackupSettings />
         <button type="button" onClick={reset} className="rounded-full border border-red-200 px-3 py-1.5 text-sm font-semibold text-red-700">진도 초기화</button>

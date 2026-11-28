@@ -33,22 +33,46 @@ export function stopSpeak() {
   const s = settle; settle = null; s?.();
 }
 
-export function englishVoices(): SpeechSynthesisVoice[] {
+type VoiceLocale = 'en-US' | 'ko-KR';
+
+export function deviceVoices(locale: VoiceLocale): SpeechSynthesisVoice[] {
   if (!ttsSupported()) return [];
-  return window.speechSynthesis.getVoices().filter((v) => v.lang.toLowerCase().startsWith('en'));
+  return window.speechSynthesis.getVoices().filter((v) => v.lang.toLowerCase().startsWith(locale.slice(0, 2)));
 }
 
-function fallback(text: string, rate: number, voiceUri: string | null, done: () => void) {
-  if (!ttsSupported()) return done();
-  const voices = englishVoices();
+function speakOnDevice(text: string, locale: VoiceLocale, rate: number, voiceUri: string | null, done: (played: boolean) => void) {
+  if (!ttsSupported()) return done(false);
+  const voices = deviceVoices(locale).filter((voice) => locale === 'en-US' || navigator.onLine || voice.localService);
   const selected = voices.find((v) => v.voiceURI === voiceUri);
-  const u = new SpeechSynthesisUtterance(normalize(text.replace(/\s+\/\s+/g, ' ')));
-  u.lang = 'en-US';
+  const matchesLocale = (voice: SpeechSynthesisVoice) => voice.lang.toLowerCase().replace('_', '-') === locale.toLowerCase();
+  const voice = selected ?? voices.find((v) => matchesLocale(v) && v.localService) ?? voices.find(matchesLocale) ?? voices[0];
+  if (locale === 'ko-KR' && !voice) return done(false);
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = locale;
   u.rate = rate;
-  u.voice = selected ?? voices.find((v) => /en-US/i.test(v.lang) && v.localService) ?? voices.find((v) => /en-US/i.test(v.lang)) ?? voices[0];
-  u.onend = done;
-  u.onerror = done;
-  window.speechSynthesis.speak(u);
+  if (voice) u.voice = voice;
+  u.onend = () => done(true);
+  u.onerror = () => done(false);
+  try { window.speechSynthesis.speak(u); } catch { done(false); }
+}
+
+export function speakKorean(translation: string): Promise<boolean> {
+  const text = normalize(translation.replace(/\([^)]*\)|（[^）]*）/g, ''));
+  if (!text) return Promise.resolve(false);
+  const { koreanRate, koreanVoiceUri } = useSettingsStore.getState();
+  stopSpeak();
+  return new Promise((resolve) => {
+    let done = false;
+    const cancel = () => finish(false);
+    const finish = (played: boolean) => {
+      if (done) return;
+      done = true;
+      if (settle === cancel) settle = null;
+      resolve(played);
+    };
+    settle = cancel;
+    speakOnDevice(text, 'ko-KR', koreanRate, koreanVoiceUri, finish);
+  });
 }
 
 export function speakAsync(text: string, rate = useSettingsStore.getState().rate, voiceUri: string | null = useSettingsStore.getState().voiceUri): Promise<void> {
@@ -65,11 +89,12 @@ export function speakAsync(text: string, rate = useSettingsStore.getState().rate
       resolve();
     };
     settle = finish;
+    const useEnglishVoice = () => speakOnDevice(normalize(text.replace(/\s+\/\s+/g, ' ')), 'en-US', rate, voiceUri, finish);
     const device = useSettingsStore.getState().voiceMode === 'device';
-    if (device) return fallback(text, rate, voiceUri, finish);
+    if (device) return useEnglishVoice();
     void enMp3Url(text).then(async (url) => {
       if (my !== token) return finish();
-      if (!url) return fallback(text, rate, voiceUri, finish);
+      if (!url) return useEnglishVoice();
       const stored = await readStoredAudio(url);
       if (my !== token) return finish();
       if (stored?.size) objectUrl = URL.createObjectURL(stored);
@@ -82,7 +107,7 @@ export function speakAsync(text: string, rate = useSettingsStore.getState().rate
       const useDeviceVoice = () => {
         if (my !== token || audio !== a) return;
         audio = null;
-        fallback(text, rate, voiceUri, finish);
+        useEnglishVoice();
       };
       a.onerror = useDeviceVoice;
       a.play().catch(useDeviceVoice);

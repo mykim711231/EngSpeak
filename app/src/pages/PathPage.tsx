@@ -17,6 +17,8 @@ export default function PathPage() {
   const [meta, setMeta] = useState<LessonMeta[] | null>(null);
   const [params, setParams] = useSearchParams();
   const done = useProgressStore((state) => state.done);
+  const markDone = useProgressStore((state) => state.markDone);
+  const markUndone = useProgressStore((state) => state.markUndone);
   const last = useProgressStore((state) => state.last);
   useEffect(() => { void loadMeta().then(setMeta); }, []);
   const groups = useMemo(() => {
@@ -78,34 +80,38 @@ export default function PathPage() {
         ))}
       </div>}
 
-      {vol !== undefined && <section className="card flex items-center justify-between gap-3">
+      {vol !== undefined && <section className="card flex items-center justify-between gap-3 shadow-sm">
         <div>
           {level !== undefined && <p className="text-xs text-slate-600">{LEVEL_NAMES[level]}</p>}
           <p className="text-sm font-semibold">{vol}권 · {count}/{rows.length}과 완료</p>
-          <p className="text-xs text-slate-500">과를 골라 대화·표현·단어·연습을 학습하세요.</p>
+          <p className="text-xs text-slate-500">과를 골라 대화·핵심 문장·단어·회화 노트를 학습하세요.</p>
         </div>
         <span className="text-brand"><Icon name="map" size={26} /></span>
       </section>}
 
-      <ul className="space-y-2">
+      {rows.length > 0 && <ul className="divide-y divide-slate-100 overflow-hidden rounded-2xl border border-slate-200 bg-white">
         {rows.map((m) => {
           const isDone = !!done[m.id];
           return (
-            <li key={m.id}>
-              <Link to={`/lesson/${m.id}`} className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white px-3 py-3">
-                <span className={`grid h-9 w-9 flex-none place-items-center rounded-full text-xs font-bold ${isDone ? 'bg-brand text-white' : 'bg-slate-100 text-slate-500'}`}>
-                  {isDone ? <Icon name="check" size={16} /> : String(m.no).padStart(2, '0')}
+            <li key={m.id} className="flex items-center">
+              <Link to={`/lesson/${m.id}`} className="flex min-w-0 flex-1 items-center gap-3 px-3 py-3">
+                <span className="grid h-8 w-8 flex-none place-items-center rounded-full bg-brand-50 text-xs font-bold text-brand">
+                  {String(m.no).padStart(2, '0')}
                 </span>
                 <span className="min-w-0 flex-1">
                   <span className="block truncate text-sm font-semibold">{m.titleKo}</span>
-                  <span lang="en" className="block truncate text-xs text-slate-500">{m.titleEn}</span>
+                  <span lang="en" className="mt-0.5 block truncate text-xs text-slate-500">{m.titleEn}</span>
                 </span>
-                <Icon name="chevronRight" size={18} className="text-slate-400" />
               </Link>
+              <button type="button" aria-pressed={isDone} aria-label={`${m.no}. ${m.titleKo}: ${isDone ? '미완료로 변경' : '완료로 표시'}`}
+                onClick={() => { if (isDone) markUndone(m.id); else markDone(m.id); }}
+                className={`mr-3 grid h-8 w-8 shrink-0 place-items-center rounded-full border ${isDone ? 'border-brand bg-brand text-white' : 'border-slate-300 bg-white text-transparent hover:border-brand'}`}>
+                <Icon name="check" size={14} />
+              </button>
             </li>
           );
         })}
-      </ul>
+      </ul>}
     </main>
   );
 }
