@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { toSearchLesson } from './search-index.mts';
 import { buildAudioCatalog } from './audio-catalog.mts';
 import { studyPractice } from './study-practice.mts';
-import { readCommonWords } from './common-words.mts';
+import { readCommonWordsMd } from './common-words.mts';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, '..', '..');
@@ -264,7 +264,7 @@ for (let vol = 1; vol <= 12; vol++) {
 writeVocabularyTopics(ROOT, volumes.flat());
 writeFileSync(join(OUT, 'lessons-meta.json'), JSON.stringify(meta));
 writeFileSync(join(OUT, 'word-index.json'), JSON.stringify(Object.fromEntries(words)));
-writeFileSync(join(OUT, 'common-words.json'), JSON.stringify(readCommonWords(join(ROOT, 'Doc', 'Dictionary', 'common-words.md'))));
+writeFileSync(join(OUT, 'common-words.json'), JSON.stringify(readCommonWordsMd(join(ROOT, 'Doc', 'Dictionary'))));
 const aiGlosses = JSON.parse(readFileSync(join(ROOT, 'Doc', 'Dictionary', 'ai-glosses.json'), 'utf8'));
 if (!Array.isArray(aiGlosses.entries) || aiGlosses.entries.length !== aiGlosses.count) {
   throw new Error('ai-glosses.json entry count mismatch');

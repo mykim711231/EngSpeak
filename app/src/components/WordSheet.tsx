@@ -125,31 +125,11 @@ export default function WordSheet({ lesson, selection, playingText, onPlay, onCl
     );
   };
 
-  const exampleAudioButton = (text: string) => {
-    const playing = playingText === text;
-    const label = playing ? '예문 멈추기' : '예문 듣기';
-    return (
-      <button type="button" onClick={() => onPlay(text)} aria-pressed={playing} aria-label={label} title={label}
-        className="inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full bg-brand px-3 text-sm font-medium text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-700 focus-visible:ring-offset-2">
-        <Icon name={playing ? 'stop' : 'speaker'} size={16} />
-        <span>{label}</span>
-      </button>
-    );
-  };
-
   const renderSense = ({ entry }: WordSense, first: boolean) => (
       <div key={entry.meaning} className="space-y-2">
       {showIpa && !first && entry.ipa && entry.ipa !== main?.entry.ipa && <p className="text-sm text-slate-600">/{entry.ipa}/</p>}
       <p className="text-base font-medium text-slate-900">{entry.meaning}</p>
       {entry.etymology?.trim() && <p className="text-xs text-slate-600">어원 · {entry.etymology}</p>}
-      {entry.example.trim() && <div className="space-y-1 rounded-xl bg-slate-50 p-3">
-        <div className="flex flex-wrap items-center gap-2">
-          {exampleAudioButton(entry.example)}
-          <p lang="en" className="font-en text-lg">{entry.example}</p>
-        </div>
-        {entry.exampleReading?.trim() && <p className="text-sm text-slate-600">{entry.exampleReading}</p>}
-        {entry.translation?.trim() && <p className="text-sm text-slate-600">{entry.translation}</p>}
-      </div>}
     </div>
   );
   const content = (
@@ -178,8 +158,7 @@ export default function WordSheet({ lesson, selection, playingText, onPlay, onCl
           </p>
         )}
         {others.length > 0 && (
-          <details className="space-y-3 rounded-xl border border-slate-200 p-3"
-            onToggle={(event) => { if (!event.currentTarget.open && playingText && others.some((sense) => sense.entry.example === playingText)) onPlay(playingText); }}>
+          <details className="space-y-3 rounded-xl border border-slate-200 p-3">
             <summary className="cursor-pointer text-sm font-semibold text-brand">다른 뜻 {others.length}개</summary>
             <div className="space-y-3">{others.map((sense) => renderSense(sense, false))}</div>
           </details>

@@ -1,19 +1,49 @@
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
+import { join } from 'node:path';
 import type { Vocab } from '../src/types/lesson';
 
-export function readCommonWords(path: string): Record<string, Vocab[]> {
-  const entries = new Map<string, Vocab[]>();
-  const lines = readFileSync(path, 'utf8').split(/\r?\n/);
-  for (const [index, line] of lines.entries()) {
-    if (!line.startsWith('|') || /^\|\s*(표제어|---)/.test(line)) continue;
-    const cells = line.split('|').slice(1, -1).map((cell) => cell.trim());
-    if (cells.length !== 5 || cells.some((cell) => !cell)) throw new Error(`Invalid common word at ${path}:${index + 1}`);
-    const [term, ipa, meaning, example, translation] = cells;
-    const senses = entries.get(term) ?? [];
-    if (senses.some((sense) => sense.meaning === meaning)) throw new Error(`Duplicate common meaning at ${path}:${index + 1}`);
-    senses.push({ term, ipa, meaning, example, translation });
-    entries.set(term, senses);
+type MdEntry = { term: string; reading: string; etymologies: string[]; senses: string[] };
+
+/** Doc/Dictionary/dict-*.md → 표제어별 공통 사전. 예문은 사용하지 않는다. */
+export function readCommonWordsMd(dir: string): Record<string, Vocab[]> {
+  const groups = new Map<string, MdEntry>();
+  for (const file of readdirSync(dir).filter((name) => /^dict-[a-z]\.md$/.test(name)).sort()) {
+    let current: MdEntry | null = null;
+    for (const line of readFileSync(join(dir, file), 'utf8').replace(/\r\n/g, '\n').split('\n')) {
+      const heading = line.match(/^###\s+(.+?)\s*$/);
+      if (heading) {
+        const body = heading[1].trim();
+        const bar = body.indexOf('|');
+        const cut = bar >= 0 ? bar : body.indexOf(' ');
+        const term = cut >= 0 ? body.slice(0, cut).trim() : body;
+        const reading = cut >= 0 ? body.slice(cut + 1).trim() : '';
+        current = groups.get(term) ?? { term, reading, etymologies: [], senses: [] };
+        if (!current.reading && reading) current.reading = reading;
+        groups.set(term, current);
+        continue;
+      }
+      if (!current) continue;
+      const etymology = line.match(/^-\s*어원\s*[:：]\s*(.+)$/);
+      if (etymology) current.etymologies.push(etymology[1].trim());
+      const sense = line.match(/^\d+\.\s+(.+)$/);
+      if (sense) {
+        const value = sense[1].replace(/^\[[^\]]+\]\s*/, '').trim();
+        if (value && !current.senses.includes(value)) current.senses.push(value);
+      }
+    }
   }
-  if (!entries.size) throw new Error(`No common words in ${path}`);
-  return Object.fromEntries(entries);
+  const out: Record<string, Vocab[]> = {};
+  for (const entry of groups.values()) {
+    if (!entry.senses.length) continue;
+    out[entry.term] = entry.senses.map((meaning) => ({
+      term: entry.term,
+      ipa: entry.reading,
+      meaning,
+      example: '',
+      translation: '',
+      etymology: entry.etymologies[0],
+    }));
+  }
+  if (!Object.keys(out).length) throw new Error(`No dictionary entries in ${dir}`);
+  return out;
 }
