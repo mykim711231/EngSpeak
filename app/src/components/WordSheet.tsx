@@ -1,7 +1,7 @@
 import { useEffect, useId, useMemo, useRef, useState, type KeyboardEvent } from 'react';
 import { createPortal } from 'react-dom';
 import { Link } from 'react-router-dom';
-import type { Lesson } from '../types/lesson';
+import type { Lesson, Vocab } from '../types/lesson';
 import { findAiGloss, type AiGloss } from '../lib/aiGlosses';
 import { lookupWordSenses, type WordSense } from '../lib/dictionary';
 import { createLexicon, findWord, wordKey } from '../lib/wordLookup';
@@ -75,7 +75,19 @@ export default function WordSheet({ lesson, selection, playingText, onPlay, onCl
   }
   const [main, ...others] = [...unique.values()];
   const term = main?.entry.term ?? local?.term ?? context?.words[context.index].text ?? '';
+  const reading = main?.entry.ipa?.trim() ? main.entry.ipa : local?.ipa ?? '';
   const hasDictionaryMeaning = Boolean(main?.entry.meaning.trim());
+
+  const localEntries = new Set<Vocab>(local ? [local, ...matchingLocal] : []);
+  const lessonSources = new Map<string, { id: string; vol: number; no: number }>();
+  let hasCommonSource = false;
+  for (const sense of main ? [main, ...others] : []) {
+    if (sense.lesson) lessonSources.set(sense.lesson.id, sense.lesson);
+    else if (localEntries.has(sense.entry)) lessonSources.set(lesson.id, { id: lesson.id, vol: lesson.vol, no: lesson.no });
+    else hasCommonSource = true;
+  }
+  const hasSource = lessonSources.size > 0 || hasCommonSource;
+  const related = main?.entry.related ?? [];
 
   useEffect(() => {
     const fallbackTerm = local?.term ?? context?.words[context.index].text ?? '';
@@ -110,16 +122,18 @@ export default function WordSheet({ lesson, selection, playingText, onPlay, onCl
     </button>
   );
 
-  const renderSense = ({ entry, lesson: source }: WordSense, first: boolean) => (
+  const renderSense = ({ entry }: WordSense, first: boolean) => (
     <div key={entry.meaning} className="space-y-2">
       {showIpa && !first && entry.ipa && entry.ipa !== main?.entry.ipa && <p className="text-sm text-slate-600">/{entry.ipa}/</p>}
       <p className="font-medium text-slate-900">{entry.meaning}</p>
-      {source && <p className="text-xs text-slate-600">다른 과의 용례 · <Link to={`/lesson/${source.id}`} onClick={onClose} className="font-medium text-brand underline">{source.vol}권 {source.no}과</Link></p>}
-      {first && !local && !source && <p className="text-xs text-slate-600">공통 단어장의 기본 뜻</p>}
-      {entry.example && <div className="space-y-1 rounded-xl bg-slate-50 p-3">
-        <p lang="en" className="font-en text-lg">{entry.example}</p>
-        <p className="text-sm text-slate-600">{entry.translation}</p>
-        {audioButton(entry.example, '예문')}
+      {entry.etymology?.trim() && <p className="text-xs text-slate-600">어원 · {entry.etymology}</p>}
+      {entry.example.trim() && <div className="space-y-1 rounded-xl bg-slate-50 p-3">
+        <div className="flex flex-wrap items-center gap-2">
+          {audioButton(entry.example, '예문')}
+          <p lang="en" className="font-en text-lg">{entry.example}</p>
+        </div>
+        {entry.exampleReading?.trim() && <p className="text-sm text-slate-600">{entry.exampleReading}</p>}
+        {entry.translation?.trim() && <p className="text-sm text-slate-600">{entry.translation}</p>}
       </div>}
     </div>
   );
@@ -128,13 +142,14 @@ export default function WordSheet({ lesson, selection, playingText, onPlay, onCl
         <div className="flex items-start justify-between gap-3">
           <div className="min-w-0">
             <h2 id={heading} className="text-sm font-semibold text-brand">단어장</h2>
-            <p lang="en" className="mt-1 break-words font-en text-2xl font-semibold text-slate-900">{term}</p>
-            {showIpa && main?.entry.ipa && <p className="mt-1 text-sm text-slate-600">/{main.entry.ipa}/</p>}
+            <div className="mt-1 flex flex-wrap items-center gap-2">
+              {term && audioButton(term, '발음', true)}
+              <p lang="en" className="break-words font-en text-2xl font-semibold text-slate-900">{term}</p>
+              {showIpa && reading && <p className="text-sm text-slate-600">/{reading}/</p>}
+            </div>
           </div>
           <button ref={closeButton} type="button" onClick={onClose} className="shrink-0 rounded-full border border-slate-200 px-4 py-2 text-sm font-medium">닫기</button>
         </div>
-
-        {audioButton(term, '발음', true)}
 
         {main ? renderSense(main, true) : aiGloss.status === 'ready' && aiGloss.entry ? (
           <div className="space-y-2">
@@ -158,6 +173,25 @@ export default function WordSheet({ lesson, selection, playingText, onPlay, onCl
         )}
         {main && !local && main.lesson && (
           <p className="text-xs text-slate-600">다른 과의 뜻은 현재 문장의 쓰임과 다를 수 있어요.</p>
+        )}
+        {hasSource && (
+          <div className="space-y-1">
+            <h3 className="text-sm font-semibold text-brand">출처</h3>
+            <ul className="space-y-0.5 text-xs text-slate-600">
+              {[...lessonSources.values()].map(({ id, vol, no }) => (
+                <li key={id}>· <Link to={`/lesson/${id}`} onClick={onClose} className="font-medium text-brand underline">{vol}권 {no}과</Link></li>
+              ))}
+              {hasCommonSource && <li>· 회화 공통 단어장</li>}
+            </ul>
+          </div>
+        )}
+        {related.length > 0 && (
+          <div className="space-y-1">
+            <h3 className="text-sm font-semibold text-brand">관련 어휘</h3>
+            <ul className="space-y-0.5 text-sm text-slate-700">
+              {related.map((item) => <li key={`${item.entryId}-${item.relation}`}>{item.note ?? item.entryId}</li>)}
+            </ul>
+          </div>
         )}
       </section>
   );
