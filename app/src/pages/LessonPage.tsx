@@ -51,7 +51,7 @@ export default function LessonPage() {
   const [tab, setTab] = useState<Tab>(initialTab);
   const [loadedGroups, setLoadedGroups] = useState<{ id: string; groups: VocabularyGroup[] } | null>(null);
   const [playing, setPlaying] = useState<Playback | null>(null);
-  const [listeningDone, setListeningDone] = useState(false);
+  const [listeningDone, setListeningDone] = useState<'guided' | 'once' | null>(null);
   const [koreanUnavailable, setKoreanUnavailable] = useState(false);
   const [word, setWord] = useState<WordSelection | null>(null);
   const session = useRef<AbortController | null>(null);
@@ -75,6 +75,7 @@ export default function LessonPage() {
   const showKorean = stage?.showKo ?? settings.showKo;
   const playbackKey = playing?.sequence ? `${playing.kind}-${playing.idx}` : '';
   const follow = usePlaybackFollow(playbackKey, `${id}:${tab}`, !!lesson);
+  useEffect(() => { if (listeningDone) window.scrollTo({ top: 0, behavior: 'instant' }); }, [listeningDone]);
 
   useEffect(() => { void loadMeta().then(setMeta); }, []);
   const loaded = loadedGroups?.id === id;
@@ -97,7 +98,7 @@ export default function LessonPage() {
   useEffect(() => {
     setTab(initialTab);
     setPlaying(null);
-    setListeningDone(false);
+    setListeningDone(null);
     setKoreanUnavailable(false);
     setWord(null);
     return () => { checkpoint.current = null; cancel(); };
@@ -117,7 +118,7 @@ export default function LessonPage() {
     checkpoint.current = null;
     cancel();
     setPlaying(null);
-    setListeningDone(false);
+    setListeningDone(null);
     setKoreanUnavailable(false);
   };
 
@@ -163,7 +164,7 @@ export default function LessonPage() {
           await playbackDelay(pass?.shadow ? Math.max(1200, Date.now() - started) : 350, signal);
         }
       }
-      if (guided && !signal.aborted) setListeningDone(true);
+      if (!signal.aborted) setListeningDone(guided ? 'guided' : 'once');
     } finally {
       if (!signal.aborted) { session.current = null; checkpoint.current = null; setPlaying(null); }
     }
@@ -286,7 +287,7 @@ export default function LessonPage() {
           </span>
         )}
       </div>
-      {listeningDone && <p role="status" className="text-sm text-brand">{LISTENING_STAGES.length}단계 학습 듣기를 마쳤어요. 기존 표시 설정으로 돌아왔어요.</p>}
+      {listeningDone === 'guided' && <p role="status" className="text-sm text-brand">{LISTENING_STAGES.length}단계 학습 듣기를 마쳤어요. 기존 표시 설정으로 돌아왔어요.</p>}
       {koreanUnavailable && (
         <p role="status" className="text-xs text-slate-600">한국어 음성을 재생할 수 없어 영어로 이어서 듣고 있어요. <Link to="/settings#korean-voice-settings" className="font-semibold text-brand underline">한국어 음성 확인</Link></p>
       )}
