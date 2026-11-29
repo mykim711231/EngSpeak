@@ -3,7 +3,7 @@ import { onPlaybackExit, playbackDelay } from '../lib/playbackLifecycle';
 import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom';
 import { loadLesson, loadMeta, loadVocabularyGroups } from '../lib/contentLoader';
 import { lessonDialogues } from '../lib/lessonDialogues';
-import { LISTENING_TARGETS, parseListeningTarget, type ListeningTarget } from '../lib/listeningTargets';
+import { LESSON_TABS, parseLessonTab, parseListeningTarget, type LessonTab } from '../lib/listeningTargets';
 import type { ExpressionKind } from '../lib/expressionSearch';
 import { usePlaybackFollow } from '../hooks/usePlaybackFollow';
 import { sentenceMarkId } from '../lib/sentenceMarks';
@@ -16,9 +16,9 @@ import SentenceMarkButton from '../components/SentenceMarkButton';
 import WordSheet from '../components/WordSheet';
 import WordText, { type WordSelection } from '../components/WordText';
 
-type Tab = ListeningTarget;
-const TABS = LISTENING_TARGETS.map(([key]) => key);
-const TAB_NAMES = Object.fromEntries(LISTENING_TARGETS) as Record<Tab, string>;
+type Tab = LessonTab;
+const TABS = LESSON_TABS.map(([key]) => key);
+const TAB_NAMES = Object.fromEntries(LESSON_TABS) as Record<Tab, string>;
 const chip = (on: boolean, padding = 'px-3') => `rounded-full border ${padding} py-1.5 text-sm font-semibold ${on ? 'border-brand bg-brand text-white' : 'border-slate-200 bg-white text-slate-600'}`;
 const LISTENING_STAGES: { label: string; showEn: boolean; showKo: boolean; shadow?: boolean; recall?: boolean }[] = [
   { label: '영어와 뜻 보기', showEn: true, showKo: true },
@@ -46,7 +46,7 @@ export default function LessonPage() {
   const dialogues = useMemo(() => lesson?.id === id ? lessonDialogues(lesson) : undefined, [id, lesson]);
   const placement = focusMatch && dialogues?.placements.get(focusMatch[0]);
   const focus = placement?.key ?? focusMatch?.[0];
-  const initialTab = placement?.tab ?? parseListeningTarget(focusMatch?.[1] ?? params.get('tab'));
+  const initialTab = placement?.tab ?? parseLessonTab(focusMatch?.[1] ?? params.get('tab'));
   const [meta, setMeta] = useState<LessonMeta[]>([]);
   const [tab, setTab] = useState<Tab>(initialTab);
   const [loadedGroups, setLoadedGroups] = useState<{ id: string; groups: VocabularyGroup[] } | null>(null);
@@ -186,7 +186,7 @@ export default function LessonPage() {
   }, [meta, id]);
 
 
-  if (focus?.startsWith('practice-')) return <Navigate to={`/lesson/${id}/practice?focus=${focus}`} replace />;
+  if (focus?.startsWith('practice-')) return <Navigate to={`/study?id=${encodeURIComponent(id)}`} replace />;
   if (lesson === undefined) return <main className="p-4">불러오는 중…</main>;
   if (lesson === null) return <main className="p-4">과를 찾을 수 없습니다. <Link to="/path" className="text-brand">목록으로</Link></main>;
 
@@ -267,10 +267,10 @@ export default function LessonPage() {
       </header>
 
       <div ref={follow.controlsRef} role="group" aria-label="학습 도구" className="sticky z-20 flex flex-wrap items-center gap-2 bg-paper py-1">
-        <Link to={`/daily?id=${lesson.id}&source=${tab}`} className="inline-flex items-center gap-1 whitespace-nowrap rounded-full border border-brand bg-brand px-2 py-1.5 text-sm font-semibold text-white">
+        <Link to={`/daily?id=${lesson.id}&source=${parseListeningTarget(tab)}`} className="inline-flex items-center gap-1 whitespace-nowrap rounded-full border border-brand bg-brand px-2 py-1.5 text-sm font-semibold text-white">
           <Icon name="timer" size={14} /> 10분 데일리
         </Link>
-        <Link to={`/mastery?id=${lesson.id}&source=${tab}`} className="inline-flex items-center gap-1 whitespace-nowrap rounded-full border border-brand px-2 py-1.5 text-sm font-semibold text-brand">
+        <Link to={`/mastery?id=${lesson.id}&source=${parseListeningTarget(tab)}`} className="inline-flex items-center gap-1 whitespace-nowrap rounded-full border border-brand px-2 py-1.5 text-sm font-semibold text-brand">
           <Icon name="target" size={14} /> 심화 학습
         </Link>
         <button type="button" onClick={() => playCurrent(true)} className={`${chip(!!stage, 'px-2')} whitespace-nowrap`} aria-pressed={!!stage} disabled={!lines.length}>

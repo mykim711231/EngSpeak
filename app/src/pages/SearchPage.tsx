@@ -104,7 +104,7 @@ export default function SearchPage() {
               <ul className="space-y-2">
                 {results.expressions.slice(0, limit).map(({ lesson, entry }) => (
                   <li key={`${lesson.id}-${entry.en}`}>
-                    <Link to={`/lesson/${lesson.id}${entry.kind === 'practice' ? '/practice' : ''}?focus=${entry.kind}-${entry.index}`} className="card block !p-3">
+                    <Link to={`/lesson/${lesson.id}?focus=${entry.kind}-${entry.index}`} className="card block !p-3">
                       <p className="text-xs text-slate-500">{lesson.vol}권 {lesson.no}과 · {lesson.titleKo} · {EXPRESSION_LABELS[entry.kind]}</p>
                       <p lang="en" className="mt-1 font-en text-lg leading-snug">{entry.en}</p>
                       {entry.ko && <p className="mt-1 text-sm text-slate-600">{entry.ko}</p>}

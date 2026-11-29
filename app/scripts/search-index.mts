@@ -7,10 +7,6 @@ export function toSearchLesson(lesson) {
     dialog.turns.forEach((turn, index) => expressions.push({ kind: dialog.kind, index, en: turn.chunks.join(' '), ko: turn.ko }));
   }
   lesson.vocab.forEach((word, index) => expressions.push({ kind: 'vocab', index, en: word.term, ko: word.meaning }));
-  lesson.roleplays.forEach((role, index) => {
-    expressions.push({ kind: 'practice', index, en: role.partner, ko: '' });
-    expressions.push({ kind: 'practice', index, en: role.example, ko: '' });
-  });
   return {
     id: lesson.id,
     vol: lesson.vol,

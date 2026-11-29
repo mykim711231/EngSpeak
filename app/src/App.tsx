@@ -1,11 +1,10 @@
 import { useEffect } from 'react';
-import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
+import { Navigate, Route, Routes, useLocation, useParams } from 'react-router-dom';
 import TopBar from './components/TopBar';
 import BottomNav from './components/BottomNav';
 import HomePage from './pages/HomePage';
 import PathPage from './pages/PathPage';
 import LessonPage from './pages/LessonPage';
-import PracticePage from './pages/PracticePage';
 import DailyPage from './pages/DailyPage';
 import MasteryPage from './pages/MasteryPage';
 import ReviewPage from './pages/ReviewPage';
@@ -22,6 +21,11 @@ import OfflineStatus from './components/OfflineStatus';
 import { BasicModeNotice, BasicModeUnavailable } from './components/BasicMode';
 import { isBasicMode } from './lib/compatibility';
 import { useSettingsStore } from './stores/useSettingsStore';
+
+function PracticeRedirect() {
+  const { id } = useParams();
+  return <Navigate to={id ? '/study?id=' + encodeURIComponent(id) : '/study'} replace />;
+}
 
 export default function App() {
   const fontSize = useSettingsStore((s) => s.fontSize);
@@ -73,7 +77,7 @@ export default function App() {
         <Route path="/onboarding" element={<Navigate to="/" replace />} />
         <Route path="/path" element={<PathPage />} />
         <Route path="/lesson/:id" element={<LessonPage />} />
-        <Route path="/lesson/:id/practice" element={<PracticePage />} />
+        <Route path="/lesson/:id/practice" element={<PracticeRedirect />} />
         <Route path="/daily" element={basic ? <BasicModeUnavailable feature="10분 데일리" /> : <DailyPage />} />
         <Route path="/mastery" element={basic ? <BasicModeUnavailable feature="심화 학습" /> : <MasteryPage />} />
         <Route path="/lesson/:id/mastery" element={basic ? <BasicModeUnavailable feature="심화 학습" /> : <MasteryPage />} />

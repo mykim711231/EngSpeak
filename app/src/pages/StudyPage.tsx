@@ -50,12 +50,6 @@ export default function StudyPage() {
         <Icon name="chevronRight" size={18} className="text-slate-400" />
       </Link>
 
-      <Link to={sel ? `/lesson/${sel}/practice` : '/path'} className={card}>
-        <Icon name="repeat" size={26} className="text-brand flex-none" />
-        <span className="min-w-0 flex-1"><b className="block">복습 · 듣고 답하기</b><span className="block text-xs text-slate-500">과별 복습 문제를 풀고 상대 대사에 답해요.</span></span>
-        <Icon name="chevronRight" size={18} className="text-slate-400" />
-      </Link>
-
       <Link to="/review" className={card}>
         <Icon name="repeat" size={26} className="text-brand flex-none" />
         <span className="min-w-0 flex-1"><b className="block">심화 학습 복습{reviewCount ? ` (${reviewCount})` : ''}</b><span className="block text-xs text-slate-500">심화 학습 오답과 이해도를 표시한 문장</span></span>
@@ -64,7 +58,7 @@ export default function StudyPage() {
 
       <Link to={`/passive?source=${target}${sel ? `&id=${sel}` : ''}`} className={card}>
         <Icon name="headphones" size={26} className="text-brand flex-none" />
-        <span className="min-w-0 flex-1"><b className="block">편하게 듣기</b><span className="block text-xs text-slate-500">모든 과의 대화와 단어를 반복·연속·랜덤으로 들어요</span></span>
+        <span className="min-w-0 flex-1"><b className="block">편하게 듣기</b><span className="block text-xs text-slate-500">모든 과의 대화를 반복·연속·랜덤으로 들어요</span></span>
         <Icon name="chevronRight" size={18} className="text-slate-400" />
       </Link>
 

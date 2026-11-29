@@ -7,9 +7,8 @@ import { useProgressStore } from '../stores/useProgressStore';
 import { useReviewStore } from '../stores/useReviewStore';
 import { useSettingsStore } from '../stores/useSettingsStore';
 import type { Lesson } from '../types/lesson';
-import { useListeningLines } from '../hooks/useListeningLines';
 import { useListeningTarget } from '../hooks/useListeningTarget';
-import { LISTENING_TARGETS, targetLines,  type ListeningItem, type ListeningTarget } from '../lib/listeningTargets';
+import { LISTENING_TARGETS, targetLines, type ListeningItem, type ListeningTarget } from '../lib/listeningTargets';
 import ListeningTargetSelector from '../components/ListeningTargetSelector';
 import Icon from '../components/Icon';
 import ShadowPractice from '../components/ShadowPractice';
@@ -54,7 +53,7 @@ export default function MasteryPage() {
     return () => { active = false; stopSpeak(); };
   }, [id, reset]);
 
-  const turns = useListeningLines(lesson, target);
+  const turns = useMemo(() => lesson ? targetLines(lesson, target) : [], [lesson, target]);
   const targetLabel = LISTENING_TARGETS.find(([value]) => value === target)?.[1];
 
   const changeTarget = (next: ListeningTarget) => {
@@ -97,8 +96,8 @@ export default function MasteryPage() {
         </label>
       </div>
 
-      <ListeningTargetSelector value={target} onChange={changeTarget} enabled={(value) => value === 'memory' || targetLines(lesson, value).length > 0} />
-      <p className="text-xs text-slate-500">{targetLabel} · {turns.length}{target === 'vocab' || target === 'memory' ? '항목' : '문장'}</p>
+      <ListeningTargetSelector value={target} onChange={changeTarget} enabled={(value) => targetLines(lesson, value).length > 0} />
+      <p className="text-xs text-slate-500">{targetLabel} · {turns.length}문장</p>
 
       <ol className="grid grid-cols-3 gap-1" aria-label="진행 단계">
         {STAGES.map((s, i) => (

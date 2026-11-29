@@ -2,12 +2,12 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { onPlaybackExit, playbackDelay } from '../lib/playbackLifecycle';
 import { Link, useSearchParams } from 'react-router-dom';
 import { loadLesson, loadMeta } from '../lib/contentLoader';
-import { loadListeningMemory } from '../hooks/useListeningLines';
 import { useListeningTarget } from '../hooks/useListeningTarget';
-import { LISTENING_TARGETS, targetLines,  type ListeningTarget } from '../lib/listeningTargets';
+import { targetLines, type ListeningTarget } from '../lib/listeningTargets';
 import { speakAsync, speakKorean, stopSpeak } from '../lib/tts';
 import { useSettingsStore } from '../stores/useSettingsStore';
 import type { LessonMeta } from '../types/lesson';
+import ListeningTargetSelector from '../components/ListeningTargetSelector';
 import Icon from '../components/Icon';
 
 type Mode = 'one' | 'all' | 'shuffle';
@@ -82,9 +82,7 @@ export default function PassivePage() {
       if (!lesson || !m || signal.aborted) break;
       setCur(id);
       setVol(m.vol);
-      const memory = target === 'memory' ? await loadListeningMemory(id) : undefined;
-      if (signal.aborted) return;
-      const lines = targetLines(lesson, target, memory);
+      const lines = targetLines(lesson, target);
       const position = checkpoint.current;
       const offset = position?.id === id && position.selection === target ? position.index : 0;
       for (let index = offset; index < lines.length; index++) {
@@ -118,16 +116,8 @@ export default function PassivePage() {
   return (
     <main className="p-4 pb-28 space-y-4">
       <h1 className="inline-flex items-center gap-2 text-xl font-bold"><Icon name="headphones" size={22} className="text-brand" /> 편하게 듣기</h1>
-      <div role="group" aria-label="학습 대상" className="grid grid-cols-2 gap-2">
-        <p className="col-span-2 text-sm font-semibold">학습 대상</p>
-        {LISTENING_TARGETS.map(([k, label]) => (
-          <button key={k} type="button" aria-pressed={target === k} onClick={() => changeTarget(k)}
-            className={`flex-1 rounded-full border px-3 py-2 text-sm font-semibold ${target === k ? 'border-brand bg-brand text-white' : 'border-slate-200 bg-white text-slate-600'}`}>
-            {label}
-          </button>
-        ))}
-      </div>
-      <p className="text-sm text-slate-600">선택한 대화나 단어를 반복·순차·랜덤으로 들어요. 화면을 켜 둔 상태에서 사용해 주세요.</p>
+      <ListeningTargetSelector value={target} onChange={changeTarget} />
+      <p className="text-sm text-slate-600">선택한 대화를 반복·순차·랜덤으로 들어요. 화면을 켜 둔 상태에서 사용해 주세요.</p>
 
       <div className="flex flex-wrap gap-2" role="radiogroup" aria-label="반복 모드">
         {MODES.map((m) => (

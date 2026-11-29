@@ -2,9 +2,8 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { onPlaybackExit, playbackDelay } from '../lib/playbackLifecycle';
 import { Link, useSearchParams } from 'react-router-dom';
 import { loadLesson, loadMeta } from '../lib/contentLoader';
-import { useListeningLines } from '../hooks/useListeningLines';
 import { useListeningTarget } from '../hooks/useListeningTarget';
-import { LISTENING_TARGETS,  type ListeningTarget } from '../lib/listeningTargets';
+import { LISTENING_TARGETS, targetLines, type ListeningTarget } from '../lib/listeningTargets';
 import ListeningTargetSelector from '../components/ListeningTargetSelector';
 import { speakAsync, speakKorean, stopSpeak } from '../lib/tts';
 import { today, useProgressStore } from '../stores/useProgressStore';
@@ -57,7 +56,7 @@ export default function DailyPage() {
     return () => { active = false; };
   }, [curId]);
 
-  const lines = useListeningLines(lesson, target);
+  const lines = useMemo(() => lesson ? targetLines(lesson, target) : [], [lesson, target]);
 
   const timerRef = useRef<number>();
   const playbackRef = useRef<AbortController>();
@@ -172,7 +171,7 @@ export default function DailyPage() {
       </div>
 
       <ListeningTargetSelector value={target} onChange={changeTarget} />
-      <p className="text-xs text-slate-500">{targetLabel} · {lines.length}{target === 'vocab' || target === 'memory' ? '항목' : '문장'} {isDone ? '· 오늘 완료' : ''}</p>
+      <p className="text-xs text-slate-500">{targetLabel} · {lines.length}문장 {isDone ? '· 오늘 완료' : ''}</p>
 
       {state === 'idle' && (
         <section className="space-y-3">

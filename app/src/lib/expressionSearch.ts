@@ -4,7 +4,6 @@ export const EXPRESSION_LABELS = {
   basic: '기본 대화',
   applied: '응용 대화',
   vocab: '단어',
-  practice: '역할 연습',
 } as const;
 
 export type ExpressionKind = keyof typeof EXPRESSION_LABELS;
@@ -17,7 +16,7 @@ type SearchLesson = {
   titleEn: string;
   keywords: string;
   goal: string;
-  expressions: Expression[];
+  expressions: (Expression | (Omit<Expression, 'kind'> & { kind: 'practice' }))[];
 };
 
 type PreparedText = { text: string; compact: string };
@@ -46,7 +45,7 @@ const TOPICS = [
   },
 ];
 
-const PRIORITY: Record<ExpressionKind, number> = { required: 4, expanded: 3, basic: 2, applied: 2, vocab: 3, practice: 1 };
+const PRIORITY: Record<ExpressionKind, number> = { required: 4, expanded: 3, basic: 2, applied: 2, vocab: 3 };
 
 function prepare(value: string): PreparedText {
   const normalized = value.normalize('NFKC').toLowerCase().replace(/[’ʼ]/gu, "'");
@@ -82,7 +81,9 @@ export function prepareSearchIndex(lessons: SearchLesson[]): PreparedLesson[] {
     titles: [prepare(lesson.titleKo), prepare(lesson.titleEn)],
     keywords: lesson.keywords.split(/[,、·]/u).map(prepare),
     goal: prepare(lesson.goal),
-    expressions: lesson.expressions.map((entry) => ({ entry, english: prepare(entry.en), korean: prepare(entry.ko) })),
+    expressions: lesson.expressions
+      .filter((entry): entry is Expression => entry.kind !== 'practice')
+      .map((entry) => ({ entry, english: prepare(entry.en), korean: prepare(entry.ko) })),
   }));
 }
 

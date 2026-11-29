@@ -86,7 +86,7 @@ function ReviewRun({ mode, items }: { mode: ReviewMode; items: ReviewItem[] }) {
     let active = true;
     void loadLesson(current.lessonId).then((lesson) => {
       if (!active) return;
-      const pool = lesson ? [...targetLines(lesson, 'basic'), ...targetLines(lesson, 'applied')] : items;
+      const pool = lesson ? targetLines(lesson, 'combined') : items;
       const other = [...new Set(pool.map((line) => englishAnswer ? line.en : line.ko))].filter((text) => text.trim() && text !== answer).slice(0, 3);
       const position = Math.floor(Math.random() * (other.length + 1));
       other.splice(position, 0, answer);
