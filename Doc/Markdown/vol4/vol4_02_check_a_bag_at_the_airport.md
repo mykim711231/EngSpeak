@@ -48,7 +48,7 @@ A는 항공사 체크인 직원이고 B는 여행 가방 한 개를 부칩니다
 - Here's your baggage receipt.
   - 여기 수하물 접수표입니다.
 - It's two pounds over the limit.
-  - 제한보다 이 파운드 무거워요.
+  - 제한보다 2파운드 무거워요.
 - Can I move something to my carry-on?
   - 기내 가방으로 일부 짐을 옮겨도 될까요?
 - Could you weigh it again?
@@ -119,14 +119,14 @@ A는 항공사 체크인 직원이고 B는 여행 가방 한 개를 부칩니다
 - 발음 (미국식 IPA) · /paʊndz/
 - 뜻 · 여러 파운드의 무게
 - 예문 · It's two pounds over the limit.
-- 번역 · 제한보다 이 파운드 무거워요.
+- 번역 · 제한보다 2파운드 무거워요.
 
 ### over the limit
 
 - 발음 (미국식 IPA) · /ˈoʊ.vɚ ðə ˈlɪm.ɪt/
 - 뜻 · 제한을 넘은
 - 예문 · It's two pounds over the limit.
-- 번역 · 제한보다 이 파운드 무거워요.
+- 번역 · 제한보다 2파운드 무거워요.
 
 ### carry-on
 
@@ -151,7 +151,7 @@ A는 항공사 체크인 직원이고 B는 여행 가방 한 개를 부칩니다
 B가 부칠 가방이 무게 제한을 조금 넘습니다. 직원에게 진행 방법을 확인합니다.
 
 - **A** It's two pounds over the limit.
-  - 제한보다 이 파운드 무거워요.
+  - 제한보다 2파운드 무거워요.
 - **B** Can I move something to my carry-on?
   - 기내 가방으로 일부 짐을 옮겨도 될까요?
 - **A** You can repack it over there. Ask us if you're unsure about an item.

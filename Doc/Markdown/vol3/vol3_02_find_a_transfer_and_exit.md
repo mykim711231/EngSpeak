@@ -48,7 +48,7 @@ B는 박물관에 가려고 역 직원 A에게 갈아타는 곳과 나올 출구
 - Take the train toward River Park.
   - 리버 파크 방향 열차를 타세요.
 - Is Exit Two open?
-  - 이 번 출구는 열려 있나요?
+  - 2번 출구는 열려 있나요?
 - Exit Two is closed today.
   - 오늘 이 번 출구는 닫혀 있어요.
 - Follow the signs for Exit Four.
@@ -106,7 +106,7 @@ B는 박물관에 가려고 역 직원 A에게 갈아타는 곳과 나올 출구
 - 발음 (미국식 IPA) · /ˈeɡ.zɪt/
 - 뜻 · 밖으로 나오는 출구
 - 예문 · Is Exit Two open?
-- 번역 · 이 번 출구는 열려 있나요?
+- 번역 · 2번 출구는 열려 있나요?
 
 ### museum
 
@@ -120,7 +120,7 @@ B는 박물관에 가려고 역 직원 A에게 갈아타는 곳과 나올 출구
 - 발음 (미국식 IPA) · /ˈoʊ.pən/
 - 뜻 · 사용하도록 열려 있는
 - 예문 · Is Exit Two open?
-- 번역 · 이 번 출구는 열려 있나요?
+- 번역 · 2번 출구는 열려 있나요?
 
 ### closed
 
@@ -154,7 +154,7 @@ B는 박물관에 가려고 역 직원 A에게 갈아타는 곳과 나올 출구
 - **A** Can I help you?
   - 도와드릴까요?
 - **B** Is Exit Two open?
-  - 이 번 출구는 열려 있나요?
+  - 2번 출구는 열려 있나요?
 - **A** Exit Two is closed today.
   - 오늘 이 번 출구는 닫혀 있어요.
 - **B** Which exit should I take for the museum?

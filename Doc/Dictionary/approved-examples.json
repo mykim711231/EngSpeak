@@ -8,8 +8,8 @@
     "candidates": "reports/wordbook/candidates/EngSpeak.json"
   },
   "counts": {
-    "approvedTasks": 710,
-    "entries": 710
+    "approvedTasks": 701,
+    "entries": 701
   },
   "entries": [
     {
@@ -845,33 +845,6 @@
         "field": "example",
         "candidateRef": "reports/wordbook/review/EngSpeak.json#engspeak:group:vol1-11:보충-표현:what-time-works-for-you#0",
         "reviewId": "engspeak:group:vol1-11:보충-표현:what-time-works-for-you",
-        "candidateIndex": 0,
-        "note": " | user approved; not language-expert verified"
-      }
-    },
-    {
-      "entryId": "group:vol1-12:보충-표현:go-ahead-without-me",
-      "taskId": "engspeak:group:vol1-12:보충-표현:go-ahead-without-me:example",
-      "app": "EngSpeak",
-      "lang": "en",
-      "headword": "Go ahead without me.",
-      "term": "Go ahead without me.",
-      "sourceRef": "vocabulary-groups:vol1-12:보충 표현",
-      "example": "Go ahead without me.",
-      "translation": "저 먼저 기다리지 말고 시작하세요.",
-      "source": {
-        "lessonId": "vol1-12",
-        "field": "vocab.example",
-        "index": 6
-      },
-      "match": "exact",
-      "provenance": {
-        "approvalType": "product_owner",
-        "reviewer": "user",
-        "status": "approved",
-        "field": "example",
-        "candidateRef": "reports/wordbook/review/EngSpeak.json#engspeak:group:vol1-12:보충-표현:go-ahead-without-me#0",
-        "reviewId": "engspeak:group:vol1-12:보충-표현:go-ahead-without-me",
         "candidateIndex": 0,
         "note": " | user approved; not language-expert verified"
       }
@@ -7681,33 +7654,6 @@
       }
     },
     {
-      "entryId": "group:vol2-17:환불-방식과-기한:store-credit",
-      "taskId": "engspeak:group:vol2-17:환불-방식과-기한:store-credit:example",
-      "app": "EngSpeak",
-      "lang": "en",
-      "headword": "store credit",
-      "term": "store credit",
-      "sourceRef": "vocabulary-groups:vol2-17:환불 방식과 기한",
-      "example": "I can offer store credit.",
-      "translation": "매장에서 다시 쓸 수 있는 금액으로 돌려드릴 수 있어요.",
-      "source": {
-        "lessonId": "vol2-17",
-        "field": "phrases",
-        "index": 8
-      },
-      "match": "exact",
-      "provenance": {
-        "approvalType": "product_owner",
-        "reviewer": "user",
-        "status": "approved",
-        "field": "example",
-        "candidateRef": "reports/wordbook/review/EngSpeak.json#engspeak:group:vol2-17:환불-방식과-기한:store-credit#0",
-        "reviewId": "engspeak:group:vol2-17:환불-방식과-기한:store-credit",
-        "candidateIndex": 0,
-        "note": " | user approved; not language-expert verified"
-      }
-    },
-    {
       "entryId": "group:vol2-18:보충-표현:i'll-send-it-to-you-by-email",
       "taskId": "engspeak:group:vol2-18:보충-표현:i'll-send-it-to-you-by-email:example",
       "app": "EngSpeak",
@@ -8869,33 +8815,6 @@
       }
     },
     {
-      "entryId": "group:vol3-12:보충-표현:the-pin-is-at-the-back-of-the-building",
-      "taskId": "engspeak:group:vol3-12:보충-표현:the-pin-is-at-the-back-of-the-building:example",
-      "app": "EngSpeak",
-      "lang": "en",
-      "headword": "The pin is at the back of the building.",
-      "term": "The pin is at the back of the building.",
-      "sourceRef": "vocabulary-groups:vol3-12:보충 표현",
-      "example": "The pin is at the back of the building.",
-      "translation": "핀이 건물 뒤편을 가리키고 있어요.",
-      "source": {
-        "lessonId": "vol3-12",
-        "field": "phrases",
-        "index": 6
-      },
-      "match": "exact",
-      "provenance": {
-        "approvalType": "product_owner",
-        "reviewer": "user",
-        "status": "approved",
-        "field": "example",
-        "candidateRef": "reports/wordbook/review/EngSpeak.json#engspeak:group:vol3-12:보충-표현:the-pin-is-at-the-back-of-the-building#0",
-        "reviewId": "engspeak:group:vol3-12:보충-표현:the-pin-is-at-the-back-of-the-building",
-        "candidateIndex": 0,
-        "note": " | user approved; not language-expert verified"
-      }
-    },
-    {
       "entryId": "group:vol3-13:보충-표현:could-you-print-it-for-me",
       "taskId": "engspeak:group:vol3-13:보충-표현:could-you-print-it-for-me:example",
       "app": "EngSpeak",
@@ -9134,33 +9053,6 @@
         "field": "example",
         "candidateRef": "reports/wordbook/review/EngSpeak.json#engspeak:group:vol3-15:보충-표현:they're-with-the-first-aid-supplies#0",
         "reviewId": "engspeak:group:vol3-15:보충-표현:they're-with-the-first-aid-supplies",
-        "candidateIndex": 0,
-        "note": " | user approved; not language-expert verified"
-      }
-    },
-    {
-      "entryId": "group:vol3-16:보충-표현:how-much-should-i-take-off",
-      "taskId": "engspeak:group:vol3-16:보충-표현:how-much-should-i-take-off:example",
-      "app": "EngSpeak",
-      "lang": "en",
-      "headword": "How much should I take off?",
-      "term": "How much should I take off?",
-      "sourceRef": "vocabulary-groups:vol3-16:보충 표현",
-      "example": "How much should I take off?",
-      "translation": "얼마나 자를까요?",
-      "source": {
-        "lessonId": "vol3-16",
-        "field": "phrases",
-        "index": 4
-      },
-      "match": "exact",
-      "provenance": {
-        "approvalType": "product_owner",
-        "reviewer": "user",
-        "status": "approved",
-        "field": "example",
-        "candidateRef": "reports/wordbook/review/EngSpeak.json#engspeak:group:vol3-16:보충-표현:how-much-should-i-take-off#0",
-        "reviewId": "engspeak:group:vol3-16:보충-표현:how-much-should-i-take-off",
         "candidateIndex": 0,
         "note": " | user approved; not language-expert verified"
       }
@@ -11402,33 +11294,6 @@
         "field": "example",
         "candidateRef": "reports/wordbook/review/EngSpeak.json#engspeak:group:vol5-04:보충-표현:i'll-add-that-to-the-repair-list#0",
         "reviewId": "engspeak:group:vol5-04:보충-표현:i'll-add-that-to-the-repair-list",
-        "candidateIndex": 0,
-        "note": " | user approved; not language-expert verified"
-      }
-    },
-    {
-      "entryId": "group:vol5-04:보충-표현:is-there-anything-else",
-      "taskId": "engspeak:group:vol5-04:보충-표현:is-there-anything-else:example",
-      "app": "EngSpeak",
-      "lang": "en",
-      "headword": "Is there anything else?",
-      "term": "Is there anything else?",
-      "sourceRef": "vocabulary-groups:vol5-04:보충 표현",
-      "example": "Is there anything else?",
-      "translation": "또 다른 곳이 있나요?",
-      "source": {
-        "lessonId": "vol5-04",
-        "field": "phrases",
-        "index": 5
-      },
-      "match": "exact",
-      "provenance": {
-        "approvalType": "product_owner",
-        "reviewer": "user",
-        "status": "approved",
-        "field": "example",
-        "candidateRef": "reports/wordbook/review/EngSpeak.json#engspeak:group:vol5-04:보충-표현:is-there-anything-else#0",
-        "reviewId": "engspeak:group:vol5-04:보충-표현:is-there-anything-else",
         "candidateIndex": 0,
         "note": " | user approved; not language-expert verified"
       }
@@ -13864,33 +13729,6 @@
       }
     },
     {
-      "entryId": "group:vol6-14:보충-표현:i'm-not-actually",
-      "taskId": "engspeak:group:vol6-14:보충-표현:i'm-not-actually:example",
-      "app": "EngSpeak",
-      "lang": "en",
-      "headword": "I'm not, actually.",
-      "term": "I'm not, actually.",
-      "sourceRef": "vocabulary-groups:vol6-14:보충 표현",
-      "example": "I'm not, actually.",
-      "translation": "아니에요, 사실.",
-      "source": {
-        "lessonId": "vol6-14",
-        "field": "phrases",
-        "index": 5
-      },
-      "match": "exact",
-      "provenance": {
-        "approvalType": "product_owner",
-        "reviewer": "user",
-        "status": "approved",
-        "field": "example",
-        "candidateRef": "reports/wordbook/review/EngSpeak.json#engspeak:group:vol6-14:보충-표현:i'm-not-actually#0",
-        "reviewId": "engspeak:group:vol6-14:보충-표현:i'm-not-actually",
-        "candidateIndex": 0,
-        "note": " | user approved; not language-expert verified"
-      }
-    },
-    {
       "entryId": "group:vol6-15:보충-표현:i-had-to-scramble-to-find-movers-at-the-last-minute",
       "taskId": "engspeak:group:vol6-15:보충-표현:i-had-to-scramble-to-find-movers-at-the-last-minute:example",
       "app": "EngSpeak",
@@ -14129,33 +13967,6 @@
         "field": "example",
         "candidateRef": "reports/wordbook/review/EngSpeak.json#engspeak:group:vol6-17:보충-표현:those-bags-look-heavy#0",
         "reviewId": "engspeak:group:vol6-17:보충-표현:those-bags-look-heavy",
-        "candidateIndex": 0,
-        "note": " | user approved; not language-expert verified"
-      }
-    },
-    {
-      "entryId": "group:vol6-18:보충-표현:i've-been-a-little-frustrated",
-      "taskId": "engspeak:group:vol6-18:보충-표현:i've-been-a-little-frustrated:example",
-      "app": "EngSpeak",
-      "lang": "en",
-      "headword": "I've been a little frustrated.",
-      "term": "I've been a little frustrated.",
-      "sourceRef": "vocabulary-groups:vol6-18:보충 표현",
-      "example": "I've been a little frustrated.",
-      "translation": "요즘 좀 불편했어.",
-      "source": {
-        "lessonId": "vol6-18",
-        "field": "phrases",
-        "index": 4
-      },
-      "match": "exact",
-      "provenance": {
-        "approvalType": "product_owner",
-        "reviewer": "user",
-        "status": "approved",
-        "field": "example",
-        "candidateRef": "reports/wordbook/review/EngSpeak.json#engspeak:group:vol6-18:보충-표현:i've-been-a-little-frustrated#0",
-        "reviewId": "engspeak:group:vol6-18:보충-표현:i've-been-a-little-frustrated",
         "candidateIndex": 0,
         "note": " | user approved; not language-expert verified"
       }
@@ -17612,60 +17423,6 @@
         "field": "example",
         "candidateRef": "reports/wordbook/review/EngSpeak.json#engspeak:group:vol9-01:문제의-원인과-우선순위:root-cause#0",
         "reviewId": "engspeak:group:vol9-01:문제의-원인과-우선순위:root-cause",
-        "candidateIndex": 0,
-        "note": " | user approved; not language-expert verified"
-      }
-    },
-    {
-      "entryId": "group:vol9-01:문제의-원인과-우선순위:trade-off",
-      "taskId": "engspeak:group:vol9-01:문제의-원인과-우선순위:trade-off:example",
-      "app": "EngSpeak",
-      "lang": "en",
-      "headword": "trade-off",
-      "term": "trade-off",
-      "sourceRef": "vocabulary-groups:vol9-01:문제의 원인과 우선순위",
-      "example": "Whether the trade-off is worth it is a judgment call.",
-      "translation": "그 맞바꿈이 가치가 있는지는 판단의 문제입니다.",
-      "source": {
-        "lessonId": "vol11-01",
-        "field": "vocab.example",
-        "index": 12
-      },
-      "match": "exact",
-      "provenance": {
-        "approvalType": "product_owner",
-        "reviewer": "user",
-        "status": "approved",
-        "field": "example",
-        "candidateRef": "reports/wordbook/review/EngSpeak.json#engspeak:group:vol9-01:문제의-원인과-우선순위:trade-off#0",
-        "reviewId": "engspeak:group:vol9-01:문제의-원인과-우선순위:trade-off",
-        "candidateIndex": 0,
-        "note": " | user approved; not language-expert verified"
-      }
-    },
-    {
-      "entryId": "group:vol9-01:요구-청취와-현황-파악:discovery-call",
-      "taskId": "engspeak:group:vol9-01:요구-청취와-현황-파악:discovery-call:example",
-      "app": "EngSpeak",
-      "lang": "en",
-      "headword": "discovery call",
-      "term": "discovery call",
-      "sourceRef": "vocabulary-groups:vol9-01:요구 청취와 현황 파악",
-      "example": "We have a discovery call with Harbor Market on Monday.",
-      "translation": "월요일에 Harbor Market과 요구 파악 통화가 있습니다.",
-      "source": {
-        "lessonId": "vol9-01",
-        "field": "vocab.example",
-        "index": 0
-      },
-      "match": "exact",
-      "provenance": {
-        "approvalType": "product_owner",
-        "reviewer": "user",
-        "status": "approved",
-        "field": "example",
-        "candidateRef": "reports/wordbook/review/EngSpeak.json#engspeak:group:vol9-01:요구-청취와-현황-파악:discovery-call#0",
-        "reviewId": "engspeak:group:vol9-01:요구-청취와-현황-파악:discovery-call",
         "candidateIndex": 0,
         "note": " | user approved; not language-expert verified"
       }

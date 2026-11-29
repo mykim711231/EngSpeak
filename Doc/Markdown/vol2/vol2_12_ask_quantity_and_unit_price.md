@@ -20,7 +20,7 @@ A는 시장의 과일 판매자이고 B는 무게로 파는 사과를 삽니다.
 - **B** Okay. I'd like two pounds, please.
   - 알겠습니다. 이 파운드 주세요.
 - **A** Sure. This bag is just over two pounds.
-  - 네. 이 봉투는 이 파운드를 조금 넘어요.
+  - 네. 이 봉투는 2파운드를 조금 넘어요.
 - **B** That's fine. How much is it altogether?
   - 괜찮아요. 모두 얼마예요?
 - **A** Six dollars and twenty cents.
@@ -46,7 +46,7 @@ A는 시장의 과일 판매자이고 B는 무게로 파는 사과를 삽니다.
 - They're three dollars a pound.
   - 파운드당 삼 달러예요.
 - This bag is just over two pounds.
-  - 이 봉투는 이 파운드를 조금 넘어요.
+  - 이 봉투는 2파운드를 조금 넘어요.
 - Is that the price for the whole bag?
   - 봉투 하나 전체 가격인가요?
 - It's two dollars each.
@@ -98,14 +98,14 @@ A는 시장의 과일 판매자이고 B는 무게로 파는 사과를 삽니다.
 - 발음 (미국식 IPA) · /dʒʌst ˈoʊ.vɚ/
 - 뜻 · 기준을 조금 넘어
 - 예문 · This bag is just over two pounds.
-- 번역 · 이 봉투는 이 파운드를 조금 넘어요.
+- 번역 · 이 봉투는 2파운드를 조금 넘어요.
 
 ### bag
 
 - 발음 (미국식 IPA) · /bæɡ/
 - 뜻 · 과일이나 채소를 담는 봉투
 - 예문 · This bag is just over two pounds.
-- 번역 · 이 봉투는 이 파운드를 조금 넘어요.
+- 번역 · 이 봉투는 2파운드를 조금 넘어요.
 
 ### altogether
 
