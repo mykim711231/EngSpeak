@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { isDeepStrictEqual } from 'node:util';
 import { toSearchLesson } from './search-index.mts';
 import { buildAudioCatalog } from './audio-catalog.mts';
-import { readCommonWords } from './common-words.mts';
+import { readCommonWordsMd } from './common-words.mts';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const DATA = join(HERE, '..', 'public', 'data');
@@ -45,7 +45,7 @@ if (!isDeepStrictEqual(meta, expectedMeta)) errors.push('meta: differs from less
 
 const words = JSON.parse(readFileSync(join(DATA, 'word-index.json'), 'utf8'));
 const commonWords = JSON.parse(readFileSync(join(DATA, 'common-words.json'), 'utf8'));
-if (!isDeepStrictEqual(commonWords, readCommonWords(join(DOC, 'Dictionary', 'common-words.md')))) errors.push('common words: differs from the dictionary source');
+if (!isDeepStrictEqual(commonWords, readCommonWordsMd(join(DOC, 'Dictionary')))) errors.push('common words: differs from the dictionary source');
 const byId = new Map(lessons.map((lesson) => [lesson.id, lesson]));
 const indexed = new Set();
 for (const [term, references] of Object.entries(words)) {
@@ -119,3 +119,4 @@ console.log(JSON.stringify({
   samples: errors.slice(0, 30),
 }, null, 2));
 if (errors.length) process.exit(1);
+

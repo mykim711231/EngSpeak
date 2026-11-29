@@ -41,7 +41,7 @@ export function readCommonWordsMd(dir: string): Record<string, Vocab[]> {
       meaning,
       example: '',
       translation: '',
-      etymology: entry.etymologies[0],
+      ...(entry.etymologies[0] ? { etymology: entry.etymologies[0] } : {}),
     }));
   }
   if (!Object.keys(out).length) throw new Error(`No dictionary entries in ${dir}`);
