@@ -50,6 +50,27 @@ const irregular = new Map<string, string>([
   ['spoke', 'speak'], ['taken', 'take'], ['thought', 'think'], ['told', 'tell'],
   ['took', 'take'], ['went', 'go'], ['wrote', 'write'], ['written', 'write'],
 ]);
+const irregularSingle = new Map<string, string>([
+  ['ate', 'eat'], ['beaten', 'beat'], ['became', 'become'], ['began', 'begin'],
+  ['begun', 'begin'], ['best', 'good'], ['broke', 'break'], ['broken', 'break'],
+  ['built', 'build'], ['caught', 'catch'], ['chose', 'choose'], ['chosen', 'choose'],
+  ['drank', 'drink'], ['drawn', 'draw'], ['drew', 'draw'], ['drunk', 'drink'],
+  ['eaten', 'eat'], ['fed', 'feed'], ['flew', 'fly'], ['flown', 'fly'],
+  ['forgot', 'forget'], ['forgotten', 'forget'], ['fought', 'fight'], ['froze', 'freeze'],
+  ['frozen', 'freeze'], ['grew', 'grow'], ['grown', 'grow'], ['held', 'hold'],
+  ['hid', 'hide'], ['hidden', 'hide'], ['known', 'know'], ['led', 'lead'],
+  ['lit', 'light'], ['meant', 'mean'], ['rang', 'ring'], ['ridden', 'ride'],
+  ['rode', 'ride'], ['rung', 'ring'], ['sang', 'sing'], ['sank', 'sink'],
+  ['sat', 'sit'], ['slept', 'sleep'], ['spent', 'spend'], ['stood', 'stand'],
+  ['sung', 'sing'], ['sunk', 'sink'], ['swam', 'swim'], ['swum', 'swim'],
+  ['taught', 'teach'], ['threw', 'throw'], ['thrown', 'throw'], ['understood', 'understand'],
+  ['woke', 'wake'], ['woken', 'wake'], ['won', 'win'], ['wore', 'wear'],
+  ['worn', 'wear'], ['worst', 'bad'], ['used', 'use'],
+]);
+const contractions = new Map<string, string>([
+  ["won't", 'will'], ["can't", 'can'], ["shan't", 'shall'], ["ain't", 'be'],
+  ["let's", 'let'], ["y'all", 'you'], ['cannot', 'can'],
+]);
 const possessives = new Set(['my', 'your', 'his', 'her', 'its', 'our', 'their']);
 const objects = new Set(['me', 'you', 'him', 'her', 'it', 'us', 'them']);
 const particles = new Set(['away', 'back', 'down', 'in', 'off', 'on', 'out', 'over', 'through', 'up']);
@@ -70,25 +91,74 @@ function alternatives(word: string, inPhrase: boolean): string[] {
   return forms;
 }
 
+function addForm(forms: string[], form: string | undefined, word: string) {
+  if (form && form !== word && !forms.includes(form)) forms.push(form);
+}
+
+function contractionBase(word: string): string | undefined {
+  const special = contractions.get(word);
+  if (special) return special;
+  if (word.endsWith("n't")) return word.slice(0, -3);
+  const suffixed = /^(.+)['’](?:s|ll|re|ve|d|m)$/.exec(word);
+  if (suffixed) return suffixed[1];
+  if (word.endsWith("'")) return word.slice(0, -1);
+  return undefined;
+}
+
+function inflections(word: string): string[] {
+  const forms: string[] = [];
+  const length = word.length;
+  if (length > 3 && word.endsWith('ied')) {
+    addForm(forms, word.slice(0, -3) + 'y', word);
+  } else if (length > 4 && word.endsWith('ed')) {
+    const stem = word.slice(0, -2);
+    addForm(forms, stem + 'e', word);
+    addForm(forms, stem, word);
+    if (/([b-df-hj-np-tv-z])\1$/.test(stem)) addForm(forms, stem.slice(0, -1), word);
+  }
+  if (length > 4 && word.endsWith('ing')) {
+    const stem = word.slice(0, -3);
+    addForm(forms, stem + 'e', word);
+    addForm(forms, stem, word);
+    if (/([b-df-hj-np-tv-z])\1$/.test(stem)) addForm(forms, stem.slice(0, -1), word);
+  }
+  if (length > 4 && word.endsWith('ier')) addForm(forms, word.slice(0, -3) + 'y', word);
+  if (length > 5 && word.endsWith('iest')) addForm(forms, word.slice(0, -4) + 'y', word);
+  return forms;
+}
+
+// Forms that are only used when a single word has no existing entry, so current matches keep their headword.
+function normalizations(word: string): string[] {
+  const forms: string[] = [];
+  addForm(forms, irregularSingle.get(word), word);
+  const contraction = contractionBase(word);
+  addForm(forms, contraction, word);
+  if (contraction) for (const form of inflections(contraction)) addForm(forms, form, word);
+  for (const form of inflections(word)) addForm(forms, form, word);
+  return forms;
+}
+
 // A displayed chunk boundary belongs to the same sentence. Actual punctuation ends a match.
 function joined(text: string, left: WordToken, right: WordToken): boolean {
   return /^(?:\s+|\s+\/\s+)$/.test(text.slice(left.end, right.start));
 }
 
-function matchBranch<T>(branch: Branch<T>, keys: string[], allowVariants: boolean, offset = 0): T | undefined {
+function matchBranch<T>(branch: Branch<T>, keys: string[], allowVariants: boolean, normalize: boolean, offset = 0): T | undefined {
   if (offset === keys.length) return branch.entry;
   const word = keys[offset];
-  const forms = allowVariants ? [word, ...alternatives(word, keys.length > 1)] : [word];
+  const forms = allowVariants
+    ? [word, ...alternatives(word, keys.length > 1), ...(normalize && keys.length === 1 ? normalizations(word) : [])]
+    : [word];
   for (const form of forms) {
     const next = branch.children.get(form);
     if (!next) continue;
-    const entry = matchBranch(next, keys, allowVariants, offset + 1);
+    const entry = matchBranch(next, keys, allowVariants, normalize, offset + 1);
     if (entry !== undefined) return entry;
   }
   return undefined;
 }
 
-export function findWord<T>(lexicon: Lexicon<T>, text: string, words: WordToken[], index: number): T | undefined {
+export function findWord<T>(lexicon: Lexicon<T>, text: string, words: WordToken[], index: number, normalize = false): T | undefined {
   if (!words[index]) return undefined;
   let first = index;
   let last = index;
@@ -102,16 +172,16 @@ export function findWord<T>(lexicon: Lexicon<T>, text: string, words: WordToken[
     const end = Math.min(index, last - length + 1);
     for (let i = start; i <= end; i++) {
       const phrase = keys.slice(i, i + length);
-      const exact = matchBranch(lexicon.root, phrase, false);
+      const exact = matchBranch(lexicon.root, phrase, false, normalize);
       if (exact !== undefined) return exact;
-      inflectedMatch ??= matchBranch(lexicon.root, phrase, true);
+      inflectedMatch ??= matchBranch(lexicon.root, phrase, true, normalize);
     }
     if (inflectedMatch !== undefined) return inflectedMatch;
     if (length === 2) {
       // Match a phrasal verb from either end of a form such as "pick me up".
       for (const i of [index, index - 2]) {
         if (i < first || i + 2 > last || !objects.has(keys[i + 1]) || !particles.has(keys[i + 2])) continue;
-        const entry = matchBranch(lexicon.root, [keys[i], keys[i + 2]], true);
+        const entry = matchBranch(lexicon.root, [keys[i], keys[i + 2]], true, normalize);
         if (entry !== undefined) return entry;
       }
     }

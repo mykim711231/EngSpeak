@@ -24,9 +24,9 @@ B는 박물관에 가려고 역 직원 A에게 갈아타는 곳과 나올 출구
 - **B** Which exit should I take?
   - 어느 출구로 나가야 하나요?
 - **A** Use Exit Two at Museum Station.
-  - 뮤지엄역에서 이 번 출구로 나가세요.
+  - 뮤지엄역에서 2번 출구로 나가세요.
 - **B** Green Line toward River Park, then Exit Two. Got it.
-  - 리버 파크 방향 그린 라인을 타고 이 번 출구로 나가는 거군요. 알겠습니다.
+  - 리버 파크 방향 그린 라인을 타고 2번 출구로 나가는 거군요. 알겠습니다.
 
 ## 핵심 문장
 
@@ -39,7 +39,7 @@ B는 박물관에 가려고 역 직원 A에게 갈아타는 곳과 나올 출구
 - Which exit should I take?
   - 어느 출구로 나가야 하나요?
 - Use Exit Two at Museum Station.
-  - 뮤지엄역에서 이 번 출구로 나가세요.
+  - 뮤지엄역에서 2번 출구로 나가세요.
 
 ### 확장 표현
 
@@ -50,9 +50,9 @@ B는 박물관에 가려고 역 직원 A에게 갈아타는 곳과 나올 출구
 - Is Exit Two open?
   - 2번 출구는 열려 있나요?
 - Exit Two is closed today.
-  - 오늘 이 번 출구는 닫혀 있어요.
+  - 오늘 2번 출구는 닫혀 있어요.
 - Follow the signs for Exit Four.
-  - 사 번 출구 표지판을 따라가세요.
+  - 4번 출구 표지판을 따라가세요.
 - Walk past the ticket machines.
   - 표 발매기를 지나가세요.
 
@@ -113,7 +113,7 @@ B는 박물관에 가려고 역 직원 A에게 갈아타는 곳과 나올 출구
 - 발음 (미국식 IPA) · /mjuːˈziː.əm/
 - 뜻 · 박물관
 - 예문 · Use Exit Two at Museum Station.
-- 번역 · 뮤지엄역에서 이 번 출구로 나가세요.
+- 번역 · 뮤지엄역에서 2번 출구로 나가세요.
 
 ### open
 
@@ -127,14 +127,14 @@ B는 박물관에 가려고 역 직원 A에게 갈아타는 곳과 나올 출구
 - 발음 (미국식 IPA) · /kloʊzd/
 - 뜻 · 이용할 수 없게 닫혀 있는
 - 예문 · Exit Two is closed today.
-- 번역 · 오늘 이 번 출구는 닫혀 있어요.
+- 번역 · 오늘 2번 출구는 닫혀 있어요.
 
 ### follow the signs
 
 - 발음 (미국식 IPA) · /ˈfɑː.loʊ ðə saɪnz/
 - 뜻 · 표지판이 알려 주는 대로 가다
 - 예문 · Follow the signs for Exit Four.
-- 번역 · 사 번 출구 표지판을 따라가세요.
+- 번역 · 4번 출구 표지판을 따라가세요.
 
 ### ticket machines
 
@@ -149,20 +149,20 @@ B는 박물관에 가려고 역 직원 A에게 갈아타는 곳과 나올 출구
 
 ## 응용 대화
 
-환승을 마친 B가 목적지 역에서 이 번 출구가 닫혔다는 안내를 듣습니다.
+환승을 마친 B가 목적지 역에서 2번 출구가 닫혔다는 안내를 듣습니다.
 
 - **A** Can I help you?
   - 도와드릴까요?
 - **B** Is Exit Two open?
   - 2번 출구는 열려 있나요?
 - **A** Exit Two is closed today.
-  - 오늘 이 번 출구는 닫혀 있어요.
+  - 오늘 2번 출구는 닫혀 있어요.
 - **B** Which exit should I take for the museum?
   - 박물관에 가려면 어느 출구로 나가야 하나요?
 - **A** Follow the signs for Exit Four. Walk past the ticket machines.
-  - 사 번 출구 표지판을 따라가세요. 표 발매기를 지나가세요.
+  - 4번 출구 표지판을 따라가세요. 표 발매기를 지나가세요.
 - **B** Exit Four, past the ticket machines. Thank you.
-  - 표 발매기를 지나 사 번 출구로 가는 거군요. 감사합니다.
+  - 표 발매기를 지나 4번 출구로 가는 거군요. 감사합니다.
 
 노선 이름을 들은 뒤 방향까지 물으면 같은 노선의 반대편 열차를 구별할 수 있습니다.
 
@@ -181,7 +181,7 @@ B는 박물관에 가려고 역 직원 A에게 갈아타는 곳과 나올 출구
 
 - 1번 · B
 - 2번 · `Where do I transfer?`
-- 3번 · 사 번 출구입니다.
+- 3번 · 4번 출구입니다.
 - 4번 · `Take the train toward River Park.`
 
 ## 듣고 답하기

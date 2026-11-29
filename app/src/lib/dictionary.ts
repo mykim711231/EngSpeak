@@ -39,7 +39,7 @@ type Context = { text: string; words: WordToken[]; index: number };
 
 export async function lookupWordSenses(lessonId: string, context: Context | null, exactTerm?: string): Promise<WordSense[]> {
   const { entries, lexicon } = await loadDictionary();
-  const group = exactTerm ? entries.get(wordKey(exactTerm)) : context && findWord(lexicon, context.text, context.words, context.index);
+  const group = exactTerm ? entries.get(wordKey(exactTerm)) : context && findWord(lexicon, context.text, context.words, context.index, true);
   if (!group) return [];
 
   const references = group.references.filter((item) => item.lessonId !== lessonId);

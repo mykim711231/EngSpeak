@@ -18,7 +18,7 @@ A는 시장의 과일 판매자이고 B는 무게로 파는 사과를 삽니다.
 - **A** Three dollars a pound.
   - 파운드당 삼 달러예요.
 - **B** Okay. I'd like two pounds, please.
-  - 알겠습니다. 이 파운드 주세요.
+  - 알겠습니다. 2파운드 주세요.
 - **A** Sure. This bag is just over two pounds.
   - 네. 이 봉투는 2파운드를 조금 넘어요.
 - **B** That's fine. How much is it altogether?
@@ -37,7 +37,7 @@ A는 시장의 과일 판매자이고 B는 무게로 파는 사과를 삽니다.
 - Is that per pound?
   - 파운드당 가격인가요?
 - I'd like two pounds, please.
-  - 이 파운드 주세요.
+  - 2파운드 주세요.
 - How much is it altogether?
   - 모두 얼마예요?
 
@@ -89,9 +89,9 @@ A는 시장의 과일 판매자이고 B는 무게로 파는 사과를 삽니다.
 ### two pounds
 
 - 발음 (미국식 IPA) · /tuː paʊndz/
-- 뜻 · 이 파운드
+- 뜻 · 2파운드
 - 예문 · I'd like two pounds, please.
-- 번역 · 이 파운드 주세요.
+- 번역 · 2파운드 주세요.
 
 ### just over
 
@@ -172,7 +172,7 @@ B가 진열대의 가격 표시가 봉투 전체 가격인지 개당 가격인�
    - B. 한 파운드에 이 달러
    - C. 복숭아 한 개에 이 달러
    - D. 전체를 다 합해 이 달러
-2. 사과 이 파운드를 달라고 하세요.
+2. 사과 2파운드를 달라고 하세요.
 3. 응용 대화에서 B가 복숭아 세 개에 내는 금액은 얼마인가요?
 4. 표시가 봉투 전체 가격인지 물으세요.
 
