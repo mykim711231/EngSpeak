@@ -12,7 +12,7 @@
   "source": "ai-context",
   "approvedBy": "user-product-owner",
   "languageExpertVerified": false,
-  "count": 948,
+  "count": 1048,
   "entries": [
     {
       "term": "forty",
@@ -10859,8 +10859,1223 @@
       "approvedBy": "user-product-owner",
       "languageExpertVerified": false,
       "status": "approved-ai"
+    },
+    {
+      "term": "Nee-dit",
+      "category": "function-word",
+      "glosses": [
+        "‘need it’의 빠른 발음 (니-딧)"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "p",
+      "category": "function-word",
+      "glosses": [
+        "p.m.의 p (오후)"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "P-A-R-K",
+      "category": "proper-noun",
+      "glosses": [
+        "박(Park)의 철자"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "spoke",
+      "category": "content-word",
+      "glosses": [
+        "말했다, 이야기했다"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "sports",
+      "category": "content-word",
+      "glosses": [
+        "스포츠, 운동 경기"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "stayed",
+      "category": "content-word",
+      "glosses": [
+        "머물렀다, 남아 있었다",
+        "(예산 내로) 유지되었다"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "steps",
+      "category": "content-word",
+      "glosses": [
+        "단계, 절차"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "storage",
+      "category": "content-word",
+      "glosses": [
+        "보관, 저장 공간",
+        "창고"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "stressful",
+      "category": "content-word",
+      "glosses": [
+        "스트레스가 많은, 부담스러운"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "stuff",
+      "category": "content-word",
+      "glosses": [
+        "것들, 물건",
+        "일, 내용"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "stung",
+      "category": "content-word",
+      "glosses": [
+        "쓰라리게 했다, 마음이 아팠다"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "subcontractor",
+      "category": "content-word",
+      "glosses": [
+        "하도급 업체, 협력업체"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "such",
+      "category": "function-word",
+      "glosses": [
+        "그런, 그렇게",
+        "이런"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "t",
+      "category": "function-word",
+      "glosses": [
+        "‘t’ 소리·글자 (next Tuesday의 t)"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "template",
+      "category": "content-word",
+      "glosses": [
+        "템플릿, 서식"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "ten-minute",
+      "category": "content-word",
+      "glosses": [
+        "10분짜리, 10분의"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "tomatoes",
+      "category": "content-word",
+      "glosses": [
+        "토마토"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "topics",
+      "category": "content-word",
+      "glosses": [
+        "주제, 화제"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "treatment",
+      "category": "content-word",
+      "glosses": [
+        "치료"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "turns",
+      "category": "content-word",
+      "glosses": [
+        "(turns up) 나타나다, 발견되다",
+        "돌다, 바뀌다"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "upstairs",
+      "category": "function-word",
+      "glosses": [
+        "위층으로, 위층에"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "USB-C",
+      "category": "content-word",
+      "glosses": [
+        "USB-C (충전·연결 단자 규격)"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "vaccination",
+      "category": "content-word",
+      "glosses": [
+        "예방접종"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "versus",
+      "category": "function-word",
+      "glosses": [
+        "대(對), …와 비교해"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "victory",
+      "category": "content-word",
+      "glosses": [
+        "승리"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "waive",
+      "category": "content-word",
+      "glosses": [
+        "면제하다, 면제해 주다"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "walls",
+      "category": "content-word",
+      "glosses": [
+        "벽"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "warehousing",
+      "category": "content-word",
+      "glosses": [
+        "창고 보관, 물류 보관"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "weakens",
+      "category": "content-word",
+      "glosses": [
+        "약해지다, 약화시키다"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "weather's",
+      "category": "function-word",
+      "glosses": [
+        "날씨가 (weather is의 축약)"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "weekday",
+      "category": "content-word",
+      "glosses": [
+        "평일, 주중"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "weeknights",
+      "category": "content-word",
+      "glosses": [
+        "평일 밤, 주중 저녁"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "west",
+      "category": "content-word",
+      "glosses": [
+        "서쪽의, 서쪽"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "wins",
+      "category": "content-word",
+      "glosses": [
+        "이기다, 승리하다",
+        "(선택에서) 낫다"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "workflows",
+      "category": "content-word",
+      "glosses": [
+        "업무 흐름, 워크플로"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "worst",
+      "category": "content-word",
+      "glosses": [
+        "최악의, 가장 나쁜"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "yourself",
+      "category": "function-word",
+      "glosses": [
+        "당신 자신, 너 자신"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "24-hour",
+      "category": "content-word",
+      "glosses": [
+        "24시간의, 연중무휴의"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "4B",
+      "category": "content-word",
+      "glosses": [
+        "4B (호실·건물 표기)"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "연결",
+      "category": "content-word",
+      "glosses": [
+        "연결 (발음 안내 표시)"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "accuracy",
+      "category": "content-word",
+      "glosses": [
+        "정확성, 정확도"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "activity",
+      "category": "content-word",
+      "glosses": [
+        "활동, 액티비티"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "add-on",
+      "category": "content-word",
+      "glosses": [
+        "추가 옵션, 부가 서비스"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "admits",
+      "category": "content-word",
+      "glosses": [
+        "인정하다",
+        "(사실을) 시인하다"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "advocates",
+      "category": "content-word",
+      "glosses": [
+        "옹호자, 지지자"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "afford",
+      "category": "content-word",
+      "glosses": [
+        "(비용을) 감당하다, 여유가 있다"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "after-hours",
+      "category": "content-word",
+      "glosses": [
+        "업무 시간 외의, 영업 후의"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "agent",
+      "category": "content-word",
+      "glosses": [
+        "상담원, 담당자"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "agents",
+      "category": "content-word",
+      "glosses": [
+        "상담원들, 담당자들"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "Ah",
+      "category": "function-word",
+      "glosses": [
+        "아, 아하"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "align",
+      "category": "content-word",
+      "glosses": [
+        "맞추다, 조율하다"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "allergy",
+      "category": "content-word",
+      "glosses": [
+        "알레르기"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "allow",
+      "category": "content-word",
+      "glosses": [
+        "허용하다, 허락하다"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "Alvarez",
+      "category": "proper-noun",
+      "glosses": [
+        "알바레즈 (성씨)"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "analytics",
+      "category": "content-word",
+      "glosses": [
+        "분석, 애널리틱스"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "anchor",
+      "category": "content-word",
+      "glosses": [
+        "앵커, 중심점",
+        "(anchor tenant) 핵심 입주 업체"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "announce",
+      "category": "content-word",
+      "glosses": [
+        "발표하다, 알리다"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "annually",
+      "category": "content-word",
+      "glosses": [
+        "매년, 해마다"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "appeal",
+      "category": "content-word",
+      "glosses": [
+        "항소하다, 이의를 제기하다",
+        "호소력"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "appeared",
+      "category": "content-word",
+      "glosses": [
+        "나타났다, 생겼다"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "applicants",
+      "category": "content-word",
+      "glosses": [
+        "지원자들"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "architect",
+      "category": "content-word",
+      "glosses": [
+        "건축가, 설계자"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "aside",
+      "category": "function-word",
+      "glosses": [
+        "(brush aside) 제쳐 두다, 무시하다",
+        "옆으로"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "assess",
+      "category": "content-word",
+      "glosses": [
+        "평가하다, 산정하다"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "assignments",
+      "category": "content-word",
+      "glosses": [
+        "과제, 숙제",
+        "배정된 업무"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "attachments",
+      "category": "content-word",
+      "glosses": [
+        "첨부 파일"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "attractive",
+      "category": "content-word",
+      "glosses": [
+        "매력적인, 유리한"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "audience",
+      "category": "content-word",
+      "glosses": [
+        "청중, 관객"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "B-I-R-C-H",
+      "category": "proper-noun",
+      "glosses": [
+        "버치(Birch)의 철자"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "baby's",
+      "category": "content-word",
+      "glosses": [
+        "아기의, 아기 방의"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "Basically",
+      "category": "content-word",
+      "glosses": [
+        "기본적으로, 대체로"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "batch",
+      "category": "content-word",
+      "glosses": [
+        "묶음, 배치"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "beautiful",
+      "category": "content-word",
+      "glosses": [
+        "아름다운, 예쁜"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "become",
+      "category": "content-word",
+      "glosses": [
+        "되다, …이 되다"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "beds",
+      "category": "content-word",
+      "glosses": [
+        "침대",
+        "(정원의) 화단"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "below",
+      "category": "function-word",
+      "glosses": [
+        "아래의, …보다 낮은"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "besides",
+      "category": "function-word",
+      "glosses": [
+        "…외에, 게다가"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "BL-2048",
+      "category": "content-word",
+      "glosses": [
+        "BL-2048 (문서·과제 코드)"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "blank",
+      "category": "content-word",
+      "glosses": [
+        "빈, 공백의",
+        "(blank check) 백지수표"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "bleeding",
+      "category": "content-word",
+      "glosses": [
+        "출혈, 피가 나는"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "booklet",
+      "category": "content-word",
+      "glosses": [
+        "소책자, 안내 책자"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "Boston",
+      "category": "proper-noun",
+      "glosses": [
+        "보스턴 (미국 도시)"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "bottleneck",
+      "category": "content-word",
+      "glosses": [
+        "병목, 지연 구간"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "bowl",
+      "category": "content-word",
+      "glosses": [
+        "그릇, 볼"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "brand",
+      "category": "content-word",
+      "glosses": [
+        "브랜드, 상표"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "BrightNet",
+      "category": "proper-noun",
+      "glosses": [
+        "브라이트넷 (통신사 이름)"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "brush",
+      "category": "content-word",
+      "glosses": [
+        "(brush aside) 제쳐 두다, 무시하다",
+        "솔질하다"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "business-hours",
+      "category": "content-word",
+      "glosses": [
+        "업무 시간의, 영업 시간의"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "button",
+      "category": "content-word",
+      "glosses": [
+        "버튼"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "cache",
+      "category": "content-word",
+      "glosses": [
+        "캐시, 임시 저장 데이터"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "calmed",
+      "category": "content-word",
+      "glosses": [
+        "진정했다, 차분해졌다"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "cancellation",
+      "category": "content-word",
+      "glosses": [
+        "취소"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "cared",
+      "category": "content-word",
+      "glosses": [
+        "신경 썼다, 중요하게 여겼다"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "careful",
+      "category": "content-word",
+      "glosses": [
+        "조심스러운, 신중한"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "causal",
+      "category": "content-word",
+      "glosses": [
+        "인과의, 인과 관계의"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "cautiously",
+      "category": "content-word",
+      "glosses": [
+        "조심스럽게, 신중하게"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "celebrate",
+      "category": "content-word",
+      "glosses": [
+        "축하하다, 기념하다"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "centrally",
+      "category": "content-word",
+      "glosses": [
+        "중앙에서, 중앙 집중적으로"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "certain",
+      "category": "content-word",
+      "glosses": [
+        "특정한, 어떤",
+        "확실한"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
+    },
+    {
+      "term": "CFO",
+      "category": "content-word",
+      "glosses": [
+        "최고재무책임자"
+      ],
+      "aiGenerated": true,
+      "source": "ai-context",
+      "approvedBy": "user-product-owner",
+      "languageExpertVerified": false,
+      "status": "approved-ai"
     }
   ],
   "appendedAt": "2026-11-29",
-  "appendNote": "Next 100 highest-click missing terms (eleventh batch; count-2 tier) from reports/wordbook/lookup-gaps/EngSpeak.json, excluding terms already present. Context-based Korean glosses. Proper nouns, function words, and numerals classified separately. No readings, POS, examples, or audio."
+  "appendNote": "Next 100 highest-click missing terms (twelfth batch; remaining count-2 tier plus first count-1 tier) from reports/wordbook/lookup-gaps/EngSpeak.json, excluding terms already present. Context-based Korean glosses. Proper nouns, function words, and numerals classified separately. No readings, POS, examples, or audio."
 }
