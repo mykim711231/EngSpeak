@@ -8,8 +8,8 @@
     "candidates": "reports/wordbook/candidates/EngSpeak.json"
   },
   "counts": {
-    "approvedTasks": 713,
-    "entries": 713
+    "approvedTasks": 710,
+    "entries": 710
   },
   "entries": [
     {
@@ -7330,33 +7330,6 @@
       }
     },
     {
-      "entryId": "group:vol2-12:보충-표현:this-bag-is-just-over-two-pounds",
-      "taskId": "engspeak:group:vol2-12:보충-표현:this-bag-is-just-over-two-pounds:example",
-      "app": "EngSpeak",
-      "lang": "en",
-      "headword": "This bag is just over two pounds.",
-      "term": "This bag is just over two pounds.",
-      "sourceRef": "vocabulary-groups:vol2-12:보충 표현",
-      "example": "This bag is just over two pounds.",
-      "translation": "이 봉투는 이 파운드를 조금 넘어요.",
-      "source": {
-        "lessonId": "vol2-12",
-        "field": "phrases",
-        "index": 5
-      },
-      "match": "exact",
-      "provenance": {
-        "approvalType": "product_owner",
-        "reviewer": "user",
-        "status": "approved",
-        "field": "example",
-        "candidateRef": "reports/wordbook/review/EngSpeak.json#engspeak:group:vol2-12:보충-표현:this-bag-is-just-over-two-pounds#0",
-        "reviewId": "engspeak:group:vol2-12:보충-표현:this-bag-is-just-over-two-pounds",
-        "candidateIndex": 0,
-        "note": " | user approved; not language-expert verified"
-      }
-    },
-    {
       "entryId": "group:vol2-13:보충-표현:this-is-a-small",
       "taskId": "engspeak:group:vol2-13:보충-표현:this-is-a-small:example",
       "app": "EngSpeak",
@@ -8054,33 +8027,6 @@
         "field": "example",
         "candidateRef": "reports/wordbook/review/EngSpeak.json#engspeak:group:vol3-01:보충-표현:this-entrance-is-closed#0",
         "reviewId": "engspeak:group:vol3-01:보충-표현:this-entrance-is-closed",
-        "candidateIndex": 0,
-        "note": " | user approved; not language-expert verified"
-      }
-    },
-    {
-      "entryId": "group:vol3-02:보충-표현:is-exit-two-open",
-      "taskId": "engspeak:group:vol3-02:보충-표현:is-exit-two-open:example",
-      "app": "EngSpeak",
-      "lang": "en",
-      "headword": "Is Exit Two open?",
-      "term": "Is Exit Two open?",
-      "sourceRef": "vocabulary-groups:vol3-02:보충 표현",
-      "example": "Is Exit Two open?",
-      "translation": "이 번 출구는 열려 있나요?",
-      "source": {
-        "lessonId": "vol3-02",
-        "field": "applied",
-        "index": 1
-      },
-      "match": "exact",
-      "provenance": {
-        "approvalType": "product_owner",
-        "reviewer": "user",
-        "status": "approved",
-        "field": "example",
-        "candidateRef": "reports/wordbook/review/EngSpeak.json#engspeak:group:vol3-02:보충-표현:is-exit-two-open#0",
-        "reviewId": "engspeak:group:vol3-02:보충-표현:is-exit-two-open",
         "candidateIndex": 0,
         "note": " | user approved; not language-expert verified"
       }
@@ -9701,33 +9647,6 @@
         "field": "example",
         "candidateRef": "reports/wordbook/review/EngSpeak.json#engspeak:group:vol4-02:보충-표현:here's-your-baggage-receipt#0",
         "reviewId": "engspeak:group:vol4-02:보충-표현:here's-your-baggage-receipt",
-        "candidateIndex": 0,
-        "note": " | user approved; not language-expert verified"
-      }
-    },
-    {
-      "entryId": "group:vol4-02:보충-표현:it's-two-pounds-over-the-limit",
-      "taskId": "engspeak:group:vol4-02:보충-표현:it's-two-pounds-over-the-limit:example",
-      "app": "EngSpeak",
-      "lang": "en",
-      "headword": "It's two pounds over the limit.",
-      "term": "It's two pounds over the limit.",
-      "sourceRef": "vocabulary-groups:vol4-02:보충 표현",
-      "example": "It's two pounds over the limit.",
-      "translation": "제한보다 이 파운드 무거워요.",
-      "source": {
-        "lessonId": "vol4-02",
-        "field": "applied",
-        "index": 0
-      },
-      "match": "exact",
-      "provenance": {
-        "approvalType": "product_owner",
-        "reviewer": "user",
-        "status": "approved",
-        "field": "example",
-        "candidateRef": "reports/wordbook/review/EngSpeak.json#engspeak:group:vol4-02:보충-표현:it's-two-pounds-over-the-limit#0",
-        "reviewId": "engspeak:group:vol4-02:보충-표현:it's-two-pounds-over-the-limit",
         "candidateIndex": 0,
         "note": " | user approved; not language-expert verified"
       }
