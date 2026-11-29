@@ -1,5 +1,5 @@
 import { useId } from 'react';
-import { LISTENING_TARGETS, type ListeningTarget } from '../lib/listeningTargets';
+import { DIALOG_TABS, type ListeningTarget } from '../lib/listeningTargets';
 
 export default function ListeningTargetSelector({ value, onChange, enabled }: {
   value: ListeningTarget;
@@ -10,15 +10,21 @@ export default function ListeningTargetSelector({ value, onChange, enabled }: {
   return (
     <div className="space-y-2">
       <p id={labelId} className="text-sm font-semibold">학습 대상</p>
-      <div role="group" aria-labelledby={labelId} className="grid grid-cols-3 gap-2">
-        {LISTENING_TARGETS.map(([target, label]) => (
-          <button key={target} type="button" aria-pressed={value === target}
-            disabled={enabled ? !enabled(target) : false}
-            onClick={() => onChange(target)}
-            className={`whitespace-nowrap rounded-full border px-1 py-2 text-xs sm:px-3 sm:text-sm font-semibold disabled:opacity-40 ${value === target ? 'border-brand bg-brand text-white' : 'border-slate-200 bg-white text-slate-600'}`}>
-            {label}
-          </button>
-        ))}
+      <div role="group" aria-labelledby={labelId} className="grid grid-cols-2 gap-2">
+        {DIALOG_TABS.map(([choice, label]) => {
+          const other = choice === 'basic' ? 'applied' : 'basic';
+          const available = enabled?.(choice) ?? true;
+          const selected = available && (value === 'combined' || value === choice);
+          const otherAvailable = enabled?.(other) ?? true;
+          const locked = !available || value === choice || (selected && !otherAvailable);
+          return (
+            <button key={choice} type="button" aria-pressed={selected} aria-disabled={locked || undefined}
+              onClick={() => { if (!locked) onChange(selected ? other : 'combined'); }}
+              className={'rounded-full border px-3 py-2 text-sm font-semibold aria-disabled:cursor-default ' + (selected ? 'border-brand bg-brand text-white' : 'border-slate-200 bg-white text-slate-600') + (available ? '' : ' opacity-40')}>
+              {label}
+            </button>
+          );
+        })}
       </div>
     </div>
   );

@@ -1,7 +1,7 @@
 import type { Lesson, Turn } from '../types/lesson';
 import { lessonDialogues } from './lessonDialogues';
 
-const DIALOG_TABS = [
+export const DIALOG_TABS = [
   ['basic', '기본 대화'],
   ['applied', '응용 대화'],
 ] as const;
@@ -26,8 +26,9 @@ export function parseLessonTab(value: string | null): LessonTab {
 }
 
 export function parseListeningTarget(value: string | null): ListeningTarget {
-  if (value === 'combined' || value === 'all') return 'combined';
-  return value === 'applied' ? 'applied' : 'basic';
+  if (value === 'applied' || value === 'basic') return value;
+  if (value === 'core' || value === 'vocab' || value === 'memory') return 'basic';
+  return 'combined';
 }
 
 export function targetLines(lesson: Lesson, target: ListeningTarget): ListeningItem[] {

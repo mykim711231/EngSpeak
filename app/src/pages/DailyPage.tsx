@@ -170,7 +170,8 @@ export default function DailyPage() {
         {state === 'running' || state === 'paused' ? <span className="font-mono text-lg">{mmss(remaining)}</span> : null}
       </div>
 
-      <ListeningTargetSelector value={target} onChange={changeTarget} />
+      <ListeningTargetSelector value={target} onChange={changeTarget} enabled={lesson ? (value) => targetLines(lesson, value).length > 0 : undefined} />
+      {lesson && !lines.length && <p role="status" className="text-sm text-slate-500">선택한 대상의 문장이 없어요. 다른 대상을 선택해 주세요.</p>}
       <p className="text-xs text-slate-500">{targetLabel} · {lines.length}문장 {isDone ? '· 오늘 완료' : ''}</p>
 
       {state === 'idle' && (

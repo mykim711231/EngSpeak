@@ -111,7 +111,7 @@ export default function PassivePage() {
     if (!signal.aborted) { session.current = null; setPlaying(false); }
   };
 
-  const changeTarget = (next: ListeningTarget) => { if (next !== target) { stop(); setTarget(next); } };
+  const changeTarget = (next: ListeningTarget) => { if (next !== target) { stop(); checkpoint.current = null; setPaused(false); setTarget(next); } };
 
   return (
     <main className="p-4 pb-28 space-y-4">
