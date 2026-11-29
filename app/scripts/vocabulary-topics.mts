@@ -1,6 +1,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { Lesson, VocabularyGroup, Vocab } from '../src/types/lesson';
+import { applyApprovedExamples, readApprovedExamples } from './approved-examples.mts';
 
 
 const minimumLength = 3;
@@ -104,7 +105,13 @@ export function writeVocabularyTopics(root: string, lessons: Lesson[]) {
     topics[lesson.id] = groups;
   }
 
+  const examples = readApprovedExamples(join(root, 'Doc', 'Dictionary', 'approved-examples.json'));
+  const stats = applyApprovedExamples(topics, examples);
+
   const output = join(root, 'app', 'public', 'data', 'vocabulary-groups.json');
   writeFileSync(output, JSON.stringify(topics));
   console.log(`vocabulary groups: ${lessons.length} lessons, ${overrides.size} authored`);
+  console.log(
+    `approved examples: ${stats.applied} applied, ${stats.conflicts} conflicts skipped, ${stats.skipped} mapping skipped (read ${stats.read})`,
+  );
 }
