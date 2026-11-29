@@ -2,7 +2,9 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { onPlaybackExit, playbackDelay } from '../lib/playbackLifecycle';
 import { Link, useSearchParams } from 'react-router-dom';
 import { loadLesson, loadMeta } from '../lib/contentLoader';
-import { LISTENING_TARGETS, targetLines, type ListeningTarget } from '../lib/listeningTargets';
+import { loadListeningMemory } from '../hooks/useListeningLines';
+import { useListeningTarget } from '../hooks/useListeningTarget';
+import { LISTENING_TARGETS, targetLines,  type ListeningTarget } from '../lib/listeningTargets';
 import { speakAsync, speakKorean, stopSpeak } from '../lib/tts';
 import { useSettingsStore } from '../stores/useSettingsStore';
 import type { LessonMeta } from '../types/lesson';
@@ -20,7 +22,7 @@ export default function PassivePage() {
   const [params] = useSearchParams();
   const requestedId = params.get('id');
   const [meta, setMeta] = useState<LessonMeta[]>([]);
-  const [target, setTarget] = useState<ListeningTarget>('basic');
+  const { target, setTarget } = useListeningTarget();
   const [mode, setMode] = useState<Mode>('all');
   const [vol, setVol] = useState(1);
   const [cur, setCur] = useState<string | null>(null);
@@ -73,13 +75,16 @@ export default function PassivePage() {
     if (!resume) checkpoint.current = null;
     setPlaying(true);
     let id: string | null = startId;
+    let emptyLessons = 0;
     while (id && !signal.aborted) {
       const lesson = await loadLesson(id);
       const m = meta.find((x) => x.id === id);
       if (!lesson || !m || signal.aborted) break;
       setCur(id);
       setVol(m.vol);
-      const lines = targetLines(lesson, target);
+      const memory = target === 'memory' ? await loadListeningMemory(id) : undefined;
+      if (signal.aborted) return;
+      const lines = targetLines(lesson, target, memory);
       const position = checkpoint.current;
       const offset = position?.id === id && position.selection === target ? position.index : 0;
       for (let index = offset; index < lines.length; index++) {
@@ -98,6 +103,8 @@ export default function PassivePage() {
       }
       if (signal.aborted) return;
       checkpoint.current = null;
+      emptyLessons = lines.length ? 0 : emptyLessons + 1;
+      if (emptyLessons >= meta.length || (!lines.length && modeRef.current === 'one')) break;
       const mo = modeRef.current;
       if (mo === 'one') id = id;
       else if (mo === 'shuffle') id = meta[Math.floor(Math.random() * meta.length)].id;
@@ -120,7 +127,7 @@ export default function PassivePage() {
           </button>
         ))}
       </div>
-      <p className="text-sm text-slate-600">선택한 대화나 표현을 반복·순차·랜덤으로 들어요. 화면을 켜 둔 상태에서 사용해 주세요.</p>
+      <p className="text-sm text-slate-600">선택한 대화나 단어를 반복·순차·랜덤으로 들어요. 화면을 켜 둔 상태에서 사용해 주세요.</p>
 
       <div className="flex flex-wrap gap-2" role="radiogroup" aria-label="반복 모드">
         {MODES.map((m) => (

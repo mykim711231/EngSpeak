@@ -43,7 +43,7 @@ export const useProgressStore = create<P>()(
         return { done };
       }),
       markDaily: (id) => set((s) => ({ dailyDone: { ...s.dailyDone, [id]: today() }, days: { ...s.days, [today()]: true }, last: id })),
-      markMastered: (id, score) => set((s) => ({ mastered: { ...s.mastered, [id]: { score, at: today() } }, done: { ...s.done, [id]: true }, days: { ...s.days, [today()]: true }, last: id })),
+      markMastered: (id, score) => set((s) => ({ mastered: { ...s.mastered, [id]: { score, at: today() } }, days: { ...s.days, [today()]: true }, last: id })),
       setLast: (last) => set({ last }),
       cycleSentenceMark: (id) => set((s) => {
         const sentenceMarks = { ...s.sentenceMarks };

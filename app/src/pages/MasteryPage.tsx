@@ -7,7 +7,9 @@ import { useProgressStore } from '../stores/useProgressStore';
 import { useReviewStore } from '../stores/useReviewStore';
 import { useSettingsStore } from '../stores/useSettingsStore';
 import type { Lesson } from '../types/lesson';
-import { LISTENING_TARGETS, targetLines, type ListeningItem, type ListeningTarget } from '../lib/listeningTargets';
+import { useListeningLines } from '../hooks/useListeningLines';
+import { useListeningTarget } from '../hooks/useListeningTarget';
+import { LISTENING_TARGETS, targetLines,  type ListeningItem, type ListeningTarget } from '../lib/listeningTargets';
 import ListeningTargetSelector from '../components/ListeningTargetSelector';
 import Icon from '../components/Icon';
 import ShadowPractice from '../components/ShadowPractice';
@@ -25,7 +27,7 @@ export default function MasteryPage() {
   const [meta, setMeta] = useState<Awaited<ReturnType<typeof loadMeta>>>([]);
   const id = params.get('id') ?? meta[0]?.id ?? '';
   const [lesson, setLesson] = useState<Lesson | null | undefined>(undefined);
-  const [target, setTarget] = useState<ListeningTarget>('basic');
+  const { target, setTarget } = useListeningTarget();
   const [stage, setStage] = useState<Stage>(0);
   const [quiz, setQuiz] = useState<{ correct: number; total: number } | null>(null);
   const [recall, setRecall] = useState<{ correct: number; total: number } | null>(null);
@@ -52,7 +54,7 @@ export default function MasteryPage() {
     return () => { active = false; stopSpeak(); };
   }, [id, reset]);
 
-  const turns = useMemo(() => lesson ? targetLines(lesson, target) : [], [lesson, target]);
+  const turns = useListeningLines(lesson, target);
   const targetLabel = LISTENING_TARGETS.find(([value]) => value === target)?.[1];
 
   const changeTarget = (next: ListeningTarget) => {
@@ -89,14 +91,14 @@ export default function MasteryPage() {
       <div className="flex flex-wrap gap-2">
         <label className="text-sm font-semibold">
           과 선택
-          <select value={lesson.id} onChange={(e) => setParams({ id: e.target.value }, { replace: true })} className="mt-1 block rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-normal">
+          <select value={lesson.id} onChange={(e) => setParams({ id: e.target.value, source: target }, { replace: true })} className="mt-1 block rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-normal">
             {meta.map((m) => <option key={m.id} value={m.id}>Vol.{m.vol} · {m.no}과 · {m.titleKo}</option>)}
           </select>
         </label>
       </div>
 
-      <ListeningTargetSelector value={target} onChange={changeTarget} enabled={(value) => targetLines(lesson, value).length > 0} />
-      <p className="text-xs text-slate-500">{targetLabel} · {turns.length}문장</p>
+      <ListeningTargetSelector value={target} onChange={changeTarget} enabled={(value) => value === 'memory' || targetLines(lesson, value).length > 0} />
+      <p className="text-xs text-slate-500">{targetLabel} · {turns.length}{target === 'vocab' || target === 'memory' ? '항목' : '문장'}</p>
 
       <ol className="grid grid-cols-3 gap-1" aria-label="진행 단계">
         {STAGES.map((s, i) => (

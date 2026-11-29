@@ -5,12 +5,15 @@ import { useProgressStore } from '../stores/useProgressStore';
 import { useReviewStore } from '../stores/useReviewStore';
 import { useSettingsStore } from '../stores/useSettingsStore';
 import type { LessonMeta } from '../types/lesson';
+import ListeningTargetSelector from '../components/ListeningTargetSelector';
+import { useListeningTarget } from '../hooks/useListeningTarget';
 import Icon from '../components/Icon';
 
 const card = 'rounded-2xl border border-slate-200 bg-white shadow-sm flex items-center gap-3 p-4';
 
 export default function StudyPage() {
   const [params] = useSearchParams();
+  const { target, setTarget } = useListeningTarget();
   const [meta, setMeta] = useState<LessonMeta[]>([]);
   const [pick, setPick] = useState<string | null>(params.get('id'));
   const prog = useProgressStore();
@@ -33,14 +36,15 @@ export default function StudyPage() {
           {meta.map((m) => <option key={m.id} value={m.id}>Vol.{m.vol} · {m.no}과 · {m.titleKo}{m.id === rec?.id ? ' (추천)' : ''}</option>)}
         </select>
       </label>
+      <ListeningTargetSelector value={target} onChange={setTarget} />
 
-      <Link to={`/daily${sel ? `?id=${sel}` : ''}`} className={card}>
+      <Link to={`/daily?source=${target}${sel ? `&id=${sel}` : ''}`} className={card}>
         <Icon name="timer" size={26} className="text-brand flex-none" />
         <span className="min-w-0 flex-1"><b className="block">10분 데일리</b><span className="block text-xs text-slate-500">6단계 타이머로 듣고 따라 해요</span></span>
         <Icon name="chevronRight" size={18} className="text-slate-400" />
       </Link>
 
-      <Link to={`/mastery${sel ? `?id=${sel}` : ''}`} className={card}>
+      <Link to={`/mastery?source=${target}${sel ? `&id=${sel}` : ''}`} className={card}>
         <Icon name="target" size={26} className="text-brand flex-none" />
         <span className="min-w-0 flex-1"><b className="block">심화 학습</b><span className="block text-xs text-slate-500">듣고 이해 → 떠올리기 → 따라 말하기</span></span>
         <Icon name="chevronRight" size={18} className="text-slate-400" />
@@ -58,9 +62,9 @@ export default function StudyPage() {
         <Icon name="chevronRight" size={18} className="text-slate-400" />
       </Link>
 
-      <Link to={sel ? `/passive?id=${sel}` : "/passive"} className={card}>
+      <Link to={`/passive?source=${target}${sel ? `&id=${sel}` : ''}`} className={card}>
         <Icon name="headphones" size={26} className="text-brand flex-none" />
-        <span className="min-w-0 flex-1"><b className="block">편하게 듣기</b><span className="block text-xs text-slate-500">대화를 반복·연속·랜덤으로 들어요</span></span>
+        <span className="min-w-0 flex-1"><b className="block">편하게 듣기</b><span className="block text-xs text-slate-500">모든 과의 대화와 단어를 반복·연속·랜덤으로 들어요</span></span>
         <Icon name="chevronRight" size={18} className="text-slate-400" />
       </Link>
 
@@ -73,7 +77,7 @@ export default function StudyPage() {
       <div className={card}>
         <span className="min-w-0 flex-1">
           <b className="block">한글 음성</b>
-          <span className="block text-xs text-slate-500">10분 데일리·편하게 듣기에서 영어 뒤에 한글 번역을 읽어 줘요.</span>
+          <span className="block text-xs text-slate-500">데일리·편하게 듣기·심화 학습의 정답 듣기에서 한글 번역도 들려줘요.</span>
         </span>
         <button type="button" role="switch" aria-label="한글 음성" aria-checked={readKorean}
           onClick={() => toggle('readKoreanInPractice')} className={`relative h-6 w-11 shrink-0 rounded-full ${readKorean ? 'bg-brand' : 'bg-slate-300'}`}>
