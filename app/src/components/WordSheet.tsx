@@ -123,9 +123,9 @@ export default function WordSheet({ lesson, selection, playingText, onPlay, onCl
   );
 
   const renderSense = ({ entry }: WordSense, first: boolean) => (
-    <div key={entry.meaning} className="space-y-2">
+      <div key={entry.meaning} className="space-y-2">
       {showIpa && !first && entry.ipa && entry.ipa !== main?.entry.ipa && <p className="text-sm text-slate-600">/{entry.ipa}/</p>}
-      <p className="font-medium text-slate-900">{entry.meaning}</p>
+      <p className="text-base font-medium text-slate-900">{entry.meaning}</p>
       {entry.etymology?.trim() && <p className="text-xs text-slate-600">어원 · {entry.etymology}</p>}
       {entry.example.trim() && <div className="space-y-1 rounded-xl bg-slate-50 p-3">
         <div className="flex flex-wrap items-center gap-2">
@@ -139,23 +139,21 @@ export default function WordSheet({ lesson, selection, playingText, onPlay, onCl
   );
   const content = (
       <section className="absolute inset-x-0 bottom-0 mx-auto max-h-[80vh] max-w-xl space-y-3 overflow-auto overscroll-contain rounded-t-3xl bg-white p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] shadow-xl supports-[height:100dvh]:max-h-[80dvh]">
-        <div className="flex items-start justify-between gap-3">
-          <div className="min-w-0">
-            <h2 id={heading} className="text-sm font-semibold text-brand">단어장</h2>
-            <div className="mt-1 flex flex-wrap items-center gap-2">
-              {term && audioButton(term, '발음', true)}
-              <p lang="en" className="break-words font-en text-2xl font-semibold text-slate-900">{term}</p>
-              {showIpa && reading && <p className="text-sm text-slate-600">/{reading}/</p>}
-            </div>
-          </div>
-          <button ref={closeButton} type="button" onClick={onClose} className="shrink-0 rounded-full border border-slate-200 px-4 py-2 text-sm font-medium">닫기</button>
+        <div className="flex items-center justify-between gap-3">
+          <h2 id={heading} className="text-sm font-semibold text-brand">단어장</h2>
+          <button ref={closeButton} type="button" onClick={onClose} aria-label="닫기" className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-slate-200 text-xl leading-none text-slate-500">×</button>
+        </div>
+        <div className="flex flex-wrap items-center gap-2">
+          {term && audioButton(term, '발음', true)}
+          <p lang="en" className="break-words font-en text-2xl font-semibold text-slate-900">{term}</p>
+          {showIpa && reading && <p className="text-sm text-slate-600">/{reading}/</p>}
         </div>
 
         {main ? renderSense(main, true) : aiGloss.status === 'ready' && aiGloss.entry ? (
           <div className="space-y-2">
             <p className="inline-flex rounded-full bg-amber-100 px-2.5 py-1 text-xs font-semibold text-amber-900">AI 생성 뜻 · 틀릴 수 있음</p>
             <ul className="space-y-1">
-              {aiGloss.entry.glosses.map((gloss) => <li key={gloss} className="font-medium text-slate-900">{gloss}</li>)}
+              {aiGloss.entry.glosses.map((gloss) => <li key={gloss} className="text-base font-medium text-slate-900">{gloss}</li>)}
             </ul>
             <p className="text-xs text-slate-600">AI가 문맥을 참고해 만든 뜻이며 언어 전문가 검증 전입니다.</p>
           </div>
