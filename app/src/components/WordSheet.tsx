@@ -71,7 +71,7 @@ export default function WordSheet({ lesson, selection, playingText, onPlay, onCl
     const key = wordKey(sense.entry.meaning).replace(/\s+/g, ' ').trim();
     if (!unique.has(key)) unique.set(key, sense);
   }
-  const [main, ...others] = [...unique.values()].slice(0, 4);
+  const [main, ...others] = [...unique.values()];
   const term = main?.entry.term ?? context?.words[context.index].text ?? '';
   const handleFallbackKeys = (event: KeyboardEvent<HTMLDivElement>) => {
     if (event.key === 'Escape') { event.preventDefault(); onClose(); }
