@@ -49,7 +49,7 @@
 | 표제어 | 발음 | 품사 | 뜻 |
 | --- | --- | --- | --- |
 | original payment method | əˈrɪdʒənəl ˈpeɪmənt ˈmɛθəd | 명사구 | 원래 결제 수단 |
-| store credit | stɔr ˈkrɛdɪt | 명사구 | 해당 매장에서 쓸 수 있는 적립금 |
+| store credit | stɔr ˈkrɛdɪt | 명사구 | 매장에서 쓸 수 있는 크레딧(금액) |
 | return window | rɪˈtɝn ˈwɪndoʊ | 명사구 | 반품 가능 기간 |
 | processing time | ˈprɑsɛsɪŋ taɪm | 명사구 | 처리 소요 시간 |
 
