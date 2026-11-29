@@ -36,7 +36,7 @@ export type SettingsData = {
 
 export const KOREAN_AUDIO_DEFAULTS = {
   readKoreanInLessons: true,
-  readKoreanInPractice: false,
+  readKoreanInPractice: true,
   koreanVoiceUri: null,
   koreanRate: 1,
 };
@@ -52,7 +52,7 @@ export const STUDY_SETTING_DEFAULTS = {
   installDismissedAt: 0,
   blueLight: 0 as BlueLight,
   level: 0 as StudyLevel,
-  flashcardAutoPlay: false,
+  flashcardAutoPlay: true,
 };
 
 export const PLAYBACK_RATE_RANGE = { min: 0.6, max: 1.4, step: 0.05 };
@@ -89,7 +89,7 @@ export const useSettingsStore = create<S>()(
     (set) => ({
       showEn: true,
       showKo: true,
-      showChunks: true,
+      showChunks: false,
       fontSize: 'md',
       rate: 1,
       voiceMode: 'device',
@@ -111,7 +111,7 @@ export const useSettingsStore = create<S>()(
       setAutoDownload: (autoDownload) => set({ autoDownload }),
       setOnboarded: (onboarded) => set({ onboarded }),
       dismissInstall: () => set({ installDismissedAt: Date.now() }),
-      resetSettings: () => set((state) => ({ showEn: true, showKo: true, showChunks: true, fontSize: 'md', ...STUDY_SETTING_DEFAULTS, ...KOREAN_AUDIO_DEFAULTS, rate: 1, voiceMode: 'device', voiceUri: null, onboarded: state.onboarded, installDismissedAt: state.installDismissedAt, autoDownload: state.autoDownload })),
+      resetSettings: () => set((state) => ({ showEn: true, showKo: true, showChunks: false, fontSize: 'md', ...STUDY_SETTING_DEFAULTS, ...KOREAN_AUDIO_DEFAULTS, rate: 1, voiceMode: 'device', voiceUri: null, onboarded: state.onboarded, installDismissedAt: state.installDismissedAt, autoDownload: state.autoDownload })),
       setRate: (rate) => set({ rate }),
     }),
     {
