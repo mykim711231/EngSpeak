@@ -63,6 +63,11 @@ export default function HomePage() {
         </div>
       )}
 
+      <section className={`${card} flex items-start gap-2 p-3 text-sm`} aria-label="AI 생성 뜻 안내">
+        <Icon name="help" size={18} className="mt-0.5 flex-none text-amber-600" />
+        <p className="text-slate-700"><b className="text-slate-900">AI가 생성한 뜻이 포함되어 있어 틀릴 수 있습니다.</b>{' '}단어장에 뜻이 없을 때만 AI 뜻을 보여 줍니다.</p>
+      </section>
+
       {!isStandalone() && !inApp.kind && (
         <button type="button" aria-haspopup="dialog" onClick={() => window.dispatchEvent(new Event('open-install-guide'))} className={`${card} flex w-full items-center gap-3 p-3 text-left text-sm`}>
           <Icon name="download" size={20} className="flex-none text-brand" />

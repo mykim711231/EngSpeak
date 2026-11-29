@@ -265,6 +265,11 @@ writeVocabularyTopics(ROOT, volumes.flat());
 writeFileSync(join(OUT, 'lessons-meta.json'), JSON.stringify(meta));
 writeFileSync(join(OUT, 'word-index.json'), JSON.stringify(Object.fromEntries(words)));
 writeFileSync(join(OUT, 'common-words.json'), JSON.stringify(readCommonWords(join(ROOT, 'Doc', 'Dictionary', 'common-words.md'))));
+const aiGlosses = JSON.parse(readFileSync(join(ROOT, 'Doc', 'Dictionary', 'ai-glosses.json'), 'utf8'));
+if (!Array.isArray(aiGlosses.entries) || aiGlosses.entries.length !== aiGlosses.count) {
+  throw new Error('ai-glosses.json entry count mismatch');
+}
+writeFileSync(join(OUT, 'ai-glosses.json'), JSON.stringify(aiGlosses));
 writeFileSync(join(OUT, 'expression-index.json'), JSON.stringify(search));
 const audioCatalog = buildAudioCatalog(volumes, OUT, join(OUT, '..', 'tts'));
 writeFileSync(join(OUT, 'offline-audio.json'), JSON.stringify(audioCatalog));

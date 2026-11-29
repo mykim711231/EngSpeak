@@ -2,6 +2,7 @@ import { useEffect, useId, useMemo, useRef, useState, type KeyboardEvent } from 
 import { createPortal } from 'react-dom';
 import { Link } from 'react-router-dom';
 import type { Lesson } from '../types/lesson';
+import { findAiGloss, type AiGloss } from '../lib/aiGlosses';
 import { lookupWordSenses, type WordSense } from '../lib/dictionary';
 import { createLexicon, findWord, wordKey } from '../lib/wordLookup';
 import { useSettingsStore } from '../stores/useSettingsStore';
@@ -25,6 +26,7 @@ export default function WordSheet({ lesson, selection, playingText, onPlay, onCl
   const closeButton = useRef<HTMLButtonElement>(null);
   const heading = useId();
   const [lookup, setLookup] = useState<Lookup>({ status: 'loading' });
+  const [aiGloss, setAiGloss] = useState<{ status: 'idle' | 'loading' | 'ready'; entry?: AiGloss }>({ status: 'idle' });
   const lexicon = useMemo(() => createLexicon(lesson.vocab.map((entry) => [entry.term, entry] as const)), [lesson.vocab]);
   const local = 'entry' in selection ? selection.entry : findWord(lexicon, selection.text, selection.words, selection.index);
 
@@ -67,12 +69,29 @@ export default function WordSheet({ lesson, selection, playingText, onPlay, onCl
   const candidates: WordSense[] = [...matchingLocal.map((entry) => ({ entry })), ...(lookup.status === 'ready' ? lookup.senses : [])];
   if (local) candidates.unshift({ entry: local });
   const unique = new Map<string, WordSense>();
-  for (const sense of candidates) {
+  for (const sense of candidates.filter((item) => item.entry.meaning.trim())) {
     const key = wordKey(sense.entry.meaning).replace(/\s+/g, ' ').trim();
     if (!unique.has(key)) unique.set(key, sense);
   }
   const [main, ...others] = [...unique.values()];
-  const term = main?.entry.term ?? context?.words[context.index].text ?? '';
+  const term = main?.entry.term ?? local?.term ?? context?.words[context.index].text ?? '';
+  const hasDictionaryMeaning = Boolean(main?.entry.meaning.trim());
+
+  useEffect(() => {
+    const fallbackTerm = local?.term ?? context?.words[context.index].text ?? '';
+    if (!fallbackTerm || lookup.status === 'loading' || hasDictionaryMeaning) {
+      setAiGloss({ status: 'idle' });
+      return;
+    }
+    let active = true;
+    setAiGloss({ status: 'loading' });
+    void findAiGloss(fallbackTerm).then(
+      (entry) => { if (active) setAiGloss(entry ? { status: 'ready', entry } : { status: 'idle' }); },
+      () => { if (active) setAiGloss({ status: 'idle' }); },
+    );
+    return () => { active = false; };
+  }, [context, hasDictionaryMeaning, local, lookup.status]);
+
   const handleFallbackKeys = (event: KeyboardEvent<HTMLDivElement>) => {
     if (event.key === 'Escape') { event.preventDefault(); onClose(); }
     if (event.key !== 'Tab') return;
@@ -117,9 +136,17 @@ export default function WordSheet({ lesson, selection, playingText, onPlay, onCl
 
         {audioButton(term, '발음', true)}
 
-        {main ? renderSense(main, true) : (
+        {main ? renderSense(main, true) : aiGloss.status === 'ready' && aiGloss.entry ? (
+          <div className="space-y-2">
+            <p className="inline-flex rounded-full bg-amber-100 px-2.5 py-1 text-xs font-semibold text-amber-900">AI 생성 뜻 · 틀릴 수 있음</p>
+            <ul className="space-y-1">
+              {aiGloss.entry.glosses.map((gloss) => <li key={gloss} className="font-medium text-slate-900">{gloss}</li>)}
+            </ul>
+            <p className="text-xs text-slate-600">AI가 문맥을 참고해 만든 뜻이며 언어 전문가 검증 전입니다.</p>
+          </div>
+        ) : (
           <p role="status" className="text-sm text-slate-600">
-            {lookup.status === 'loading' ? '단어장을 확인하고 있어요…' : lookup.status === 'error' ? '공통 단어장을 불러오지 못했어요.' : '교재와 공통 단어장에 이 단어의 뜻이 아직 없어요.'}
+            {lookup.status === 'loading' || aiGloss.status === 'loading' ? '단어장을 확인하고 있어요…' : lookup.status === 'error' ? '공통 단어장을 불러오지 못했어요.' : '교재와 공통 단어장에 이 단어의 뜻이 아직 없어요.'}
           </p>
         )}
         {others.length > 0 && (
