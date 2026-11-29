@@ -1,7 +1,8 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { loadLesson, loadMeta } from '../lib/contentLoader';
-import { speak, stopSpeak } from '../lib/tts';
+import { speak, speakAsync, speakKorean, stopSpeak } from '../lib/tts';
+import { onPlaybackExit } from '../lib/playbackLifecycle';
 import { useProgressStore } from '../stores/useProgressStore';
 import { useReviewStore } from '../stores/useReviewStore';
 import { useSettingsStore } from '../stores/useSettingsStore';
@@ -173,14 +174,34 @@ function Quiz({ turns, onWrong, onDone }: { turns: ListeningItem[]; onWrong: (tu
 
 function Recall({ turns, onWrong, onDone }: { turns: ListeningItem[]; onWrong: (t: ListeningItem) => void; onDone: (r: { correct: number; total: number }) => void }) {
   const cards = useMemo(() => shuffle(turns), [turns]);
-  const rate = useSettingsStore((s) => s.rate);
-  const voiceUri = useSettingsStore((s) => s.voiceUri);
   const [i, setI] = useState(0);
   const [flipped, setFlipped] = useState(false);
   const [correct, setCorrect] = useState(0);
+  const playback = useRef<AbortController | null>(null);
   const t = cards[i];
+  const stopPlayback = useCallback(() => {
+    if (!playback.current) return;
+    playback.current.abort();
+    playback.current = null;
+    stopSpeak();
+  }, []);
+  useLayoutEffect(() => {
+    const unsubscribe = onPlaybackExit(stopPlayback);
+    return () => { unsubscribe(); stopPlayback(); };
+  }, [stopPlayback]);
+
   if (!t) return <p className="text-sm text-slate-500">카드가 없습니다.</p>;
+  const playAnswer = async () => {
+    if (document.hidden) return;
+    stopPlayback();
+    const run = new AbortController();
+    playback.current = run;
+    await speakAsync(t.en);
+    if (!run.signal.aborted && useSettingsStore.getState().readKoreanInPractice) await speakKorean(t.ko);
+    if (playback.current === run) playback.current = null;
+  };
   const grade = (ok: boolean) => {
+    stopPlayback();
     if (ok) setCorrect((n) => n + 1); else onWrong(t);
     if (i + 1 >= cards.length) onDone({ correct: ok ? correct + 1 : correct, total: cards.length });
     else { setI(i + 1); setFlipped(false); }
@@ -190,7 +211,7 @@ function Recall({ turns, onWrong, onDone }: { turns: ListeningItem[]; onWrong: (
       <div className="text-xs text-slate-500">카드 {i + 1}/{cards.length}</div>
       <div className="card min-h-40 grid place-items-center text-center">
         {!flipped ? <div><p className="text-lg font-semibold">{t.ko}</p><p className="mt-2 text-xs text-slate-500">영어로 말해 본 뒤 뒤집어 확인하세요.</p></div>
-          : <div><p className="text-sm text-slate-500">{t.ko}</p><p lang="en" className="mt-2 font-en text-xl">{t.en}</p><button type="button" onClick={() => speak(t.en, rate, voiceUri)} className="mt-2 text-brand"><Icon name="speaker" size={16} /></button></div>}
+          : <div><p className="text-sm text-slate-500">{t.ko}</p><p lang="en" className="mt-2 font-en text-xl">{t.en}</p><button type="button" aria-label="정답 듣기" onClick={() => void playAnswer()} className="mt-2 text-brand"><Icon name="speaker" size={16} /></button></div>}
       </div>
       {!flipped ? <button type="button" onClick={() => setFlipped(true)} className="w-full rounded-full bg-brand py-2 font-semibold text-white">뒤집기</button>
         : <div className="grid grid-cols-2 gap-2"><button type="button" onClick={() => grade(false)} className="rounded-xl border-2 border-red-300 bg-red-50 py-3 font-bold text-red-700">못함</button><button type="button" onClick={() => grade(true)} className="rounded-xl border-2 border-brand bg-brand-50 py-3 font-bold text-brand">맞음</button></div>}

@@ -67,9 +67,6 @@ export default function LessonPage() {
     setPlaying(null);
   }), [cancel]);
   const settings = useSettingsStore();
-  const isDone = useProgressStore((state) => !!state.done[id]);
-  const markDone = useProgressStore((state) => state.markDone);
-  const markUndone = useProgressStore((state) => state.markUndone);
   const setLast = useProgressStore((state) => state.setLast);
   const activeStage = playing?.sequence?.stage;
   const stage = activeStage == null ? undefined : LISTENING_STAGES[activeStage];
@@ -286,14 +283,6 @@ export default function LessonPage() {
             </button>
           </>
         )}
-        <button
-          type="button"
-          aria-pressed={isDone}
-          onClick={() => isDone ? markUndone(lesson.id) : markDone(lesson.id)}
-          className={`ml-auto whitespace-nowrap rounded-full px-2 py-1.5 text-sm font-semibold ${isDone ? 'bg-green-100 text-green-800' : 'border border-brand text-brand'}`}
-        >
-          {isDone ? '완료됨' : '학습 완료'}
-        </button>
         {playing?.sequence && (
           <span role="status" className="basis-full rounded-lg border border-brand bg-white px-3 py-1.5 text-xs text-brand">
             {stage && activeStage != null ? `${activeStage + 1}/${LISTENING_STAGES.length}단계 · ${stage.label} · ` : '재생 중 '}

@@ -199,8 +199,8 @@ export default function SettingsPage() {
           <Row label="교재 전체 듣기" description="대화·핵심 문장·단어를 전체 듣기할 때 한국어 뜻을 읽어요.">
             <Toggle label="교재 전체 듣기 한국어 뜻 읽기" on={s.readKoreanInLessons} onClick={() => s.toggle('readKoreanInLessons')} />
           </Row>
-          <Row label="10분 데일리·편하게 듣기" description="영어 뒤에 한국어 뜻을 읽어요.">
-            <Toggle label="10분 데일리 한국어 뜻 읽기" on={s.readKoreanInPractice} onClick={() => s.toggle('readKoreanInPractice')} />
+          <Row label="10분 데일리·편하게 듣기·심화 학습" description="영어 뒤에 한국어 뜻을 읽어요. 심화 학습에서는 카드를 뒤집고 정답을 들을 때 읽어요.">
+            <Toggle label="학습 중 한국어 뜻 읽기" on={s.readKoreanInPractice} onClick={() => s.toggle('readKoreanInPractice')} />
           </Row>
           <Row label={`한국어 속도 ${s.koreanRate.toFixed(2)}×`} description="처음 배울 때는 0.80× 정도를 권해요.">
             <input type="range" {...PLAYBACK_RATE_RANGE} value={s.koreanRate} className="h-6 w-36 max-w-full accent-brand" aria-label="한국어 속도"
