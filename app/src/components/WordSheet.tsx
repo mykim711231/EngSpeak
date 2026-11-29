@@ -114,13 +114,28 @@ export default function WordSheet({ lesson, selection, playingText, onPlay, onCl
     if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first?.focus(); }
   };
 
-  const audioButton = (text: string, label: string, primary = false) => (
-    <button type="button" onClick={() => onPlay(text)} aria-pressed={playingText === text}
-      className={primary ? 'inline-flex items-center gap-2 rounded-full bg-brand px-4 py-2 text-sm font-semibold text-white' : 'inline-flex items-center gap-1 text-sm font-semibold text-brand'}>
-      <Icon name={playingText === text ? 'stop' : 'speaker'} size={15} />
-      {label} {playingText === text ? '멈추기' : '듣기'}
-    </button>
-  );
+  const wordAudioButton = (text: string) => {
+    const playing = playingText === text;
+    const label = `단어 발음 ${playing ? '멈추기' : '듣기'}`;
+    return (
+      <button type="button" onClick={() => onPlay(text)} aria-pressed={playing} aria-label={label} title={label}
+        className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-brand text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-700 focus-visible:ring-offset-2">
+        <Icon name={playing ? 'stop' : 'speaker'} size={20} />
+      </button>
+    );
+  };
+
+  const exampleAudioButton = (text: string) => {
+    const playing = playingText === text;
+    const label = playing ? '예문 멈추기' : '예문 듣기';
+    return (
+      <button type="button" onClick={() => onPlay(text)} aria-pressed={playing} aria-label={label} title={label}
+        className="inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full bg-brand px-3 text-sm font-medium text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-700 focus-visible:ring-offset-2">
+        <Icon name={playing ? 'stop' : 'speaker'} size={16} />
+        <span>{label}</span>
+      </button>
+    );
+  };
 
   const renderSense = ({ entry }: WordSense, first: boolean) => (
       <div key={entry.meaning} className="space-y-2">
@@ -129,7 +144,7 @@ export default function WordSheet({ lesson, selection, playingText, onPlay, onCl
       {entry.etymology?.trim() && <p className="text-xs text-slate-600">어원 · {entry.etymology}</p>}
       {entry.example.trim() && <div className="space-y-1 rounded-xl bg-slate-50 p-3">
         <div className="flex flex-wrap items-center gap-2">
-          {audioButton(entry.example, '예문')}
+          {exampleAudioButton(entry.example)}
           <p lang="en" className="font-en text-lg">{entry.example}</p>
         </div>
         {entry.exampleReading?.trim() && <p className="text-sm text-slate-600">{entry.exampleReading}</p>}
@@ -144,7 +159,7 @@ export default function WordSheet({ lesson, selection, playingText, onPlay, onCl
           <button ref={closeButton} type="button" onClick={onClose} aria-label="닫기" className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-slate-200 text-xl leading-none text-slate-500">×</button>
         </div>
         <div className="flex flex-wrap items-center gap-2">
-          {term && audioButton(term, '발음', true)}
+          {term && wordAudioButton(term)}
           <p lang="en" className="break-words font-en text-2xl font-semibold text-slate-900">{term}</p>
           {showIpa && reading && <p className="text-sm text-slate-600">/{reading}/</p>}
         </div>
