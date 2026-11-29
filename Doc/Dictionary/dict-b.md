@@ -65,7 +65,7 @@
 - 어원: 그리스어 basis(발판·기초)에서 라틴어를 거쳐
 1. 근거, 기초
 
-### brought | brɔt
+### brought | bɹɔt
 - 어원: 고대 영어 bringan(가져오다)의 과거형
 1. 가져왔다 (bring의 과거·과거분사)
 
@@ -73,27 +73,27 @@
 - 어원: 고대 영어 betst, good/well의 최상급
 1. 가장 좋은, 최고의 (good/well의 최상급)
 
-### bookstore | ˈbʊk.stɔːr
+### bookstore | ˈbʊk.stɔɹ
 - 어원: book(고대영어 bōc)+store(고대프랑스어 estore) 결합
 1. 서점
 
-### board game | ˈbɔːrd ˌɡeɪm
+### board game | ˈbɔɹd ˌɡeɪm
 - 어원: board(판)+game(놀이)의 결합
 1. 보드게임
 
-### bus stop | ˈbʌs ˌstɑːp
+### bus stop | ˈbʌs ˌstɑp
 - 어원: bus(omnibus 줄임, 라틴어 모두)+stop(멈춤)
 1. 버스 정류장
 
-### borrow | ˈbɑːr.oʊ
+### borrow | ˈbɑɹ.oʊ
 - 어원: 고대 영어 borgian '보증하다', 게르만어 기원
 1. 남의 물건을 잠시 빌리다
 
-### before class | bɪˈfɔːr klæs
+### before class | bɪˈfɔɹ klæs
 - 어원: before(고대 영어 beforan) + class(라틴어 classis '집단').
 1. 수업 시작 전에
 
-### boxes | ˈbɑːk.sɪz
+### boxes | ˈbɑk.sɪz
 - 어원: box(그리스어 pyxis 상자)+-es(복수) 결합
 1. 상자들
 
@@ -101,15 +101,15 @@
 - 어원: by(로 인해)+mistake(실수)의 결합
 1. 실수로
 
-### bringing it back | ˈbrɪŋ.ɪŋ ɪt bæk
+### bringing it back | ˈbɹɪŋ.ɪŋ ɪt bæk
 - 어원: bring(가져오다)+it+back(뒤로)
 1. 원래 사람이나 장소로 다시 가져다주는 것
 
-### blocks | blɑːks
+### blocks | blɑks
 - 어원: 중세 네덜란드어 blok(나무 토막)에서 온 block의 복수
 1. 거리 사이에 있는 구획의 수, 블록
 
-### bring | brɪŋ
+### bring | bɹɪŋ
 - 어원: 고대 영어 bringan(가져오다)에서 유래
 1. 집이나 모임으로 가져오거나 가져가다
 
@@ -117,15 +117,15 @@
 - 어원: book(고대영어 bōc 기록→예약)+table(식탁)
 1. 식당 자리를 예약하다
 
-### brown rice | braʊn raɪs
+### brown rice | bɹaʊn ɹaɪs
 - 어원: brown(고대 영어 brūn)+rice(그리스 oryza)
 1. 현미
 
-### between us | bɪˈtwiːn ʌs
+### between us | bɪˈtwin ʌs
 - 어원: between(고대 영어 betweonum) + us(고대 영어 ūs).
 1. 우리끼리
 
-### box | bɑːks
+### box | bɑks
 - 어원: 그리스어 pyxis(상자) → 라틴어 buxis에서
 1. 음식을 담아 가져가는 용기
 
@@ -133,11 +133,11 @@
 - 어원: 고대 노르드어 baggi(꾸러미)에서 유래
 1. 포장 용기를 담아 가져가는 봉투
 
-### blue | bluː
+### blue | blu
 - 어원: 고대 프랑스어 bleu ← 게르만어 blēwaz
 1. 파란색
 
-### bring the receipt | brɪŋ ðə rɪˈsiːt
+### bring the receipt | bɹɪŋ ðə ɹɪˈsit
 - 어원: bring(고대영어 bringan)+the+receipt(라틴 recipere) 결합
 1. 교환에 필요한 영수증을 가져오다
 
@@ -145,11 +145,11 @@
 - 어원: battery(전지)+life(수명)의 결합
 1. 여기서는 한 번 충전해 쓸 수 있는 시간
 
-### boxed one | bɑːkst wʌn
+### boxed one | bɑkst wʌn
 - 어원: box(상자에 담다)+one(하나) 포장된 것
 1. 상자에 포장된 제품
 
-### back in stock | bæk ɪn stɑːk
+### back in stock | bæk ɪn stɑk
 - 어원: back(고대 영어 bæc)+stock(고대 영어 stocc 줄기)
 1. 품절됐던 상품이 다시 입고된
 
@@ -157,7 +157,7 @@
 - 어원: 라틴어 bilanx(bi '둘'+lanx '접시') '저울'.
 1. 카드에 남은 잔액
 
-### blocked | blɑːkt
+### blocked | blɑkt
 - 어원: block(중세 네덜란드어 blok 통나무)+-ed 결합
 1. 길이 막혀서 지나갈 수 없는
 
@@ -165,7 +165,7 @@
 - 어원: by(옆에)+the window(창문)의 결합
 1. 창문 가까이에
 
-### board | bɔːrd
+### board | bɔɹd
 - 어원: 고대 영어 bord(판자)에서 유래
 1. 운행 정보나 변경을 알려 주는 전광판
 
@@ -173,15 +173,15 @@
 - 어원: 고대영어 be-(곁에)+hindan(뒤에서) 결합
 1. 건물이나 물건의 뒤쪽에
 
-### bridge | brɪdʒ
+### bridge | bɹɪdʒ
 - 어원: 고대 영어 brycg(다리)에서 유래
 1. 물이나 길을 건너는 다리
 
-### blue dot | bluː dɑːt
+### blue dot | blu dɑt
 - 어원: blue(프랑스어 bleu)+dot(고대영어 dott 점)
 1. 지도에서 내 위치를 가리키는 파란 점
 
-### by Friday | baɪ ˈfraɪ.deɪ
+### by Friday | baɪ ˈfɹaɪ.deɪ
 - 어원: by(고대 영어 bī)+Friday(프리그 여신의 날)
 1. 금요일까지
 
@@ -189,7 +189,7 @@
 - 어원: 프랑스어 bande('띠')에서.
 1. 이 과에서는 상처를 덮는 반창고
 
-### book drop | bʊk drɑːp
+### book drop | bʊk dɹɑp
 - 어원: book(고대영어 boc 책)+drop(떨어뜨리다) 결합, 반납 투입구
 1. 책을 넣어 반납할 수 있는 반납함
 
@@ -197,11 +197,11 @@
 - 어원: back(등)+pack(짐)의 결합
 1. 등에 메는 배낭
 
-### bench | bentʃ
+### bench | bɛntʃ
 - 어원: 고대 영어 benc(긴 의자)에서 유래
 1. 여러 사람이 앉는 긴 의자인 벤치
 
-### blue patch | bluː pætʃ
+### blue patch | blu pætʃ
 - 어원: blue(고대프랑스어 bleu)+patch(중세 영어, 어원 불확실) 결합
 1. 겉면에 붙인 파란색 천 조각
 
@@ -209,11 +209,11 @@
 - 어원: book(기록하다, 고대 영어)+-ing 파생
 1. 잡아 놓은 예약이나 예약 과정
 
-### baggage receipt | ˈbæɡ.ɪdʒ rɪˈsiːt
+### baggage receipt | ˈbæɡ.ɪdʒ ɹɪˈsit
 - 어원: baggage(프랑스어 bagage 짐)+receipt(라틴어 recipere)
 1. 부친 짐의 정보를 담은 접수표
 
-### boarding pass | ˈbɔːr.dɪŋ pæs
+### boarding pass | ˈbɔɹ.dɪŋ pæs
 - 어원: board(고대 영어 bord)+pass(라틴 passus 걸음)
 1. 비행기에 탑승할 때 쓰는 탑승권
 
@@ -221,7 +221,7 @@
 - 어원: 고대 영어 binne('바구니')에서.
 1. 검색할 물건을 놓는 바구니
 
-### boarding | ˈbɔːr.dɪŋ
+### boarding | ˈbɔɹ.dɪŋ
 - 어원: board(고대영어 bord 널빤지·배 위)에서 탑승 의미
 1. 승객이 비행기에 타는 과정
 
@@ -229,23 +229,23 @@
 - 어원: 고대 프랑스어 blanchet(흰 천)에서, blanc
 1. 기내에서 덮는 담요
 
-### bottle | ˈbɑː.t̬əl
+### bottle | ˈbɑ.t̬əl
 - 어원: 고대 프랑스어 boteille ← 라틴어 butticula
 1. 음료를 담는 병
 
-### baggage tag receipt | ˈbæɡ.ɪdʒ tæɡ rɪˈsiːt
+### baggage tag receipt | ˈbæɡ.ɪdʒ tæɡ ɹɪˈsit
 - 어원: baggage(프랑스어 bagage)+tag+receipt(라틴 recipere) 결합
 1. 부친 짐의 표 번호가 적힌 접수증
 
-### baggage report | ˈbæɡ.ɪdʒ rɪˈpɔːrt
+### baggage report | ˈbæɡ.ɪdʒ ɹɪˈpɔɹt
 - 어원: baggage(수하물)+report(신고)의 결합
 1. 짐을 받지 못했다는 내용을 접수한 기록
 
-### breakfast | ˈbrek.fəst
+### breakfast | ˈbɹɛk.fəst
 - 어원: break(깨다)+fast(단식) 단식을 깨는 식사
 1. 아침 식사
 
-### boat tour | boʊt tʊr
+### boat tour | boʊt tʊɹ
 - 어원: boat(고대 영어 bāt)+tour(라틴 tornus 회전)
 1. 배를 타고 안내를 받는 관광 일정
 
@@ -265,7 +265,7 @@
 - 어원: 고대 프랑스어 buquet(통); 어원 불확실
 1. 물을 받아 두는 양동이
 
-### breaker panel | ˈbreɪ.kɚ ˈpæn.əl
+### breaker panel | ˈbɹeɪ.kɚ ˈpæn.əl
 - 어원: break(고대영어 brecan)+-er, panel(라틴 pannus 천) 결합
 1. 집 안 전원을 나눠 주는 차단기함
 
@@ -281,7 +281,7 @@
 - 어원: 고대 영어 bacan '굽다', 게르만어 기원
 1. 오븐에 빵이나 과자를 굽다
 
-### bother | ˈbɑː.ðɚ
+### bother | ˈbɑ.ðɚ
 - 어원: 어원 불확실. 아일랜드어 bodhar('귀먹은') 설 있음.
 1. 신체 부위가 계속 불편하게 느껴지다
 
@@ -293,7 +293,7 @@
 - 어원: 프랑스어 batterie(타격)에서, '연속 공격'의 뜻
 1. 카메라나 기기에 전기를 공급하는 배터리
 
-### brunch | brʌntʃ
+### brunch | bɹʌntʃ
 - 어원: breakfast(아침)+lunch(점심)의 혼성어
 1. 아침과 점심 사이에 먹는 식사
 
@@ -301,7 +301,7 @@
 - 어원: 중세 영어 bugge(벌레); '결함' 뜻은 20세기 확장, 어원 불확실
 1. 상대를 귀찮게 하거나 자꾸 방해하다
 
-### barely | ˈber.li
+### barely | ˈbɛɹ.li
 - 어원: bare(겨우)+-ly(부사) 파생
 1. 겨우, 간신히
 
@@ -309,7 +309,7 @@
 - 어원: bound(경계)+-ary로 만든 경계선
 1. 더 나아가지 않도록 정해 둔 선
 
-### bad spot | ˌbæd ˈspɑːt
+### bad spot | ˌbæd ˈspɑt
 - 어원: bad(고대 영어 bæddel)+spot(중세 네덜란드어)
 1. 곤란하고 불편한 처지
 
@@ -321,7 +321,7 @@
 - 어원: buzz(의성어)+-ing, 윙윙거리는
 1. 사람들로 활기차고 붐비는
 
-### budget review | ˈbʌdʒ.ɪt rɪˈvjuː
+### budget review | ˈbʌdʒ.ɪt ɹɪˈvju
 - 어원: budget(예산)+review(검토)의 결합
 1. 예산 계획과 지출을 검토하는 업무
 
@@ -333,7 +333,7 @@
 - 어원: back(고대영어 bæc)+up(고대영어 upp) 결합; '뒤에서 받침'
 1. 비상시 업무를 대신할 사람이나 자료
 
-### bring in | ˌbrɪŋ ˈɪn
+### bring in | ˌbɹɪŋ ˈɪn
 - 어원: bring(가져오다)+in(안으로)의 결합
 1. 외부 사람이나 자원을 투입하다
 
@@ -341,7 +341,7 @@
 - 어원: booking(예약)+system(그리스어 systēma 조직)
 1. 예약을 받고 관리하는 소프트웨어
 
-### branch | bræntʃ
+### branch | bɹæntʃ
 - 어원: 라틴 branca '발톱', 후에 나뭇가지 뜻
 1. 회사의 지역별 지점
 
@@ -349,19 +349,19 @@
 - 어원: 고대 프랑스어 bougette('작은 가방')에서.
 1. 프로젝트에 쓸 수 있는 돈의 범위
 
-### block | blɑːk
+### block | blɑk
 - 어원: 중세 네덜란드어 blok(통나무)에서
 1. 진행을 막거나 지연시키다
 
-### blocker | ˈblɑː.kɚ
+### blocker | ˈblɑ.kɚ
 - 어원: block(막다)+-er(하는 것)의 결합
 1. 진행을 막는 문제
 
-### bring together | ˌbrɪŋ təˈɡeð.ɚ
+### bring together | ˌbɹɪŋ təˈɡɛð.ɚ
 - 어원: bring(가져오다)+together(함께)
 1. 여러 내용을 하나로 묶다
 
-### budget meeting | ˈbʌdʒ.ɪt ˈmiː.t̬ɪŋ
+### budget meeting | ˈbʌdʒ.ɪt ˈmi.t̬ɪŋ
 - 어원: budget(프랑스어 bougette 작은 가방→재정)+meet+-ing 결합
 1. 예산을 논의하는 회의
 
@@ -369,15 +369,15 @@
 - 어원: by(~로)+hand(손)의 결합
 1. 손으로 직접
 
-### based on | ˈbeɪst ɑːn
+### based on | ˈbeɪst ɑn
 - 어원: base(그리스어 basis 토대)+on(위에)
 1. 무엇을 근거로
 
-### blended rate | ˈblen.dɪd reɪt
+### blended rate | ˈblɛn.dɪd ɹeɪt
 - 어원: blend(고대 노르스어 blanda)+rate(라틴 rata 비율)
 1. 여러 역할의 단가를 섞어 만든 평균 단가
 
-### base cost | ˈbeɪs kɑːst
+### base cost | ˈbeɪs kɑst
 - 어원: base(그리스어 basis '발판') + cost(라틴어 constare '굳게 서다').
 1. 위험이나 추가 항목을 더하기 전의 기본 원가
 
@@ -385,27 +385,27 @@
 - 어원: business(바쁨)+hours(그리스어 hora 시간) 결합
 1. 회사가 정상적으로 운영되는 시간
 
-### built into | ˌbɪlt ˈɪn.tuː
+### built into | ˌbɪlt ˈɪn.tu
 - 어원: build(짓다)의 과거분사+into(안에)의 결합
 1. 계획이나 가격에 이미 포함된
 
-### backlog | ˈbæk.lɑːɡ
+### backlog | ˈbæk.lɑɡ
 - 어원: back(뒤)+log(통나무): 벽난로 뒤 통나무
 1. 밀려서 쌓인 처리 대기 건
 
-### brief | briːf
+### brief | bɹif
 - 어원: 라틴 brevis(짧은)→프랑스어 bref; '짧게 요약'
 1. 결정에 필요한 내용을 짧게 정리해 전달하다
 
-### beforehand | bɪˈfɔːr.hænd
+### beforehand | bɪˈfɔɹ.hænd
 - 어원: before(앞서)+hand(손)의 결합
 1. 그 전에, 미리
 
-### break up | ˈbreɪk ʌp
+### break up | ˈbɹeɪk ʌp
 - 어원: break(깨다)+up(위로) 분리·결별
 1. 전화나 통신이 끊기다
 
-### blue door | ˌbluː ˈdɔːr
+### blue door | ˌblu ˈdɔɹ
 - 어원: blue(프랑스어 bleu)+door(고대 영어 duru)
 1. 파란색 문
 
@@ -421,7 +421,7 @@
 - 어원: big(큰)+enough(충분한)의 결합
 1. 충분히 큰
 
-### blender | ˈblen.dɚ
+### blender | ˈblɛn.dɚ
 - 어원: blend(섞다)+-er(도구): 섞는 기계
 1. 믹서, 블렌더
 
@@ -429,23 +429,23 @@
 - 어원: 의성어; 벌이 내는 소리를 흉내 낸 말
 1. (휴대폰이) 진동하며 울리다
 
-### boss | bɔːs
+### boss | bɔs
 - 어원: 네덜란드어 baas(우두머리)에서 유래
 1. 상사, 사장
 
-### bring up | ˌbrɪŋ ˈʌp
+### bring up | ˌbɹɪŋ ˈʌp
 - 어원: bring(가져오다)+up(위로) 화제를 꺼내다
 1. 화제를 꺼내다
 
-### bear with me | ˌber wɪð ˈmiː
+### bear with me | ˌbɛɹ wɪð ˈmi
 - 어원: bear(고대 영어 beran 견디다)+with me
 1. 잠깐만 참고 들어 주다
 
-### break the ice | ˌbreɪk ði ˈaɪs
+### break the ice | ˌbɹeɪk ði ˈaɪs
 - 어원: break(고대 영어 brecan) + ice(고대 영어 īs) 관용구.
 1. 어색한 분위기를 풀다
 
-### big deal | ˌbɪɡ ˈdiːl
+### big deal | ˌbɪɡ ˈdil
 - 어원: big(큰)+deal(고대영어 dælan 나누다) 결합, 대단한 일
 1. 큰일, 문제
 
@@ -453,15 +453,15 @@
 - 어원: 고대 영어 bannan(명령하다)에서, '금지령'의 뜻
 1. 공식적으로 금지하다
 
-### barrier | ˈber.i.ɚ
+### barrier | ˈbɛɹ.i.ɚ
 - 어원: 고대 프랑스어 barriere ← barre(막대)
 1. 물이나 피해를 막는 구조물
 
-### benefit | ˈben.ə.fɪt
+### benefit | ˈbɛn.ə.fɪt
 - 어원: 라틴 benefactum(bene 잘+facere 하다)→프랑스어 bienfait
 1. 이익을 얻다, 도움을 받다
 
-### background | ˈbæk.ɡraʊnd
+### background | ˈbæk.ɡɹaʊnd
 - 어원: back(뒤)+ground(땅)의 결합
 1. 자라온 환경과 경험
 
@@ -469,7 +469,7 @@
 - 어원: back(뒤)+up(위로) 뒤에서 받치다·예비
 1. 주장이나 성과를 근거로 뒷받침하다
 
-### break down | ˌbreɪk ˈdaʊn
+### break down | ˌbɹeɪk ˈdaʊn
 - 어원: break(고대 영어 brecan)+down, 분해·고장 뜻 발달
 1. 설명이나 비유가 더는 성립하지 않다
 
@@ -477,7 +477,7 @@
 - 어원: 프랑스어 biais('비스듬함')에서.
 1. 한쪽으로 치우치는 편향
 
-### between | bɪˈtwiːn
+### between | bɪˈtwin
 - 어원: 고대영어 betweonum, be-(~으로)+tweonum(둘)에서
 1. …사이에
 2. …중에서, …들 사이에서
@@ -523,11 +523,11 @@
 - 어원: blend(섞다)의 과거분사, 고대 노르드어 blanda
 1. 혼합된, 평균한
 
-### bedrooms | ˈbɛdɹuːmz
+### bedrooms | ˈbɛdɹumz
 - 어원: bed(침대)+room(방)+-s 복수
 1. 침실, 침실들
 
-### boosts | buːsts
+### boosts | busts
 - 어원: 어원 불확실; 18세기 미국 영어에서 '들어 올리다'로 등장
 1. 높이다, 향상시키다
 2. 증가시키다
@@ -544,11 +544,11 @@
 - 어원: build(고대 영어 byldan)+-s 3인칭 단수
 1. 쌓다, 형성하다
 
-### B-I-R-C-H | ˈbiː ˈaɪ ˈɑɹ ˈsiː ˈeɪtʃ
+### B-I-R-C-H | ˈbi ˈaɪ ˈɑɹ ˈsi ˈeɪtʃ
 - 어원: 철자로 부르는 이름, birch(고대 영어 beorc '자작나무').
 1. 버치(Birch)의 철자
 
-### beautiful | ˈbjuːtɪfəl
+### beautiful | ˈbjutɪfəl
 - 어원: beauty(프랑스어 beauté)+-ful(~가득한) 결합
 1. 아름다운, 예쁜
 
@@ -586,7 +586,7 @@
 - 어원: 한국어 부산(釜山), 가마솥 모양의 산을 뜻하는 한자 지명
 1. 부산 (도시)
 
-### bedroom | ˈbɛdˌrum
+### bedroom | ˈbɛdˌɹum
 - 어원: bed(침대)+room(방)의 결합
 1. 침실
 
@@ -606,12 +606,12 @@
 - 어원: bell(종)+to+bell 종소리부터 종소리까지
 1. 수업 시간 내내, 종부터 종까지
 
-### brew | bru
+### brew | bɹu
 - 어원: 고대 영어 brēowan '양조하다', 게르만어 기원
 1. 콜드브루 (추출 커피)
 2. 양조하다
 
-### bathroom | ˈbæθˌrum
+### bathroom | ˈbæθˌɹum
 - 어원: bath(고대 영어 bæþ) + room(고대 영어 rūm).
 1. 화장실, 욕실
 
@@ -631,7 +631,7 @@
 - 어원: 고대영어 becuman(be-+cuman 오다); '~이 되다'
 1. 되다, …이 되다
 
-### BL-2048 | ˌbiˌɛlˈtwɛntiˌfɔrˌeɪt
+### BL-2048 | ˌbiˌɛlˈtwɛntiˌfɔɹˌeɪt
 - 어원: 제품·모델 코드(BL 약자+숫자), 어원 불확실
 1. BL-2048 (문서·과제 코드)
 
@@ -639,7 +639,7 @@
 - 어원: 영국 지명 Boston에서 온 도시 이름
 1. 보스턴 (미국 도시)
 
-### BrightNet | ˈbraɪtˌnɛt
+### BrightNet | ˈbɹaɪtˌnɛt
 - 어원: bright(밝은)+net(그물) 합성 브랜드명
 1. 브라이트넷 (통신사 이름)
 
@@ -670,11 +670,11 @@
 - 어원: 고대 영어 beliefan(믿다)에서 유래
 1. 믿다, 생각하다
 
-### bike-share | ˈbaɪkˌʃɛr
+### bike-share | ˈbaɪkˌʃɛɹ
 - 어원: bike(bicycle 줄임)+share(나눔) 공유 자전거
 1. 공유 자전거
 
-### brink | brɪŋk
+### brink | bɹɪŋk
 - 어원: 중세 네덜란드어 brink '가장자리'
 1. (on the brink) 직전, 위기
 
@@ -687,7 +687,7 @@
 1. 여유분, 완충
 2. 예비비, 대비책
 
-### bears | bɛrz
+### bears | bɛɹz
 - 어원: bear(참다·낳다)의 3인칭 단수, 고대 영어 beran
 1. (비용을) 부담하다, 지다
 
@@ -709,7 +709,7 @@
 - 어원: be(있다)+come(오다), 고대영어 becuman에서
 1. ~이 되었다
 
-### brother's | ˈbrʌðɚz
+### brother's | ˈbɹʌðɚz
 - 어원: brother(고대 영어 brōþor)+소유격 's
 1. 형제의, 남동생의
 
@@ -717,7 +717,7 @@
 - 어원: busy(고대 영어 bisig '분주한') + -est 최상급.
 1. 가장 바쁜
 
-### Basically | ˈbeɪsɪkli
+### basically | ˈbeɪsɪkli
 - 어원: basic(그리스어 basis 기초)+-ally(부사) 결합
 1. 기본적으로, 대체로
 
@@ -735,7 +735,7 @@
 - 어원: bottle(라틴 butticula)+neck(고대영어 hnecca) 결합
 1. 병목, 지연 구간
 
-### brush | brʌʃ
+### brush | bɹʌʃ
 - 어원: 고대 프랑스어 brosse(솔)에서 유래
 1. (brush aside) 제쳐 두다, 무시하다
 2. 솔질하다
@@ -761,7 +761,7 @@
 - 어원: bus(버스)의 복수형, omnibus(모두를 위한)의 줄임
 1. 버스들
 
-### bread | brɛd
+### bread | bɹɛd
 - 어원: 고대 영어 brēad(빵)에서 유래
 1. 빵
 
@@ -769,7 +769,7 @@
 - 어원: 인도네시아 섬 이름; 발리어·산스크리트계 추정, 어원 불확실
 1. 발리 (섬·지역)
 
-### broke | broʊk
+### broke | bɹoʊk
 - 어원: break(깨다)의 과거형, '무일푼'은 속어
 1. 망가뜨렸다, 깨뜨렸다
 2. (break의 과거)
@@ -800,11 +800,11 @@
 - 어원: 고대 영어 beginnan(시작하다)에서 유래
 1. 시작하다
 
-### brothers | ˈbrʌðɚz
+### brothers | ˈbɹʌðɚz
 - 어원: 고대영어 brōþor(게르만어 공통 어원)의 복수
 1. 형제들, 남자 형제들
 
-### Bye | baɪ
+### bye | baɪ
 - 어원: goodbye의 준말, God be with ye에서 유래
 1. 안녕, 잘 가
 
@@ -827,3 +827,4 @@
 ### business-hours | ˈbɪznəsˌaʊɚz
 - 어원: business(업무)+hours(시간)의 결합
 1. 업무 시간의, 영업 시간의
+

@@ -30,27 +30,27 @@
 1. 찾다, 발견하다
 2. ~하다고 느끼다, 여긴다
 
-### flavor | ˈfleɪvər
+### flavor | ˈfleɪvəɹ
 - 어원: 고대 프랑스어 flaor; 어원 불확실
 1. 맛, 풍미
 
-### for here | fɚ hɪr
+### for here | fɚ hɪɹ
 - 어원: for(고대영어 for)+here(고대영어 hēr) 결합
 1. 매장에서, 여기서 먹거나 마시려고
 
-### first | fɝːst
+### first | fɝst
 - 어원: 고대 영어 fyrst(맨 앞의)에서 유래
 1. 첫 번째의, 처음인
 
-### from | frʌm
+### from | fɹʌm
 - 어원: 고대 영어 fram(…로부터)에서
 1. 출신지나 출발점을 나타내는 ‘~에서’
 
-### free time | friː taɪm
+### free time | fɹi taɪm
 - 어원: free(고대 영어 frēo)+time(고대 영어 tīma)
 1. 쉬거나 자유롭게 쓸 수 있는 시간
 
-### fifteen | ˌfɪfˈtiːn
+### fifteen | ˌfɪfˈtin
 - 어원: 고대 영어 fīftīene(fīf '다섯'+tīene '열').
 1. 숫자 15
 
@@ -58,11 +58,11 @@
 - 어원: 고대영어 fiftig, five(다섯)+-ty(십) 결합
 1. 숫자 50
 
-### free | friː
+### free | fɹi
 - 어원: 고대 영어 freo(자유로운)에서 유래
 1. 약속이 없어서 시간이 되는
 
-### Friday | ˈfraɪ.deɪ
+### Friday | ˈfɹaɪ.deɪ
 - 어원: 고대 영어 Frīgedæg ← Frigg(여신)+day
 1. 금요일
 
@@ -70,7 +70,7 @@
 - 어원: for+관사 a+minute(라틴 minutus 작은) 결합
 1. 잠깐
 
-### for two | fɚ tuː
+### for two | fɚ tu
 - 어원: for(~을 위해)+two(둘)의 결합
 1. 식당에서 두 명 자리라는 뜻
 
@@ -78,23 +78,23 @@
 - 어원: fully(가득)+booked(예약된) 완전 예약
 1. 예약이 꽉 찬
 
-### fifteen minutes | ˌfɪfˈtiːn ˈmɪn.ɪts
+### fifteen minutes | ˌfɪfˈtin ˈmɪn.ɪts
 - 어원: fifteen(고대 영어 fīftīene)+minute(라틴 minutus)
 1. 십오 분
 
-### full meal | fʊl miːl
+### full meal | fʊl mil
 - 어원: full(고대 영어 full) + meal(고대 영어 mǣl '때, 식사').
 1. 한 끼로 든든하게 먹을 식사
 
-### fries | fraɪz
+### fries | fɹaɪz
 - 어원: 프랑스어 frit(튀긴), frire(튀기다)에서
 1. 길게 썰어 튀긴 감자
 
-### five more minutes | faɪv mɔːr ˈmɪn.ɪts
+### five more minutes | faɪv mɔɹ ˈmɪn.ɪts
 - 어원: five(다섯)+more minutes(더 분)의 결합
 1. 오 분 더
 
-### fitting room | ˈfɪt̬.ɪŋ ˌruːm
+### fitting room | ˈfɪt̬.ɪŋ ˌɹum
 - 어원: fitting(입어보기)+room(방)
 1. 옷을 입어 보는 탈의실
 
@@ -102,23 +102,23 @@
 - 어원: 중세 영어 fitten(맞추다); 어원 불확실
 1. 옷이 몸에 맞다
 
-### front desk | frʌnt desk
+### front desk | fɹʌnt dɛsk
 - 어원: front(앞)+desk(책상)의 결합
 1. 건물에 들어갈 때 보이는 안내 데스크
 
-### far from here | fɑːr frəm hɪr
+### far from here | fɑɹ fɹəm hɪɹ
 - 어원: far(고대영어 feor 멀리)+from+here
 1. 여기에서 먼
 
-### five-minute walk | faɪv ˈmɪn.ɪt wɔːk
+### five-minute walk | faɪv ˈmɪn.ɪt wɔk
 - 어원: five(다섯)+minute(분)+walk(고대 영어 wealcan)
 1. 걸어서 오 분 걸리는 거리
 
-### follow the signs | ˈfɑː.loʊ ðə saɪnz
+### follow the signs | ˈfɑ.loʊ ðə saɪnz
 - 어원: follow(고대 영어 folgian) + sign(라틴어 signum).
 1. 표지판이 알려 주는 대로 가다
 
-### first hour | fɝːst aʊr
+### first hour | fɝst aʊɹ
 - 어원: first(고대영어 fyrst)+hour(그리스어 hora 시간) 결합
 1. 입차 후 첫 한 시간
 
@@ -126,7 +126,7 @@
 - 어원: 라틴어 fons(샘)에서, 프랑스어 fontaine 경유
 1. 물이 뿜어져 나오는 분수대
 
-### front door | frʌnt dɔːr
+### front door | fɹʌnt dɔɹ
 - 어원: front(앞)+door(문)의 결합
 1. 건물 앞쪽 문
 
@@ -134,15 +134,15 @@
 - 어원: 라틴 facies(얼굴, 모양)→프랑스어 face; 동사 '향하다'
 1. 건물이나 문이 특정 방향을 향한다
 
-### fee schedule | fiː ˈskedʒ.uːl
+### fee schedule | fi ˈskɛdʒ.ul
 - 어원: fee(수수료)+schedule(일람표)의 결합
 1. 수수료 항목과 조건을 정리한 표
 
-### first aid supplies | fɝːst eɪd səˈplaɪz
+### first aid supplies | fɝst eɪd səˈplaɪz
 - 어원: first(첫)+aid(라틴어 adiutare 돕다)+supplies
 1. 기본적인 구급용품
 
-### front | frʌnt
+### front | fɹʌnt
 - 어원: 라틴 frons '이마, 앞면'
 1. 얼굴 앞쪽 부분
 
@@ -150,23 +150,23 @@
 - 어원: fill(고대 영어 fyllan) + out(고대 영어 ūt).
 1. 신청서에 필요한 정보를 기입하다
 
-### form | fɔːrm
+### form | fɔɹm
 - 어원: 라틴어 forma(형태·틀)에서
 1. 신청에 필요한 서류 양식
 
-### front pocket | frʌnt ˈpɑː.kɪt
+### front pocket | fɹʌnt ˈpɑ.kɪt
 - 어원: front(앞)+pocket(주머니)의 결합
 1. 앞쪽에 달린 주머니
 
-### fare difference | fer ˈdɪf.ɚ.əns
+### fare difference | fɛɹ ˈdɪf.ɚ.əns
 - 어원: fare(요금)+difference(차액)
 1. 기존 운임과 새 운임 사이의 차액
 
-### fare terms | fer tɝːmz
+### fare terms | fɛɹ tɝmz
 - 어원: fare(고대영어 faran 가다→요금)+term(라틴 terminus) 결합
 1. 운임에 적용되는 조건
 
-### first part | fɝːst pɑːrt
+### first part | fɝst pɑɹt
 - 어원: first(첫째)+part(부분)의 결합
 1. 방송의 처음 부분
 
@@ -174,7 +174,7 @@
 - 어원: 고대 영어 flyht(나는 것)에서
 1. 번호로 구분되는 항공편
 
-### final boarding call | ˈfaɪ.nəl ˈbɔːr.dɪŋ kɑːl
+### final boarding call | ˈfaɪ.nəl ˈbɔɹ.dɪŋ kɑl
 - 어원: final(라틴 finis 끝)+board+call(부름)
 1. 아직 타지 못한 승객에게 하는 마지막 탑승 안내
 
@@ -190,7 +190,7 @@
 - 어원: 라틴어 filum(실)에서, '철하는 서류'의 뜻
 1. 신고나 서류를 접수하다
 
-### fee | fiː
+### fee | fi
 - 어원: 고대 프랑스어 feu ← 게르만어 fehu(재산)
 1. 서비스에 드는 요금
 
@@ -206,15 +206,15 @@
 - 어원: flight(비행)+home(고대영어 hām 집)
 1. 자기 나라나 집으로 돌아가는 항공편
 
-### four days | fɔːr deɪz
+### four days | fɔɹ deɪz
 - 어원: four(고대 영어 fēower)+day(고대 영어 dæg)
 1. 나흘
 
-### favorite part | ˈfeɪ.vɚ.ət pɑːrt
+### favorite part | ˈfeɪ.vɚ.ət pɑɹt
 - 어원: favorite(라틴어 favere '돕다') + part(라틴어 pars).
 1. 경험 가운데 제일 좋았던 부분
 
-### faucet | ˈfɑː.sət
+### faucet | ˈfɑ.sət
 - 어원: 고대 프랑스어 fausset(마개)에서
 1. 부엌이나 욕실에서 물이 나오는 수도꼭지
 
@@ -222,19 +222,19 @@
 - 어원: 라틴어 fixus(고정된)에서, figere 파생
 1. 고장 난 것을 고치다
 
-### fob | fɑːb
+### fob | fɑb
 - 어원: 어원 불확실, 17세기 '작은 주머니'에서
 1. 공동현관이나 주차장 문을 여는 작은 출입 카드
 
-### furnace | ˈfɝː.nɪs
+### furnace | ˈfɝ.nɪs
 - 어원: 라틴 fornax(가마)→프랑스어 fornaise
 1. 건물이나 집 전체에 열을 보내는 보일러
 
-### fever | ˈfiː.vɚ
+### fever | ˈfi.vɚ
 - 어원: 고대 영어 fēfor에서 라틴어 febris 거쳐 유래
 1. 몸의 체온이 정상보다 높은 상태
 
-### feed | fiːd
+### feed | fid
 - 어원: 고대 영어 fēdan(먹이다)에서
 1. 동물에게 먹이를 주다
 
@@ -242,7 +242,7 @@
 - 어원: 고대 노르스어 flatr '평평한'
 1. 경사가 없는 평평한
 
-### fair enough | ˌfer ɪˈnʌf
+### fair enough | ˌfɛɹ ɪˈnʌf
 - 어원: fair(고대 영어 fæger '아름다운') + enough(고대 영어 genōg).
 1. 상대의 이유를 이해하고 받아들일 때 하는 말
 
@@ -250,7 +250,7 @@
 - 어원: fly(날다)+-er, 전단·광고지 의미로
 1. 행사나 모임을 알리는 전단
 
-### forecast | ˈfɔːr.kæst
+### forecast | ˈfɔɹ.kæst
 - 어원: fore(미리)+cast(던지다)의 결합
 1. 앞으로의 날씨 예보
 
@@ -258,7 +258,7 @@
 - 어원: figure(계산하다)+out(밖): 알아내다
 1. 생각해서 답이나 방법을 찾아낸
 
-### fair point | ˈfer ˌpɔɪnt
+### fair point | ˈfɛɹ ˌpɔɪnt
 - 어원: fair(고대영어 fæger)+point(라틴 punctum 점) 결합
 1. 충분히 일리가 있는 지적
 
@@ -266,15 +266,15 @@
 - 어원: 라틴어 favor(호의)에서 프랑스어 거쳐 유래
 1. 상대에게 부탁하는 일이나 호의
 
-### floor | flɔːr
+### floor | flɔɹ
 - 어원: 고대 영어 flōr(바닥)에서
 1. 건물의 층
 
-### frustrated | ˈfrʌs.treɪ.t̬ɪd
+### frustrated | ˈfɹʌs.tɹeɪ.t̬ɪd
 - 어원: 라틴 frustrari '헛되게 하다'+ed
 1. 뜻대로 되지 않아 답답하고 불편한
 
-### farewell | ˌferˈwel
+### farewell | ˌfɛɹˈwɛl
 - 어원: fare(고대 영어 faran '가다') + well(고대 영어 wel).
 1. 헤어지기 전에 하는 작별 인사나 모임
 
@@ -282,7 +282,7 @@
 - 어원: 중세 라틴어 filtrum(펠트)에서
 1. 조건에 맞는 항목만 보이도록 걸러 내다
 
-### format | ˈfɔːr.mæt
+### format | ˈfɔɹ.mæt
 - 어원: 라틴어 formatus(형태 지어진)에서, forma 파생
 1. 문서나 결과물을 담는 정해진 형식
 
@@ -290,7 +290,7 @@
 - 어원: 어원 불확실, 16세기 '펄럭이다'에서
 1. 문제가 될 만한 점을 미리 알리다
 
-### focus on | ˈfoʊ.kəs ɑːn
+### focus on | ˈfoʊ.kəs ɑn
 - 어원: 라틴 focus(난로)→케플러가 광학 초점에 사용; on 결합
 1. 한 가지 일에 집중하다
 
@@ -306,23 +306,23 @@
 - 어원: fold(고대 영어 fealdan)+-er
 1. 파일을 모아 두는 디지털 보관함
 
-### final version | ˈfaɪ.nəl ˈvɝː.ʒən
+### final version | ˈfaɪ.nəl ˈvɝ.ʒən
 - 어원: final(라틴어 finalis '끝') + version(라틴어 vertere '돌다').
 1. 수정을 마친 마지막 판본
 
-### follow up | ˌfɑː.loʊ ˈʌp
+### follow up | ˌfɑ.loʊ ˈʌp
 - 어원: follow(고대영어 folgian)+up(위로) 결합, 후속 조치
 1. 답이나 진행을 확인하려고 다시 연락하는 일
 
-### frozen | ˈfroʊ.zən
+### frozen | ˈfɹoʊ.zən
 - 어원: freeze(얼다)의 과거분사, 고대 영어 freosan
 1. 화면이나 영상이 멈춰서 움직이지 않는
 
-### fallback | ˈfɔːl.bæk
+### fallback | ˈfɔl.bæk
 - 어원: fall(떨어지다)+back(뒤로): 예비책
 1. 주된 방법이 안 될 때 쓰는 대안
 
-### feedback | ˈfiːd.bæk
+### feedback | ˈfid.bæk
 - 어원: feed(고대영어 fēdan)+back(고대영어 bæc) 결합
 1. 상대의 자료나 행동에 대한 의견
 
@@ -338,23 +338,23 @@
 - 어원: 라틴 figura '형태', fingere(만들다)
 1. 계산이나 조사로 나온 수치
 
-### feature | ˈfiː.tʃɚ
+### feature | ˈfi.tʃɚ
 - 어원: 라틴어 factura(facere '만들다').
 1. 제품이 제공하는 기능
 
-### first-week experience | ˌfɝːst ˈwiːk ɪkˈspɪr.i.əns
+### first-week experience | ˌfɝst ˈwik ɪkˈspɪɹ.i.əns
 - 어원: first+week(고대영어 wice)+experience(라틴어 experientia)
 1. 고객이 가입한 첫 주에 겪는 경험
 
-### FAQ | ˌef eɪ ˈkjuː
+### FAQ | ˌɛf eɪ ˈkju
 - 어원: Frequently Asked Questions(자주 묻는 질문)의 약자
 1. 자주 묻는 질문
 
-### fair question | ˌfer ˈkwes.tʃən
+### fair question | ˌfɛɹ ˈkwɛs.tʃən
 - 어원: fair(타당한)+question(질문)
 1. 충분히 나올 만한 타당한 질문
 
-### follow-up | ˈfɑː.loʊ.ʌp
+### follow-up | ˈfɑ.loʊ.ʌp
 - 어원: follow(고대영어 folgian)+up(고대영어 upp) 결합
 1. 추가로 확인해 전달하는 자료나 연락
 
@@ -366,7 +366,7 @@
 - 어원: fit(맞다)+budget(프랑스어 bougette 주머니)
 1. 예산 안에 들어오다
 
-### feature set | ˈfiː.tʃɚ set
+### feature set | ˈfi.tʃɚ sɛt
 - 어원: feature(라틴 factura)+set(묶음)
 1. 한 제품에 들어가는 기능의 묶음
 
@@ -374,7 +374,7 @@
 - 어원: 라틴어 fixus(figere '박다').
 1. 바뀌지 않고 정해진
 
-### freeze | friːz
+### freeze | fɹiz
 - 어원: 고대영어 freosan, 게르만어 공통 조어에서
 1. 범위나 계획을 더 바꾸지 않기로 확정하다
 
@@ -382,7 +382,7 @@
 - 어원: fail(실패)+over(넘어)의 결합, 대체 전환
 1. 한 경로가 실패할 때 다른 경로로 자동 전환하는 것
 
-### fair | fer
+### fair | fɛɹ
 - 어원: 고대 영어 fæger(아름다운, 공정한)
 1. 타당하고 공정한
 
@@ -394,7 +394,7 @@
 - 어원: figure(계산하다)+out(밖으로)의 구동사
 1. 알아내다, 이해하다
 
-### following | ˈfɑː.loʊ.ɪŋ
+### following | ˈfɑ.loʊ.ɪŋ
 - 어원: follow(고대영어 fylgan)+-ing 다음의
 1. (설명을) 따라가는
 
@@ -402,19 +402,19 @@
 - 어원: flat(고대 노르스어 flatr)+tire(attire 축약)
 1. 바람이 빠진 타이어, 펑크
 
-### fingers crossed | ˌfɪŋ.ɡɚz ˈkrɔːst
+### fingers crossed | ˌfɪŋ.ɡɚz ˈkɹɔst
 - 어원: finger(고대 영어 finger) + crossed(라틴어 crux '십자').
 1. 잘 되길 바라는
 
-### furious | ˈfjʊr.i.əs
+### furious | ˈfjʊɹ.i.əs
 - 어원: 라틴어 furiosus, furia(격노)에서
 1. 몹시 화가 난
 
-### frame | freɪm
+### frame | fɹeɪm
 - 어원: 고대 영어 framian(유용하게 하다)에서, '틀'
 1. 사건을 어떤 구도로 보여 줄지 정하는 틀
 
-### fare | fer
+### fare | fɛɹ
 - 어원: 고대 영어 faru(여행, 요금)에서 유래
 1. 교통수단 이용 요금
 
@@ -422,15 +422,15 @@
 - 어원: find(고대영어 findan)+-ing
 1. 연구나 조사에서 나온 결과
 
-### foot traffic | ˈfʊt ˌtræf.ɪk
+### foot traffic | ˈfʊt ˌtɹæf.ɪk
 - 어원: foot(발)+traffic(통행)의 결합
 1. 거리를 오가는 보행자 수
 
-### field time | ˈfiːld ˌtaɪm
+### field time | ˈfild ˌtaɪm
 - 어원: field(고대영어 feld 들)+time(시간) 현장 시간
 1. 운동장에서 훈련하거나 경기하는 시간
 
-### flexible | ˈflek.sə.bəl
+### flexible | ˈflɛk.sə.bəl
 - 어원: 라틴 flectere(굽히다)+-ible
 1. 상황에 맞게 조정할 수 있는
 
@@ -438,7 +438,7 @@
 - 어원: 라틴어 fundus('바닥, 기금').
 1. 사업에 돈을 대다
 
-### framing | ˈfreɪ.mɪŋ
+### framing | ˈfɹeɪ.mɪŋ
 - 어원: frame(고대영어 framian 이롭게 하다)+-ing 결합
 1. 질문을 어떤 맥락과 표현으로 던지는지
 
@@ -446,7 +446,7 @@
 - 어원: focus(초점)의 과거분사, 라틴어 focus(난로)
 1. 한 지점에 집중한
 
-### fuel | ˈfjuː.əl
+### fuel | ˈfju.əl
 - 어원: 고대 프랑스어 fouaille ← 라틴어 focus(불)
 1. 차량을 움직이는 연료
 
@@ -462,7 +462,7 @@
 - 어원: 고대 영어 fēowertig(넷의 열)에서
 1. 마흔, 40
 
-### feel | fiːl
+### feel | fil
 - 어원: 고대 영어 fēlan '느끼다', 게르만어 기원
 1. 느끼다, 느낌이 들다
 2. 기분이 들다
@@ -472,7 +472,7 @@
 1. 떨어졌다, 내렸다
 2. (가격이) 하락했다
 
-### fruit | fɹuːt
+### fruit | fɹut
 - 어원: 라틴어 fructus, frui(즐기다)에서
 1. 과일
 
@@ -480,7 +480,7 @@
 - 어원: 고대 영어 folgian(따르다)에서 유래
 1. 따르다, 따라가다
 
-### fall | fɔːl
+### fall | fɔl
 - 어원: 고대 영어 feallan(떨어지다)에서 유래
 1. 가을
 2. 떨어지다
@@ -519,7 +519,7 @@
 - 어원: fair(공정한)+-er 비교급
 1. 더 공정한
 
-### Flatten | ˈflætən
+### flatten | ˈflætən
 - 어원: flat(고대 노르드어 flatr)+-en 동사화
 1. 납작하게 하다, 펴다
 
@@ -540,7 +540,7 @@
 - 어원: 고대 영어 feallan('떨어지다').
 1. 떨어지는, 줄어드는
 
-### fewest | ˈfjuːɪst
+### fewest | ˈfjuɪst
 - 어원: few(고대영어 feawe)+-est(최상급) 결합
 1. 가장 적은
 
@@ -548,7 +548,7 @@
 - 어원: fifty(50)+four(4)의 결합, 고대 영어에서
 1. 쉰넷, 54
 
-### flaw | flɔː
+### flaw | flɔ
 - 어원: 어원 불확실, 고대 노르드어 flaga(돌조각)
 1. 결함, 흠
 
@@ -578,11 +578,11 @@
 - 어원: 라틴어 factum, facere(하다)에서
 1. 사실
 
-### forty-five | ˈfɔrtiˌfaɪv
+### forty-five | ˈfɔɹtiˌfaɪv
 - 어원: forty(40)+five(5)의 결합
 1. 마흔다섯, 45
 
-### four-three | ˈfɔrˌθri
+### four-three | ˈfɔɹˌθɹi
 - 어원: four(4)+three(3): 숫자 조합
 1. 4-3 (숫자 열)
 2. 전화번호 끝자리 4-3
@@ -605,7 +605,7 @@
 1. 확고한, 단호한
 2. 회사
 
-### four-day | ˈfɔrˌdeɪ
+### four-day | ˈfɔɹˌdeɪ
 - 어원: four(고대 영어 fēower) + day(고대 영어 dæg).
 1. 4일간의, 주 4일제의
 
@@ -622,7 +622,7 @@
 - 어원: 라틴어 falsus ← fallere(속이다)
 1. 거짓의, 틀린
 
-### forty-nine | ˈfɔrtiˌnaɪn
+### forty-nine | ˈfɔɹtiˌnaɪn
 - 어원: forty(고대영어 fēowertig)+nine(고대영어 nigon) 결합
 1. 마흔아홉, 49
 
@@ -648,7 +648,7 @@
 - 어원: 고대영어 fleot(배들의 무리), fleotan(떠다니다)에서
 1. 차량단, 선단
 
-### fourteen | ˌfɔrˈtin
+### fourteen | ˌfɔɹˈtin
 - 어원: four(4)+-teen(10)의 결합, 고대 영어에서
 1. 열넷, 14
 
@@ -687,11 +687,11 @@
 - 어원: 고대영어 flowan(흐르다)에서
 1. 흐름
 
-### far | fɑr
+### far | fɑɹ
 - 어원: 고대 영어 feor(먼)에서 유래
 1. 멀리, 먼
 
-### forward | ˈfɔrwɚd
+### forward | ˈfɔɹwɚd
 - 어원: 고대 영어 foreweard ← fore(앞)+-weard(방향)
 1. 앞으로
 2. 전달하다
@@ -705,7 +705,7 @@
 1. 얼굴
 2. …을 향하다, 마주 보다
 
-### forty-one | ˈfɔrtiˌwʌn
+### forty-one | ˈfɔɹtiˌwʌn
 - 어원: forty(마흔)+one(하나)
 1. 마흔하나, 41
 
@@ -713,7 +713,7 @@
 - 어원: 고대 영어 flōd '홍수', 게르만어 기원
 1. 홍수, 범람
 
-### Families | ˈfæməliz
+### families | ˈfæməliz
 - 어원: 라틴어 familia('가정').
 1. 가족, 가족들
 
@@ -721,7 +721,7 @@
 - 어원: 라틴어 flos, florem(꽃) → 프랑스어 flour에서
 1. 꽃
 
-### fourth | fɔrθ
+### fourth | fɔɹθ
 - 어원: four(4)+-th(서수)의 결합
 1. 4일
 2. 네 번째
@@ -734,7 +734,7 @@
 - 어원: feel(고대영어 fēlan)+-ing
 1. 느낌, 감정
 
-### forty-six | ˈfɔrtiˌsɪks
+### forty-six | ˈfɔɹtiˌsɪks
 - 어원: forty(마흔)+six(여섯)의 결합
 1. 마흔여섯, 46
 
@@ -758,7 +758,7 @@
 - 어원: 고대 영어 foda(먹을 것)에서 유래
 1. 음식
 
-### freight | freɪt
+### freight | fɹeɪt
 - 어원: 중세 네덜란드어 vrecht(운임)에서
 1. 화물, 화물 운송
 2. 화물용의
@@ -773,7 +773,7 @@
 1. 느껴지다
 2. 기분이 들다
 
-### four-two | ˈfɔrˈtu
+### four-two | ˈfɔɹˈtu
 - 어원: four(넷)+two(둘) 숫자 조합
 1. 4-2 (숫자 열)
 2. 전화번호 끝자리 4-2
@@ -795,7 +795,7 @@
 - 어원: fifty(50)+eight(8)의 결합
 1. 쉰여덟, 58
 
-### four-hour | ˈfɔrˌaʊɚ
+### four-hour | ˈfɔɹˌaʊɚ
 - 어원: four(4)+hour(시간): 4시간짜리
 1. 4시간의
 
@@ -807,7 +807,7 @@
 - 어원: fly(날다, 고대 영어)+-ing 파생
 1. (비행기로) 가다, 비행하다
 
-### frequency | ˈfrikwənsi
+### frequency | ˈfɹikwənsi
 - 어원: 라틴어 frequentia(빈번함)에서
 1. 빈도, 횟수
 2. 자주 일어남
@@ -820,11 +820,11 @@
 - 어원: 고대 영어 fīfta(fīf '다섯') 서수.
 1. 다섯 번째, 5층
 
-### frustrate | ˈfrʌstreɪt
+### frustrate | ˈfɹʌstɹeɪt
 - 어원: 라틴어 frustrari(헛되게 하다)에서
 1. 좌절시키다, 답답하게 하다
 
-### fairness | ˈfɛrnəs
+### fairness | ˈfɛɹnəs
 - 어원: fair(공정한)+-ness(명사형)의 결합
 1. 공정성, 형평성
 
@@ -840,10 +840,11 @@
 - 어원: five(다섯)+dollar(달러)의 결합
 1. 5달러짜리, 5달러의
 
-### forth | fɔrθ
+### forth | fɔɹθ
 - 어원: 고대 영어 forþ(앞으로)에서
 1. (back and forth) 앞뒤로, 왔다 갔다
 
-### fridge | frɪdʒ
+### fridge | fɹɪdʒ
 - 어원: refrigerator의 축약형
 1. 냉장고
+

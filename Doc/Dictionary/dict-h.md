@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — H
 
-단어 수: 134
+단어 수: 133
 
 ### have | hæv
 - 어원: 고대 영어 habban에서 유래, 게르만조어 *habjaną(붙잡다)와 관련
@@ -90,7 +90,7 @@
 - 출처: common-words
 1. he is 또는 he has의 줄임말
 
-### haircut | ˈhɛrˌkʌt
+### haircut | ˈhɛɹˌkʌt
 - 어원: hair(고대영어 hǣr)+cut(중세 영어 cutten, 어원 불확실) 결합
 1. 이발, 머리 자르기
 
@@ -98,16 +98,12 @@
 - 어원: 중세 영어 hoby(작은 말), 애칭에서 유래
 1. 취미
 
-### humor | ˈhjumər
+### humor | ˈhjuməɹ
 - 어원: 라틴어 humor(체액)에서
 1. 유머
 
 ### hasn't | ˈhæznt
 - 어원: has(고대 영어 habban)+not의 축약
-1. ~하지 않았다 (has not)
-
-### hasn’t | ˈhæznt
-- 어원: has(고대 영어 habban) + not의 축약.
 1. ~하지 않았다 (has not)
 
 ### he'd | hid
@@ -138,7 +134,7 @@
 - 어원: heavy(고대 영어 hefig)+-er 비교급
 1. 더 무거운 (heavy의 비교급)
 
-### how about you | haʊ əˈbaʊt juː
+### how about you | haʊ əˈbaʊt ju
 - 어원: how(고대 영어 hū) + about(고대 영어 abūtan) + you.
 1. 대답한 뒤 상대에게 ‘그쪽은요?’라고 되묻는 말
 
@@ -146,11 +142,11 @@
 - 어원: hike(영국 방언, 걷다)+-ing 결합
 1. 산이나 자연 속을 걷는 등산이나 하이킹
 
-### have breakfast | hæv ˈbrek.fəst
+### have breakfast | hæv ˈbɹɛk.fəst
 - 어원: have(먹다)+breakfast(아침 식사)의 결합
 1. 아침을 먹다
 
-### humid | ˈhjuː.mɪd
+### humid | ˈhju.mɪd
 - 어원: 라틴어 humidus(축축한)에서 유래
 1. 공기 중 수분이 많아 습한
 
@@ -158,15 +154,15 @@
 - 어원: how(고대영어 hū)+about(고대영어 abūtan 둘레에) 결합
 1. 선택지를 제안하는 ‘~는 어때요?’
 
-### here you go | hɪr juː ɡoʊ
+### here you go | hɪɹ ju ɡoʊ
 - 어원: here(여기)+you go(가다)의 관용 결합
 1. 물건을 건네며 하는 ‘여기요’
 
-### happy to help | ˈhæp.i tə help
+### happy to help | ˈhæp.i tə hɛlp
 - 어원: happy(중세영어 hap 행운)+help(돕다)
 1. 기꺼이 도왔다는 말
 
-### heavy | ˈhev.i
+### heavy | ˈhɛv.i
 - 어원: 고대 영어 hefig, 게르만어 기원
 1. 들기에 무거운
 
@@ -174,19 +170,19 @@
 - 어원: have(고대 영어 habban) + night(고대 영어 niht).
 1. 저녁이나 밤에 헤어질 때 ‘좋은 밤 보내세요’
 
-### hop off | hɑːp ɔːf
+### hop off | hɑp ɔf
 - 어원: hop(도약, 의성어)+off(떨어져) 결합, 내리다
 1. 여기서는 화상 통화나 온라인 회의에서 나가다
 
-### how long | haʊ lɑːŋ
+### how long | haʊ lɑŋ
 - 어원: how(얼마나)+long(긴)의 결합
 1. 얼마나 오랫동안
 
-### haven't gotten | ˈhæv.ənt ˈɡɑː.tən
+### haven't gotten | ˈhæv.ənt ˈɡɑ.tən
 - 어원: have not(없다)+gotten(get의 과거분사)
 1. 지금까지 받지 못했다
 
-### how much longer | haʊ mʌtʃ ˈlɑːŋ.ɡɚ
+### how much longer | haʊ mʌtʃ ˈlɑŋ.ɡɚ
 - 어원: how+much(고대영어 micel)+long(고대영어 lang)+-er 결합
 1. 얼마나 더 오래
 
@@ -194,23 +190,23 @@
 - 어원: 고대 영어 healf(절반)에서 유래
 1. 절반
 
-### haven't received | ˈhæv.ənt rɪˈsiːvd
+### haven't received | ˈhæv.ənt ɹɪˈsivd
 - 어원: have not+receive(라틴어 recipere 받다)
 1. 지금까지 받지 못했다
 
-### headed | ˈhed.ɪd
+### headed | ˈhɛd.ɪd
 - 어원: head(고대 영어 hēafod)+-ed
 1. 어느 곳으로 향하는
 
-### how often | haʊ ˈɑː.fən
+### how often | haʊ ˈɑ.fən
 - 어원: how(고대 영어 hū) + often(고대 영어 oft).
 1. 얼마나 자주
 
-### head toward | hed tɔːrd
+### head toward | hɛd tɔɹd
 - 어원: head(고대영어 heafod 머리)+toward(~향해) 결합
 1. 특정한 곳을 향해 가다
 
-### hotel shuttle | hoʊˈtel ˈʃʌt̬.əl
+### hotel shuttle | hoʊˈtɛl ˈʃʌt̬.əl
 - 어원: hotel(호텔)+shuttle(왕복 버스)의 결합
 1. 호텔과 공항 등을 오가는 셔틀
 
@@ -218,23 +214,23 @@
 - 어원: half(절반)+a+day(하루)
 1. 반나절
 
-### heater | ˈhiː.t̬ɚ
+### heater | ˈhi.t̬ɚ
 - 어원: heat(고대영어 hǣtu)+-er
 1. 집 안을 따뜻하게 하는 난방기
 
-### hotspot | ˈhɑːt.spɑːt
+### hotspot | ˈhɑt.spɑt
 - 어원: hot(뜨거운)+spot(지점)의 결합
 1. 휴대폰 데이터를 다른 기기와 나누는 기능
 
-### heating | ˈhiː.t̬ɪŋ
+### heating | ˈhi.t̬ɪŋ
 - 어원: heat(고대영어 hǣtu 열)+-ing
 1. 집 안을 따뜻하게 유지하는 난방
 
-### headphones | ˈhed.foʊnz
+### headphones | ˈhɛd.foʊnz
 - 어원: head(머리)+phone(그리스 phōnē 소리)
 1. 귀에 쓰고 소리를 듣는 기기
 
-### hallway | ˈhɔːl.weɪ
+### hallway | ˈhɔl.weɪ
 - 어원: hall(고대 영어 heall) + way(고대 영어 weg).
 1. 집과 집을 잇는 공동 복도
 
@@ -250,11 +246,11 @@
 - 어원: 고대 영어 hand(손)에서 유래
 1. 일을 돕는 사람의 손길이나 도움
 
-### housewarming | ˈhaʊsˌwɔːr.mɪŋ
+### housewarming | ˈhaʊsˌwɔɹ.mɪŋ
 - 어원: house(고대영어 hūs)+warm(고대영어 wearm)+-ing 결합
 1. 새집에 사람들을 초대해 여는 집들이
 
-### half marathon | ˌhæf ˈmær.ə.θɑːn
+### half marathon | ˌhæf ˈmæɹ.ə.θɑn
 - 어원: half(절반)+marathon(마라톤)의 결합
 1. 약 21킬로미터를 달리는 경기
 
@@ -262,11 +258,11 @@
 - 어원: hill(고대영어 hyll 언덕)+-y
 1. 언덕이 많은
 
-### honestly | ˈɑː.nɪst.li
+### honestly | ˈɑ.nɪst.li
 - 어원: honest(라틴 honestus)+-ly
 1. 솔직히 말해서
 
-### hire | haɪr
+### hire | haɪɹ
 - 어원: 고대 영어 hȳrian('빌리다, 고용하다').
 1. 사람을 고용하다
 
@@ -274,11 +270,11 @@
 - 어원: hold(고대영어 healdan 잡다)+back(뒤로) 결합, 억제
 1. 결정을 망설이게 하다
 
-### heading up | ˌhed.ɪŋ ˈʌp
+### heading up | ˌhɛd.ɪŋ ˈʌp
 - 어원: head(이끌다)+up(위로)의 결합
 1. 위층으로 올라가는 중인
 
-### holidays | ˈhɑː.lə.deɪz
+### holidays | ˈhɑ.lə.deɪz
 - 어원: holiday(휴일)+-s ← holy(거룩한)+day
 1. 연말의 명절 연휴
 
@@ -286,15 +282,15 @@
 - 어원: 고대영어 handlian(손으로 만지다)에서
 1. 요청이나 업무를 맡아 처리하다
 
-### hand off | ˈhænd ɔːf
+### hand off | ˈhænd ɔf
 - 어원: hand(손)+off(넘김)의 구동사
 1. 맡은 일이나 고객을 다음 담당자에게 넘기다
 
-### handoff | ˈhænd.ɔːf
+### handoff | ˈhænd.ɔf
 - 어원: hand(손)+off(넘김) 인계
 1. 업무와 자료를 다음 담당자에게 넘기는 일
 
-### headset | ˈhed.set
+### headset | ˈhɛd.sɛt
 - 어원: head(머리)+set(놓다) 결합
 1. 머리에 쓰고 마이크와 스피커를 함께 쓰는 기기
 
@@ -302,7 +298,7 @@
 - 어원: hand(고대 영어 hand) + over(고대 영어 ofer).
 1. 업무나 자료를 다음 사람에게 넘기다
 
-### hear from | ˈhɪr frəm
+### hear from | ˈhɪɹ fɹəm
 - 어원: hear(고대영어 hieran 듣다)+from(~로부터) 결합
 1. 누군가의 의견이나 소식을 듣다
 
@@ -310,11 +306,11 @@
 - 어원: 고대 영어 hoc(갈고리)에서 유래
 1. 청중의 관심을 끄는 도입
 
-### horizontal | ˌhɔːr.əˈzɑːn.t̬əl
+### horizontal | ˌhɔɹ.əˈzɑn.t̬əl
 - 어원: 그리스어 horizon(지평선) ← horos(경계)
 1. 가로의
 
-### hiring data | ˈhaɪr.ɪŋ ˌdeɪ.t̬ə
+### hiring data | ˈhaɪɹ.ɪŋ ˌdeɪ.t̬ə
 - 어원: hire(고대영어 hȳrian)+-ing, data(라틴 '주어진 것') 결합
 1. 채용 결과에 대한 자료
 
@@ -322,19 +318,19 @@
 - 어원: hold(잡다)+a date(날짜)의 결합
 1. 정한 날짜를 그대로 지키다
 
-### high-priority | ˌhaɪ praɪˈɔːr.ə.t̬i
+### high-priority | ˌhaɪ pɹaɪˈɔɹ.ə.t̬i
 - 어원: high(높은)+priority(라틴어 prior 앞선)
 1. 우선적으로 처리해야 하는
 
-### hit the target | ˌhɪt ðə ˈtɑːr.ɡət
+### hit the target | ˌhɪt ðə ˈtɑɹ.ɡət
 - 어원: hit(고대 노르스어 hitta)+target(프랑스어 targe)
 1. 정한 목표를 달성하다
 
-### hard | hɑːrd
+### hard | hɑɹd
 - 어원: 고대 영어 heard('단단한').
 1. 어려운
 
-### hard stop | ˌhɑːrd ˈstɑːp
+### hard stop | ˌhɑɹd ˈstɑp
 - 어원: hard(고대영어 heard 단단한)+stop(고대영어 stoppian 멈춤)
 1. 반드시 끝내야 하는 시간
 
@@ -342,7 +338,7 @@
 - 어원: have(보내다)+a good one(좋은 하루)의 결합
 1. 좋은 하루 보내세요
 
-### hear out | ˌhɪr ˈaʊt
+### hear out | ˌhɪɹ ˈaʊt
 - 어원: hear(듣다)+out(끝까지): 끝까지 듣다
 1. 끝까지 들어 주다
 
@@ -350,7 +346,7 @@
 - 어원: hold(고대영어 healdan)+up(고대영어 upp) 결합
 1. (상황을) 견디다, 지내다
 
-### headline | ˈhed.laɪn
+### headline | ˈhɛd.laɪn
 - 어원: head(머리)+line(줄)의 결합
 1. 기사 제목
 
@@ -358,11 +354,11 @@
 - 어원: house(집)+hold(지님) 가정
 1. 함께 사는 가구
 
-### hybrid | ˈhaɪ.brɪd
+### hybrid | ˈhaɪ.bɹɪd
 - 어원: 라틴 hybrida '잡종'
 1. 대면과 원격을 섞은 방식
 
-### hardship | ˈhɑːrd.ʃɪp
+### hardship | ˈhɑɹd.ʃɪp
 - 어원: hard(고대 영어 heard) + -ship(고대 영어 -scipe).
 1. 견디기 어려운 경제적 어려움
 
@@ -405,7 +401,7 @@
 - 어원: 한국어 한미(韓美), 한국과 미국을 뜻하는 한자어
 1. 한미 (회사명)
 
-### Hello | həˈloʊ
+### hello | həˈloʊ
 - 어원: 고대 영어 hæl(건강)에서, 프랑스어 holà 경유
 1. 안녕하세요, 여보세요
 
@@ -433,7 +429,7 @@
 1. 건강
 2. 보건
 
-### hardest | ˈhɑrdəst
+### hardest | ˈhɑɹdəst
 - 어원: hard(고대 영어 heard) + -est 최상급.
 1. 가장 어려운, 가장 힘든
 
@@ -455,15 +451,15 @@
 1. 머리
 2. 책임자
 
-### Hmm | hm
+### hmm | hm
 - 어원: 생각할 때 내는 소리에서 온 감탄사(의성)
 1. 음, 흠 (머뭇거림)
 
-### Ha | hɑ
+### ha | hɑ
 - 어원: 한국어 이름 하, 한자 어원 불확실
 1. 하 (웃음소리), 하하
 
-### Harbor | ˈhɑrbɚ
+### Harbor | ˈhɑɹbɚ
 - 어원: 고대 영어 herebeorg '군대 쉼터'
 1. 하버 (상호·지명)
 
@@ -480,7 +476,7 @@
 - 어원: 고대 영어 his(그의)에서 유래
 1. 그의, 그 사람의
 
-### Hey | heɪ
+### hey | heɪ
 - 어원: 감탄사; 어원 불확실(중세 영어 hey)
 1. 이봐, 야
 2. 어이 (부르는 말)
@@ -514,7 +510,7 @@
 - 어원: high(고대영어 heah)+-est(최상급) 결합
 1. 가장 높은, 최고의
 
-### HR | ˌeɪtʃˈɑr
+### HR | ˌeɪtʃˈɑɹ
 - 어원: Human Resources(인적 자원)의 약자
 1. 인사팀, 인사부
 
@@ -522,7 +518,7 @@
 - 어원: 고대 영어 heall(큰 방)에서 유래
 1. 복도, 홀
 
-### harm | hɑrm
+### harm | hɑɹm
 - 어원: 고대영어 hearm(상해); 게르만어 *harmaz
 1. 해, 손해
 2. 해치다
@@ -582,3 +578,4 @@
 - 어원: 고대 영어 hāt('뜨거운').
 1. 뜨거운, 더운
 2. (온도가) 높은
+

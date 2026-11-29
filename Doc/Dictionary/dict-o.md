@@ -62,15 +62,15 @@
 - 어원: oat(귀리)+milk(우유)
 1. 귀리를 원료로 만든 오트 밀크
 
-### office | ˈɑː.fɪs
+### office | ˈɑ.fɪs
 - 어원: 라틴 officium(봉사, 직무)→프랑스어
 1. 사무실
 
-### online | ˈɑːn.laɪn
+### online | ˈɑn.laɪn
 - 어원: on(연결된)+line(선)의 결합
 1. 온라인으로, 인터넷으로
 
-### on my own | ɑːn maɪ oʊn
+### on my own | ɑn maɪ oʊn
 - 어원: on(위에)+my(나의)+own(자기) 혼자서
 1. 혼자, 다른 사람과 함께 살지 않고
 
@@ -78,35 +78,35 @@
 - 어원: only(고대 영어 ānlic)+child(고대 영어 cild)
 1. 형제자매가 없는 외동
 
-### on weekends | ɑːn ˈwiːk.endz
+### on weekends | ɑn ˈwik.ɛndz
 - 어원: on(고대 영어 on) + weekend(week+end).
 1. 주말마다, 주말에
 
-### on weekdays | ɑːn ˈwiːk.deɪz
+### on weekdays | ɑn ˈwik.deɪz
 - 어원: on(위에)+weekday(week+day) 결합, 평일에
 1. 평일에
 
-### on Friday | ɑːn ˈfraɪ.deɪ
+### on Friday | ɑn ˈfɹaɪ.deɪ
 - 어원: on(에)+Friday(금요일)의 결합
 1. 금요일에
 
-### on Saturday | ɑːn ˈsæt̬.ɚ.deɪ
+### on Saturday | ɑn ˈsæt̬.ɚ.deɪ
 - 어원: on(에)+Saturday(토요일)
 1. 토요일에
 
-### on the side | ɑːn ðə saɪd
+### on the side | ɑn ðə saɪd
 - 어원: on+the+side(고대영어 sīde) 결합
 1. 음식에 섞지 않고 따로
 
-### out of fruit | aʊt əv fruːt
+### out of fruit | aʊt əv fɹut
 - 어원: out of(다 떨어진)+fruit(과일)의 결합
 1. 과일이 모두 떨어진
 
-### order | ˈɔːr.dɚ
+### order | ˈɔɹ.dɚ
 - 어원: 라틴어 ordo(질서, 배열)에서
 1. 손님이 주문한 음식이나 주문 내역
 
-### ordered | ˈɔːr.dɚd
+### ordered | ˈɔɹ.dɚd
 - 어원: order(라틴 ordo 질서)+-ed
 1. 주문했다
 
@@ -114,27 +114,27 @@
 - 어원: 라틴어 unio('하나, 양파').
 1. 양파
 
-### out of medium | aʊt əv ˈmiː.di.əm
+### out of medium | aʊt əv ˈmi.di.əm
 - 어원: out(밖)+of+medium(라틴어 medius 중간) 결합
 1. 중간 사이즈가 다 나가고 없는
 
-### online only | ˈɑːn.laɪn ˈoʊn.li
+### online only | ˈɑn.laɪn ˈoʊn.li
 - 어원: online(온라인)+only(만)의 결합
 1. 온라인에서만 적용되는
 
-### original payment method | əˈrɪdʒ.ə.nəl ˈpeɪ.mənt ˈmeθ.əd
+### original payment method | əˈɹɪdʒ.ə.nəl ˈpeɪ.mənt ˈmɛθ.əd
 - 어원: original(원래)+payment(지불)+method(방법)
 1. 처음 결제에 쓴 수단
 
-### on display | ɑːn dɪˈspleɪ
+### on display | ɑn dɪˈspleɪ
 - 어원: on+display(라틴 displicare 펼치다) 결합
 1. 제품을 보여 주기 위해 진열된
 
-### out of stock | aʊt əv stɑːk
+### out of stock | aʊt əv stɑk
 - 어원: out of(다 떨어진)+stock(재고)의 결합
 1. 지금 팔 수 있는 재고가 없는
 
-### on your left | ɑːn jʊr left
+### on your left | ɑn jʊɹ lɛft
 - 어원: on(위에)+your(너의)+left(왼쪽)
 1. 가는 사람의 왼쪽에
 
@@ -142,11 +142,11 @@
 - 어원: 고대 영어 open '열린', 게르만어 기원
 1. 사용하도록 열려 있는
 
-### one block away | wʌn blɑːk əˈweɪ
+### one block away | wʌn blɑk əˈweɪ
 - 어원: one(고대 영어 ān) + block(프랑스어 bloc) + away.
 1. 한 블록 떨어진
 
-### on this side | ɑːn ðɪs saɪd
+### on this side | ɑn ðɪs saɪd
 - 어원: on(위)+this(이)+side(고대영어 side 옆) 결합
 1. 길 이쪽에
 
@@ -158,15 +158,15 @@
 - 어원: one(하나)+way(길): 편도
 1. 한 방향으로만 가는 편도
 
-### open dock | ˈoʊ.pən dɑːk
+### open dock | ˈoʊ.pən dɑk
 - 어원: open(고대영어 open)+dock(중세 네덜란드어 docke) 결합
 1. 자전거를 반납할 수 있는 빈 거치대
 
-### on your right | ɑːn jʊr raɪt
+### on your right | ɑn jʊɹ ɹaɪt
 - 어원: on(~에)+your right(오른쪽)의 결합
 1. 들어가는 사람의 오른쪽에
 
-### out of service | aʊt əv ˈsɝː.vɪs
+### out of service | aʊt əv ˈsɝ.vɪs
 - 어원: out(밖)+of+service(라틴어 servitium)
 1. 일시적으로 이용할 수 없는
 
@@ -174,15 +174,15 @@
 - 어원: over(고대 영어 ofer)+limit(라틴 limes 한계)
 1. 제한을 넘은
 
-### officer | ˈɑː.fə.sɚ
+### officer | ˈɑ.fə.sɚ
 - 어원: 라틴어 officium('직무').
 1. 보안 검색 업무를 담당하는 직원
 
-### on vacation | ɑːn veɪˈkeɪ.ʃən
+### on vacation | ɑn veɪˈkeɪ.ʃən
 - 어원: on+vacation(라틴어 vacatio 비움) 결합
 1. 휴가 중에, 관광이나 휴가로
 
-### one week | wʌn wiːk
+### one week | wʌn wik
 - 어원: one(하나)+week(주)의 결합
 1. 일주일
 
@@ -190,15 +190,15 @@
 - 어원: out(밖)+side(쪽), 고대 영어 ūtsīde
 1. 건물이나 문 바깥쪽에
 
-### outdoors | ˌaʊtˈdɔːrz
+### outdoors | ˌaʊtˈdɔɹz
 - 어원: out(고대영어 ūt)+door(고대영어 duru 문)+-s 결합
 1. 건물 바깥, 야외에서
 
-### original booking | əˈrɪdʒ.ə.nəl ˈbʊk.ɪŋ
+### original booking | əˈɹɪdʒ.ə.nəl ˈbʊk.ɪŋ
 - 어원: original(원래의)+booking(예약)의 결합
 1. 처음에 잡았던 예약
 
-### one-bedroom | ˌwʌn ˈbed.ruːm
+### one-bedroom | ˌwʌn ˈbɛd.ɹum
 - 어원: one(하나)+bedroom(침실) 방 하나
 1. 침실이 하나인 집
 
@@ -206,7 +206,7 @@
 - 어원: open(열다)+-ing
 1. 예약이나 방문을 받을 수 있는 빈 시간
 
-### outlet | ˈaʊt.let
+### outlet | ˈaʊt.lɛt
 - 어원: out(고대 영어 ūt) + let('내보내는 곳').
 1. 전기 플러그를 꽂는 콘센트
 
@@ -214,11 +214,11 @@
 - 어원: out(밖)+-age(명사), 공급 중단 의미에서
 1. 넓은 지역에서 서비스가 끊기는 장애
 
-### on the way | ɑːn ðə weɪ
+### on the way | ɑn ðə weɪ
 - 어원: on(에)+the way(길)의 결합
 1. 목적지로 이동 중인
 
-### option | ˈɑːp.ʃən
+### option | ˈɑp.ʃən
 - 어원: 라틴어 optio(선택)에서 유래
 1. 선택할 수 있는 방법
 
@@ -230,23 +230,23 @@
 - 어원: 라틴어 occasio(때)에서 유래
 1. 모임이나 행사의 계기
 
-### olive tree | ˈɑː.lɪv triː
+### olive tree | ˈɑ.lɪv tɹi
 - 어원: olive(라틴어 oliva)+tree(나무)
 1. 올리브 열매가 열리는 나무
 
-### once a week | ˌwʌns ə ˈwiːk
+### once a week | ˌwʌns ə ˈwik
 - 어원: once(고대 영어 ānes)+week(고대 영어 wice)
 1. 일주일에 한 번
 
-### on your plate | ɑːn jɔːr ˈpleɪt
+### on your plate | ɑn jɔɹ ˈpleɪt
 - 어원: on + your(고대 영어 ēower) + plate(라틴어 plattus '넓적한').
 1. 감당해야 할 일이 많은 상황
 
-### overwhelmed | ˌoʊ.vɚˈwelmd
+### overwhelmed | ˌoʊ.vɚˈwɛlmd
 - 어원: over(위로)+whelm(고대영어 hwelman 뒤덮다)+-ed
 1. 감당하기 벅차서 압도된
 
-### off your plate | ˌɔːf jɔːr ˈpleɪt
+### off your plate | ˌɔf jɔɹ ˈpleɪt
 - 어원: off(떼어)+your plate(접시)의 결합, '부담 덜기'
 1. 감당해야 할 일에서 덜어 낸
 
@@ -254,7 +254,7 @@
 - 어원: out(밖)+loud(소리 크게)
 1. 소리 내어
 
-### on your side | ɑːn jɔːr ˈsaɪd
+### on your side | ɑn jɔɹ ˈsaɪd
 - 어원: on+your(고대영어 ēower)+side(고대영어 sīde) 결합
 1. 상대의 편에 서서 지지하는
 
@@ -262,11 +262,11 @@
 - 어원: 고대 영어 āgan(소유하다)에서 유래
 1. 상대에게 사과나 빚을 갚아야 하다
 
-### on me | ˌɑːn ˈmiː
+### on me | ˌɑn ˈmi
 - 어원: on(위에)+me(나) 내가 살게
 1. 내가 비용을 내다
 
-### offer | ˈɔː.fɚ
+### offer | ˈɔ.fɚ
 - 어원: 라틴 offerre, ob+ferre(가져오다)
 1. 상대에게 무언가를 주겠다고 제안하다
 
@@ -278,15 +278,15 @@
 - 어원: 라틴어 officialis, officium(직무)에서
 1. 모두가 인정한 공식적인
 
-### overpromise | ˌoʊ.vɚˈprɑː.mɪs
+### overpromise | ˌoʊ.vɚˈpɹɑ.mɪs
 - 어원: over(지나치게)+promise(약속)의 결합
 1. 지킬 수 없는 것까지 크게 약속하다
 
-### onboarding | ˈɑːn.bɔːr.dɪŋ
+### onboarding | ˈɑn.bɔɹ.dɪŋ
 - 어원: on(위)+boarding(탑승): 적응 과정
 1. 새 고객이나 직원이 업무에 적응하도록 안내하는 절차
 
-### onboarding steps | ˈɑːn.bɔːr.dɪŋ steps
+### onboarding steps | ˈɑn.bɔɹ.dɪŋ stɛps
 - 어원: onboard(on+board)+-ing, step(고대영어 stæpe) 결합
 1. 새 직원이 적응하기 위해 차례로 밟는 절차
 
@@ -306,11 +306,11 @@
 - 어원: own(고대 영어 āgen '소유의') + up.
 1. 자기 실수를 인정하다
 
-### old prices | oʊld ˈpraɪ.sɪz
+### old prices | oʊld ˈpɹaɪ.sɪz
 - 어원: old(고대영어 eald)+price(라틴어 pretium 값) 결합
 1. 수정 전에 쓰던 예전 가격
 
-### open issues | ˌoʊ.pən ˈɪʃ.uːz
+### open issues | ˌoʊ.pən ˈɪʃ.uz
 - 어원: open(열린)+issues(쟁점)의 결합
 1. 아직 해결되지 않아 남은 쟁점
 
@@ -318,19 +318,19 @@
 - 어원: out(밖)+of+date(날짜): 구식
 1. 최신 상태가 아니고 오래된
 
-### onboard | ˈɑːn.bɔːrd
+### onboard | ˈɑn.bɔɹd
 - 어원: on(고대영어 on)+board(고대영어 bord 갑판) 결합
 1. 새 사람이나 시스템을 업무에 적응시키다
 
-### overall | ˌoʊ.vɚˈɔːl
+### overall | ˌoʊ.vɚˈɔl
 - 어원: over(위로)+all(모두)의 결합
 1. 전체를 놓고 볼 때
 
-### on track | ˌɑːn ˈtræk
+### on track | ˌɑn ˈtɹæk
 - 어원: on(위에)+track(고대프랑스어 trac 자취)
 1. 예정대로 진행되는
 
-### order data | ˈɔːr.dɚ ˌdeɪ.t̬ə
+### order data | ˈɔɹ.dɚ ˌdeɪ.t̬ə
 - 어원: order(라틴 ordo)+data(라틴 datum 주어진 것)
 1. 주문 기록과 관련된 데이터
 
@@ -338,19 +338,19 @@
 - 어원: over(고대 영어 ofer) + time(고대 영어 tīma).
 1. 정해진 근무 시간을 넘긴 추가 근무
 
-### organic growth | ɔːrˈɡæn.ɪk ɡroʊθ
+### organic growth | ɔɹˈɡæn.ɪk ɡɹoʊθ
 - 어원: organic(그리스어 organon 기관)+growth(고대 노르드어 groa)
 1. 광고나 프로모션 없이 생긴 성장
 
-### order summary | ˈɔːr.dɚ ˈsʌm.ɚ.i
+### order summary | ˈɔɹ.dɚ ˈsʌm.ɚ.i
 - 어원: order(주문)+summary(요약)의 결합
 1. 주문 내용을 정리한 화면
 
-### onboarding flow | ˈɑːn.boʊr.dɪŋ floʊ
+### onboarding flow | ˈɑn.boʊɹ.dɪŋ floʊ
 - 어원: onboarding(적응)+flow(흐름)
 1. 신규 고객이 서비스에 적응하는 절차
 
-### open question | ˈoʊ.pən ˈkwes.tʃən
+### open question | ˈoʊ.pən ˈkwɛs.tʃən
 - 어원: open(고대영어 open)+question(라틴 quaestio) 결합
 1. 아직 답이 정해지지 않은 질문
 
@@ -362,7 +362,7 @@
 - 어원: one(하나)+time(시간) 일회성
 1. 한 번만 내는
 
-### on-site | ˌɑːn ˈsaɪt
+### on-site | ˌɑn ˈsaɪt
 - 어원: on(고대 영어 on)+site(라틴 situs 위치)
 1. 고객 사업장에 직접 상주하는
 
@@ -370,11 +370,11 @@
 - 어원: out(고대 영어 ūt) + come(고대 영어 cuman).
 1. 일이 끝났을 때 얻는 결과
 
-### order ID | ˈɔːr.dɚ ˌaɪˈdiː
+### order ID | ˈɔɹ.dɚ ˌaɪˈdi
 - 어원: order(라틴어 ordo 순서)+ID(identification 약어) 결합
 1. 주문마다 붙는 고유 번호
 
-### on our minds | ɑːn aʊ.ɚ ˈmaɪndz
+### on our minds | ɑn aʊ.ɚ ˈmaɪndz
 - 어원: on(에)+our minds(마음)의 결합
 1. 계속 신경 쓰이고 생각나는
 
@@ -382,19 +382,19 @@
 - 어원: out(밖)+of+town(마을): 타지에
 1. 다른 도시에 가 있는
 
-### one long word | ˌwʌn lɔːŋ ˈwɝːd
+### one long word | ˌwʌn lɔŋ ˈwɝd
 - 어원: one(고대영어 ān)+long(고대영어 lang)+word(고대영어 word) 결합
 1. 아주 긴 단어 하나처럼 들리는 말
 
-### on for | ˈɑːn fɔːr
+### on for | ˈɑn fɔɹ
 - 어원: on(켜진)+for(~동안)의 결합
 1. (약속이) 예정대로 있는
 
-### on the same page | ɑːn ðə seɪm ˈpeɪdʒ
+### on the same page | ɑn ðə seɪm ˈpeɪdʒ
 - 어원: 같은 생각, on+same(같은)+page(쪽)
 1. 같은 생각을 하고 있는, 서로 이해가 일치하는
 
-### original | əˈrɪdʒ.ə.nəl
+### original | əˈɹɪdʒ.ə.nəl
 - 어원: 라틴 originalis, origo(기원)에서
 1. 원래의
 
@@ -402,23 +402,23 @@
 - 어원: out(고대 영어 ūt) + put(고대 영어 putian).
 1. 일정 기간에 만들어 낸 결과나 산출
 
-### offset | ˌɔːfˈset
+### offset | ˌɔfˈsɛt
 - 어원: off(떨어져)+set(놓다) 결합, 상쇄
 1. 손실이나 단점을 다른 이익으로 상쇄하다
 
-### opt out | ˌɑːpt ˈaʊt
+### opt out | ˌɑpt ˈaʊt
 - 어원: opt(선택하다)+out(밖으로)의 결합
 1. 원하지 않을 때 참여에서 빠지다
 
-### optional | ˈɑːp.ʃən.əl
+### optional | ˈɑp.ʃən.əl
 - 어원: 라틴어 optio(선택) ← optare(고르다)
 1. 반드시 해야 하는 것이 아닌, 선택인
 
-### one-on-one | ˌwʌn.ɑːnˈwʌn
+### one-on-one | ˌwʌn.ɑnˈwʌn
 - 어원: one(고대영어 ān)+on+one 결합; '일대일'
 1. 한 사람 대 한 사람으로 만나는
 
-### open-ended | ˌoʊ.pənˈen.dɪd
+### open-ended | ˌoʊ.pənˈɛn.dɪd
 - 어원: open(열린)+ended(끝난)의 결합
 1. 정해진 답 없이 열려 있는
 
@@ -426,15 +426,15 @@
 - 어원: out(밖)+going(감) 외향적
 1. 근무를 마치고 나가는
 
-### open issue | ˌoʊ.pən ˈɪʃ.uː
+### open issue | ˌoʊ.pən ˈɪʃ.u
 - 어원: open(열린)+issue(라틴 exire 나가다)
 1. 아직 해결되지 않은 안건
 
-### off the record | ˌɔːf ðə ˈrek.ɚd
+### off the record | ˌɔf ðə ˈɹɛk.ɚd
 - 어원: off(고대 영어 of) + record(라틴어 recordari '기억하다').
 1. 양측이 미리 합의해 보도에 사용하지 않는 조건
 
-### on the record | ˌɑːn ðə ˈrek.ɚd
+### on the record | ˌɑn ðə ˈɹɛk.ɚd
 - 어원: on+the+record(라틴어 recordari 기억하다), 공식 기록으로
 1. 이름을 밝혀 인용하고 보도할 수 있는 조건
 
@@ -442,15 +442,15 @@
 - 어원: over(지나치게)+explain(설명하다)의 결합
 1. 필요한 것보다 길게 설명하다
 
-### objection | əbˈdʒek.ʃən
+### objection | əbˈdʒɛk.ʃən
 - 어원: 라틴어 objicere ← ob(반대)+jacere(던지다)
 1. 제안에 반대하며 제기하는 이유
 
-### operating cost | ˈɑː.pə.reɪ.t̬ɪŋ kɔːst
+### operating cost | ˈɑ.pə.ɹeɪ.t̬ɪŋ kɔst
 - 어원: operate(라틴 operari 일하다)+-ing, cost(라틴 constare) 결합
 1. 운영하면서 계속 드는 비용
 
-### online audience | ˌɑːn.laɪn ˈɔː.di.əns
+### online audience | ˌɑn.laɪn ˈɔ.di.əns
 - 어원: online(온라인)+audience(청중)의 결합
 1. 온라인으로 참여하는 청중
 
@@ -464,7 +464,7 @@
 - 어원: one(고대 영어 ān)+year(고대 영어 gēar)
 1. 1년짜리, 1년의
 
-### Otherwise | ˈʌðɚwaɪz
+### otherwise | ˈʌðɚwaɪz
 - 어원: other(고대 영어 ōþer) + wise(고대 영어 wīse '방식').
 1. 그렇지 않으면
 2. 그 외에는
@@ -477,11 +477,11 @@
 - 어원: one(하나)+page(쪽)의 결합
 1. 한 페이지짜리
 
-### Ouch | aʊtʃ
+### ouch | aʊtʃ
 - 어원: 감탄사; 어원 불확실(의성어)
 1. 아야, 아이쿠
 
-### on-call | ˈɑn ˈkɔːl
+### on-call | ˈɑn ˈkɔl
 - 어원: on(고대영어 on)+call(고대 노르드어 kalla 부르다) 결합
 1. 당직의, 대기 중인
 
@@ -509,7 +509,7 @@
 - 어원: 라틴어 opinio(생각)에서, opinari(생각하다)
 1. 의견, 견해
 
-### outdoor | ˈaʊtˌdɔr
+### outdoor | ˈaʊtˌdɔɹ
 - 어원: out(밖)+door(문): 야외의
 1. 야외의, 실외의
 
@@ -517,11 +517,11 @@
 - 어원: 고대영어 eald; 게르만어 *aldaz
 1. 예전의, 옛
 
-### Opponents | əˈpoʊnənts
+### opponents | əˈpoʊnənts
 - 어원: 라틴어 opponere(맞세우다)에서 파생
 1. 반대하는 사람들, 반대 측
 
-### override | ˌoʊvɚˈraɪd
+### override | ˌoʊvɚˈɹaɪd
 - 어원: over(위)+ride(타다) 덮어쓰다
 1. 무효화하다, 덮어쓰다
 2. 예외 처리, 재정의
@@ -538,7 +538,7 @@
 - 어원: 라틴어 opponere(맞세우다)에서
 1. 반대하다
 
-### Orange | ˈɔrɪndʒ
+### Orange | ˈɔɹɪndʒ
 - 어원: 프랑스어 orange, 아랍어 nāranj, 산스크리트어에서
 1. 오렌지 라인(전철 노선)
 
@@ -580,7 +580,7 @@
 1. 초과 사용량
 2. 초과 요금
 
-### One-five | ˈwʌnˌfaɪv
+### one-five | ˈwʌnˌfaɪv
 - 어원: one(1)+five(5): 숫자 조합
 1. 1, 5 (숫자를 하나씩)
 2. 15분을 또렷하게
@@ -601,7 +601,7 @@
 - 어원: oppose(라틴 opponere)+-ed
 1. 반대하는
 
-### order-ready | ˈɔrdɚˌrɛdi
+### order-ready | ˈɔɹdɚˌɹɛdi
 - 어원: order(라틴어 ordo '질서') + ready(고대 영어 rǣde '준비된').
 1. 주문 준비 완료의
 
@@ -617,7 +617,7 @@
 - 어원: over(너머)+seas(바다들): 해외
 1. 해외에, 해외의
 
-### operations | ˌɑpəˈreɪʃənz
+### operations | ˌɑpəˈɹeɪʃənz
 - 어원: 라틴 operatio(operari 일하다)의 복수
 1. 운영, 운영팀
 
@@ -625,7 +625,7 @@
 - 어원: one(하나)+line(줄)의 결합
 1. 한 줄짜리, 한 줄의
 
-### overrides | ˌoʊvɚˈraɪdz
+### overrides | ˌoʊvɚˈɹaɪdz
 - 어원: override(덮어쓰다)+-s 3인칭
 1. 예외 처리, 재정의
 2. 덮어쓰기
@@ -649,3 +649,4 @@
 ### ourcompany | ˈaʊɚˌkʌmpəni
 - 어원: our(우리)+company(회사)
 1. 아워컴퍼니(회사 이메일 도메인)
+

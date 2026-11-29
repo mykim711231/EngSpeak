@@ -31,7 +31,7 @@
 - 어원: 라틴 excludere(배제하다)+-sion
 1. 제외 항목, 배제
 
-### extracting | ɪkˈstræktɪŋ
+### extracting | ɪkˈstɹæktɪŋ
 - 어원: 라틴어 extrahere(ex+trahere '끌어내다').
 1. 추출하는, 발췌하는
 
@@ -47,11 +47,11 @@
 - 어원: early(이른)+-er 비교급, 고대 영어 ǣrlīce
 1. 더 이른, 더 일찍 (early의 비교급)
 
-### email address | ˈiː.meɪl ˌæd.res
+### email address | ˈi.meɪl ˌæd.ɹɛs
 - 어원: e(전자)+mail(프랑스어 malle 주머니)+address 결합
 1. 이메일 주소
 
-### ends in | endz ɪn
+### ends in | ɛndz ɪn
 - 어원: end(끝나다)+in(전치사)의 결합
 1. 어떤 숫자로 끝난다
 
@@ -59,7 +59,7 @@
 - 어원: 고대 영어 genōg(충분한)에서
 1. 필요한 양만큼 충분한
 
-### extra | ˈek.strə
+### extra | ˈɛk.stɹə
 - 어원: 라틴 extra '밖에, 이외에'
 1. 비용이 추가되는
 
@@ -67,23 +67,23 @@
 - 어원: 고대 프랑스어 esquiper('갖추다').
 1. 여기서는 조리에 쓰는 도구나 장비
 
-### extra charge | ˈek.strə tʃɑːrdʒ
+### extra charge | ˈɛk.stɹə tʃɑɹdʒ
 - 어원: extra(라틴어 밖에)+charge(라틴어 carricare 싣다) 결합
 1. 추가로 붙는 요금
 
-### evenly | ˈiː.vən.li
+### evenly | ˈi.vən.li
 - 어원: even(고른)+-ly(부사형)의 결합
 1. 같은 금액으로 똑같이
 
-### each card | iːtʃ kɑːrd
+### each card | itʃ kɑɹd
 - 어원: each(각각)+card(카드)의 결합
 1. 카드마다, 각 카드에
 
-### each | iːtʃ
+### each | itʃ
 - 어원: 고대영어 ǣlc(ǣ 항상+gelīc 같은)에서
 1. 가격 뒤에서 ‘개당’
 
-### email receipt | ˈiː.meɪl rɪˈsiːt
+### email receipt | ˈi.meɪl ɹɪˈsit
 - 어원: email(전자우편)+receipt(영수증)의 결합
 1. 이메일로 보내는 영수증
 
@@ -95,67 +95,67 @@
 - 어원: exchange(프랑스어 eschangier)+only(단지)
 1. 교환만 가능한
 
-### expected to arrive | ɪkˈspek.tɪd tə əˈraɪv
+### expected to arrive | ɪkˈspɛk.tɪd tə əˈɹaɪv
 - 어원: expect(라틴어 exspectare '기다리다') + arrive(라틴어 adripare '닿다').
 1. 도착할 것으로 예상되는
 
-### entrance | ˈen.trəns
+### entrance | ˈɛn.tɹəns
 - 어원: enter(라틴어 intrare 들어가다)+-ance(명사) 결합
 1. 안으로 들어가는 입구
 
-### exit | ˈeɡ.zɪt
+### exit | ˈɛɡ.zɪt
 - 어원: 라틴어 exitus(나감)에서, exire(나가다) 파생
 1. 밖으로 나오는 출구
 
-### every twenty minutes | ˈev.ri ˈtwen.t̬i ˈmɪn.ɪts
+### every twenty minutes | ˈɛv.ɹi ˈtwɛn.t̬i ˈmɪn.ɪts
 - 어원: every(매)+twenty(20)+minutes(분)
 1. 이십 분에 한 번씩
 
-### expected to leave | ɪkˈspek.tɪd tə liːv
+### expected to leave | ɪkˈspɛk.tɪd tə liv
 - 어원: expect(라틴 exspectare)+-ed, leave(고대영어 lǣfan) 결합
 1. 출발할 것으로 예상되는
 
-### empty | ˈemp.ti
+### empty | ˈɛmp.ti
 - 어원: 고대 영어 æmettig(한가한)에서 유래
 1. 물건이 남아 있지 않고 빈
 
-### event | ɪˈvent
+### event | ɪˈvɛnt
 - 어원: 라틴어 evenire(일어나다)에서
 1. 모임이나 행사
 
-### east side | iːst saɪd
+### east side | ist saɪd
 - 어원: east(고대 영어 ēast)+side(고대 영어 sīde)
 1. 건물의 동쪽
 
-### elevator | ˈel.ə.veɪ.t̬ɚ
+### elevator | ˈɛl.ə.veɪ.t̬ɚ
 - 어원: 라틴어 elevare(e+levare '들어올리다').
 1. 층 사이를 오르내리는 엘리베이터
 
-### empty seats | ˈemp.ti siːts
+### empty seats | ˈɛmp.ti sits
 - 어원: empty(고대영어 æmettig 한가한)+seat(고대 노르드어 sæti)
 1. 비어 있는 좌석
 
-### eleven | ɪˈlev.ən
+### eleven | ɪˈlɛv.ən
 - 어원: 고대 영어 endleofan(하나 남음)에서 유래
 1. 여기서는 오전 열한 시
 
-### early | ˈɝː.li
+### early | ˈɝ.li
 - 어원: 고대 영어 ǣrlīce(일찍)에서 유래
 1. 정한 시간보다 일찍
 
-### end date | end deɪt
+### end date | ɛnd deɪt
 - 어원: end(고대영어 ende)+date(라틴 data 주어진 날) 결합
 1. 계약이 끝나는 날
 
-### electricity | ɪˌlekˈtrɪs.ə.t̬i
+### electricity | ɪˌlɛkˈtɹɪs.ə.t̬i
 - 어원: 그리스어 ēlektron(호박)에서 파생
 1. 집 안의 조명과 가전제품을 움직이는 전력
 
-### excused | ɪkˈskjuːzd
+### excused | ɪkˈskjuzd
 - 어원: 라틴어 excusare(변명하다, 면제하다)에서
 1. 사유가 인정되어 결석으로 불이익을 받지 않는
 
-### earliest | ˈɝː.li.əst
+### earliest | ˈɝ.li.əst
 - 어원: early(고대 영어 ǣrlīce)+-est 최상급
 1. 가능한 시간 중 가장 이른
 
@@ -163,19 +163,19 @@
 - 어원: 프랑스어 employer(라틴어 implicare '얽다').
 1. 직장을 통해 보험에 가입하게 해 주는 회사
 
-### ear | ɪr
+### ear | ɪɹ
 - 어원: 고대영어 eare, 게르만어 공통 조어에서
 1. 소리를 듣고 균형을 잡는 몸의 기관
 
-### express bus | ɪkˈspres bʌs
+### express bus | ɪkˈspɹɛs bʌs
 - 어원: express(급행)+bus(버스)의 결합
 1. 정류장이 적고 빠르게 가는 버스
 
-### elevator reservation | ˈel.ə.veɪ.t̬ɚ ˌrez.ɚˈveɪ.ʃən
+### elevator reservation | ˈɛl.ə.veɪ.t̬ɚ ˌɹɛz.ɚˈveɪ.ʃən
 - 어원: elevator(엘리베이터)+reservation(예약)
 1. 입주나 이사 때 엘리베이터 사용 시간을 미리 잡는 것
 
-### experience | ɪkˈspɪr.i.əns
+### experience | ɪkˈspɪɹ.i.əns
 - 어원: 라틴 experientia(experiri 시험하다)+프랑스어
 1. 어떤 일을 해 본 경험
 
@@ -183,11 +183,11 @@
 - 어원: eight(여덟)+-tieth(서수) 파생
 1. 여든 번째의
 
-### earn | ɝːn
+### earn | ɝn
 - 어원: 고대 영어 earnian(일해 얻다)에서
 1. 노력으로 마땅히 얻다
 
-### exhausting | ɪɡˈzɔː.stɪŋ
+### exhausting | ɪɡˈzɔ.stɪŋ
 - 어원: exhaust(라틴 exhaurire 빼내다)+-ing
 1. 기운이 빠질 만큼 지치게 하는
 
@@ -195,23 +195,23 @@
 - 어원: 라틴어 excitare(ex+citare '움직이다').
 1. 기대와 설렘을 느끼게 하다
 
-### end up | ˌend ˈʌp
+### end up | ˌɛnd ˈʌp
 - 어원: end(고대영어 ende 끝)+up(위로) 결합, 결국 ~되다
 1. 결국 어떤 상태에 이르다
 
-### expense | ɪkˈspens
+### expense | ɪkˈspɛns
 - 어원: 라틴어 expensa(지출)에서, expendere 파생
 1. 행사에 쓴 비용
 
-### escalation | ˌes.kəˈleɪ.ʃən
+### escalation | ˌɛs.kəˈleɪ.ʃən
 - 어원: 라틴어 scala(사다리) ← scandere(오르다)
 1. 해결이 시급해 상위 담당자에게 올라간 문제
 
-### edit access | ˈed.ɪt ˈæk.ses
+### edit access | ˈɛd.ɪt ˈæk.sɛs
 - 어원: edit(라틴 ēdere 산출하다)+access(라틴 accedere) 결합
 1. 내용을 고치고 저장할 수 있는 권한
 
-### employee ID | ɪmˈplɔɪ.iː ˌaɪˈdiː
+### employee ID | ɪmˈplɔɪ.i ˌaɪˈdi
 - 어원: employee(고용인)+ID(식별번호)의 결합
 1. 회사가 직원에게 부여한 식별 번호
 
@@ -219,19 +219,19 @@
 - 어원: 라틴어 ex+spirare(숨쉬다)→끝나다
 1. 정해진 기간이 지나 더 이상 쓸 수 없게 되다
 
-### ETA | ˌiː tiː ˈeɪ
+### ETA | ˌi ti ˈeɪ
 - 어원: estimated time of arrival의 약자
 1. 완료나 도착까지 걸리는 예상 시간
 
-### engineering team | ˌen.dʒəˈnɪr.ɪŋ tiːm
+### engineering team | ˌɛn.dʒəˈnɪɹ.ɪŋ tim
 - 어원: engineering(라틴어 ingenium '재능') + team(고대 영어 tēam).
 1. 기술적인 문제를 고치는 개발·기술 팀
 
-### explanation | ˌek.spləˈneɪ.ʃən
+### explanation | ˌɛk.spləˈneɪ.ʃən
 - 어원: 라틴어 explanatio, explanare(펼치다)에서
 1. 왜 그런 일이 일어났는지 풀어 말하는 것
 
-### external | ɪkˈstɝː.nəl
+### external | ɪkˈstɝ.nəl
 - 어원: 라틴어 externus(바깥의)에서, exter(바깥)
 1. 조직 밖의
 
@@ -243,47 +243,47 @@
 - 어원: expose(라틴 exponere 밖에 놓다)+-ure
 1. 위험이 현실화될 때 입을 손실 규모
 
-### external access | ɪkˈstɝː.nəl ˈæk.ses
+### external access | ɪkˈstɝ.nəl ˈæk.sɛs
 - 어원: external(외부의)+access(접근)의 결합
 1. 외부 사용자에게 열어 주는 접근 권한
 
-### exceed | ɪkˈsiːd
+### exceed | ɪkˈsid
 - 어원: 라틴어 excedere(넘어가다)에서
 1. 정한 한도를 넘다
 
-### error | ˈer.ɚ
+### error | ˈɛɹ.ɚ
 - 어원: 라틴 error '방황', errare(헤매다)에서
 1. 처리 중 생기는 오류
 
-### error range | ˈer.ɚ reɪndʒ
+### error range | ˈɛɹ.ɚ ɹeɪndʒ
 - 어원: error(라틴어 errare '헤매다') + range(프랑스어 range '줄').
 1. 오차가 있을 수 있는 범위
 
-### evidence | ˈev.ə.dəns
+### evidence | ˈɛv.ə.dəns
 - 어원: 라틴어 evidentia, evidens(명백한)에서
 1. 판단의 근거가 되는 자료
 
-### early drop-off | ˈɝː.li ˈdrɑːp.ɑːf
+### early drop-off | ˈɝ.li ˈdɹɑp.ɑf
 - 어원: early(이른)+drop-off(내려놓기)의 결합
 1. 초기 단계에서 고객이 이탈하는 것
 
-### engineer | ˌen.dʒəˈnɪr
+### engineer | ˌɛn.dʒəˈnɪɹ
 - 어원: 라틴어 ingenium(재능) ← in+gen(낳다)
 1. 기술 업무를 맡는 엔지니어
 
-### exclude | ɪkˈskluːd
+### exclude | ɪkˈsklud
 - 어원: 라틴 excludere(ex-+claudere 닫다)
 1. 범위에서 빼다
 
-### estimate | ˈes.tə.mət
+### estimate | ˈɛs.tə.mət
 - 어원: 라틴어 aestimare(평가하다)에서 유래
 1. 비용이나 규모를 어림해 계산한 값
 
-### either way | ˈiː.ðɚ weɪ
+### either way | ˈi.ðɚ weɪ
 - 어원: either(고대영어 ǣghwæþer 둘 중)+way(길)
 1. 어느 쪽이든
 
-### escalate | ˈes.kə.leɪt
+### escalate | ˈɛs.kə.leɪt
 - 어원: 라틴 scala(사다리)에서 온 escalare
 1. 더 높은 담당자나 우선순위로 올리다
 
@@ -299,11 +299,11 @@
 - 어원: 라틴어 exemplum(견본)에서, eximere 파생
 1. 예, 예시
 
-### emphasis | ˈem.fə.sɪs
+### emphasis | ˈɛm.fə.sɪs
 - 어원: 그리스어 emphasis ← en(안)+phainein(보이다)
 1. 강조
 
-### excuse me | ɪkˈskjuːz mi
+### excuse me | ɪkˈskjuz mi
 - 어원: excuse(라틴 excusare, causa 원인)+me(고대영어 mē) 결합
 1. 실례합니다
 
@@ -315,11 +315,11 @@
 - 어원: 라틴어 excitare(깨우다, 자극하다)에서
 1. 기대되는, 신이 난
 
-### exhausted | ɪɡˈzɔː.stɪd
+### exhausted | ɪɡˈzɔ.stɪd
 - 어원: 라틴 exhaurire(빼내다)+-ed
 1. 지친, 녹초가 된
 
-### emphasize | ˈem.fə.saɪz
+### emphasize | ˈɛm.fə.saɪz
 - 어원: 그리스어 emphasis(en+phainein '보이다').
 1. 특정 부분을 두드러지게 하다
 
@@ -327,11 +327,11 @@
 - 어원: 라틴어 stabilire(세우다), stabilitas에서
 1. 근거를 통해 확실히 밝히다
 
-### enforcement | ɪnˈfɔːrs.mənt
+### enforcement | ɪnˈfɔɹs.mənt
 - 어원: enforce(시행하다)+-ment(명사형)의 결합
 1. 규칙을 실제로 지키게 하는 일
 
-### exception | ɪkˈsep.ʃən
+### exception | ɪkˈsɛp.ʃən
 - 어원: 라틴어 excipere ← ex(밖)+capere(잡다)
 1. 규칙에서 빠지는 특별한 경우
 
@@ -339,23 +339,23 @@
 - 어원: 라틴 emittere(e-+mittere 보내다)+-ion의 복수
 1. 차량 등에서 나오는 배출가스
 
-### eligibility | ˌel.ə.dʒəˈbɪl.ə.t̬i
+### eligibility | ˌɛl.ə.dʒəˈbɪl.ə.t̬i
 - 어원: 라틴어 eligere(골라내다)에서 파생
 1. 지원을 받을 수 있는 자격
 
-### embarrass | ɪmˈber.əs
+### embarrass | ɪmˈbɛɹ.əs
 - 어원: 프랑스어 embarrasser(막다)에서
 1. 누군가를 난처하게 만들다
 
-### exemption | ɪɡˈzemp.ʃən
+### exemption | ɪɡˈzɛmp.ʃən
 - 어원: 라틴 exemptus, ex+emere(사다)에서
 1. 규칙 적용에서 빠지는 예외
 
-### error rate | ˈer.ɚ reɪt
+### error rate | ˈɛɹ.ɚ ɹeɪt
 - 어원: error(라틴어 errare) + rate(라틴어 ratus '정해진').
 1. 전체에서 오류가 차지하는 비율
 
-### earn its place | ˌɝːn ɪts ˈpleɪs
+### earn its place | ˌɝn ɪts ˈpleɪs
 - 어원: earn(고대영어 earnian 얻다)+place(그리스어 plateia 광장)
 1. 들어갈 만한 가치가 있다
 
@@ -374,7 +374,7 @@
 1. 전기의, 전기로 움직이는
 2. 전기차
 
-### easy | ˈiːzi
+### easy | ˈizi
 - 어원: 고대 프랑스어 aisié(편한)에서 유래
 1. 쉬운, 간단한
 2. 편안한, 부담 없는
@@ -383,7 +383,7 @@
 - 어원: 라틴어 exigere(몰아내다, 재다)에서
 1. 정확한
 
-### evening | ˈiːvnɪŋ
+### evening | ˈivnɪŋ
 - 어원: 고대 영어 ǣfnung, ǣfen(저녁)에서
 1. 저녁, 밤
 
@@ -391,11 +391,11 @@
 - 어원: 고대 영어 endian('끝내다')에서.
 1. 끝났다, 종료되었다
 
-### elsewhere | ˈɛlsweɹ
+### elsewhere | ˈɛlswɛɹ
 - 어원: else(고대영어 elles 다른)+where(어디) 결합
 1. 다른 곳에서, 다른 곳에
 
-### equally | ˈiːkwəli
+### equally | ˈikwəli
 - 어원: equal(같은)+-ly(부사형)의 결합
 1. 똑같이, 동등하게
 
@@ -415,7 +415,7 @@
 - 어원: 라틴어 intrare(들어가다)에서
 1. 진입하는, 들어가는
 
-### EU | ˌiː ˈjuː
+### EU | ˌi ˈju
 - 어원: European Union의 약자
 1. 유럽연합 (EU)
 
@@ -423,7 +423,7 @@
 - 어원: 라틴어 existere(ex+sistere '나서다').
 1. 존재하다
 
-### everyone | ˈɛvriˌwʌn
+### everyone | ˈɛvɹiˌwʌn
 - 어원: every(고대영어 æfre ælc)+one(하나) 결합
 1. 모두, 모든 사람
 2. 여러분
@@ -486,11 +486,11 @@
 - 어원: 그리스 energeia, en(안)+ergon(일)
 1. 기운, 에너지
 
-### environment | ɪnˈvaɪrənmənt
+### environment | ɪnˈvaɪɹənmənt
 - 어원: 프랑스어 environ('주위')에서.
 1. 환경
 
-### Everyone's | ˈɛvriˌwʌnz
+### everyone's | ˈɛvɹiˌwʌnz
 - 어원: everyone(every+one)+'s(소유격) 결합
 1. 모두가 …이다, 다들
 
@@ -514,7 +514,7 @@
 1. 효과, 영향
 2. 결과
 
-### everywhere | ˈɛvriwɛr
+### everywhere | ˈɛvɹiwɛɹ
 - 어원: every(각각)+where(어디)
 1. 어디에나, 곳곳에
 2. 모든 곳에서
@@ -554,11 +554,11 @@
 - 어원: 라틴어 emergere(솟아나다)에서
 1. 응급 상황, 비상
 
-### Enjoy | ɪnˈdʒɔɪ
+### enjoy | ɪnˈdʒɔɪ
 - 어원: 프랑스어 enjoir, 라틴 gaudere(기뻐하다)
 1. 즐기다, 마음껏 누리다
 
-### ER | ˌiˈɑr
+### ER | ˌiˈɑɹ
 - 어원: emergency room의 약자, '응급실'.
 1. 응급실
 
@@ -595,7 +595,7 @@
 - 어원: 고대 영어 eahtatig(eahta '여덟'+tig '십').
 1. 여든, 80
 
-### Elementary | ˌɛləˈmɛntɚi
+### elementary | ˌɛləˈmɛntɚi
 - 어원: 라틴어 elementarius, elementum(원소)에서
 1. 초등의
 2. 초등학교
@@ -604,7 +604,7 @@
 - 어원: 라틴어 existere(나타나다)에서, ex+sistere
 1. 존재하다, 있다
 
-### entry | ˈɛntri
+### entry | ˈɛntɹi
 - 어원: 라틴어 introitus ← intro(안)+ire(가다)
 1. 입장, 출입
 2. 항목, 입력
@@ -613,7 +613,7 @@
 - 어원: 라틴 expandere(ex-+pandere 펴다)+-ion
 1. 확장
 
-### E-5023 | ˈiˌfaɪvˌoʊˌtuˌθri
+### E-5023 | ˈiˌfaɪvˌoʊˌtuˌθɹi
 - 어원: 제품·모델 코드(E 약자+숫자), 어원 불확실
 1. E-5023 (식별 번호)
 
@@ -636,3 +636,4 @@
 ### extend | ɪkˈstɛnd
 - 어원: 라틴어 extendere(펼치다)에서, ex+tendere
 1. 연장하다, 확대하다
+

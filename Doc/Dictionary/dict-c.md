@@ -71,15 +71,15 @@
 - 어원: 고대영어 clāþ(천)+-ing 집합 명사
 1. 의류, 옷
 
-### congratulating | kənˈɡrætʃəˌleɪtɪŋ
+### congratulating | kənˈɡɹætʃəˌleɪtɪŋ
 - 어원: 라틴어 congratulari(함께 기뻐하다) 파생
 1. 축하하는
 
-### comforting | ˈkʌmfərtɪŋ
+### comforting | ˈkʌmfəɹtɪŋ
 - 어원: comfort(라틴어 confortare 강하게)+-ing
 1. 위로하는, 위안이 되는
 
-### contractions | kənˈtrækʃənz
+### contractions | kənˈtɹækʃənz
 - 어원: 라틴 contrahere(함께 당기다)+-tion
 1. 축약형
 
@@ -95,7 +95,7 @@
 - 어원: catch(잡다)의 과거형, 고대 프랑스어 cachier
 1. 잡았다 (catch의 과거·과거분사)
 
-### Could I get | kəd aɪ ɡet
+### could I get | kəd aɪ ɡɛt
 - 어원: could(Can 과거)+I+get(받다)의 요청 표현
 1. 주문할 때 ‘~ 주실 수 있을까요?’
 
@@ -103,7 +103,7 @@
 - 어원: 라틴 classis(부류)→프랑스어 classe
 1. 수업
 
-### computer science | kəmˈpjuː.tɚ ˌsaɪ.əns
+### computer science | kəmˈpju.tɚ ˌsaɪ.əns
 - 어원: computer(계산기)+science(학문)의 결합
 1. 컴퓨터과학
 
@@ -111,7 +111,7 @@
 - 어원: calendar(라틴어 calendae 초하루)+invite(초대)
 1. 일정에 참가하도록 보내는 캘린더 초대장
 
-### clear up | klɪr ʌp
+### clear up | klɪɹ ʌp
 - 어원: clear(라틴 clarus 밝은)+up, '맑게 하다'
 1. 비가 그치거나 구름이 걷혀 날씨가 개다
 
@@ -131,15 +131,15 @@
 - 어원: 라틴어 calendarium ← kalendae(월초)
 1. 일정을 기록하는 달력
 
-### charger | ˈtʃɑːr.dʒɚ
+### charger | ˈtʃɑɹ.dʒɚ
 - 어원: charge(라틴 carricare 싣다→프랑스어 chargier)+-er
 1. 기기를 충전하는 충전기
 
-### carry | ˈker.i
+### carry | ˈkɛɹ.i
 - 어원: 앵글로프랑스어 carier(운반하다)에서 유래
 1. 물건을 들고 옮기다
 
-### clearing that up | ˈklɪr.ɪŋ ðæt ʌp
+### clearing that up | ˈklɪɹ.ɪŋ ðæt ʌp
 - 어원: clear(라틴어 clarus 밝은)+-ing 정리·해명
 1. 오해한 내용을 설명해 분명하게 하는 것
 
@@ -151,15 +151,15 @@
 - 어원: cut(중세 영어) + out(고대 영어 ūt).
 1. 통화 소리가 중간중간 끊기는 것
 
-### calling about | ˈkɑː.lɪŋ əˈbaʊt
+### calling about | ˈkɑ.lɪŋ əˈbaʊt
 - 어원: call(고대 노르드어 kalla 부르다)+about(~에 관해) 결합
 1. 어떤 일 때문에 전화하다
 
-### call me back | kɑːl miː bæk
+### call me back | kɑl mi bæk
 - 어원: call(전화하다)+me back(다시 나에게)의 결합
 1. 나에게 다시 전화하다
 
-### callback number | ˈkɑːl.bæk ˈnʌm.bɚ
+### callback number | ˈkɑl.bæk ˈnʌm.bɚ
 - 어원: call(전화)+back(다시)+number(번호)
 1. 다시 전화할 번호
 
@@ -175,7 +175,7 @@
 - 어원: 고대 프랑스어 changier(바꾸다)에서
 1. 예약 조건을 바꾸다
 
-### confirm | kənˈfɝːm
+### confirm | kənˈfɝm
 - 어원: 라틴 confirmare, com+firmus(견고한)
 1. 정해진 내용을 다시 확인하다
 
@@ -183,7 +183,7 @@
 - 어원: 고대 프랑스어 comptoir('계산대')에서.
 1. 여기서는 조리대나 바 앞에 나란히 앉는 자리
 
-### cheese | tʃiːz
+### cheese | tʃiz
 - 어원: 라틴어 caseus(치즈) → 고대영어 cese에서
 1. 치즈
 
@@ -191,7 +191,7 @@
 - 어원: come(오다)+with(함께)의 결합
 1. 다른 음식이 함께 나온다
 
-### combo | ˈkɑːm.boʊ
+### combo | ˈkɑm.boʊ
 - 어원: combination(결합)의 줄임말
 1. 메인과 곁들임 또는 음료를 묶은 세트
 
@@ -203,15 +203,15 @@
 - 어원: 라틴어 continere(com-+tenere 붙들다) 유래
 1. 성분으로 포함하다
 
-### check with | tʃek wɪð
+### check with | tʃɛk wɪð
 - 어원: check(프랑스어 eschec 확인)+with(함께)
 1. 아는 사람이나 담당 부서에 확인해 보다
 
-### cross-contact | krɑːs ˈkɑːn.tækt
+### cross-contact | kɹɑs ˈkɑn.tækt
 - 어원: cross(라틴 crux 십자)+contact(라틴 tangere 닿다)
 1. 조리 도구 등을 통해 알레르기 유발 성분이 다른 음식에 옮겨 닿는 일
 
-### check on | tʃek ɑːn
+### check on | tʃɛk ɑn
 - 어원: check(프랑스어 eschec '체스') + on(고대 영어 on).
 1. 어떤 것의 상태를 알아보다
 
@@ -223,7 +223,7 @@
 - 어원: chicken(닭)+sandwich(샌드위치)의 결합
 1. 닭고기 샌드위치
 
-### clear your plate | klɪr jʊr pleɪt
+### clear your plate | klɪɹ jʊɹ pleɪt
 - 어원: clear(비우다)+your+plate(접시)
 1. 식탁에서 손님 접시를 치우다
 
@@ -231,7 +231,7 @@
 - 어원: contain(라틴 continere com-+tenere 붙잡다)+-er
 1. 음식이나 소스를 담는 용기
 
-### cents | sents
+### cents | sɛnts
 - 어원: 라틴어 centum(백)에서 온 cent의 복수
 1. 달러 아래의 화폐 단위인 센트
 
@@ -243,11 +243,11 @@
 - 어원: comfort(라틴 confortare 강하게)+-able
 1. 입기에 편한
 
-### coupon | ˈkuː.pɑːn
+### coupon | ˈku.pɑn
 - 어원: 프랑스어 coupon('자른 조각')에서.
 1. 할인을 받는 데 쓰는 쿠폰
 
-### carrier | ˈker.i.ɚ
+### carrier | ˈkɛɹ.i.ɚ
 - 어원: carry(프랑스어 carier 운반)+-er(하는 것) 결합
 1. 물건을 전달하는 배송 업체
 
@@ -259,7 +259,7 @@
 - 어원: 고대 프랑스어 covrir ← 라틴어 cooperire
 1. 문제를 보증 대상에 포함하다
 
-### cross the street | krɑːs ðə striːt
+### cross the street | kɹɑs ðə stɹit
 - 어원: cross(라틴 crux 십자가)+street(라틴 strata 길) 결합
 1. 길을 건너다
 
@@ -275,39 +275,39 @@
 - 어원: 프랑스어 casse, 라틴 capsa(상자)에서
 1. 지폐나 동전과 같은 현금
 
-### corner | ˈkɔːr.nɚ
+### corner | ˈkɔɹ.nɚ
 - 어원: 라틴어 cornu('뿔')에서 프랑스어 거쳐.
 1. 두 길이 만나는 모퉁이
 
-### connecting train | kəˈnek.tɪŋ treɪn
+### connecting train | kəˈnɛk.tɪŋ tɹeɪn
 - 어원: connect(라틴어 connectere 연결)+train(프랑스어 trahiner 끌다)
 1. 다른 열차에서 갈아타는 연결 열차
 
-### change trains | tʃeɪndʒ treɪnz
+### change trains | tʃeɪndʒ tɹeɪnz
 - 어원: change(바꾸다)+trains(열차들)의 결합
 1. 다른 열차로 갈아타다
 
-### confirmation | ˌkɑːn.fɚˈmeɪ.ʃən
+### confirmation | ˌkɑn.fɚˈmeɪ.ʃən
 - 어원: 라틴어 confirmare ← com(강조)+firmare(굳히다)
 1. 처리가 끝났음을 알려 주는 확인 메시지
 
-### checking account | ˈtʃek.ɪŋ əˌkaʊnt
+### checking account | ˈtʃɛk.ɪŋ əˌkaʊnt
 - 어원: check(프랑스어 eschec)+-ing, account(라틴 computare) 결합
 1. 일상 결제나 입출금에 사용하는 계좌
 
-### compare | kəmˈper
+### compare | kəmˈpɛɹ
 - 어원: 라틴어 comparare(com-+par 동등) 유래
 1. 두 가지 이상의 선택지를 비교하다
 
-### cheaper | ˈtʃiː.pɚ
+### cheaper | ˈtʃi.pɚ
 - 어원: cheap(고대영어 cēap 거래)+-er 비교급
 1. 가격이 더 저렴한
 
-### cleaned | kliːnd
+### cleaned | klind
 - 어원: clean(고대 영어 clǣne)+-ed 과거형
 1. 맡긴 물건에 세탁이나 청소가 이루어진
 
-### care label | ker ˈleɪ.bəl
+### care label | kɛɹ ˈleɪ.bəl
 - 어원: care(고대 영어 caru '걱정') + label(프랑스어 label).
 1. 세탁 방법이 표시된 옷의 라벨
 
@@ -319,27 +319,27 @@
 - 어원: come(오다)+by(지나)의 결합, '들르다'의 뜻
 1. 장소에 잠깐 들르다
 
-### contact information | ˈkɑːn.tækt ˌɪn.fɚˈmeɪ.ʃən
+### contact information | ˈkɑn.tækt ˌɪn.fɚˈmeɪ.ʃən
 - 어원: contact(연락)+information(정보)
 1. 다시 연락할 전화나 이메일 정보
 
-### change fee | tʃeɪndʒ fiː
+### change fee | tʃeɪndʒ fi
 - 어원: change(라틴 cambire 바꾸다)+fee(고대영어 feoh 재산) 결합
 1. 항공편을 바꿀 때 드는 수수료
 
-### carry-on | ˈker.i.ɑːn
+### carry-on | ˈkɛɹ.i.ɑn
 - 어원: 동사구 carry on(계속 들다)에서 온 명사
 1. 비행기에 들고 타는 가방
 
-### connection | kəˈnek.ʃən
+### connection | kəˈnɛk.ʃən
 - 어원: 라틴어 connectere(연결하다)에서
 1. 갈아타기로 한 연결편
 
-### checked bag | tʃekt bæɡ
+### checked bag | tʃɛkt bæɡ
 - 어원: check(프랑스어 eschec)+bag(고대 노르스어 baggi)
 1. 항공사에 맡긴 위탁수하물
 
-### confirmed | kənˈfɝːmd
+### confirmed | kənˈfɝmd
 - 어원: 라틴어 confirmare(con+firmus '굳다').
 1. 좌석이나 예약이 확정된
 
@@ -347,11 +347,11 @@
 - 어원: 고대영어 cuppe, 라틴어 cuppa(잔)에서
 1. 음료를 담는 컵
 
-### carousel | ˌker.əˈsel
+### carousel | ˌkɛɹ.əˈsɛl
 - 어원: 프랑스어 carrousel(회전목마)에서, 수하물 회전대
 1. 짐이 돌아 나오는 수하물 벨트
 
-### checkout | ˈtʃek.aʊt
+### checkout | ˈtʃɛk.aʊt
 - 어원: check(확인)+out(밖): 계산대에서 유래
 1. 호텔 객실에서 나가며 숙박을 마치는 절차 또는 시각
 
@@ -359,15 +359,15 @@
 - 어원: close(라틴 claudere 닫다)+today(고대영어 tō dæge) 결합
 1. 오늘 운영을 끝내고 문을 닫다
 
-### comfortable shoes | ˈkʌm.fɚ.t̬ə.bəl ʃuːz
+### comfortable shoes | ˈkʌm.fɚ.t̬ə.bəl ʃuz
 - 어원: comfortable(편한)+shoes(신발)의 결합
 1. 오래 걷기에 편한 신발
 
-### carry over | ˈker.i ˈoʊ.vɚ
+### carry over | ˈkɛɹ.i ˈoʊ.vɚ
 - 어원: carry(라틴어 carrus 수레)+over(넘어) 이월
 1. 이전 예약이나 금액이 새 일정에 이어지다
 
-### consulate | ˈkɑːn.sə.lət
+### consulate | ˈkɑn.sə.lət
 - 어원: 라틴 consul(집정관)+-ate
 1. 해외에서 자국민 관련 업무 등을 하는 영사관
 
@@ -375,15 +375,15 @@
 - 어원: 프랑스어 cabinet('작은 방')에서.
 1. 물건을 넣어 두는 수납장
 
-### checklist | ˈtʃek.lɪst
+### checklist | ˈtʃɛk.lɪst
 - 어원: check(확인)+list(고대영어 liste 명단) 결합
 1. 확인할 항목을 하나씩 적은 목록
 
-### credit check | ˈkred.ɪt tʃek
+### credit check | ˈkɹɛd.ɪt tʃɛk
 - 어원: credit(신용)+check(조사)의 결합
 1. 신용 상태를 확인하는 절차
 
-### contract | ˈkɑːn.trækt
+### contract | ˈkɑn.tɹækt
 - 어원: 라틴어 contractus ← com(함께)+trahere(끌다)
 1. 일정 기간 요금제를 유지하기로 하는 약정
 
@@ -391,19 +391,19 @@
 - 어원: cover(프랑스어 covrir, 라틴 cooperire)+-age
 1. 특정 지역에서 통신 신호가 닿는 범위
 
-### charged twice | tʃɑːrdʒd twaɪs
+### charged twice | tʃɑɹdʒd twaɪs
 - 어원: charge(청구)+twice(두 번)의 결합
 1. 같은 요금이 두 번 청구된
 
-### come through | kʌm θruː
+### come through | kʌm θɹu
 - 어원: come(오다)+through(관통) 관철하다
 1. 벽이나 문을 지나 소리가 들려오다
 
-### compromise | ˈkɑːm.prə.maɪz
+### compromise | ˈkɑm.pɹə.maɪz
 - 어원: 라틴 compromittere, com+promittere(약속)
 1. 서로 조금씩 양보해 만든 합의
 
-### cardboard | ˈkɑːrd.bɔːrd
+### cardboard | ˈkɑɹd.bɔɹd
 - 어원: card(그리스어 chartēs '종이') + board(고대 영어 bord).
 1. 상자에 쓰이는 두꺼운 종이
 
@@ -411,15 +411,15 @@
 - 어원: 고대영어 cald, 게르만어 공통 조어에서
 1. 콧물과 기침이 나는 가벼운 감기
 
-### cough | kɔːf
+### cough | kɔf
 - 어원: 고대 영어 cohhian(기침하다)의 의성어에서
 1. 목이나 폐에서 나는 기침
 
-### conference | ˈkɑːn.fɚ.əns
+### conference | ˈkɑn.fɚ.əns
 - 어원: 라틴어 conferre ← com(함께)+ferre(나르다)
 1. 학교에서 학부모 면담을 진행하는 기간이나 행사
 
-### classroom teacher | ˈklæs.ruːm ˈtiː.tʃɚ
+### classroom teacher | ˈklæs.ɹum ˈti.tʃɚ
 - 어원: class+room(고대영어 rūm)+teach(고대영어 tǣcan)+-er 결합
 1. 한 반 학생을 맡아 가르치는 담임 교사
 
@@ -435,19 +435,19 @@
 - 어원: cook(고대 영어 cōc, 라틴 coquus)+class(라틴 classis)
 1. 요리를 배우는 수업
 
-### commute | kəˈmjuːt
+### commute | kəˈmjut
 - 어원: 라틴어 commutare(com+mutare '바꾸다').
 1. 집과 직장 사이를 오가는 일
 
-### cheesecake | ˈtʃiːz.keɪk
+### cheesecake | ˈtʃiz.keɪk
 - 어원: cheese(라틴어 caseus)+cake(고대 노르드어 kaka) 결합
 1. 치즈로 만든 케이크
 
-### come along | kʌm əˈlɔːŋ
+### come along | kʌm əˈlɔŋ
 - 어원: come(오다)+along(함께)의 결합
 1. 함께 가다
 
-### courtyard | ˈkɔːrt.jɑːrd
+### courtyard | ˈkɔɹt.jɑɹd
 - 어원: court(안뜰)+yard(마당)의 결합
 1. 건물 안이나 뒤에 있는 안뜰
 
@@ -463,19 +463,19 @@
 - 어원: catch(프랑스어 chacier 잡다)+up(따라)
 1. 그동안의 소식을 나누다
 
-### course | kɔːrs
+### course | kɔɹs
 - 어원: 라틴 cursus '달림', currere(달리다)에서
 1. 달리기나 경기가 열리는 길
 
-### caregiving | ˈkerˌɡɪv.ɪŋ
+### caregiving | ˈkɛɹˌɡɪv.ɪŋ
 - 어원: care(고대 영어 caru) + giving(고대 영어 giefan '주다').
 1. 가족이나 환자를 돌보는 일
 
-### caregiver | ˈkerˌɡɪv.ɚ
+### caregiver | ˈkɛɹˌɡɪv.ɚ
 - 어원: care(고대영어 caru 걱정)+giver(주는 사람) 결합
 1. 돌봄이 필요한 사람을 돌보는 사람
 
-### concern | kənˈsɝːn
+### concern | kənˈsɝn
 - 어원: 라틴어 concernere(관련되다)에서, '걱정'의 뜻
 1. 마음에 걸리는 걱정거리
 
@@ -483,35 +483,35 @@
 - 어원: 고대 영어 cæppe ← 라틴어 cappa(모자)
 1. 지출에 두는 상한선
 
-### curious | ˈkjʊr.i.əs
+### curious | ˈkjʊɹ.i.əs
 - 어원: 라틴 curiosus(cura 돌봄)→프랑스어 curieux
 1. 알고 싶어 하는
 
-### change the subject | ˌtʃeɪndʒ ðə ˈsʌb.dʒekt
+### change the subject | ˌtʃeɪndʒ ðə ˈsʌb.dʒɛkt
 - 어원: change(바꾸다)+the subject(주제)의 결합
 1. 이야기의 화제를 바꾸다
 
-### count on | ˈkaʊnt ɑːn
+### count on | ˈkaʊnt ɑn
 - 어원: count(라틴어 computare 계산)+on(의지)
 1. 상대가 해 줄 것이라고 믿다
 
-### cover for | ˈkʌv.ɚ fɔːr
+### cover for | ˈkʌv.ɚ fɔɹ
 - 어원: cover(프랑스어 covrir 덮다)+for(~대신)
 1. 상대의 일이나 근무를 대신 맡다
 
-### clear | klɪr
+### clear | klɪɹ
 - 어원: 라틴어 clarus('밝은')에서.
 1. 물건이 없이 비어 있는
 
-### chore | tʃɔːr
+### chore | tʃɔɹ
 - 어원: 영국 방언 char(잡일)에서 유래
 1. 집안에서 나누어 하는 잡일
 
-### clean up | ˌkliːn ˈʌp
+### clean up | ˌklin ˈʌp
 - 어원: clean(깨끗이)+up(완전히)의 결합
 1. 남은 물건을 치우고 정리하다
 
-### connect | kəˈnekt
+### connect | kəˈnɛkt
 - 어원: 라틴어 connectere ← com(함께)+nectere(묶다)
 1. 업무가 다른 사람이나 팀과 이어지다
 
@@ -519,23 +519,23 @@
 - 어원: 라틴 cliens(cluere 기대다) '보호받는 사람'→프랑스어
 1. 회사가 서비스를 제공하는 고객
 
-### coordinate | koʊˈɔːr.dən.eɪt
+### coordinate | koʊˈɔɹ.dən.eɪt
 - 어원: 라틴어 co-(함께)+ordinare(정돈)에서 유래
 1. 여러 사람이나 팀의 일정을 맞춰 조율하다
 
-### complete | kəmˈpliːt
+### complete | kəmˈplit
 - 어원: 라틴어 completus(가득 채운)에서
 1. 교육이나 절차를 끝까지 마치다
 
-### card | kɑːrd
+### card | kɑɹd
 - 어원: 라틴 charta, 그리스 khartēs(파피루스)
 1. 보드에서 업무 하나를 나타내는 네모 칸
 
-### column | ˈkɑː.ləm
+### column | ˈkɑ.ləm
 - 어원: 라틴어 columna('기둥')에서.
 1. 보드에서 같은 상태의 카드를 세로로 모아 둔 줄
 
-### clarify | ˈkler.ə.faɪ
+### clarify | ˈklɛɹ.ə.faɪ
 - 어원: 라틴어 clarus(밝은)+-ify(만들다)에서
 1. 불분명한 내용을 분명하게 설명해 달라고 하다
 
@@ -543,39 +543,39 @@
 - 어원: client(고객)+update(보고)의 결합
 1. 고객에게 진행 상황을 알리는 소식이나 자료
 
-### competing | kəmˈpiː.t̬ɪŋ
+### competing | kəmˈpi.t̬ɪŋ
 - 어원: 라틴어 competere ← com(함께)+petere(향하다)
 1. 같은 시간과 자원을 두고 서로 겹치는
 
-### completed | kəmˈpliː.t̬ɪd
+### completed | kəmˈpli.t̬ɪd
 - 어원: complete(라틴 complere com-+plere 채우다)+-ed
 1. 끝까지 마무리된
 
-### current status | ˈkɝː.ənt ˈsteɪ.t̬əs
+### current status | ˈkɝ.ənt ˈsteɪ.t̬əs
 - 어원: current(현재의)+status(상태)의 결합
 1. 지금 이 시점의 처리 상황
 
-### copy | ˈkɑː.pi
+### copy | ˈkɑ.pi
 - 어원: 라틴어 copia(풍부, 사본)에서
 1. 이메일에서 다른 사람을 참조로 넣다
 
-### checkout system | ˈtʃek.aʊt ˈsɪs.təm
+### checkout system | ˈtʃɛk.aʊt ˈsɪs.təm
 - 어원: check+out; system(그리스 systema 체계)
 1. 고객이 결제를 마치는 온라인 시스템
 
-### comments | ˈkɑː.ments
+### comments | ˈkɑ.mɛnts
 - 어원: 라틴어 commentum(comminisci '생각하다').
 1. 자료를 읽고 남기는 의견
 
-### context | ˈkɑːn.tekst
+### context | ˈkɑn.tɛkst
 - 어원: 라틴어 contextus, con-(함께)+texere(짜다)에서
 1. 내용을 이해하는 데 필요한 배경 정보
 
-### cost table | kɔːst ˈteɪ.bəl
+### cost table | kɔst ˈteɪ.bəl
 - 어원: cost(비용)+table(표)의 결합
 1. 비용 항목을 정리한 표
 
-### correct | kəˈrekt
+### correct | kəˈɹɛkt
 - 어원: 라틴어 corrigere ← com(강조)+regere(이끌다)
 1. 틀리지 않고 맞는
 
@@ -583,15 +583,15 @@
 - 어원: 라틴 capacitas(capere 잡다)→프랑스어 capacité
 1. 한 사람이 감당할 수 있는 업무의 한도
 
-### contractor | ˈkɑːn.træk.tɚ
+### contractor | ˈkɑn.tɹæk.tɚ
 - 어원: 라틴어 contrahere(계약하다)에서 파생
 1. 정해진 기간 동안 일하는 외부 인력
 
-### check-in | ˈtʃek.ɪn
+### check-in | ˈtʃɛk.ɪn
 - 어원: check(확인)+in(안으로) 도착 확인
 1. 진행 상황을 확인하는 짧은 면담
 
-### communicate | kəˈmjuː.nə.keɪt
+### communicate | kəˈmju.nə.keɪt
 - 어원: 라틴 communicare, communis(공통의)
 1. 정보를 주고받으며 의사를 전달하다
 
@@ -599,7 +599,7 @@
 - 어원: cut(중세 영어) + in(고대 영어 inn).
 1. 상대 말을 중간에 자르고 끼어들다
 
-### connected | kəˈnek.tɪd
+### connected | kəˈnɛk.tɪd
 - 어원: connect(라틴어 connectere 연결)+-ed 결합
 1. 서로 이어져 정보를 주고받는
 
@@ -611,39 +611,39 @@
 - 어원: come(오다)+back(뒤로)+to(로)
 1. 나중에 다시 다루다
 
-### competitor | kəmˈpet̬.ə.tɚ
+### competitor | kəmˈpɛt̬.ə.tɚ
 - 어원: 라틴 competere(com-+petere 향하다)+-or
 1. 같은 시장에서 경쟁하는 회사
 
-### common ground | ˈkɑː.mən ɡraʊnd
+### common ground | ˈkɑ.mən ɡɹaʊnd
 - 어원: common(공통)+ground(입장)의 결합
 1. 서로 동의할 수 있는 공통의 기반
 
-### crash report | ˈkræʃ rɪˌpɔːrt
+### crash report | ˈkɹæʃ ɹɪˌpɔɹt
 - 어원: crash(충돌 의성어)+report(라틴어 reportare)
 1. 앱이나 시스템이 멈춘 사례를 기록한 보고
 
-### crash rate | ˈkræʃ reɪt
+### crash rate | ˈkɹæʃ ɹeɪt
 - 어원: crash(중세 영어 crasschen)+rate(라틴 rata)
 1. 전체 사용 중 충돌이 발생한 비율
 
-### criteria | kraɪˈtɪr.i.ə
+### criteria | kɹaɪˈtɪɹ.i.ə
 - 어원: 그리스어 kritērion('판단 기준').
 1. 선택을 판단하는 기준
 
-### custom integration | ˈkʌs.təm ˌɪn.t̬əˈɡreɪ.ʃən
+### custom integration | ˈkʌs.təm ˌɪn.t̬əˈɡɹeɪ.ʃən
 - 어원: custom(라틴어 consuetudo 관습)+integration(라틴어 integrare 통합)
 1. 기존 시스템에 맞춰 별도로 연결하는 작업
 
-### conversion | kənˈvɝː.ʒən
+### conversion | kənˈvɝ.ʒən
 - 어원: 라틴어 conversio(전환)에서, convertere 파생
 1. 방문자가 구매나 가입으로 이어지는 비율
 
-### cause | kɔːz
+### cause | kɔz
 - 어원: 라틴어 causa(원인)에서 유래
 1. 어떤 결과를 일으킨 원인
 
-### confuse | kənˈfjuːz
+### confuse | kənˈfjuz
 - 어원: 라틴 confundere(com-+fundere 붓다)→프랑스어 confus
 1. 이해하기 어렵게 만들다
 
@@ -651,7 +651,7 @@
 - 어원: 라틴어 canalis(수로)에서 프랑스어 거쳐 유래
 1. 고객에게 도달하는 경로
 
-### chart | tʃɑːrt
+### chart | tʃɑɹt
 - 어원: 라틴어 charta(종이, 도표)에서
 1. 수치를 그래프로 나타낸 자료
 
@@ -659,7 +659,7 @@
 - 어원: 프랑스어 campagne, 라틴 campus(들판)에서
 1. 특정 목표를 위해 진행하는 마케팅 활동
 
-### checkout flow | ˈtʃek.aʊt floʊ
+### checkout flow | ˈtʃɛk.aʊt floʊ
 - 어원: checkout(check+out) + flow(고대 영어 flōwan '흐르다').
 1. 결제가 진행되는 절차
 
@@ -667,7 +667,7 @@
 - 어원: 고대 프랑스어 chalenge, 라틴어 calumnia(비난)에서
 1. 이의를 제기하는 질문이나 지적
 
-### correction | kəˈrek.ʃən
+### correction | kəˈɹɛk.ʃən
 - 어원: 라틴어 correctio(바로잡음)에서, corrigere 파생
 1. 잘못된 내용을 바로잡는 것
 
@@ -675,55 +675,55 @@
 - 어원: 라틴어 candidatus ← candidus(흰): 흰옷 지원자
 1. 채용 후보자
 
-### constraint | kənˈstreɪnt
+### constraint | kənˈstɹeɪnt
 - 어원: 라틴 constringere(com-+stringere 조이다)+-t
 1. 일을 제한하는 조건
 
-### change order | ˈtʃeɪndʒ ˌɔːr.dɚ
+### change order | ˈtʃeɪndʒ ˌɔɹ.dɚ
 - 어원: change(변경)+order(지시)의 결합
 1. 범위나 조건이 바뀔 때 추가로 맺는 계약
 
-### come to | ˈkʌm tuː
+### come to | ˈkʌm tu
 - 어원: come(오다)+to(…에) 의식이 돌아오다
 1. 계산 결과가 ~이 되다
 
-### costly | ˈkɑːst.li
+### costly | ˈkɑst.li
 - 어원: cost(라틴 constare)+-ly
 1. 비용이 많이 드는
 
-### ceiling | ˈsiː.lɪŋ
+### ceiling | ˈsi.lɪŋ
 - 어원: 중세 영어 celing, 라틴어 caelum('하늘') 설.
 1. 넘을 수 없는 최대 한도
 
-### concession | kənˈseʃ.ən
+### concession | kənˈsɛʃ.ən
 - 어원: 라틴어 concessio, concedere(양보하다)에서
 1. 상대를 위해 한쪽이 물러서는 양보
 
-### commit to | kəˈmɪt tuː
+### commit to | kəˈmɪt tu
 - 어원: commit(전념하다)+to(에)의 결합
 1. 기간이나 조건을 확정해 약속하다
 
-### contract developer | ˈkɑːn.trækt dɪˈvel.ə.pɚ
+### contract developer | ˈkɑn.tɹækt dɪˈvɛl.ə.pɚ
 - 어원: contract(계약)+developer(개발자)
 1. 기간을 정해 계약으로 고용한 개발자
 
-### clean build | ˌkliːn ˈbɪld
+### clean build | ˌklin ˈbɪld
 - 어원: clean(고대영어 clǣne)+build(고대영어 byldan) 결합
 1. 오류 없이 새로 만든 테스트용 버전
 
-### clause | klɔːz
+### clause | klɔz
 - 어원: 라틴어 clausa(닫힌 부분)에서 유래
 1. 계약서에서 한 가지 내용을 담은 항목
 
-### change request | ˈtʃeɪndʒ rɪˌkwest
+### change request | ˈtʃeɪndʒ ɹɪˌkwɛst
 - 어원: change(변경)+request(라틴어 requirere 요청)
 1. 범위나 조건을 바꿔 달라는 요청
 
-### checkpoint | ˈtʃek.pɔɪnt
+### checkpoint | ˈtʃɛk.pɔɪnt
 - 어원: check(수표·확인)+point(라틴 punctum 점)
 1. 진행 상황을 확인하기로 정한 시점
 
-### credentials | krəˈden.ʃəlz
+### credentials | kɹəˈdɛn.ʃəlz
 - 어원: 라틴어 credentialis(credere '믿다').
 1. 시스템에 접속할 때 쓰는 인증 정보
 
@@ -731,15 +731,15 @@
 - 어원: complain(라틴어 complangere 탄식)+-t 결합
 1. 서비스나 결과에 대한 불만
 
-### credit | ˈkred.ɪt
+### credit | ˈkɹɛd.ɪt
 - 어원: 라틴어 creditum(믿음)에서, credere(믿다) 파생
 1. 청구 금액에서 깎아 주는 금액
 
-### critical defect | ˈkrɪt̬.ɪ.kəl ˈdiː.fekt
+### critical defect | ˈkɹɪt̬.ɪ.kəl ˈdi.fɛkt
 - 어원: critical(중대한)+defect(결함)
 1. 서비스 사용을 막는 심각한 결함
 
-### critical issue | ˈkrɪt̬.ɪ.kəl ˈɪʃ.uː
+### critical issue | ˈkɹɪt̬.ɪ.kəl ˈɪʃ.u
 - 어원: critical(그리스 kritikos 판단의)+issue(프랑스어 issue) 결합
 1. 서비스 사용을 막는 심각한 문제
 
@@ -747,11 +747,11 @@
 - 어원: 라틴어 claudere(닫다)에서 유래
 1. 진행하던 일을 공식적으로 끝내다
 
-### contact | ˈkɑːn.tækt
+### contact | ˈkɑn.tækt
 - 어원: 라틴어 contingere(닿다)에서
 1. 일이 생겼을 때 연락하는 담당자
 
-### commercial | kəˈmɝː.ʃəl
+### commercial | kəˈmɝ.ʃəl
 - 어원: 라틴 commercium, com+merx(상품)
 1. 가격이나 계약처럼 상업적인 부분의
 
@@ -759,15 +759,15 @@
 - 어원: 프랑스어 cousin, 라틴어 consobrinus.
 1. 사촌
 
-### construction | kənˈstrʌk.ʃən
+### construction | kənˈstɹʌk.ʃən
 - 어원: 라틴어 constructio, construere(쌓다)에서
 1. 공사
 
-### cup of coffee | ˌkʌp əv ˈkɔː.fi
+### cup of coffee | ˌkʌp əv ˈkɔ.fi
 - 어원: cup(잔)+of coffee(커피의)의 결합
 1. 커피 한 잔
 
-### confused | kənˈfjuːzd
+### confused | kənˈfjuzd
 - 어원: 라틴어 confundere ← com(함께)+fundere(붓다)
 1. 헷갈린
 
@@ -775,11 +775,11 @@
 - 어원: custom(프랑스어 costume, 라틴 consuetudo)+-er
 1. 손님, 고객
 
-### call off | ˌkɔːl ˈɔːf
+### call off | ˌkɔl ˈɔf
 - 어원: call(부르다)+off(떼다)의 구동사
 1. 약속이나 행사를 취소하다
 
-### check my schedule | ˌtʃek maɪ ˈskedʒ.uːl
+### check my schedule | ˌtʃɛk maɪ ˈskɛdʒ.ul
 - 어원: check(확인)+schedule(라틴어 schedula 쪽지)
 1. 내 일정을 확인하다
 
@@ -787,7 +787,7 @@
 - 어원: couple(라틴 copula 연결)+minute(라틴 minutus 작은)
 1. 두어 분, 잠깐
 
-### confusion | kənˈfjuː.ʒən
+### confusion | kənˈfju.ʒən
 - 어원: 라틴어 confundere(con+fundere '붓다').
 1. 혼란, 혼동
 
@@ -795,7 +795,7 @@
 - 어원: 라틴어 convincere(완전히 이기다)에서
 1. 확신하는, 납득한
 
-### completely | kəmˈpliːt.li
+### completely | kəmˈplit.li
 - 어원: complete(완전한)+-ly(부사형)의 결합
 1. 완전히
 
@@ -807,27 +807,27 @@
 - 어원: 라틴 clamare(외치다)→프랑스어 clamer; '권리를 외쳐 주장'
 1. 근거가 더 필요한 주장
 
-### cut losses | ˌkʌt ˈlɔː.sɪz
+### cut losses | ˌkʌt ˈlɔ.sɪz
 - 어원: cut(자르다)+losses(손실)의 결합
 1. 더 큰 손실을 피하려고 손해를 감수하고 정리하다
 
-### contradict | ˌkɑːn.trəˈdɪkt
+### contradict | ˌkɑn.tɹəˈdɪkt
 - 어원: 라틴어 contra(반대)+dicere(말하다)
 1. 서로 맞지 않다, 반대되다
 
-### comparable | ˈkɑːm.pɚ.ə.bəl
+### comparable | ˈkɑm.pɚ.ə.bəl
 - 어원: compare(라틴 comparare)+-able
 1. 서로 견줄 만한
 
-### conclude | kənˈkluːd
+### conclude | kənˈklud
 - 어원: 라틴어 concludere(con+claudere '닫다').
 1. 자료를 바탕으로 결론을 내리다
 
-### correlation | ˌkɔːr.əˈleɪ.ʃən
+### correlation | ˌkɔɹ.əˈleɪ.ʃən
 - 어원: 라틴어 con-(함께)+relatio(관계) 결합
 1. 두 변수가 함께 움직이는 관계
 
-### causation | kɔːˈzeɪ.ʃən
+### causation | kɔˈzeɪ.ʃən
 - 어원: 라틴어 causa(원인)+-tion(명사형)의 결합
 1. 하나가 다른 하나를 일으키는 인과관계
 
@@ -843,35 +843,35 @@
 - 어원: 라틴어 confundere(섞다)에서 파생
 1. 결과에 함께 영향을 주는 다른 변수
 
-### conclusive | kənˈkluː.sɪv
+### conclusive | kənˈklu.sɪv
 - 어원: 라틴어 concludere(닫다, 끝내다)에서
 1. 의문을 남기지 않고 결론을 확정하는
 
-### confidence | ˈkɑːn.fə.dəns
+### confidence | ˈkɑn.fə.dəns
 - 어원: 라틴 confidentia, com+fidere(믿다)
 1. 결론에 두는 확신의 정도
 
-### contest | kənˈtest
+### contest | kənˈtɛst
 - 어원: 라틴어 contestari(con+testari '증언').
 1. 상대 주장에 이의를 제기하다
 
-### concede | kənˈsiːd
+### concede | kənˈsid
 - 어원: 라틴어 concedere(물러나 양보하다)에서
 1. 상대 주장의 일부가 맞다고 인정하다
 
-### counterargument | ˈkaʊn.t̬ɚˌɑːr.ɡjə.mənt
+### counterargument | ˈkaʊn.t̬ɚˌɑɹ.ɡjə.mənt
 - 어원: counter(반대)+argument(논거)의 결합
 1. 상대 주장에 맞서는 반론
 
-### common area | ˈkɑː.mən ˌer.i.ə
+### common area | ˈkɑ.mən ˌɛɹ.i.ə
 - 어원: common(공동의)+area(구역)
 1. 입주민이 함께 쓰는 공간
 
-### consent | kənˈsent
+### consent | kənˈsɛnt
 - 어원: 라틴 consentire(com-+sentire 느끼다)→프랑스어 consentir
 1. 정보 수집이나 처리에 대한 동의
 
-### congestion | kənˈdʒes.tʃən
+### congestion | kənˈdʒɛs.tʃən
 - 어원: 라틴어 congerere(쌓다)에서 유래
 1. 도로가 차로 가득 차 막히는 상태
 
@@ -887,15 +887,15 @@
 - 어원: come(고대 영어 cuman) + out(고대 영어 ūt).
 1. 만들어져 나오다, 결과가 나오다
 
-### confirmation bias | ˌkɑːn.fɚˈmeɪ.ʃən ˈbaɪ.əs
+### confirmation bias | ˌkɑn.fɚˈmeɪ.ʃən ˈbaɪ.əs
 - 어원: confirmation(라틴어 confirmare 확정)+bias(프랑스어 biais 기울기)
 1. 보고 싶은 것만 보고 확인하는 편향
 
-### compress | kəmˈpres
+### compress | kəmˈpɹɛs
 - 어원: 라틴어 comprimere(눌러 압축하다)에서
 1. 내용을 짧고 밀도 있게 줄이다
 
-### concrete | ˈkɑːn.kriːt
+### concrete | ˈkɑn.kɹit
 - 어원: 라틴어 concretus ← com(함께)+crescere(자라다)
 1. 막연하지 않고 구체적인
 
@@ -903,15 +903,15 @@
 - 어원: commit(라틴 committere)+-ment
 1. 지키기로 한 약속이나 의무
 
-### conclusion-first | kənˈkluː.ʒən fɝːst
+### conclusion-first | kənˈklu.ʒən fɝst
 - 어원: conclusion(결론)+first(먼저)의 결합
 1. 결론을 먼저 말하는 방식
 
-### catch yourself | ˌkætʃ jɚˈself
+### catch yourself | ˌkætʃ jɚˈsɛlf
 - 어원: catch(잡다)+yourself(스스로) 자각하다
 1. 자신의 습관을 스스로 알아차리다
 
-### conclusion | kənˈkluː.ʒən
+### conclusion | kənˈklu.ʒən
 - 어원: 라틴 concludere, com+claudere(닫다)
 1. 답의 핵심 결론
 
@@ -919,7 +919,7 @@
 - 어원: 라틴어 concisus(concaedere '잘라내다').
 1. 필요한 말만 간결하게 하는
 
-### configuration | kənˌfɪɡ.jəˈreɪ.ʃən
+### configuration | kənˌfɪɡ.jəˈɹeɪ.ʃən
 - 어원: 라틴어 configurare(함께 형태 짓다)에서
 1. 시스템을 업무에 맞게 설정하는 일
 
@@ -927,7 +927,7 @@
 - 어원: contain(포함하다)의 과거분사, 라틴어 continere
 1. 문제가 더 퍼지지 않게 국한된
 
-### charging | ˈtʃɑːr.dʒɪŋ
+### charging | ˈtʃɑɹ.dʒɪŋ
 - 어원: charge(충전)+-ing; 라틴어 carricare
 1. 전기차에 전기를 채우는 일
 
@@ -951,7 +951,7 @@
 - 어원: case(라틴어 casus '떨어진 일') + study(라틴어 studium).
 1. 실제 사례를 분석한 연구
 
-### category | ˈkæt̬.ə.ɡɔːr.i
+### category | ˈkæt̬.ə.ɡɔɹ.i
 - 어원: 그리스어 kategoria(진술·분류)에서
 1. 상품이나 업무의 분류
 
@@ -964,7 +964,7 @@
 1. 회사, 기업
 2. 동행, 함께 있음
 
-### choose | tʃuːz
+### choose | tʃuz
 - 어원: 고대영어 cēosan; 게르만어 *keusan(고르다)에서
 1. 고르다, 선택하다
 
@@ -1007,7 +1007,7 @@
 - 어원: 라틴어 consuetudo(습관)에서 프랑스어 거쳐 유래
 1. 맞춤의, 주문 제작의
 
-### C | siː
+### C | si
 - 어원: 알파벳 세 번째 글자, 라틴어 C에서
 1. C (게이트 표기)
 2. C번
@@ -1037,11 +1037,11 @@
 - 어원: 라틴 collaborare(com-+laborare 일하다)+-ation
 1. 협업, 공동 작업
 
-### communication | kəˌmjuːnəˈkeɪʃən
+### communication | kəˌmjunəˈkeɪʃən
 - 어원: 라틴어 communicare(나누다)에서 유래
 1. 의사소통, 소통
 
-### creep | kɹiːp
+### creep | kɹip
 - 어원: 고대 영어 crēopan(기어가다)에서
 1. 슬금슬금 늘어나다
 2. (scope creep) 범위 확대
@@ -1074,7 +1074,7 @@
 - 어원: column(칼럼)+-ist(사람) 파생
 1. 칼럼니스트, 논설 기고가
 
-### competes | kəmˈpiːts
+### competes | kəmˈpits
 - 어원: 라틴어 competere(함께 겨루다)에서
 1. 경쟁하다
 
@@ -1111,12 +1111,12 @@
 1. 요리하다
 2. 요리사
 
-### core | kɔr
+### core | kɔɹ
 - 어원: 라틴 cor '심장', 핵심 뜻으로 확장
 1. 핵심의, 핵심
 2. 중심
 
-### car | kɑr
+### car | kɑɹ
 - 어원: 라틴어 carrus('수레')에서.
 1. 자동차
 
@@ -1129,7 +1129,7 @@
 1. 가능성, 확률
 2. 기회
 
-### critical | ˈkrɪtɪkəl
+### critical | ˈkɹɪtɪkəl
 - 어원: 그리스어 krisis(판단) ← krinein(가르다)
 1. 중대한, 결정적인
 2. 비판적인
@@ -1138,7 +1138,7 @@
 - 어원: 라틴 cedrus(그리스 kedros)에서 온 향나무 이름; 거리 이름
 1. 시더 (거리 이름)
 
-### controls | kənˈtroʊlz
+### controls | kənˈtɹoʊlz
 - 어원: control(통제, 라틴어)의 복수형
 1. 통제하다, 관리하다
 2. 통제 장치
@@ -1157,11 +1157,11 @@
 1. 코드, 암호
 2. 입장·오류 코드
 
-### Congratulations | kənˌɡrætʃəˈleɪʃənz
+### Congratulations | kənˌɡɹætʃəˈleɪʃənz
 - 어원: 라틴어 congratulari(함께 기뻐하다)에서
 1. 축하해요, 축하합니다
 
-### car's | kɑrz
+### car's | kɑɹz
 - 어원: car(자동차)+'s(소유격)의 결합
 1. 차가 (car is)
 2. 차의
@@ -1175,15 +1175,15 @@
 1. 완료, 완수
 2. 이수
 
-### County | ˈkaʊnti
+### county | ˈkaʊnti
 - 어원: 라틴어 comitatus(백작 영지)에서 프랑스어 거쳐
 1. 카운티 (군·행정구역)
 
-### carve-outs | ˈkɑrvˌaʊts
+### carve-outs | ˈkɑɹvˌaʊts
 - 어원: carve(고대영어 ceorfan 새기다)+out(분리) 예외
 1. 예외 조항, 제외 항목
 
-### classroom | ˈklæsˌrum
+### classroom | ˈklæsˌɹum
 - 어원: class(라틴 classis)+room(고대 영어 rūm)
 1. 교실
 
@@ -1195,7 +1195,7 @@
 - 어원: condition(라틴어 condicio 상태)+-s(복수) 결합
 1. 조건들
 
-### criterion | kraɪˈtɪriən
+### criterion | kɹaɪˈtɪɹiən
 - 어원: 그리스어 kriterion(판단 기준)에서, krinein 파생
 1. 기준, 척도
 
@@ -1203,11 +1203,11 @@
 - 어원: 프랑스어 cacher(숨기다)에서 유래
 1. 캐시, 임시 저장 데이터
 
-### careful | ˈkɛrfəl
+### careful | ˈkɛɹfəl
 - 어원: care(고대영어 caru 걱정)+-ful
 1. 조심스러운, 신중한
 
-### centrally | ˈsɛntrəli
+### centrally | ˈsɛntɹəli
 - 어원: center(중심, 그리스어)+-al+-ly 파생
 1. 중앙에서, 중앙 집중적으로
 
@@ -1236,7 +1236,7 @@
 - 어원: 라틴어 conflictus ← com(함께)+fligere(치다)
 1. 갈등, 충돌
 
-### controlled | kənˈtroʊld
+### controlled | kənˈtɹoʊld
 - 어원: control(중세 라틴 contrarotulare 대조 장부)+-ed
 1. 통제된, 통제 실험의
 
@@ -1244,11 +1244,11 @@
 - 어원: 네덜란드어 koekje(작은 케이크)에서 유래
 1. 쿠키, 과자
 
-### Councilmember | ˈkaʊnsəlˌmɛmbɚ
+### councilmember | ˈkaʊnsəlˌmɛmbɚ
 - 어원: council(라틴어 concilium 회의)+member(구성원)
 1. 시의원 (직함)
 
-### creating | kriˈeɪtɪŋ
+### creating | kɹiˈeɪtɪŋ
 - 어원: create(라틴 creare 창조하다)+-ing
 1. 만들어 내는, 초래하는
 
@@ -1256,7 +1256,7 @@
 - 어원: 발음 표기, 인명 'Chen'의 음역.
 1. ‘cup of’의 발음 표기 (커피 한 잔)
 
-### correctly | kəˈrɛktli
+### correctly | kəˈɹɛktli
 - 어원: correct(라틴어 corrigere 바로잡다)+-ly 결합
 1. 정확히, 올바르게
 
@@ -1269,11 +1269,11 @@
 - 어원: 고대 프랑스어 chois ← choisir(고르다)
 1. 선택
 
-### Click | klɪk
+### click | klɪk
 - 어원: 의성어; 16세기 '딸깍 소리'에서 '누르다'로 확장
 1. 클릭하다, 누르다
 
-### CRM | ˌsiɑrˈɛm
+### CRM | ˌsiɑɹˈɛm
 - 어원: Customer Relationship Management의 약자
 1. 고객 관계 관리(CRM)
 
@@ -1294,11 +1294,11 @@
 - 어원: cold(고대영어 cald)+-er(비교급) 결합
 1. 더 추운
 
-### Corely | ˈkɔrli
+### Corely | ˈkɔɹli
 - 어원: 고유 상호, 어원 불확실
 1. 코얼리 (회사명)
 
-### cares | kɛrz
+### cares | kɛɹz
 - 어원: 고대 영어 cearian(걱정하다)에서 유래
 1. 신경 쓰다, 관심을 두다
 2. 돌보다
@@ -1312,7 +1312,7 @@
 - 어원: 라틴어 considerare(com-+sidus 별)에서 유래
 1. 고려하다, 검토하다
 
-### Court | kɔrt
+### Court | kɔɹt
 - 어원: 라틴어 cohors(울타리, 수행단)→법정
 1. 메이플 코트 (단지명)
 2. 법원
@@ -1376,7 +1376,7 @@
 - 어원: 라틴 consolidare(com-+solidus 단단한)+-ate
 1. 통합하다, 합치다
 
-### controversy | ˈkɑntrəvɝsi
+### controversy | ˈkɑntɹəvɝsi
 - 어원: 라틴어 controversia(대립)에서 유래
 1. 논란, 논쟁
 
@@ -1384,11 +1384,11 @@
 - 어원: cook(라틴어 coquus 요리사)+-ing
 1. 요리(하기)
 
-### crash | kræʃ
+### crash | kɹæʃ
 - 어원: 중세 영어 crasschen '부수다', 의성어 기원
 1. 충돌 사고, 추락
 
-### crew | kru
+### crew | kɹu
 - 어원: 고대 프랑스어 creue('증가, 무리').
 1. 팀, 작업반
 
@@ -1416,12 +1416,12 @@
 1. (…로) 치다, 포함되다
 2. 세다, 계산하다
 
-### crashes | ˈkræʃɪz
+### crashes | ˈkɹæʃɪz
 - 어원: crash(충돌 의성어)+-es 복수
 1. 충돌하다, 고장 나다
 2. 다운되다
 
-### created | kriˈeɪtɪd
+### created | kɹiˈeɪtɪd
 - 어원: create(라틴 creare)+-ed 과거형
 1. 만들었다, 생성했다
 
@@ -1429,7 +1429,7 @@
 - 어원: 이탈리아어 concerto(con+certare '다투다').
 1. 콘서트, 음악회
 
-### clearer | ˈklɪrɚ
+### clearer | ˈklɪɹɚ
 - 어원: clear(라틴어 clarus 밝은)+-er(비교급) 결합
 1. 더 명확한, 더 분명한
 
@@ -1458,7 +1458,7 @@
 - 어원: choose(고대 영어 cēosan)의 과거형 chose
 1. 골랐다, 선택했다
 
-### clearly | ˈklɪrli
+### clearly | ˈklɪɹli
 - 어원: clear(라틴어 clarus) + -ly 부사.
 1. 분명히, 확실히
 2. 또렷하게
@@ -1467,11 +1467,11 @@
 - 어원: 라틴어 continuare(이어지다)에서
 1. 계속되다, 계속하다
 
-### cross | krɔs
+### cross | kɹɔs
 - 어원: 라틴어 crux(십자가)에서, 고대 아일랜드어 경유
 1. 건너다, 횡단하다
 
-### Central | ˈsɛntrəl
+### Central | ˈsɛntɹəl
 - 어원: 라틴어 centralis ← centrum(중심)
 1. 센트럴 (역 이름)
 
@@ -1483,7 +1483,7 @@
 - 어원: 라틴어 committere(맡기다)에서 파생
 1. 위원회
 
-### country | ˈkʌntri
+### country | ˈkʌntɹi
 - 어원: 라틴어 contrata(마주한 땅)에서
 1. 나라, 국가
 
@@ -1507,7 +1507,7 @@
 - 어원: choose(고르다)+-ing
 1. 고르기, 선택하기
 
-### clarity | ˈklɛrəti
+### clarity | ˈklɛɹəti
 - 어원: 라틴 claritas(clarus 맑은)+-ity
 1. 명확성, 명료함
 
@@ -1528,22 +1528,23 @@
 - 어원: 라틴어 contentus(continere '담다').
 1. 내용, 내용물
 
-### Convenience | kənˈvinjəns
+### convenience | kənˈvinjəns
 - 어원: 라틴어 convenientia, convenire(모이다)에서
 1. 편리함, 편의
 
-### Corely's | ˈkɔrliz
+### Corely's | ˈkɔɹliz
 - 어원: Corely(고유 상호)+'s(소유격)의 결합
 1. 코얼리의 (회사명 Corely의 소유격)
 
-### create | kriˈeɪt
+### create | kɹiˈeɪt
 - 어원: 라틴어 creare(만들다, 낳다)에서 유래
 1. 만들다, 생성하다
 
-### crosses | ˈkrɔsɪz
+### crosses | ˈkɹɔsɪz
 - 어원: 라틴 crux(십자가)에서 온 cross의 3인칭 단수
 1. 넘다, 건너다
 
 ### cycle | ˈsaɪkəl
 - 어원: 그리스어 kyklos(원)에서 유래
 1. 주기, 사이클
+

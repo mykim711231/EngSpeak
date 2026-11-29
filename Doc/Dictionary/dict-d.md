@@ -64,7 +64,7 @@
 - 어원: do(하다)의 과거분사, 고대 영어 don에서
 1. 다 한, 끝낸 (do의 과거분사)
 
-### drove | droʊv
+### drove | dɹoʊv
 - 어원: drive(운전하다)의 과거형, 고대 영어 drifan
 1. 운전했다 (drive의 과거)
 
@@ -72,15 +72,15 @@
 - 어원: design(라틴 designare 표시하다)+-er
 1. 디자인을 하는 사람
 
-### dog | dɑːɡ
+### dog | dɑɡ
 - 어원: 고대 영어 docga, 어원 불확실
 1. 개, 강아지
 
-### dot | dɑːt
+### dot | dɑt
 - 어원: 고대 영어 dott(작은 점)에서
 1. 이메일 주소에서 점을 읽는 말
 
-### double-check | ˌdʌb.əlˈtʃek
+### double-check | ˌdʌb.əlˈtʃɛk
 - 어원: double(라틴 duplus)+check(프랑스어 eschec)
 1. 한 번 더 확인하다
 
@@ -88,15 +88,15 @@
 - 어원: 고대 프랑스어 disner('식사하다').
 1. 저녁 식사
 
-### dessert | dɪˈzɝːt
+### dessert | dɪˈzɝt
 - 어원: 프랑스어 dessert, desservir(상을 걷다)에서
 1. 식사 뒤에 먹는 디저트
 
-### don't need to | doʊnt niːd tə
+### don't need to | doʊnt nid tə
 - 어원: do not(하지 않다)+need to(할 필요)의 결합
 1. ~할 필요가 없다
 
-### dressing | ˈdres.ɪŋ
+### dressing | ˈdɹɛs.ɪŋ
 - 어원: dress(옷 입히다, 양념하다)+-ing
 1. 샐러드나 볼에 곁들이는 드레싱
 
@@ -104,7 +104,7 @@
 - 어원: 라틴 dis-+computare 계산; 이탈리아어 disconto에서
 1. 정상 가격에서 빼 주는 할인
 
-### deadline | ˈded.laɪn
+### deadline | ˈdɛd.laɪn
 - 어원: dead(죽은)+line(선), 교도소 경계선에서 유래
 1. 교환할 수 있는 마지막 기한
 
@@ -120,23 +120,23 @@
 - 어원: 라틴어 differentia(differre '다르게 나르다').
 1. 두 제품 사이의 차이
 
-### desk lamp | desk læmp
+### desk lamp | dɛsk læmp
 - 어원: desk(라틴어 discus 책상)+lamp(그리스어 lampas 등불) 결합
 1. 책상 위에 놓고 쓰는 조명
 
-### direction | dəˈrek.ʃən
+### direction | dəˈɹɛk.ʃən
 - 어원: 라틴어 directio(똑바로 함)에서, dirigere 파생
 1. 열차가 가는 쪽, 방향
 
-### due | duː
+### due | du
 - 어원: 라틴어 debere(빚지다)의 과거분사 debitus
 1. 예정한 시각에 도착할 것으로 보이는
 
-### dollars | ˈdɑː.lɚz
+### dollars | ˈdɑ.lɚz
 - 어원: 독일어 Taler(은화)에서 온 dollar의 복수
 1. 금액을 나타내는 달러
 
-### drop me off | drɑːp miː ɔːf
+### drop me off | dɹɑp mi ɔf
 - 어원: drop(떨어뜨리다)+me+off의 구동사 결합
 1. 차를 세우고 나를 내려주다
 
@@ -144,31 +144,31 @@
 - 어원: 라틴어 differre→프랑스어 delaier 미루다
 1. 예정한 시간보다 늦어진
 
-### dock light | dɑːk laɪt
+### dock light | dɑk laɪt
 - 어원: dock(중세 네덜란드어 docke)+light(고대 영어 lēoht)
 1. 거치대의 상태를 알려 주는 표시등
 
-### documents | ˈdɑː.kjə.mənts
+### documents | ˈdɑ.kjə.mənts
 - 어원: 라틴어 documentum(docere '가르치다').
 1. 증빙 등에 필요한 서류
 
-### delivery estimates | dɪˈlɪv.ɚ.i ˈes.tə.məts
+### delivery estimates | dɪˈlɪv.ɚ.i ˈɛs.tə.məts
 - 어원: delivery(프랑스어 delivrer 건네다)+estimate(라틴어 aestimare 평가)
 1. 도착일이 언제일지 추정한 정보
 
-### digital thermometers | ˈdɪdʒ.ə.t̬əl θɚˈmɑː.mə.t̬ɚz
+### digital thermometers | ˈdɪdʒ.ə.t̬əl θɚˈmɑ.mə.t̬ɚz
 - 어원: digital(디지털)+thermometers(온도계)의 결합
 1. 숫자로 표시되는 디지털 체온계
 
-### desk | desk
+### desk | dɛsk
 - 어원: 중세 라틴어 desca ← 라틴어 discus(원반)
 1. 직원이 안내하는 데스크
 
-### departure time | dɪˈpɑːr.tʃɚ taɪm
+### departure time | dɪˈpɑɹ.tʃɚ taɪm
 - 어원: depart(프랑스어 departir 떠나다)+-ure, time(고대영어) 결합
 1. 출발 시각
 
-### departure board | dɪˈpɑːr.tʃɚ bɔːrd
+### departure board | dɪˈpɑɹ.tʃɚ bɔɹd
 - 어원: departure(출발)+board(게시판)의 결합
 1. 출발 시각과 탑승구를 표시하는 전광판
 
@@ -176,11 +176,11 @@
 - 어원: down(아래)+town(고대영어 tūn 마을)
 1. 도시의 중심가에
 
-### door four | dɔːr fɔːr
+### door four | dɔɹ fɔɹ
 - 어원: door(고대 영어 duru)+four(고대 영어 fēower)
 1. 공항의 사 번 출입문
 
-### deposit | dɪˈpɑː.zɪt
+### deposit | dɪˈpɑ.zɪt
 - 어원: 라틴어 deponere(de+ponere '놓다').
 1. 필요한 비용을 담보로 미리 맡기는 보증금
 
@@ -192,27 +192,27 @@
 - 어원: data(데이터)+plan(요금제)의 결합
 1. 휴대폰에서 쓸 수 있는 데이터와 요금을 정한 상품
 
-### drafty | ˈdræf.t̬i
+### drafty | ˈdɹæf.t̬i
 - 어원: draft(바람)+-y: 외풍이 있는
 1. 틈으로 찬 바람이 들어오는
 
-### design team | dɪˈzaɪn tiːm
+### design team | dɪˈzaɪn tim
 - 어원: design(라틴 designare)+team(고대영어 tēam) 결합
 1. 디자인 업무를 맡은 팀
 
-### drop off | ˌdrɑːp ˈɔːf
+### drop off | ˌdɹɑp ˈɔf
 - 어원: drop(떨어뜨리다)+off(떼다)의 구동사
 1. 물건을 상대에게 가져다주다
 
-### drop it | ˈdrɑːp ɪt
+### drop it | ˈdɹɑp ɪt
 - 어원: drop(고대영어 dropa 물방울→떨어뜨리다)+it
 1. 더 이상 그 이야기를 꺼내지 않다
 
-### drive | draɪv
+### drive | dɹaɪv
 - 어원: 고대 영어 drīfan '몰다, 이끌다'
 1. 차를 운전해 상대를 데려다주다
 
-### drop by | ˌdrɑːp ˈbaɪ
+### drop by | ˌdɹɑp ˈbaɪ
 - 어원: drop(고대 영어 dropa) + by(고대 영어 bī).
 1. 잠깐 들르다
 
@@ -220,23 +220,23 @@
 - 어원: dish(라틴어 discus 원반)+-es(복수) 결합
 1. 설거지할 그릇
 
-### debrief | dɪˈbriːf
+### debrief | dɪˈbɹif
 - 어원: de(반대로)+brief(간추리다)의 결합
 1. 일이 끝난 뒤 결과를 함께 돌아보는 짧은 회의
 
-### drop a line | ˌdrɑːp ə ˈlaɪn
+### drop a line | ˌdɹɑp ə ˈlaɪn
 - 어원: drop(떨어뜨리다)+a+line(줄): 편지 한 줄
 1. 짧은 메시지를 보내다
 
-### document | ˈdɑː.kjə.mənt
+### document | ˈdɑ.kjə.mənt
 - 어원: 라틴 documentum(docere 가르치다)→프랑스어
 1. 업무 내용을 적어 둔 문서 파일
 
-### drag | dræɡ
+### drag | dɹæɡ
 - 어원: 고대 영어 dragan(끌다)에서 유래
 1. 마우스로 잡아 끌어 옮기다
 
-### draft | dræft
+### draft | dɹæft
 - 어원: 고대 영어 dragan(끌다)에서 초안
 1. 완성 전에 먼저 공유하는 초안
 
@@ -244,11 +244,11 @@
 - 어원: design(라틴 designare)+file(라틴 filum 실)
 1. 디자인 작업의 결과물인 파일
 
-### depend on | dɪˈpend ɑːn
+### depend on | dɪˈpɛnd ɑn
 - 어원: depend(라틴어 dependere '매달리다') + on.
 1. 다른 일이 되어야만 가능하도록 영향을 받다
 
-### defer | dɪˈfɝː
+### defer | dɪˈfɝ
 - 어원: 라틴어 differre(미루다·다르게 하다)에서
 1. 정해진 일을 뒤로 미루다
 
@@ -256,7 +256,7 @@
 - 어원: down(아래로)+load(싣다)의 결합
 1. 파일을 내 컴퓨터나 기기로 저장하다
 
-### draft schedule | dræft ˈskedʒ.uːl
+### draft schedule | dɹæft ˈskɛdʒ.ul
 - 어원: draft(초안)+schedule(일정)
 1. 아직 확정 전인 일정 초안
 
@@ -268,11 +268,11 @@
 - 어원: dial(돌리다)+in+number(번호)의 결합
 1. 전화로 회의에 참여할 때 거는 번호
 
-### direct | dəˈrekt
+### direct | dəˈɹɛkt
 - 어원: 라틴어 dirigere(곧게 잡다)에서
 1. 돌려 말하지 않고 분명한
 
-### directly | dəˈrekt.li
+### directly | dəˈɹɛkt.li
 - 어원: direct(라틴 dirigere 곧게)+-ly
 1. 돌려 말하지 않고 바로
 
@@ -280,7 +280,7 @@
 - 어원: 라틴어 data(dare '주다') '주어진 것'.
 1. 일정에서 정한 날짜
 
-### deck | dek
+### deck | dɛk
 - 어원: 중세 네덜란드어 dec(지붕·덮개)에서
 1. 발표에 쓰는 슬라이드 자료
 
@@ -300,7 +300,7 @@
 - 어원: 라틴어 dilatare(미루다)에서 프랑스어 거쳐 유래
 1. 예정된 일을 나중으로 미루다
 
-### drop | drɑːp
+### drop | dɹɑp
 - 어원: 고대 영어 dropa(물방울)에서
 1. 수치가 떨어지다
 
@@ -308,23 +308,23 @@
 - 어원: data(라틴 datum)+base(그리스 basis); time+out
 1. 데이터베이스 응답이 늦어 연결이 끊기는 것
 
-### data migration | ˈdeɪ.t̬ə maɪˈɡreɪ.ʃən
+### data migration | ˈdeɪ.t̬ə maɪˈɡɹeɪ.ʃən
 - 어원: data(라틴어 dare) + migration(라틴어 migrare '이주').
 1. 데이터를 새 시스템으로 옮기는 작업
 
-### drop-off | ˈdrɑːp.ɑːf
+### drop-off | ˈdɹɑp.ɑf
 - 어원: drop(떨어뜨리다)+off(떨어져) 결합, 내려주는 곳
 1. 중간에 이탈하는 고객
 
-### demo | ˈdem.oʊ
+### demo | ˈdɛm.oʊ
 - 어원: demonstration(시연)의 줄임말
 1. 제품 기능을 보여 주는 시연
 
-### discovery call | dɪˈskʌv.ɚ.i kɔːl
+### discovery call | dɪˈskʌv.ɚ.i kɔl
 - 어원: discovery(발견)+call(통화)
 1. 신규 고객의 상황과 요구를 처음 파악하는 통화
 
-### data feed | ˈdeɪ.t̬ə fiːd
+### data feed | ˈdeɪ.t̬ə fid
 - 어원: data(라틴 '주어진 것')+feed(고대영어 fēdan 먹이다) 결합
 1. 시스템으로 정기적으로 전달되는 데이터
 
@@ -332,7 +332,7 @@
 - 어원: deliver(전하다)+-able(가능) 파생
 1. 프로젝트에서 고객에게 넘기는 결과물
 
-### desktop | ˈdesk.tɑːp
+### desktop | ˈdɛsk.tɑp
 - 어원: desk(라틴어 discus 원반)+top(위)
 1. 책상 위에 두고 쓰는 컴퓨터
 
@@ -340,7 +340,7 @@
 - 어원: 라틴 decidere, de+caedere(자르다)
 1. 여러 안 중 하나를 고르다
 
-### dependency | dɪˈpen.dən.si
+### dependency | dɪˈpɛn.dən.si
 - 어원: depend(라틴어 dependere) + -ency.
 1. 일정이 다른 일의 결과에 걸려 있는 관계
 
@@ -348,15 +348,15 @@
 - 어원: decline(라틴어 declinare 기울다·거절)의 과거형
 1. 제안이나 요청이 받아들여지지 않은
 
-### drill | drɪl
+### drill | dɹɪl
 - 어원: 네덜란드어 dril(구멍 뚫기)에서, '반복 훈련'
 1. 실제 상황을 가정해 미리 해 보는 훈련
 
-### dedicated | ˈded.ə.keɪ.t̬ɪd
+### dedicated | ˈdɛd.ə.keɪ.t̬ɪd
 - 어원: 라틴어 dedicare ← de(강조)+dicare(바치다)
 1. 특정 대상만을 위해 따로 투입된
 
-### director | dəˈrek.tɚ
+### director | dəˈɹɛk.tɚ
 - 어원: 라틴 dirigere(곧게 하다)+-or→프랑스어
 1. 한 부문을 총괄하는 책임자
 
@@ -364,11 +364,11 @@
 - 어원: day(날)+to+day(날)의 결합
 1. 일상적으로 계속 이어지는
 
-### dashboard | ˈdæʃ.bɔːrd
+### dashboard | ˈdæʃ.bɔɹd
 - 어원: dash(부딪히다)+board(판) 마차 앞판
 1. 주요 지표를 한눈에 보여 주는 화면
 
-### dedicated squad | ˈded.ə.keɪ.t̬ɪd skwɑːd
+### dedicated squad | ˈdɛd.ə.keɪ.t̬ɪd skwɑd
 - 어원: dedicate(라틴 dedicare)+squad(라틴 exquadrare)
 1. 한 고객만을 위해 따로 구성한 팀
 
@@ -376,11 +376,11 @@
 - 어원: 중세 영어 dien, 고대 노르드어 deyja 설.
 1. 기계가 멈추다, 꺼지다
 
-### day off | ˌdeɪ ˈɔːf
+### day off | ˌdeɪ ˈɔf
 - 어원: day(고대영어 dæg)+off(떨어져) 결합, 쉬는 날
 1. 쉬는 날
 
-### deal | diːl
+### deal | dil
 - 어원: 고대 영어 dælan(나누다)에서, '거래'의 뜻
 1. 합의, 거래
 
@@ -388,11 +388,11 @@
 - 어원: dis-(반대)+appoint(지정하다)+-ed
 1. 서운한, 실망한
 
-### deadpan | ˈded.pæn
+### deadpan | ˈdɛd.pæn
 - 어원: dead(고대영어 dēad)+pan(얼굴 속어) 결합; 20세기 미국
 1. 표정을 바꾸지 않고 말하는, 무표정한
 
-### driver | ˈdraɪ.vɚ
+### driver | ˈdɹaɪ.vɚ
 - 어원: drive(몰다, 고대 영어)+-er(사람) 파생
 1. 운전기사
 
@@ -412,7 +412,7 @@
 - 어원: 라틴어 designare(표시하다·설계하다)에서
 1. 연구나 조사를 구성한 방식
 
-### dispute | dɪˈspjuːt
+### dispute | dɪˈspjut
 - 어원: 라틴어 disputare(논쟁하다)에서, dis+putare
 1. 상대의 주장이 맞지 않는다고 이의를 제기하다
 
@@ -424,15 +424,15 @@
 - 어원: 라틴 dimittere(dis-+mittere 보내다)
 1. 논의할 가치가 없다고 치부하다
 
-### distraction | dɪˈstræk.ʃən
+### distraction | dɪˈstɹæk.ʃən
 - 어원: 라틴어 distrahere(끌어당기다)에서 파생
 1. 집중을 흐리는 것
 
-### district | ˈdɪs.trɪkt
+### district | ˈdɪs.tɹɪkt
 - 어원: 라틴어 districtus(관할 구역)에서
 1. 여러 학교를 묶은 교육구
 
-### district-wide | ˈdɪs.trɪkt ˌwaɪd
+### district-wide | ˈdɪs.tɹɪkt ˌwaɪd
 - 어원: district(라틴 districtus)+wide(고대 영어 wīd)
 1. 학군 전체에 적용되는
 
@@ -440,19 +440,19 @@
 - 어원: 프랑스어 déplacer(dé+place '자리').
 1. 일자리에서 밀려나게 하다
 
-### developer | dɪˈvel.ə.pɚ
+### developer | dɪˈvɛl.ə.pɚ
 - 어원: develop(프랑스어 desveloper 풀다)+-er(사람) 결합
 1. 건물을 짓는 회사
 
-### density | ˈden.sə.t̬i
+### density | ˈdɛn.sə.t̬i
 - 어원: 라틴어 densitas(빽빽함)에서, densus 파생
 1. 일정 면적에 들어서는 건물과 사람의 밀도
 
-### defensive | dɪˈfen.sɪv
+### defensive | dɪˈfɛn.sɪv
 - 어원: 라틴어 defendere ← de(떨어져)+fendere(치다)
 1. 비난받는다고 느껴 방어적인
 
-### delicate | ˈdel.ɪ.kət
+### delicate | ˈdɛl.ɪ.kət
 - 어원: 라틴 delicatus(즐거운, 섬세한)→프랑스어 délicat
 1. 다루기 섬세한
 
@@ -464,19 +464,19 @@
 - 어원: decision(라틴어 decisio)+lane(길)
 1. 자신이 결정할 수 있는 권한의 범위
 
-### duplicate | ˈduː.plɪ.kət
+### duplicate | ˈdu.plɪ.kət
 - 어원: 라틴 duplicare, duplex(둘의)에서
 1. 같은 청구나 항목이 중복된 것
 
-### duplication | ˌduː.plɪˈkeɪ.ʃən
+### duplication | ˌdu.plɪˈkeɪ.ʃən
 - 어원: 라틴어 duplicare('두 배로 하다').
 1. 같은 일이나 비용이 중복되는 것
 
-### depot | ˈdiː.poʊ
+### depot | ˈdi.poʊ
 - 어원: 프랑스어 dépôt(창고), 라틴어 depositum에서
 1. 차량을 보관하고 충전하는 기지
 
-### decision request | dɪˈsɪʒ.ən rɪˈkwest
+### decision request | dɪˈsɪʒ.ən ɹɪˈkwɛst
 - 어원: decision(결정)+request(요청)의 결합
 1. 상대에게 명확히 요청하는 결정 사항
 
@@ -485,11 +485,11 @@
 1. 다른, 차이가 있는
 2. 별개의
 
-### disagreement | ˌdɪsəˈɡɹiːmənt
+### disagreement | ˌdɪsəˈɡɹimənt
 - 어원: dis-(라틴 '반대')+agree(프랑스어 agreer)+-ment
 1. 의견 차이, 이견
 
-### Definitely | ˈdɛfɪnətli
+### definitely | ˈdɛfɪnətli
 - 어원: 라틴어 definitus(한정된)에서 파생
 1. 분명히, 물론
 
@@ -515,7 +515,7 @@
 - 어원: 라틴어 discutere(흔들어 가르다)에서 유래
 1. 논의하다, 상의하다
 
-### D | diː
+### D | di
 - 어원: 알파벳 넷째 글자, 그리스어 delta에서
 1. D (게이트 표기)
 2. D번
@@ -541,7 +541,7 @@
 - 어원: dad(아이말 '아빠') + -'s 소유격.
 1. 아빠의
 
-### defect | ˈdiːfɛkt
+### defect | ˈdifɛkt
 - 어원: 라틴어 defectus, deficere(부족하다·떨어지다)에서
 1. 결함, 결점
 
@@ -553,7 +553,7 @@
 - 어원: 라틴어 denegare ← de(강조)+negare(부인하다)
 1. 거부된, 거절당한
 
-### diesel | ˈdiːzəl
+### diesel | ˈdizəl
 - 어원: 독일 기술자 루돌프 디젤(Rudolf Diesel)의 이름에서
 1. 디젤, 경유
 
@@ -573,7 +573,7 @@
 - 어원: 라틴어 differre(dis+ferre '다르게 나르다').
 1. 다르다
 
-### describing | dɪˈskraɪbɪŋ
+### describing | dɪˈskɹaɪbɪŋ
 - 어원: describe(라틴어 describere 써내려가다)+-ing 결합
 1. 설명하기, 묘사하기
 2. 묘사하는
@@ -592,7 +592,7 @@
 1. 세부 사항, 세부 내용
 2. 자세히 설명하다
 
-### draw | drɔ
+### draw | dɹɔ
 - 어원: 고대 영어 dragan(끌다)에서 유래
 1. (결론을) 이끌어내다, 도출하다
 2. 그리다
@@ -601,11 +601,11 @@
 - 어원: 프랑스어 débattre(싸우다)에서
 1. 토론, 논쟁
 
-### discretion | dɪˈskrɛʃən
+### discretion | dɪˈskɹɛʃən
 - 어원: 라틴 discretio, discernere(구별하다)
 1. 재량, 판단
 
-### drained | dreɪnd
+### drained | dɹeɪnd
 - 어원: drain(고대 영어 dreahnian '말리다') + -ed.
 1. 기진맥진한, 지친
 
@@ -684,7 +684,7 @@
 - 어원: discuss(논의하다)의 과거형, 라틴어 discutere
 1. 논의된, 이야기한
 
-### drinking | ˈdrɪŋkɪŋ
+### drinking | ˈdɹɪŋkɪŋ
 - 어원: drink(마시다)+-ing, 고대 영어 drincan
 1. 마시는, 음주
 
@@ -700,7 +700,7 @@
 - 어원: 라틴어 deliberare(저울질하다)에서
 1. 의도적인, 고의의
 
-### Dial | ˈdaɪəl
+### dial | ˈdaɪəl
 - 어원: 라틴 dialis(낮의), dies(날)에서
 1. 전화를 걸다, 다이얼을 돌리다
 
@@ -720,11 +720,11 @@
 - 어원: Digital Versatile Disc의 약자
 1. DVD (디지털 영상 디스크)
 
-### during | ˈdʊrɪŋ
+### during | ˈdʊɹɪŋ
 - 어원: 라틴 durare(오래가다)에서 온 중세 영어 duren+-ing
 1. …동안, …중에
 
-### door | dɔr
+### door | dɔɹ
 - 어원: 고대 영어 duru(문)에서 유래
 1. 문, 출입문
 
@@ -736,16 +736,16 @@
 - 어원: 미국 콜로라도주 도시명, 주지사 이름에서
 1. 덴버 (도시)
 
-### dark | dɑrk
+### dark | dɑɹk
 - 어원: 고대 영어 deorc에서.
 1. 어두운
 2. 어둠
 
-### disagree | ˌdɪsəˈɡri
+### disagree | ˌdɪsəˈɡɹi
 - 어원: dis-(반대)+agree(라틴어 ad+gratus 기쁜) 결합
 1. 의견이 다르다, 동의하지 않다
 
-### disappear | ˌdɪsəˈpɪr
+### disappear | ˌdɪsəˈpɪɹ
 - 어원: dis(반대)+appear(나타나다)의 결합
 1. 사라지다
 
@@ -759,7 +759,7 @@
 1. (수치가) 떨어졌다, 하락했다
 2. 살짝 내려갔다
 
-### destroy | dɪˈstrɔɪ
+### destroy | dɪˈstɹɔɪ
 - 어원: 라틴어 destruere(de-+struere 쌓다)에서 유래
 1. 파괴하다, 없애다
 
@@ -767,7 +767,7 @@
 - 어원: document(라틴어 documentum)의 줄임
 1. 문서, 파일
 
-### dripping | ˈdrɪpɪŋ
+### dripping | ˈdɹɪpɪŋ
 - 어원: drip(고대 영어 dryppan)+-ing
 1. 뚝뚝 떨어지는
 
@@ -795,6 +795,7 @@
 - 어원: dis-(반대)+like(좋아하다)의 과거형
 1. 싫어했다, 불만이었다
 
-### dried | draɪd
+### dried | dɹaɪd
 - 어원: 고대 영어 drȳgan(마르다)에서
 1. 말랐다, 마른
+

@@ -100,7 +100,7 @@
 - 어원: 고대 영어 spræc(말)에서 유래
 1. 말, 연설, 발화
 
-### seriousness | ˈsɪriəsnəs
+### seriousness | ˈsɪɹiəsnəs
 - 어원: serious(심각한)+-ness; 라틴어 serius
 1. 진지함, 심각성
 
@@ -132,19 +132,19 @@
 - 어원: see(보다)의 과거분사, 고대 영어 seon에서
 1. 본 (see의 과거분사)
 
-### small | smɑːl
+### small | smɑl
 - 어원: 고대 영어 smæl(작은)에서 유래
 1. 작은 사이즈
 
-### see you | siː juː
+### see you | si ju
 - 어원: see(고대영어 sēon)+you(고대영어 ēow) 결합
 1. 헤어질 때 ‘나중에 봐요’ 또는 ‘또 봐요’
 
-### sorry | ˈsɑːr.i
+### sorry | ˈsɑɹ.i
 - 어원: 고대 영어 sārig(슬픈)에서 유래
 1. 잘 듣지 못했을 때 다시 확인하는 말을 꺼내는 ‘죄송한데’
 
-### spell | spel
+### spell | spɛl
 - 어원: 고대 프랑스어 espeller(철자 쓰다)에서
 1. 철자를 하나씩 말하다
 
@@ -152,7 +152,7 @@
 - 어원: 라틴 statio '서 있음', stare(서다)
 1. 기차나 지하철을 타는 역
 
-### student | ˈstuː.dənt
+### student | ˈstu.dənt
 - 어원: 라틴어 studere('열중하다').
 1. 학생
 
@@ -168,11 +168,11 @@
 - 어원: some(어떤)+times(때들)
 1. 가끔
 
-### start work | stɑːrt wɝːk
+### start work | stɑɹt wɝk
 - 어원: start(고대영어 styrtan 뛰어오르다)+work(weorc) 결합
 1. 일을 시작하다
 
-### start | stɑːrt
+### start | stɑɹt
 - 어원: 고대 영어 styrtan(뛰어들다)에서 유래
 1. 모임이나 일정이 시작하다
 
@@ -180,7 +180,7 @@
 - 어원: 라틴어 salvare(구하다)에서
 1. 연락처를 저장하다
 
-### send me | send miː
+### send me | sɛnd mi
 - 어원: send(고대 영어 sendan)+me
 1. 나에게 보내다
 
@@ -192,11 +192,11 @@
 - 어원: 라틴어 Saturni dies(사투르누스의 날)에서
 1. 토요일
 
-### see you then | siː juː ðen
+### see you then | si ju ðɛn
 - 어원: see(보다)+you then(그때 너를)의 결합
 1. 정한 시간에 만나자는 ‘그때 봐요’
 
-### street name | striːt neɪm
+### street name | stɹit neɪm
 - 어원: street(거리)+name(이름)
 1. 길 이름
 
@@ -204,7 +204,7 @@
 - 어원: slow(고대영어 slāw)+-ly
 1. 천천히
 
-### speak to | spiːk tə
+### speak to | spik tə
 - 어원: speak(말하다)+to(~에게)의 결합
 1. 누구와 이야기하거나 통화하다
 
@@ -212,15 +212,15 @@
 - 어원: 라틴어 sal(소금)에서 소금친 채소
 1. 채소 등을 섞어 먹는 샐러드
 
-### send you a message | send juː ə ˈmes.ɪdʒ
+### send you a message | sɛnd ju ə ˈmɛs.ɪdʒ
 - 어원: send+message(라틴 mittere 보내다)
 1. 상대에게 메시지를 보내다
 
-### short wait | ʃɔːrt weɪt
+### short wait | ʃɔɹt weɪt
 - 어원: short(고대 영어 sceort) + wait(프랑스어 waitier '지키다').
 1. 잠깐 기다려야 하는 상황
 
-### seat you | siːt juː
+### seat you | sit ju
 - 어원: seat(고대 노르드어 sæti 자리)+you, 자리 안내
 1. 자리에 안내하다
 
@@ -228,11 +228,11 @@
 - 어원: spice(향신료)+-y(형용사형)의 결합
 1. 여기서는 매운맛이 나는
 
-### soup | suːp
+### soup | sup
 - 어원: 고대 프랑스어 soupe(국물)에서
 1. 수프
 
-### sweet | swiːt
+### sweet | swit
 - 어원: 고대영어 swēte; 게르만어 공통
 1. 단맛이 나는
 
@@ -248,7 +248,7 @@
 - 어원: 라틴 similis '같은'+ar
 1. 성격이나 맛이 비슷한
 
-### side options | saɪd ˈɑːp.ʃənz
+### side options | saɪd ˈɑp.ʃənz
 - 어원: side(고대 영어 sīde) + option(라틴어 optio '선택').
 1. 곁들임으로 고를 수 있는 것들
 
@@ -260,19 +260,19 @@
 - 어원: 고대 노르드어 skopa(뛰다)에서 변형
 1. 여기서는 메뉴를 고르지 않고 넘어가다
 
-### sauce | sɔːs
+### sauce | sɔs
 - 어원: 라틴어 salsa(소금에 절인 것)
 1. 음식에 맛을 더하는 소스
 
-### swap | swɑːp
+### swap | swɑp
 - 어원: 중세 영어 swappen(치다); 어원 불확실, '맞바꾸다'
 1. 한 메뉴를 다른 메뉴로 바꾸다
 
-### separate checks | ˈsep.ɚ.ət tʃeks
+### separate checks | ˈsɛp.ɚ.ət tʃɛks
 - 어원: separate(따로)+checks(계산서)의 결합
 1. 각자 낼 금액이 적힌 별도의 계산서
 
-### shared | ʃerd
+### shared | ʃɛɹd
 - 어원: share(고대영어 scearu 몫)+-ed
 1. 함께 먹었다
 
@@ -280,11 +280,11 @@
 - 어원: 중세 네덜란드어 splitten '쪼개다'
 1. 금액을 둘 이상이 나누다
 
-### small one | smɑːl wʌn
+### small one | smɑl wʌn
 - 어원: small(고대 영어 smæl) + one(고대 영어 ān).
 1. 여기서는 작은 용기
 
-### separately | ˈsep.ɚ.ət.li
+### separately | ˈsɛp.ɚ.ət.li
 - 어원: separate(라틴어 separare 나누다)+-ly 결합
 1. 서로 섞지 않고 따로
 
@@ -292,11 +292,11 @@
 - 어원: 고대 프랑스어 sise(정해진)에서, '크기'의 뜻
 1. 옷의 크기나 치수
 
-### shirt | ʃɝːt
+### shirt | ʃɝt
 - 어원: 고대 영어 scyrte(짧은 옷)에서
 1. 셔츠
 
-### stock | stɑːk
+### stock | stɑk
 - 어원: 고대영어 stocc(나무줄기, 재고)에서
 1. 매장에서 판매할 수 있도록 남아 있는 재고
 
@@ -304,7 +304,7 @@
 - 어원: 고대 영어 sculdor(어깨)의 복수
 1. 옷에서 양쪽 어깨 부분
 
-### sleeves | sliːvz
+### sleeves | slivz
 - 어원: 고대 영어 slēf(소매)에서
 1. 소매
 
@@ -312,11 +312,11 @@
 - 어원: sale(고대 영어 sala)+item(라틴 item)
 1. 할인 판매하는 상품
 
-### shoes | ʃuːz
+### shoes | ʃuz
 - 어원: 고대 영어 scōh('신발').
 1. 신발
 
-### store credit | stɔːr ˈkred.ɪt
+### store credit | stɔɹ ˈkɹɛd.ɪt
 - 어원: store(라틴어 instaurare 채우다)+credit(라틴어 credere 믿다)
 1. 매장에서 다음 구매 때 쓸 수 있게 돌려주는 금액
 
@@ -332,7 +332,7 @@
 - 어원: sub-(라틴 '아래')+way(고대영어 weg)+station(라틴 statio) 결합
 1. 지하철역
 
-### screen | skriːn
+### screen | skɹin
 - 어원: 프랑스어 escren(가리개)에서 유래
 1. 정보를 보여 주는 화면
 
@@ -348,19 +348,19 @@
 - 어원: scan(라틴어 scandere '오르다') + code(라틴어 codex).
 1. 코드 표시를 앱으로 읽다
 
-### statue | ˈstætʃ.uː
+### statue | ˈstætʃ.u
 - 어원: 라틴어 statua, statuere(세우다)에서
 1. 기념물처럼 세워진 동상
 
-### street sign | striːt saɪn
+### street sign | stɹit saɪn
 - 어원: street(거리)+sign(표지)의 결합
 1. 길 이름을 알려 주는 표지판
 
-### street address | striːt ˈæd.res
+### street address | stɹit ˈæd.ɹɛs
 - 어원: street(거리)+address(주소)
 1. 건물 번호와 길 이름을 포함한 주소
 
-### send | send
+### send | sɛnd
 - 어원: 고대영어 sendan(보내다)
 1. 소포나 편지 등을 보내다
 
@@ -368,7 +368,7 @@
 - 어원: shipping(배송)+label(라벨)의 결합
 1. 보내는 곳과 받는 곳 등 배송 정보가 적힌 표지
 
-### small pack | smɑːl pæk
+### small pack | smɑl pæk
 - 어원: small(고대영어 smæl 작은)+pack(묶음)
 1. 수량이 적은 작은 묶음
 
@@ -376,7 +376,7 @@
 - 어원: 고대 영어 sceap '창조, 형태'
 1. 머리 모양
 
-### shorter | ˈʃɔːr.t̬ɚ
+### shorter | ˈʃɔɹ.t̬ɚ
 - 어원: short(고대 영어 sceort) + -er 비교급.
 1. 길이가 더 짧은
 
@@ -384,19 +384,19 @@
 - 어원: 중세영어 steinen, 고대 노르드어 steina 염색에서
 1. 옷에 묻어 생긴 얼룩
 
-### second floor | ˈsek.ənd flɔːr
+### second floor | ˈsɛk.ənd flɔɹ
 - 어원: second(둘째)+floor(층)의 결합
 1. 건물의 이층
 
-### step-free route | step friː ruːt
+### step-free route | stɛp fɹi ɹut
 - 어원: step(계단)+free(없는)+route(길)
 1. 계단을 사용하지 않고 이동할 수 있는 길
 
-### stairs | sterz
+### stairs | stɛɹz
 - 어원: 고대영어 stǣger(오르는 길)의 복수
 1. 오르내리는 계단
 
-### suitcase | ˈsuːt.keɪs
+### suitcase | ˈsut.keɪs
 - 어원: suit(옷)+case(상자)의 결합
 1. 여행용 가방
 
@@ -404,11 +404,11 @@
 - 어원: 라틴어 scala(사다리, 눈금)에서
 1. 무게를 재는 저울
 
-### step to the side | step tə ðə saɪd
+### step to the side | stɛp tə ðə saɪd
 - 어원: step(고대 영어 stæpe)+side(옆)
 1. 안내에 따라 옆으로 비켜서다
 
-### shortly | ˈʃɔːrt.li
+### shortly | ˈʃɔɹt.li
 - 어원: short(고대 영어 sceort) + -ly.
 1. 오래 걸리지 않아 곧
 
@@ -420,7 +420,7 @@
 - 어원: stay(머물다)+-ing(진행형)의 결합
 1. 일정 기간 동안 머무르는
 
-### strap | stræp
+### strap | stɹæp
 - 어원: 고대 영어 stropp(끈), 라틴어 struppus
 1. 가방에 두른 띠나 끈
 
@@ -428,23 +428,23 @@
 - 어원: 라틴 status(stare 서다) '서 있는 상태'
 1. 처리의 진행 상태
 
-### same room type | seɪm ruːm taɪp
+### same room type | seɪm ɹum taɪp
 - 어원: same(같은)+room type(객실 유형)의 결합
 1. 예약한 방과 같은 종류
 
-### store my bags | stɔːr maɪ bæɡz
+### store my bags | stɔɹ maɪ bæɡz
 - 어원: store(라틴어 instaurare 쌓다)+bag(가방)
 1. 가방을 맡아 보관하다
 
-### slot | slɑːt
+### slot | slɑt
 - 어원: 프랑스어 esclot '가슴뼈', 어원 불확실
 1. 예약 가능한 일정 시간대
 
-### side entrance | saɪd ˈen.trəns
+### side entrance | saɪd ˈɛn.tɹəns
 - 어원: side(고대 영어 sīde) + entrance(라틴어 intrare '들어가다').
 1. 옆쪽 입구
 
-### space twelve | speɪs twelv
+### space twelve | speɪs twɛlv
 - 어원: space(라틴어 spatium 공간)+twelve(열둘) 결합, 12번 자리
 1. 주차장 십이 번 자리
 
@@ -452,43 +452,43 @@
 - 어원: same(같은)+location(장소)의 결합
 1. 같은 장소나 지점
 
-### special exhibit | ˈspeʃ.əl ɪɡˈzɪb.ɪt
+### special exhibit | ˈspɛʃ.əl ɪɡˈzɪb.ɪt
 - 어원: special(특별한)+exhibit(전시)
 1. 별도로 열리는 특별 전시
 
-### strong winds | strɔːŋ wɪndz
+### strong winds | stɹɔŋ wɪndz
 - 어원: strong(고대영어 strang)+wind(고대영어 wind) 결합
 1. 세게 부는 바람, 강풍
 
-### spent | spent
+### spent | spɛnt
 - 어원: spend(쓰다, 라틴어 expendere)의 과거형
 1. 얼마 동안을 보냈다
 
-### security deposit | sɪˈkjʊr.ə.t̬i dɪˈpɑː.zɪt
+### security deposit | sɪˈkjʊɹ.ə.t̬i dɪˈpɑ.zɪt
 - 어원: security(라틴어 securus)+deposit(맡김)
 1. 집을 빌릴 때 맡기고 나중에 돌려받는 보증금
 
-### start date | stɑːrt deɪt
+### start date | stɑɹt deɪt
 - 어원: start(고대 영어 styrtan)+date(라틴 data)
 1. 계약이나 입주가 시작되는 날
 
-### spare key | sper kiː
+### spare key | spɛɹ ki
 - 어원: spare(고대 영어 sparian '아끼다') + key(고대 영어 cǣg).
 1. 비상시를 위해 따로 보관하는 여분의 열쇠
 
-### service address | ˈsɝː.vɪs əˈdres
+### service address | ˈsɝ.vɪs əˈdɹɛs
 - 어원: service(라틴어 servitium 봉사)+address(프랑스어 adresser)
 1. 전기나 인터넷 서비스를 제공할 집 주소
 
-### set up | set ʌp
+### set up | sɛt ʌp
 - 어원: set(놓다)+up(위로)의 결합, '설정하다'
 1. 서비스나 장비를 사용할 수 있게 준비하다
 
-### schedule | ˈskedʒ.uːl
+### schedule | ˈskɛdʒ.ul
 - 어원: 라틴어 schedula ← 그리스어 skhedē
 1. 방문이나 수리를 날짜와 시간에 맞춰 잡다
 
-### service visit | ˈsɝː.vɪs ˈvɪz.ɪt
+### service visit | ˈsɝ.vɪs ˈvɪz.ɪt
 - 어원: service(라틴 servitium)+visit(라틴 visitare) 결합
 1. 장비 점검이나 수리를 위해 기사가 방문하는 일
 
@@ -496,11 +496,11 @@
 - 어원: 고대 영어 sincan(가라앉다)에서 유래
 1. 부엌이나 욕실의 개수대
 
-### shut off | ʃʌt ɔːf
+### shut off | ʃʌt ɔf
 - 어원: shut(고대영어 scyttan 닫다)+off(끔)
 1. 물이나 전원의 흐름을 완전히 멈추다
 
-### space heater | ˈspeɪs ˌhiː.t̬ɚ
+### space heater | ˈspeɪs ˌhi.t̬ɚ
 - 어원: space(라틴 spatium)+heat+-er
 1. 한 방을 임시로 데우는 전기 히터
 
@@ -508,11 +508,11 @@
 - 어원: 고대 영어 sciftan('나누다, 바꾸다').
 1. 정해진 근무 시간
 
-### sort | sɔːrt
+### sort | sɔɹt
 - 어원: 라틴어 sors(제비·운명), sortiri(나누다)에서
 1. 종류별로 나누어 분류하다
 
-### shared space | ʃerd speɪs
+### shared space | ʃɛɹd speɪs
 - 어원: shared(공유된)+space(공간)의 결합
 1. 모든 입주민이 함께 쓰는 공간
 
@@ -520,7 +520,7 @@
 - 어원: 그리스어 symptōma ← syn(함께)+piptein(떨어지다)
 1. 병이 있다는 것을 보여 주는 몸의 변화
 
-### sore throat | ˈsɔːr θroʊt
+### sore throat | ˈsɔɹ θɹoʊt
 - 어원: sore(고대영어 sār)+throat(고대영어 þrote) 결합
 1. 삼키기 불편할 만큼 아픈 목
 
@@ -528,15 +528,15 @@
 - 어원: 라틴어 submittere(아래로 보내다)에서 유래
 1. 서류나 신청서를 공식적으로 내다
 
-### scratch | skrætʃ
+### scratch | skɹætʃ
 - 어원: 중세 영어 scracchen(긁다)에서
 1. 가려워서 발톱으로 긁다
 
-### shot | ʃɑːt
+### shot | ʃɑt
 - 어원: 고대 영어 scēot '발사', scēotan(쏘다)에서
 1. 병을 예방하려고 맞는 주사
 
-### sedative | ˈsed.ə.t̬ɪv
+### sedative | ˈsɛd.ə.t̬ɪv
 - 어원: 라틴어 sedare('가라앉히다').
 1. 동물을 진정시키는 약
 
@@ -552,15 +552,15 @@
 - 어원: 고대 영어 scūr(소나기)에서
 1. 씻을 수 있는 샤워 시설
 
-### sound carries | saʊnd ˈkær.iz
+### sound carries | saʊnd ˈkæɹ.iz
 - 어원: sound(라틴 sonus)+carry(프랑스어 carier) 결합
 1. 소리가 벽이나 공간을 지나 잘 퍼지다
 
-### security guard | sɪˈkjʊr.ə.t̬i ˌɡɑːrd
+### security guard | sɪˈkjʊɹ.ə.t̬i ˌɡɑɹd
 - 어원: security(경비)+guard(경비원)의 결합
 1. 건물 출입과 안전을 맡는 경비원
 
-### session | ˈseʃ.ən
+### session | ˈsɛʃ.ən
 - 어원: 라틴어 sessio(앉음, 회기)에서
 1. 한 번 진행되는 수업이나 모임
 
@@ -568,15 +568,15 @@
 - 어원: sign(라틴 signum)+up, '등록하다'
 1. 모임이나 수업에 등록하다
 
-### street shot | ˈstriːt ˌʃɑːt
+### street shot | ˈstɹit ˌʃɑt
 - 어원: street(라틴어 strata '깔린 길') + shot(고대 영어 sceotan '쏘다').
 1. 길거리에서 찍는 사진
 
-### sunset | ˈsʌn.set
+### sunset | ˈsʌn.sɛt
 - 어원: sun(고대영어 sunne)+set(놓다·지다) 결합
 1. 해가 지는 때나 그 노을
 
-### slowly but surely | ˌsloʊ.li bʌt ˈʃʊr.li
+### slowly but surely | ˌsloʊ.li bʌt ˈʃʊɹ.li
 - 어원: slowly(천천히)+but surely(확실히)의 결합
 1. 느리지만 확실하게
 
@@ -584,11 +584,11 @@
 - 어원: 라틴어 spatium(공간)에서 유래
 1. 집 안의 비어 있는 공간
 
-### sore | sɔːr
+### sore | sɔɹ
 - 어원: 고대영어 sār(아픈); 게르만어 *sairaz
 1. 운동 뒤에 몸이 뻐근하고 아픈
 
-### surreal | səˈrɪəl
+### surreal | səˈɹɪəl
 - 어원: sur-(초월)+real(현실)의 결합
 1. 현실 같지 않고 꿈처럼 느껴지는
 
@@ -600,11 +600,11 @@
 - 어원: stick(고대 영어 stician 찌르다)의 과거분사
 1. 막혀서 진전이 없는
 
-### sleep on it | ˌsliːp ˈɑːn ɪt
+### sleep on it | ˌslip ˈɑn ɪt
 - 어원: sleep(고대 영어 slǣpan) + on + it(고대 영어 hit).
 1. 하룻밤 생각해 보고 결정하다
 
-### seeing someone | ˈsiː.ɪŋ ˈsʌm.wʌn
+### seeing someone | ˈsi.ɪŋ ˈsʌm.wʌn
 - 어원: see(고대영어 seon 보다)+someone 결합, 교제 중
 1. 연애 중인 사람이 있다
 
@@ -616,7 +616,7 @@
 - 어원: shut(닫다)+out(밖으로): 배제하다
 1. 상대를 대화에서 밀어내다
 
-### scramble | ˈskræm.bəl
+### scramble | ˈskɹæm.bəl
 - 어원: 16세기 영어, 어원 불확실; '서둘러 기어오르다'
 1. 급하게 서둘러 무언가를 찾다
 
@@ -624,31 +624,31 @@
 - 어원: 고대 영어 stingan(찌르다)에서 유래
 1. 마음이 따끔하게 아프다
 
-### straight with | ˈstreɪt wɪð
+### straight with | ˈstɹeɪt wɪð
 - 어원: straight(고대영어 streht 곧은)+with
 1. 숨기지 않고 솔직하게 대하는
 
-### stressed | strest
+### stressed | stɹɛst
 - 어원: stress(프랑스어 estrece 압박)+-ed
 1. 압박과 긴장으로 마음이 편치 않은
 
-### schedule board | ˈskedʒ.uːl ˌbɔːrd
+### schedule board | ˈskɛdʒ.ul ˌbɔɹd
 - 어원: schedule(그리스어 skhedē '쪽지') + board(고대 영어 bord).
 1. 행사 일정과 담당을 적어 붙이는 게시판
 
-### settle | ˈset̬.əl
+### settle | ˈsɛt̬.əl
 - 어원: 고대영어 setlan(자리 잡다)에서
 1. 새집이나 새 직장에 자리를 잡다
 
-### support team | səˈpɔːrt tiːm
+### support team | səˈpɔɹt tim
 - 어원: support(지원)+team(팀)의 결합
 1. 이 과에서는 고객 문의를 돕는 고객 지원 팀
 
-### support requests | səˈpɔːrt rɪˈkwests
+### support requests | səˈpɔɹt ɹɪˈkwɛsts
 - 어원: support(지원)+requests(요청)
 1. 지원을 요청하는 문의
 
-### show you around | ʃoʊ juː əˈraʊnd
+### show you around | ʃoʊ ju əˈɹaʊnd
 - 어원: show(고대영어 scēawian)+you+around(고대영어 onbūtan) 결합
 1. 처음 온 사람이 둘러볼 수 있게 안내하다
 
@@ -656,15 +656,15 @@
 - 어원: sales(판매)+pipeline(흐름)의 결합
 1. 영업이 진행되는 단계별 고객 흐름
 
-### security training | sɪˈkjʊr.ə.t̬i ˈtreɪ.nɪŋ
+### security training | sɪˈkjʊɹ.ə.t̬i ˈtɹeɪ.nɪŋ
 - 어원: security(보안)+training(훈련)
 1. 회사 보안 규칙을 익히는 필수 교육
 
-### share | ʃer
+### share | ʃɛɹ
 - 어원: 고대 영어 scearu '나눔, 몫'
 1. 문서나 파일을 다른 사람도 열 수 있게 하다
 
-### slide deck | ˈslaɪd dek
+### slide deck | ˈslaɪd dɛk
 - 어원: slide(고대 영어 slīdan '미끄러지다') + deck(중세 네덜란드어 dec '덮개').
 1. 발표용 슬라이드를 묶은 자료
 
@@ -676,19 +676,19 @@
 - 어원: 중세 네덜란드어 slippen(미끄러지다)에서
 1. 일정이 예정보다 늦어지다
 
-### serious | ˈsɪr.i.əs
+### serious | ˈsɪɹ.i.əs
 - 어원: 라틴어 serius(무거운, 진지한)
 1. 걱정할 만큼 크거나 중대한
 
-### screen share | ˈskriːn ʃer
+### screen share | ˈskɹin ʃɛɹ
 - 어원: screen(프랑스어 escren)+share(고대영어 scearu 몫) 결합
 1. 내 화면을 다른 참석자에게 보여 주는 기능
 
-### send over | ˌsend ˈoʊ.vɚ
+### send over | ˌsɛnd ˈoʊ.vɚ
 - 어원: send(보내다)+over(건너)의 구동사
 1. 파일이나 자료를 상대에게 보내다
 
-### structure | ˈstrʌk.tʃɚ
+### structure | ˈstɹʌk.tʃɚ
 - 어원: 라틴어 structura(건축)에서
 1. 글의 전체 짜임새와 순서
 
@@ -696,7 +696,7 @@
 - 어원: 라틴 scandere '오르다'에서
 1. 전체를 빠르게 훑어보다
 
-### shorten | ˈʃɔːr.tən
+### shorten | ˈʃɔɹ.tən
 - 어원: short(고대 영어 sceort) + -en.
 1. 길이를 줄이다
 
@@ -708,11 +708,11 @@
 - 어원: 라틴어 summarium(요약)에서, summa(합계)
 1. 중요한 내용만 간추린 정리
 
-### sign off | ˈsaɪn ɔːf
+### sign off | ˈsaɪn ɔf
 - 어원: sign(서명)+off(끝): 승인하다
 1. 최종 확인 후 공식적으로 승인하다
 
-### strength | streŋθ
+### strength | stɹɛŋθ
 - 어원: 고대영어 strengþu(strang 강한+þu 명사형)
 1. 잘하는 점이나 강점
 
@@ -720,7 +720,7 @@
 - 어원: 고대 영어 sceadu(그늘)에서 유래
 1. 선배를 옆에서 따라다니며 배우다
 
-### staff members | stæf ˈmem.bɚz
+### staff members | stæf ˈmɛm.bɚz
 - 어원: staff(지팡이→직원)+member(구성원)
 1. 회사에서 일하는 직원들
 
@@ -732,39 +732,39 @@
 - 어원: slow(고대 영어 slāw) + down(고대 영어 dūne).
 1. 처리 속도가 느려지는 것
 
-### separate | ˈsep.ɚ.ət
+### separate | ˈsɛp.ɚ.ət
 - 어원: 라틴어 separare, se-(따로)+parare(준비)에서
 1. 따로 분리된
 
-### server | ˈsɝː.vɚ
+### server | ˈsɝ.vɚ
 - 어원: serve(제공하다)+-er(장치)의 결합
 1. 서비스와 데이터를 처리하는 컴퓨터 시스템
 
-### store | stɔːr
+### store | stɔɹ
 - 어원: 라틴어 instaurare → 고대 프랑스어 estorer
 1. 데이터를 일정한 곳에 보관하다
 
-### summarize | ˈsʌm.ə.raɪz
+### summarize | ˈsʌm.ə.ɹaɪz
 - 어원: summary(라틴 summarium)+-ize(그리스 -izein)
 1. 핵심만 간추려 말하다
 
-### see differently | ˌsiː ˈdɪf.rənt.li
+### see differently | ˌsi ˈdɪf.ɹənt.li
 - 어원: see(보다)+differently(다르게)의 결합
 1. 같은 문제를 다른 관점에서 보다
 
-### share a goal | ˌʃer ə ˈɡoʊl
+### share a goal | ˌʃɛɹ ə ˈɡoʊl
 - 어원: share(나누다)+goal(목표)
 1. 같은 목표를 함께 가지고 있다
 
-### setup time | ˈset.ʌp taɪm
+### setup time | ˈsɛt.ʌp taɪm
 - 어원: set(고대 영어 settan)+up; time(시간)
 1. 시스템을 설치하고 준비하는 데 걸리는 시간
 
-### self-paced | ˌself ˈpeɪst
+### self-paced | ˌsɛlf ˈpeɪst
 - 어원: self(고대 영어 self) + paced(라틴어 passus '걸음').
 1. 학습자가 자기 속도에 맞춰 진행하는
 
-### security approval | sɪˈkjʊr.ə.t̬i əˈpruː.vəl
+### security approval | sɪˈkjʊɹ.ə.t̬i əˈpɹu.vəl
 - 어원: security(라틴어 securitas)+approval(라틴어 approbare 승인)
 1. 보안 팀의 승인
 
@@ -780,11 +780,11 @@
 - 어원: 중세 영어 spike, 고대 노르드어 spīk(못); '급등'은 확장
 1. 짧은 기간에 갑자기 치솟는 것
 
-### suggest | səɡˈdʒest
+### suggest | səɡˈdʒɛst
 - 어원: 라틴어 suggerere(아래에서 가져오다)에서 유래
 1. 확정하지 않고 가능성을 보여 주다
 
-### spend | spend
+### spend | spɛnd
 - 어원: 라틴어 expendere(지출하다)에서
 1. 지출하다, 쓰는 돈
 
@@ -796,7 +796,7 @@
 - 어원: 라틴어 stabilis('흔들리지 않는').
 1. 변동이 줄고 안정되다
 
-### security summary | sɪˈkjur.ə.t̬i ˈsʌm.ɚ.i
+### security summary | sɪˈkjuɹ.ə.t̬i ˈsʌm.ɚ.i
 - 어원: security(라틴어 securitas)+summary(라틴어 summarium 요약)
 1. 보안 검토 결과를 요약한 자료
 
@@ -804,11 +804,11 @@
 - 어원: 중세 네덜란드어 swijch(가느다란 가지)에서
 1. 다른 것으로 바꾸다
 
-### solve | sɑːlv
+### solve | sɑlv
 - 어원: 라틴어 solvere(풀다)에서 유래
 1. 문제를 해결하다
 
-### store manager | ˈstɔːr ˌmæn.ɪ.dʒɚ
+### store manager | ˈstɔɹ ˌmæn.ɪ.dʒɚ
 - 어원: store(고대프랑스어 estore)+manage(이탈리아어)+-er 결합
 1. 매장 책임자
 
@@ -816,11 +816,11 @@
 - 어원: 그리스어 skopos(표적)에서 유래
 1. 프로젝트에서 하기로 한 일의 범위
 
-### senior | ˈsiː.njɚ
+### senior | ˈsi.njɚ
 - 어원: 라틴어 senior(더 늙은)에서
 1. 경력이 많고 책임이 큰 직급의
 
-### senior hours | ˌsiː.njɚ ˈaʊ.ɚz
+### senior hours | ˌsi.njɚ ˈaʊ.ɚz
 - 어원: senior(라틴 senior 더 나이 든)+hour(그리스 hōra)
 1. 시니어가 투입되는 작업 시간
 
@@ -828,11 +828,11 @@
 - 어원: 고대 영어 scip('배').
 1. 완성한 기능을 사용자에게 내보내다
 
-### statement of work | ˈsteɪt.mənt əv ˈwɝːk
+### statement of work | ˈsteɪt.mənt əv ˈwɝk
 - 어원: statement(라틴어 status 상태)+work(일) 결합, 작업 명세서
 1. 작업 범위와 조건을 적은 문서
 
-### second team | ˌsek.ənd ˈtiːm
+### second team | ˌsɛk.ənd ˈtim
 - 어원: second(둘째)+team(팀)의 결합
 1. 기존 팀과 별도로 투입하는 추가 팀
 
@@ -840,27 +840,27 @@
 - 어원: same(같은)+date(날짜)
 1. 원래 정한 날짜와 같은 날
 
-### sandbox | ˈsænd.bɑːks
+### sandbox | ˈsænd.bɑks
 - 어원: sand(고대영어 sand)+box(라틴 buxis) 결합
 1. 실제 운영 전에 시험하는 테스트 환경
 
-### scheduled | ˈskedʒ.uːld
+### scheduled | ˈskɛdʒ.uld
 - 어원: 그리스어 skhedē(일정)에서 라틴어 거쳐 파생
 1. 시각이 정해진
 
-### success rate | səkˈses reɪt
+### success rate | səkˈsɛs ɹeɪt
 - 어원: success(라틴어 succedere 뒤따르다)+rate
 1. 시도 중 성공한 비율
 
-### sign-off | ˈsaɪn.ɑːf
+### sign-off | ˈsaɪn.ɑf
 - 어원: sign(라틴 signum)+off, 승인 마무리
 1. 검토를 마치고 주는 최종 승인
 
-### support window | səˈpɔːrt ˌwɪn.doʊ
+### support window | səˈpɔɹt ˌwɪn.doʊ
 - 어원: support(라틴어 supportare) + window(고대 노르드어 vindauga '바람눈').
 1. 지원을 제공하기로 정한 기간
 
-### support portal | səˈpɔːrt ˈpɔːr.t̬əl
+### support portal | səˈpɔɹt ˈpɔɹ.t̬əl
 - 어원: support(라틴어 supportare 받치다)+portal(라틴어 porta 문)
 1. 지원 요청을 접수하고 처리하는 온라인 창구
 
@@ -868,15 +868,15 @@
 - 어원: 라틴어 stabilis(흔들리지 않는)에서, stare 파생
 1. 문제없이 일정하게 유지되는
 
-### so far | ˌsoʊ ˈfɑːr
+### so far | ˌsoʊ ˈfɑɹ
 - 어원: so(그만큼)+far(멀리): 지금까지
 1. 지금까지
 
-### say that again | ˌseɪ ðæt əˈɡen
+### say that again | ˌseɪ ðæt əˈɡɛn
 - 어원: say(고대영어 secgan)+that(þæt)+again(고대영어 ongēan) 결합
 1. 다시 말하다
 
-### smoother | ˈsmuː.ðɚ
+### smoother | ˈsmu.ðɚ
 - 어원: smooth(매끄러운)+-er(비교급) 파생
 1. 더 부드러운
 
@@ -888,15 +888,15 @@
 - 어원: same(고대 노르스어 samr)+thing(þing)
 1. 같은 말, 같은 것
 
-### stress | stres
+### stress | stɹɛs
 - 어원: 라틴어 strictus(stringere '죄다')에서.
 1. 강세
 
-### sublet | ˈsʌb.let
+### sublet | ˈsʌb.lɛt
 - 어원: sub-(아래·대여)+let(고대영어 lætan 두다) 결합, 전대
 1. 빌린 집을 다른 사람에게 다시 빌려주다
 
-### supposed to mean | səˈpoʊzd tə ˈmiːn
+### supposed to mean | səˈpoʊzd tə ˈmin
 - 어원: supposed(여겨지는)+to mean(의미하다) 결합
 1. 무슨 뜻으로 하는 말인지
 
@@ -904,19 +904,19 @@
 - 어원: state(진술하다)+-ment; 라틴어 status
 1. 은행 거래 명세서
 
-### soften | ˈsɔː.fən
+### soften | ˈsɔ.fən
 - 어원: soft(고대영어 sōfte)+-en 동사화
 1. 말투를 부드럽게 하다
 
-### something else | ˈsʌm.θɪŋ els
+### something else | ˈsʌm.θɪŋ ɛls
 - 어원: something(무언가)+else(다른)의 결합
 1. 다른 것, 다른 주제
 
-### surprise party | sɚˈpraɪz ˌpɑːr.ti
+### surprise party | sɚˈpɹaɪz ˌpɑɹ.ti
 - 어원: surprise(프랑스어 surprendre 덮치다)+party
 1. 깜짝 파티
 
-### short-handed | ˌʃɔːrt ˈhæn.dɪd
+### short-handed | ˌʃɔɹt ˈhæn.dɪd
 - 어원: short(고대 영어 sceort)+hand+-ed, 인력 부족
 1. 인력이 부족한
 
@@ -924,15 +924,15 @@
 - 어원: say(고대 영어 secgan) + hi(중세 영어 hy).
 1. 안부를 전하다
 
-### supportive | səˈpɔːr.t̬ɪv
+### supportive | səˈpɔɹ.t̬ɪv
 - 어원: support(라틴어 supportare)+-ive 결합
 1. 지지하는, 호의적인
 
-### selective | səˈlek.tɪv
+### selective | səˈlɛk.tɪv
 - 어원: select(선택하다)+-ive(형용사형)의 결합
 1. 유리한 것만 골라 보여 주는
 
-### stretch | stretʃ
+### stretch | stɹɛtʃ
 - 어원: 고대 영어 streccan(늘이다)에서
 1. 근거에 비해 지나친 해석, 비약
 
@@ -940,35 +940,35 @@
 - 어원: 프랑스어 essample(라틴 exemplum 본보기)에서
 1. 조사나 연구에 포함된 대상
 
-### support | səˈpɔːrt
+### support | səˈpɔɹt
 - 어원: 라틴어 supportare(sub-+portare 나르다) 유래
 1. 근거가 결론을 뒷받침하다
 
-### survey | ˈsɝː.veɪ
+### survey | ˈsɝ.veɪ
 - 어원: 프랑스어 surveoir(내려다보다)에서
 1. 여러 사람에게 물어 결과를 모은 조사
 
-### self-selected | ˌself səˈlek.tɪd
+### self-selected | ˌsɛlf səˈlɛk.tɪd
 - 어원: self(고대 영어 self)+select(라틴 seligere)
 1. 조사 대상이 무작위가 아니라 스스로 참여를 선택한
 
-### skew | skjuː
+### skew | skju
 - 어원: 고대 프랑스어 eskiuer('비켜가다') 설.
 1. 한쪽으로 치우치게 하다
 
-### speed limit | ˈspiːd ˌlɪm.ɪt
+### speed limit | ˈspid ˌlɪm.ɪt
 - 어원: speed(고대영어 sped 성공)+limit(라틴어 limes 경계) 결합
 1. 도로에서 허용되는 최고 속도
 
-### semester | səˈmes.tɚ
+### semester | səˈmɛs.tɚ
 - 어원: 라틴어 semestris(6개월의)에서, sex+mensis
 1. 한 학기
 
-### suspend | səˈspend
+### suspend | səˈspɛnd
 - 어원: 라틴어 suspendere ← sub(아래)+pendere(매달다)
 1. 서비스를 일시적으로 중단하다
 
-### shortage | ˈʃɔːr.t̬ɪdʒ
+### shortage | ˈʃɔɹ.t̬ɪdʒ
 - 어원: short(고대영어 sceort)+-age
 1. 필요한 인력이나 물자가 모자란 상태
 
@@ -979,20 +979,21 @@
 ### stake | steɪk
 - 어원: 고대 영어 staca(말뚝)에서
 1. 결과에 걸려 있는 것
+2. 지분, 이해관계
 
-### strict | strɪkt
+### strict | stɹɪkt
 - 어원: 라틴 strictus '조인', stringere(조이다)
 1. 예외를 거의 두지 않는, 엄격한
 
-### security | sɪˈkjʊr.ə.t̬i
+### security | sɪˈkjʊɹ.ə.t̬i
 - 어원: 라틴어 securus(se+cura '근심 없이').
 1. 위험으로부터 지키는 상태
 
-### shortlist | ˈʃɔːrt.lɪst
+### shortlist | ˈʃɔɹt.lɪst
 - 어원: short(고대영어 sceort 짧은)+list(명단) 결합, 후보 명단
 1. 여럿 중 추려 놓은 후보 목록
 
-### shelter | ˈʃel.t̬ɚ
+### shelter | ˈʃɛl.t̬ɚ
 - 어원: 중세 영어 sheltron(방패 진형)에서, '피난처'
 1. 더위나 재난을 피할 수 있는 장소
 
@@ -1000,15 +1001,15 @@
 - 어원: safe(안전한)+-ty; 라틴어 salvus
 1. 사고 없이 안전한 정도
 
-### score | skɔːr
+### score | skɔɹ
 - 어원: 고대 노르드어 skor(눈금, 20개)에서
 1. 기준에 따라 점수를 얻다
 
-### supervision | ˌsuː.pɚˈvɪʒ.ən
+### supervision | ˌsu.pɚˈvɪʒ.ən
 - 어원: 라틴어 supervidere(위에서 보다)에서 파생
 1. 누군가 지켜보며 관리하는 것
 
-### shrink | ʃrɪŋk
+### shrink | ʃɹɪŋk
 - 어원: 고대 영어 scrincan(오그라들다)에서
 1. 규모가 줄어들다
 
@@ -1020,23 +1021,23 @@
 - 어원: 라틴어 subsidium(sub+sidere '뒤에 앉다').
 1. 정부가 비용 일부를 대 주는 지원금
 
-### scarce | skers
+### scarce | skɛɹs
 - 어원: 고대 프랑스어 scars, 라틴어 excarpsus(뽑아낸)에서
 1. 수요에 비해 부족한
 
-### spread | spred
+### spread | spɹɛd
 - 어원: 고대 영어 sprædan(펼치다)에서 유래
 1. 사람들 사이로 퍼지다
 
-### source | sɔːrs
+### source | sɔɹs
 - 어원: 고대 프랑스어 sourse ← surgere(솟다)
 1. 정보가 나온 곳
 
-### safeguard | ˈseɪf.ɡɑːrd
+### safeguard | ˈseɪf.ɡɑɹd
 - 어원: safe(라틴 salvus)+guard(프랑스어 garde) 결합
 1. 피해를 막기 위한 보호 장치
 
-### stereotype | ˈster.i.ə.taɪp
+### stereotype | ˈstɛɹ.i.ə.taɪp
 - 어원: 그리스어 stereos(단단한)+typos(인쇄) 유래
 1. 집단 전체에 붙이는 단순화된 이미지
 
@@ -1048,27 +1049,27 @@
 - 어원: stake(고대 영어 staca 말뚝)+holder(가진 자)
 1. 결정에 이해관계가 있는 사람이나 단체
 
-### sequence | ˈsiː.kwəns
+### sequence | ˈsi.kwəns
 - 어원: 라틴어 sequentia(sequi '따르다').
 1. 질문을 늘어놓는 순서
 
-### settle in | ˌset̬.əl ˈɪn
+### settle in | ˌsɛt̬.əl ˈɪn
 - 어원: settle(고대영어 setlan)+in(안으로) 결합, 적응하다
 1. 새 환경에 적응해 자리를 잡다
 
-### steer | stɪr
+### steer | stɪɹ
 - 어원: 고대 영어 steoran(조종하다)에서 유래
 1. 대화나 답을 특정 방향으로 이끌다
 
-### surprise | sɚˈpraɪz
+### surprise | sɚˈpɹaɪz
 - 어원: 프랑스어 surprendre ← sur(위)+prendre(잡다)
 1. 예상과 달라 놀라게 하다
 
-### substitute teacher | ˈsʌb.stɪ.tuːt ˈtiː.tʃɚ
+### substitute teacher | ˈsʌb.stɪ.tut ˈti.tʃɚ
 - 어원: substitute(라틴 substituere)+teach(고대영어 tǣcan)+-er 결합
 1. 결강한 교사를 대신하는 임시 교사
 
-### sensitive | ˈsen.sə.tɪv
+### sensitive | ˈsɛn.sə.tɪv
 - 어원: 라틴어 sentire(느끼다)에서 파생
 1. 조심히 다뤄야 하는
 
@@ -1076,7 +1077,7 @@
 - 어원: stay(라틴어 stare 서다)+with(함께)
 1. 한 주제에 머물러 더 이야기하다
 
-### self-introduction | ˌself ɪn.trəˈdʌk.ʃən
+### self-introduction | ˌsɛlf ɪn.tɹəˈdʌk.ʃən
 - 어원: self+introduce(라틴 introducere)
 1. 자신의 역할과 경험을 소개하는 말
 
@@ -1084,15 +1085,15 @@
 - 어원: sign(라틴어 signum) + post(라틴어 postis '기둥').
 1. 말의 구조를 미리 알려 주는 표현
 
-### step up | ˌstep ˈʌp
+### step up | ˌstɛp ˈʌp
 - 어원: step(고대영어 stæpe 걸음)+up(위로) 결합, 강화하다
 1. 더 높은 직책으로 올라가다
 
-### shelf space | ˈʃelf speɪs
+### shelf space | ˈʃɛlf speɪs
 - 어원: shelf(선반)+space(공간)의 결합
 1. 매장에서 상품이 차지하는 진열 공간
 
-### stop there | ˌstɑːp ˈðer
+### stop there | ˌstɑp ˈðɛɹ
 - 어원: stop(멈추다)+there(거기)
 1. 더 설명하지 않고 그 지점에서 멈추다
 
@@ -1100,11 +1101,11 @@
 - 어원: 프랑스어 estage(라틴 stare 서다)에서
 1. 결정이나 시행을 단계로 나누다
 
-### screening | ˈskriː.nɪŋ
+### screening | ˈskɹi.nɪŋ
 - 어원: screen(가리다)+-ing 파생
 1. 지원자나 자료를 걸러 내는 선별
 
-### separable | ˈsep.ɚ.ə.bəl
+### separable | ˈsɛp.ɚ.ə.bəl
 - 어원: 라틴어 separare(나누다)+-able
 1. 서로 분리해 구분할 수 있는
 
@@ -1128,7 +1129,7 @@
 1. 멈췄다, 멈추다
 2. 그쳤다, 작동을 멈췄다
 
-### schools | skuːlz
+### schools | skulz
 - 어원: school(학교)+-s; 그리스어 skholē(여가)
 1. 학교들
 2. 학교
@@ -1168,7 +1169,7 @@
 - 어원: strong(강한)+-er 비교급
 1. 더 강한, 더 강력한
 
-### speak | spiːk
+### speak | spik
 - 어원: 고대영어 specan(말하다); 게르만어 *sprekaną
 1. 말하다, 이야기하다
 
@@ -1184,7 +1185,7 @@
 - 어원: 고대 영어 sellan '주다, 팔다'
 1. 팔다, 판매하다
 
-### Shield | ʃiːld
+### Shield | ʃild
 - 어원: 고대 영어 scield('방패').
 1. 블루 실드 (보험사명)
 2. 방패
@@ -1193,7 +1194,7 @@
 - 어원: slight(고대 노르드어 slettr 평평한)+-ly 결합
 1. 약간, 조금
 
-### Supporters | səˈpɔɹtɚz
+### supporters | səˈpɔɹtɚz
 - 어원: support(지지하다)+-ers(사람들)의 결합
 1. 지지자들, 찬성하는 사람들
 
@@ -1201,7 +1202,7 @@
 - 어원: 라틴어 significare ← signum(표시)
 1. 중대한, 상당한
 
-### sleeping | ˈsliːpɪŋ
+### sleeping | ˈslipɪŋ
 - 어원: sleep(고대영어 slǣpan)+-ing
 1. 자는, 수면
 
@@ -1226,7 +1227,7 @@
 - 어원: sit(고대영어 sittan 앉다)의 과거형
 1. 앉았다 (sit의 과거)
 
-### seeds | siːdz
+### seeds | sidz
 - 어원: seed(씨앗)의 복수형, 고대 영어 sæd에서
 1. 씨앗
 
@@ -1234,11 +1235,11 @@
 - 어원: serve(제공하다)+-ed; 라틴어 servire
 1. 제공되는, 선착순으로 처리되는
 
-### Shall | ʃæl
+### shall | ʃæl
 - 어원: 고대영어 sceal(빚지다, …해야 한다) 1·3인칭
 1. …할까요? (제안·의문)
 
-### sheets | ʃiːts
+### sheets | ʃits
 - 어원: 고대 영어 scēte(천 조각)의 복수
 1. 용지들, 시트
 
@@ -1365,7 +1366,7 @@
 2. 장소, 지점
 3. (put on the spot) 곤란하게 하다
 
-### screenshots | ˈskrinˌʃɑts
+### screenshots | ˈskɹinˌʃɑts
 - 어원: screen(화면)+shots(촬영)의 결합
 1. 스크린샷, 화면 캡처
 
@@ -1373,11 +1374,11 @@
 - 어원: seventy(70)+one(1)
 1. 일흔한, 71
 
-### Smart | smɑrt
+### smart | smɑɹt
 - 어원: 고대영어 smeortan(아프다)에서; '재치 있는'으로 확장
 1. 현명한, 좋은 생각인
 
-### straws | strɔz
+### straws | stɹɔz
 - 어원: 고대 영어 strēaw(짚)의 복수
 1. 빨대
 
@@ -1393,7 +1394,7 @@
 - 어원: 고대 영어 sēoc('병든').
 1. 아픈, 병든
 
-### somewhere | ˈsʌmˌwɛr
+### somewhere | ˈsʌmˌwɛɹ
 - 어원: some(어떤)+where(어디) 결합
 1. 어딘가에, 어느 정도
 
@@ -1436,7 +1437,7 @@
 - 어원: serve(제공하다)+-ing(명사형)의 결합
 1. 서빙용의, 제공하는
 
-### sharp | ʃɑrp
+### sharp | ʃɑɹp
 - 어원: 고대 영어 scearp(날카로운)에서
 1. 날카로운, 퉁명스러운
 
@@ -1464,7 +1465,7 @@
 - 어원: stand(고대영어 standan 서다)+-s 결합
 1. 현재 상태에 있다, 처해 있다
 
-### store-level | ˈstɔrˌlɛvəl
+### store-level | ˈstɔɹˌlɛvəl
 - 어원: store(매장)+level(수준)의 결합
 1. 매장 단위의
 
@@ -1502,7 +1503,7 @@
 1. 자리, 좌석
 2. 앉히다
 
-### strong | strɔŋ
+### strong | stɹɔŋ
 - 어원: 고대 영어 strang(강한)에서 유래
 1. 강한, 강력한
 2. 탄탄한
@@ -1512,7 +1513,7 @@
 1. 곁들임 메뉴, 사이드
 2. 측면, 양쪽
 
-### Seventy-five | ˈsɛvəntiˌfaɪv
+### seventy-five | ˈsɛvəntiˌfaɪv
 - 어원: seventy(고대영어 seofontig)+five(고대영어 fīf) 결합
 1. 칠십오, 75
 
@@ -1561,11 +1562,11 @@
 - 어원: 고대 영어 sumor(여름)에서
 1. 여름
 
-### strategy | ˈstrætədʒi
+### strategy | ˈstɹætədʒi
 - 어원: 그리스 stratēgia, stratos(군대)+agein(이끌다)
 1. 전략, 방책
 
-### screenshot | ˈskrinʃɑt
+### screenshot | ˈskɹinʃɑt
 - 어원: screen(프랑스어 escren '가림막') + shot(고대 영어 sceotan).
 1. 스크린샷, 화면 캡처
 
@@ -1582,7 +1583,7 @@
 - 어원: son(아들)+-'s 소유격
 1. 아들의
 
-### stories | ˈstɔriz
+### stories | ˈstɔɹiz
 - 어원: story(라틴 historia)+-s 복수
 1. 이야기들
 2. 보도, 기사
@@ -1651,7 +1652,7 @@
 - 어원: 독일어 Statistik(라틴 status 국가 상태)에서
 1. 통계 수치
 
-### straightforward | ˌstreɪtˈfɔrwɚd
+### straightforward | ˌstɹeɪtˈfɔɹwɚd
 - 어원: straight(곧은)+forward(앞으로)의 결합
 1. 간단한, 수월한
 
@@ -1722,7 +1723,7 @@
 - 어원: 한국어 '서울'(수도)에서 온 고유 명사
 1. 서울
 
-### software | ˈsɔftwɛr
+### software | ˈsɔftwɛɹ
 - 어원: soft(부드러운)+ware(제품)의 결합
 1. 소프트웨어
 
@@ -1769,7 +1770,7 @@
 - 어원: 라틴 succedere, sub+cedere(가다)
 1. 성공하다, 잘되다
 
-### story | ˈstɔri
+### story | ˈstɔɹi
 - 어원: 라틴어 historia('이야기').
 1. 이야기, 사연
 
@@ -1791,7 +1792,7 @@
 - 어원: soon(고대영어 sōna 즉시)+-er 비교급
 1. 더 일찍, 더 빨리
 
-### struggle | ˈstrʌɡəl
+### struggle | ˈstɹʌɡəl
 - 어원: 중세 영어 strugelen, 어원 불확실
 1. 어려움을 겪다, 고전하다
 
@@ -1815,12 +1816,12 @@
 - 어원: speak(말하다)의 과거형, 고대 영어 sprecen
 1. 말했다, 이야기했다
 
-### storage | ˈstɔrɪdʒ
+### storage | ˈstɔɹɪdʒ
 - 어원: store(저장하다)+-age; 라틴어 instaurare
 1. 보관, 저장 공간
 2. 창고
 
-### subcontractor | ˌsʌbkənˈtræktɚ
+### subcontractor | ˌsʌbkənˈtɹæktɚ
 - 어원: sub-(아래)+contract(라틴 contrahere)+-or 결합
 1. 하도급 업체, 협력업체
 
@@ -1868,7 +1869,7 @@
 - 어원: 고대 영어 stediġ '굳건한', stede(자리)
 1. 일정한, 꾸준한
 
-### struggling | ˈstrʌɡlɪŋ
+### struggling | ˈstɹʌɡlɪŋ
 - 어원: 중세 영어 strugelen('몸부림치다') 설.
 1. 어려움을 겪는
 
@@ -1879,3 +1880,4 @@
 ### sustainable | səˈsteɪnəbəl
 - 어원: sustain(유지하다)+-able(가능한)의 결합
 1. 지속 가능한
+

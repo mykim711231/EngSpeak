@@ -64,11 +64,11 @@
 - 출처: common-words
 1. ~해야 한다, ~임이 틀림없다
 
-### misunderstanding | ˌmɪsʌndərˈstændɪŋ
+### misunderstanding | ˌmɪsʌndəɹˈstændɪŋ
 - 어원: mis-(고대영어 '잘못')+understand(고대영어)+-ing 결합
 1. 오해
 
-### misunderstand | ˌmɪsʌndərˈstænd
+### misunderstand | ˌmɪsʌndəɹˈstænd
 - 어원: mis-(잘못)+understand(이해하다)의 결합
 1. 오해하다
 
@@ -80,7 +80,7 @@
 - 어원: meet(고대 영어 mētan)의 과거형 met
 1. 만났다 (meet의 과거·과거분사)
 
-### medium | ˈmiː.di.əm
+### medium | ˈmi.di.əm
 - 어원: 라틴어 medius('중간').
 1. 중간 사이즈
 
@@ -88,11 +88,11 @@
 - 어원: make(고대영어 macian 만들다)+that(저것) 결합
 1. 방금 말한 주문을 ‘~로 바꿔 주세요’
 
-### meeting | ˈmiː.tɪŋ
+### meeting | ˈmi.tɪŋ
 - 어원: meet(만나다)+-ing(명사형)의 결합
 1. 모임이나 회의
 
-### meant | ment
+### meant | mɛnt
 - 어원: mean(의미하다)의 과거형, 고대 영어 mænan
 1. `mean`의 과거형. 무슨 뜻으로 말했는지 바로잡을 때 사용
 
@@ -100,7 +100,7 @@
 - 어원: make(고대영어 macian)+it(고대영어 hit) 결합
 1. 약속에 참석하거나 갈 수 있다
 
-### move it | muːv ɪt
+### move it | muv ɪt
 - 어원: move(움직이다)+it(그것)의 결합
 1. 여기서는 예약한 일정의 시간을 옮기다
 
@@ -108,11 +108,11 @@
 - 어원: 고대 영어 mīn(나의 것)에서
 1. 내 것
 
-### meat | miːt
+### meat | mit
 - 어원: 고대 영어 mete '음식'
 1. 음식으로 먹는 고기
 
-### me too | miː tuː
+### me too | mi tu
 - 어원: me(고대 영어 mē) + too(고대 영어 tō).
 1. 나도 그렇다는 맞장구
 
@@ -120,7 +120,7 @@
 - 어원: 고대영어 milde(온화한)에서
 1. 양념이나 매운맛이 강하지 않은
 
-### menu | ˈmen.juː
+### menu | ˈmɛn.ju
 - 어원: 프랑스어 menu(작은 것)에서, 라틴어 minutus
 1. 식당에서 주문할 수 있는 음식 목록
 
@@ -128,39 +128,39 @@
 - 어원: mix(섞다)+up(위로): 혼동
 1. 주문이나 물건이 서로 뒤바뀐 실수
 
-### myself | maɪˈself
+### myself | maɪˈsɛlf
 - 어원: my(고대영어 mīn)+self(고대영어 self) 결합
 1. 다른 사람에게 맡기지 않고 ‘내가 직접’
 
-### minimum purchase | ˈmɪn.ə.məm ˈpɝː.tʃəs
+### minimum purchase | ˈmɪn.ə.məm ˈpɝ.tʃəs
 - 어원: minimum(최소)+purchase(구매)의 결합
 1. 혜택을 받으려면 필요한 최소 구매 금액
 
-### models | ˈmɑː.dəlz
+### models | ˈmɑ.dəlz
 - 어원: 라틴어 modulus(작은 척도)에서
 1. 제품의 종류를 구분하는 모델들
 
-### make sure | meɪk ʃʊr
+### make sure | meɪk ʃʊɹ
 - 어원: make(고대 영어 macian)+sure(라틴 securus)
 1. 확실히 확인하다
 
-### museum | mjuːˈziː.əm
+### museum | mjuˈzi.əm
 - 어원: 그리스어 mouseion('뮤즈의 신전').
 1. 박물관
 
-### machine | məˈʃiːn
+### machine | məˈʃin
 - 어원: 그리스어 mekhane(장치) → 라틴어 machina에서
 1. 표나 카드를 사거나 충전하는 기계
 
-### main entrance | meɪn ˈen.trəns
+### main entrance | meɪn ˈɛn.tɹəns
 - 어원: main(주요)+entrance(입구)의 결합
 1. 정문
 
-### meet me | miːt miː
+### meet me | mit mi
 - 어원: meet(만나다)+me(나를)
 1. 나와 만나 주다
 
-### monthly fee | ˈmʌn.θli fiː
+### monthly fee | ˈmʌn.θli fi
 - 어원: month(고대영어 mōnaþ)+-ly, fee(고대영어 feoh) 결합
 1. 매달 내는 수수료
 
@@ -172,35 +172,35 @@
 - 어원: miss(고대영어 missan 놓치다) 과거
 1. 들을 기회를 놓쳤다
 
-### move to | muːv tə
+### move to | muv tə
 - 어원: move(라틴 movere)+to(~로)
 1. 다른 장소로 옮기다
 
-### museums | mjuːˈziː.əmz
+### museums | mjuˈzi.əmz
 - 어원: museum(그리스어 mouseion)의 복수.
 1. 박물관이나 미술관
 
-### market | ˈmɑːr.kɪt
+### market | ˈmɑɹ.kɪt
 - 어원: 라틴어 mercatus, mercari(거래하다)에서
 1. 여러 판매자와 가게가 모이는 시장
 
-### meeting point | ˈmiː.t̬ɪŋ pɔɪnt
+### meeting point | ˈmi.t̬ɪŋ pɔɪnt
 - 어원: meeting(모임)+point(지점)의 결합
 1. 투어 전에 참가자들이 모이는 곳
 
-### main doors | meɪn dɔːrz
+### main doors | meɪn dɔɹz
 - 어원: main(주요한)+doors(문들)
 1. 건물의 주요 출입문
 
-### main hall | meɪn hɑːl
+### main hall | meɪn hɑl
 - 어원: main(고대영어 mægen 힘→주된)+hall(고대영어 heall) 결합
 1. 건물의 중심이 되는 넓은 공간
 
-### move in | muːv ɪn
+### move in | muv ɪn
 - 어원: move(움직이다)+in(안으로)의 구동사
 1. 새집으로 들어가 살기 시작하다
 
-### move-in cost | ˈmuːv.ɪn kɔːst
+### move-in cost | ˈmuv.ɪn kɔst
 - 어원: move(라틴어 movere)+in+cost(비용)
 1. 입주할 때 처음 내야 하는 전체 비용
 
@@ -208,7 +208,7 @@
 - 어원: month(고대 영어 mōnaþ)+to+month
 1. 한 달 단위로 이어지며 언제든 조정할 수 있는 계약
 
-### move-in date | ˈmuːv.ɪn deɪt
+### move-in date | ˈmuv.ɪn deɪt
 - 어원: move(라틴어 movere '움직이다') + in + date(라틴어 data).
 1. 새집으로 들어가는 날
 
@@ -216,19 +216,19 @@
 - 어원: 고대 프랑스어 maintenance, maintenir(유지하다)에서
 1. 건물과 설비를 고치고 관리하는 일
 
-### mailbox key | ˈmeɪl.bɑːks kiː
+### mailbox key | ˈmeɪl.bɑks ki
 - 어원: mailbox(우편함)+key(열쇠)의 결합
 1. 건물 우편함을 여는 작은 열쇠
 
-### mailroom | ˈmeɪl.ruːm
+### mailroom | ˈmeɪl.ɹum
 - 어원: mail(우편)+room(방)의 결합
 1. 입주민의 우편물을 모아 두는 공간
 
-### monthly cost | ˈmʌnθ.li kɔːst
+### monthly cost | ˈmʌnθ.li kɔst
 - 어원: month(고대영어 mōnaþ)+-ly, cost(라틴 constare) 결합
 1. 한 달에 내는 총비용
 
-### mailbox | ˈmeɪl.bɑːks
+### mailbox | ˈmeɪl.bɑks
 - 어원: mail(우편)+box(상자)의 결합
 1. 입주민의 우편물을 받는 함
 
@@ -244,27 +244,27 @@
 - 어원: miss(고대 영어 missan '빗나가다') + -ing.
 1. 있어야 하는데 빠져 있는
 
-### move out | ˌmuːv ˈaʊt
+### move out | ˌmuv ˈaʊt
 - 어원: move(라틴어 movere 움직이다)+out(밖으로) 결합
 1. 살던 집에서 짐을 빼고 나가다
 
-### mover | ˈmuː.vɚ
+### mover | ˈmu.vɚ
 - 어원: move(움직이다)+-er(하는 사람)의 결합
 1. 이사할 때 짐을 옮겨 주는 사람이나 업체
 
-### management office | ˈmæn.ɪdʒ.mənt ˈɑː.fɪs
+### management office | ˈmæn.ɪdʒ.mənt ˈɑ.fɪs
 - 어원: management(관리)+office(사무실)
 1. 건물 운영과 세입자 업무를 맡은 사무실
 
-### meet | miːt
+### meet | mit
 - 어원: 고대영어 mētan(만나다); 게르만어 공통
 1. 처음 만나 인사를 나누다
 
-### membership fee | ˈmem.bɚ.ʃɪp ˌfiː
+### membership fee | ˈmɛm.bɚ.ʃɪp ˌfi
 - 어원: membership(회원)+fee(회비)의 결합
 1. 모임에 가입하고 내는 회비
 
-### mess | mes
+### mess | mɛs
 - 어원: 프랑스어 mes(음식 한 접시)에서 엉망
 1. 엉망이거나 어수선한 상태
 
@@ -272,7 +272,7 @@
 - 어원: 라틴 milia '천', mille passus(천 걸음)
 1. 약 1.6킬로미터에 해당하는 거리 단위
 
-### mean well | ˌmiːn ˈwel
+### mean well | ˌmin ˈwɛl
 - 어원: mean(고대 영어 mǣnan '의도하다') + well.
 1. 좋은 마음으로 하는 말이나 행동이다
 
@@ -280,19 +280,19 @@
 - 어원: make+different(라틴어 differre 다르게 하다) 결합
 1. 상황을 실제로 좋게 바꾸다
 
-### make excuses | ˌmeɪk ɪkˈskjuː.sɪz
+### make excuses | ˌmeɪk ɪkˈskju.sɪz
 - 어원: make(만들다)+excuses(변명)의 결합
 1. 변명을 늘어놓다
 
-### make it right | ˌmeɪk ɪt ˈraɪt
+### make it right | ˌmeɪk ɪt ˈɹaɪt
 - 어원: make(만들다)+it+right(옳게): 바로잡다
 1. 잘못을 바로잡고 만회하다
 
-### make it work | ˌmeɪk ɪt ˈwɝːk
+### make it work | ˌmeɪk ɪt ˈwɝk
 - 어원: make+it+work(고대영어 weorc) 결합
 1. 어려워도 방법을 찾아 해내다
 
-### muted | ˈmjuː.tɪd
+### muted | ˈmju.tɪd
 - 어원: 라틴어 mutus(말없는)에서 온 mute 과거형
 1. 화상회의에서 마이크가 음소거된
 
@@ -308,15 +308,15 @@
 - 어원: microphone의 축약, 그리스어 mikros+phōnē.
 1. 화상회의에서 소리를 전달하는 마이크
 
-### meeting invite | ˈmiː.t̬ɪŋ ˈɪn.vaɪt
+### meeting invite | ˈmi.t̬ɪŋ ˈɪn.vaɪt
 - 어원: meeting(만남)+invite(라틴어 invitare 초대) 결합
 1. 회의 시간과 접속 정보를 담은 초대
 
-### mute | mjuːt
+### mute | mjut
 - 어원: 라틴어 mutus(말 없는)에서, '음소거'의 뜻
 1. 마이크 소리를 꺼서 들리지 않게 하다
 
-### mentor | ˈmen.tɔːr
+### mentor | ˈmɛn.tɔɹ
 - 어원: 그리스어 Mentor(조언자 이름)에서
 1. 경험을 바탕으로 조언해 주는 선배
 
@@ -324,7 +324,7 @@
 - 어원: mile(라틴 milia 천)+stone(고대영어 stān) 결합; 이정표
 1. 프로젝트에서 중요한 단계나 성과
 
-### move on | ˌmuːv ˈɑːn
+### move on | ˌmuv ˈɑn
 - 어원: move(움직이다)+on(계속)의 구동사
 1. 다음 주제나 순서로 넘어가다
 
@@ -332,15 +332,15 @@
 - 어원: manager(관리자)+guide(안내서)
 1. 관리자용 안내서
 
-### metric | ˈme.trɪk
+### metric | ˈmɛ.tɹɪk
 - 어원: 그리스 metron '척도'+ic
 1. 성과를 측정하는 수치
 
-### monitor | ˈmɑː.nə.tɚ
+### monitor | ˈmɑ.nə.tɚ
 - 어원: 라틴어 monere('경고하다').
 1. 상황을 계속 지켜보다
 
-### measure | ˈmeʒ.ɚ
+### measure | ˈmɛʒ.ɚ
 - 어원: 라틴어 mensura, metiri(재다)에서
 1. 수치로 확인하다
 
@@ -348,7 +348,7 @@
 - 어원: 라틴어 mitigare(누그러뜨리다)+-tion
 1. 위험을 줄이기 위한 대책
 
-### media costs | ˈmiː.di.ə kɔːsts
+### media costs | ˈmi.di.ə kɔsts
 - 어원: media(매체)+costs(비용)
 1. 광고 매체에 쓰는 비용
 
@@ -360,23 +360,23 @@
 - 어원: 라틴어 materia(재료)에서 프랑스어 거쳐 유래
 1. 중요하다
 
-### main message | ˌmeɪn ˈmes.ɪdʒ
+### main message | ˌmeɪn ˈmɛs.ɪdʒ
 - 어원: main(라틴어 magnus 큰→주된)+message
 1. 가장 중요한 메시지
 
-### mobile version | ˈmoʊ.bəl ˈvɝː.ʒən
+### mobile version | ˈmoʊ.bəl ˈvɝ.ʒən
 - 어원: mobile(라틴 mobilis)+version(라틴 vertere)
 1. 모바일 기기용으로 만든 버전
 
-### meeting link | ˈmiː.t̬ɪŋ lɪŋk
+### meeting link | ˈmi.t̬ɪŋ lɪŋk
 - 어원: meeting(고대 영어 mētan '만나다') + link(고대 노르드어 hlekkr).
 1. 화상회의 접속 링크
 
-### migration | maɪˈɡreɪ.ʃən
+### migration | maɪˈɡɹeɪ.ʃən
 - 어원: 라틴어 migratio, migrare(옮기다)에서
 1. 데이터나 시스템을 옮기는 작업
 
-### miss anything | ˌmɪs ˈen.i.θɪŋ
+### miss anything | ˌmɪs ˈɛn.i.θɪŋ
 - 어원: miss(놓치다)+anything(무엇이든)의 결합
 1. 빠뜨리다
 
@@ -384,7 +384,7 @@
 - 어원: must(반드시)+have(가지다): 필수품
 1. 반드시 포함해야 하는 항목
 
-### mid-level | ˌmɪd ˈlev.əl
+### mid-level | ˌmɪd ˈlɛv.əl
 - 어원: mid(고대영어 midd)+level(라틴 libella 수준기) 결합
 1. 중간 경력의
 
@@ -396,7 +396,7 @@
 - 어원: 라틴어 manualis(손의)에서
 1. 자동이 아니라 사람이 직접 하는
 
-### monitoring | ˈmɑː.nə.t̬ɚ.ɪŋ
+### monitoring | ˈmɑ.nə.t̬ɚ.ɪŋ
 - 어원: monitor(라틴 monere 경고하다)+-ing
 1. 시스템 상태를 계속 지켜보는 일
 
@@ -404,23 +404,23 @@
 - 어원: make(고대 영어 macian) + time(고대 영어 tīma).
 1. 바쁜 중에도 시간을 내다
 
-### monthly review | ˈmʌnθ.li rɪˈvjuː
+### monthly review | ˈmʌnθ.li ɹɪˈvju
 - 어원: monthly(month+-ly)+review(프랑스어 revoir 다시 보다)
 1. 매달 진행 상황을 검토하는 자리
 
-### matrix | ˈmeɪ.trɪks
+### matrix | ˈmeɪ.tɹɪks
 - 어원: 라틴어 matrix(자궁·모체)에서, '행렬'의 뜻
 1. 상황별 담당과 절차를 표로 정리한 것
 
-### move into | ˈmuːv ˌɪn.tuː
+### move into | ˈmuv ˌɪn.tu
 - 어원: move(움직이다)+into(안으로)
 1. 새 집이나 사무실로 들어가 살다
 
-### misheard | ˌmɪsˈhɝːd
+### misheard | ˌmɪsˈhɝd
 - 어원: mis-(잘못)+hear(고대영어 hīeran)의 과거 heard 결합
 1. 잘못 들었다
 
-### mean | miːn
+### mean | min
 - 어원: 고대 영어 mǣnan(의도하다)에서 유래
 1. (말이) ~라는 뜻이다
 
@@ -428,7 +428,7 @@
 - 어원: 라틴어 miscere(섞다)에서
 1. 섞다
 
-### move up | ˈmuːv ʌp
+### move up | ˈmuv ʌp
 - 어원: move(라틴 movere)+up, '올리다·앞당기다'
 1. 일정을 앞당기다
 
@@ -440,11 +440,11 @@
 - 어원: 고대영어 gemynd(기억·마음)에서
 1. 꺼리다, 싫어하다
 
-### mention | ˈmen.ʃən
+### mention | ˈmɛn.ʃən
 - 어원: 라틴어 mentio(언급)에서, '언급하다'의 뜻
 1. 언급하다
 
-### main set | ˌmeɪn ˈset
+### main set | ˌmeɪn ˈsɛt
 - 어원: main(주요한)+set(세트)
 1. 공연의 주요 무대
 
@@ -452,7 +452,7 @@
 - 어원: main(고대영어 mægen)+point(라틴 punctum) 결합
 1. 핵심, 요점
 
-### margin of error | ˈmɑːr.dʒɪn əv ˈer.ɚ
+### margin of error | ˈmɑɹ.dʒɪn əv ˈɛɹ.ɚ
 - 어원: margin(여유)+of error(오차)의 결합
 1. 표본 조사 결과가 실제 값과 얼마나 다를 수 있는지 나타내는 범위
 
@@ -460,19 +460,19 @@
 - 어원: 라틴어 manu factus(손으로 만든)에서
 1. 공장에서 제품을 만드는 산업
 
-### misrepresent | ˌmɪs.rep.rɪˈzent
+### misrepresent | ˌmɪs.ɹɛp.ɹɪˈzɛnt
 - 어원: mis-(잘못)+represent(라틴 repraesentare)
 1. 상대 주장을 실제와 다르게 표현하다
 
-### medical | ˈmed.ɪ.kəl
+### medical | ˈmɛd.ɪ.kəl
 - 어원: 라틴어 medicus('의사').
 1. 건강이나 치료와 관련된
 
-### majority | məˈdʒɔːr.ə.t̬i
+### majority | məˈdʒɔɹ.ə.t̬i
 - 어원: 중세 라틴어 majoritas, major(더 큰)에서
 1. 전체의 절반을 넘는 다수
 
-### movement | ˈmuːv.mənt
+### movement | ˈmuv.mənt
 - 어원: move(움직이다)+-ment(명사형)의 결합
 1. 사람이나 사물이 움직이는 것
 
@@ -480,11 +480,11 @@
 - 어원: mix(섞다)+-ed, 라틴어 miscere
 1. 결과가 한쪽으로 모이지 않고 엇갈린
 
-### moderation | ˌmɑː.dəˈreɪ.ʃən
+### moderation | ˌmɑ.dəˈɹeɪ.ʃən
 - 어원: 라틴 moderatio(modus 한도)+프랑스어; '조절·관리'
 1. 게시물을 검토하고 관리하는 일
 
-### misleading | ˌmɪsˈliː.dɪŋ
+### misleading | ˌmɪsˈli.dɪŋ
 - 어원: mis-(잘못)+lead(이끌다)+-ing 파생
 1. 사람을 잘못 믿게 만드는
 
@@ -496,19 +496,19 @@
 - 어원: 라틴 mappa '천 조각'
 1. 항목을 하나하나 대응시켜 확인하다
 
-### measurable | ˈmeʒ.ɚ.ə.bəl
+### measurable | ˈmɛʒ.ɚ.ə.bəl
 - 어원: 라틴어 mensura('측정')에서.
 1. 수치로 확인할 수 있는
 
-### messy | ˈmes.i
+### messy | ˈmɛs.i
 - 어원: mess(프랑스어 mes 엉망)+-y(형용사) 결합
 1. 정리되지 않고 지저분한
 
-### main risk | ˌmeɪn ˈrɪsk
+### main risk | ˌmeɪn ˈɹɪsk
 - 어원: main(주요)+risk(위험)의 결합
 1. 가장 중요한 위험 요인
 
-### marketplace | ˈmɑːr.kɪt.pleɪs
+### marketplace | ˈmɑɹ.kɪt.pleɪs
 - 어원: market(시장)+place(장소)
 1. 여러 판매자가 참여하는 거래 장터
 
@@ -516,15 +516,15 @@
 - 어원: mis-(잘못)+match(고대영어 gemæcca 짝) 결합
 1. 서로 맞지 않는 불일치
 
-### mediate | ˈmiː.di.eɪt
+### mediate | ˈmi.di.eɪt
 - 어원: 라틴어 mediare(중재하다)에서 유래
 1. 양측 사이에서 합의를 이끌다
 
-### mediator | ˈmiː.di.eɪ.t̬ɚ
+### mediator | ˈmi.di.eɪ.t̬ɚ
 - 어원: 라틴어 mediare(중재하다)에서
 1. 갈등 당사자가 아닌 중재자
 
-### measured | ˈmeʒ.ɚd
+### measured | ˈmɛʒ.ɚd
 - 어원: measure(라틴 mensura)+-ed
 1. 실제로 측정된
 
@@ -536,7 +536,7 @@
 - 어원: 고대영어 manig, 게르만어 공통 조어에서
 1. 많은, 많은 수의
 
-### Mina | ˈmiːnə
+### Mina | ˈminə
 - 어원: 고유 이름, 어원 불확실
 1. 미나 (사람 이름)
 
@@ -582,7 +582,7 @@
 - 어원: main(고대영어 mægen)+-ly
 1. 주로, 대부분
 
-### meals | miːlz
+### meals | milz
 - 어원: 고대 영어 mǣl(때·식사)의 복수
 1. 식사, 끼니
 
@@ -594,7 +594,7 @@
 - 어원: marry(라틴 maritare)+-ed
 1. 결혼한
 
-### meantime | ˈmiːntaɪm
+### meantime | ˈmintaɪm
 - 어원: mean('중간') + time(고대 영어 tīma).
 1. (in the meantime) 그동안, 그사이
 
@@ -606,7 +606,7 @@
 - 어원: minute(분)+long(긴)의 결합
 1. 1분 길이의, 1분짜리
 
-### mushrooms | ˈmʌʃɹuːmz
+### mushrooms | ˈmʌʃɹumz
 - 어원: 고대 프랑스어 mousseron; 어원 불확실
 1. 버섯
 
@@ -615,7 +615,7 @@
 1. 주요한, 주된
 2. 중심의
 
-### Maybe | ˈmeɪbi
+### maybe | ˈmeɪbi
 - 어원: may(…일 수 있다)+be(있다)의 결합
 1. 아마, 어쩌면
 2. 어쩌면 (그럴 수도)
@@ -642,7 +642,7 @@
 - 어원: 중국어 美(아름다움)에서 온 이름, 어원 불확실
 1. 메이 (사람 이름)
 
-### Mistakes | mɪˈsteɪks
+### mistakes | mɪˈsteɪks
 - 어원: mis-(잘못)+take(잡다): 실수
 1. 실수, 잘못
 
@@ -651,7 +651,7 @@
 1. 관리, 경영
 2. 경영진
 
-### margin | ˈmɑrdʒɪn
+### margin | ˈmɑɹdʒɪn
 - 어원: 라틴어 margo(가장자리)에서 유래
 1. 이윤, 마진
 2. 여유, 차이
@@ -664,15 +664,15 @@
 - 어원: 프랑스어 masque, 이탈리아어 maschera, 어원 불확실
 1. 마스크, 가면
 
-### Measurement | ˈmɛʒɚmənt
+### measurement | ˈmɛʒɚmənt
 - 어원: 라틴어 mensura('측정')에서.
 1. 측정, 측정치
 
-### Mid-size | ˈmɪdˌsaɪz
+### mid-size | ˈmɪdˌsaɪz
 - 어원: mid(고대영어 midd 중간)+size(프랑스어 sise) 결합, 중형
 1. 중형의, 중간 규모의
 
-### misread | ˌmɪsˈrɛd
+### misread | ˌmɪsˈɹɛd
 - 어원: mis(잘못)+read(읽다)의 결합
 1. 잘못 읽다, 오해하다
 
@@ -712,16 +712,16 @@
 - 어원: mis(잘못)+take(잡다)의 결합, 고대 노르드어
 1. 실수, 잘못
 
-### mark | mɑrk
+### mark | mɑɹk
 - 어원: 고대 영어 mearc(경계, 표시)
 1. 표시하다, 기록하다
 2. 지점, 기준
 
-### marked | mɑrkt
+### marked | mɑɹkt
 - 어원: mark(고대영어 mearc 경계·표시)+-ed
 1. 표시된, 기록된
 
-### migrate | ˈmaɪɡreɪt
+### migrate | ˈmaɪɡɹeɪt
 - 어원: 라틴어 migrare(옮겨가다)에서 유래
 1. 이전하다, 옮기다
 
@@ -729,7 +729,7 @@
 - 어원: manage(손으로 다루다)+-er 소유격
 1. 관리자의, 매니저의
 
-### materials | məˈtɪriəlz
+### materials | məˈtɪɹiəlz
 - 어원: 라틴 materialis, materia(재료)+-s
 1. 자료, 교재
 2. 재료
@@ -805,3 +805,4 @@
 - 어원: 라틴어 motio(movere '움직이다').
 1. 동의, 발의
 2. 움직임
+

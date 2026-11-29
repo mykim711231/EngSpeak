@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — W
 
-단어 수: 155
+단어 수: 153
 
 ### was | wʌz
 - 어원: 고대 영어 wæs(be의 과거형)에서 유래
@@ -114,15 +114,7 @@
 - 어원: we(우리)+have(있다)의 축약
 1. 우리는 ~했다 (we have)
 
-### we’ve | wiv
-- 어원: we(고대영어 wē)+have(고대영어 habban)의 축약
-1. 우리는 ~했다 (we have)
-
 ### won't | woʊnt
-- 어원: will not의 축약형
-1. ~하지 않을 것이다 (will not)
-
-### won’t | woʊnt
 - 어원: will not의 축약형
 1. ~하지 않을 것이다 (will not)
 
@@ -134,23 +126,23 @@
 - 어원: what did 또는 what would의 축약.
 1. 무엇을 ~했나 (what did/would)
 
-### what size | wɑːt saɪz
+### what size | wɑt saɪz
 - 어원: what(무엇)+size(프랑스어 sise) 결합, 무슨 사이즈
 1. 어떤 크기, 어느 사이즈
 
-### with an M | wɪð ən em
+### with an M | wɪð ən ɛm
 - 어원: with(함께)+an M(엠 자)의 결합
 1. 이름이나 철자를 설명할 때 ‘M으로 시작하는’
 
-### where | wer
+### where | wɛɹ
 - 어원: 고대 영어 hwǣr(어디)에서 유래
 1. 어디에, 어디에서
 
-### work as | wɝːk æz
+### work as | wɝk æz
 - 어원: work(고대영어 weorc)+as(고대영어 eallswā) 결합
 1. 특정 직업이나 역할로 일하다
 
-### work from home | wɝːk frəm hoʊm
+### work from home | wɝk fɹəm hoʊm
 - 어원: work(일하다)+from home(집에서)의 결합
 1. 집에서 일하다, 재택근무 하다
 
@@ -158,11 +150,11 @@
 - 어원: wake(고대영어 wacan 깨다)+up
 1. 잠에서 깨거나 일어나다
 
-### what day | wɑːt deɪ
+### what day | wɑt deɪ
 - 어원: what(고대 영어 hwæt)+day(고대 영어 dæg)
 1. 여기서는 무슨 요일인지 묻는 말
 
-### what time | wɑːt taɪm
+### what time | wɑt taɪm
 - 어원: what(고대 영어 hwæt) + time(고대 영어 tīma).
 1. 몇 시
 
@@ -170,27 +162,27 @@
 - 어원: wind(고대영어 wind 바람)+-y(형용사) 결합
 1. 바람이 부는
 
-### warmer | ˈwɔːr.mɚ
+### warmer | ˈwɔɹ.mɚ
 - 어원: warm(따뜻한)+-er(비교급)의 결합
 1. 비교 대상보다 더 따뜻한
 
-### what's up | wɑːts ʌp
+### what's up | wɑts ʌp
 - 어원: what(무엇)+is+up(위): 안부 인사
 1. 여기서는 시간을 묻는 이유를 되묻는 ‘무슨 일이에요?’
 
-### works for you | wɝːks fɚ juː
+### works for you | wɝks fɚ ju
 - 어원: work(고대영어 weorc)+for(고대영어 for)+you 결합
 1. 그 시간이 상대에게 괜찮다
 
-### works for me | wɝːks fɚ miː
+### works for me | wɝks fɚ mi
 - 어원: work(효과 있다)+for me(나에게)의 결합
 1. 나는 그 시간이 괜찮다
 
-### without me | wɪˈðaʊt miː
+### without me | wɪˈðaʊt mi
 - 어원: with(함께)+out(밖)+me(나) 나 없이
 1. 나 없이, 나를 기다리지 않고
 
-### what kind | wɑːt kaɪnd
+### what kind | wɑt kaɪnd
 - 어원: what(고대 영어 hwæt)+kind(고대 영어 cynd 본성)
 1. 어떤 종류
 
@@ -206,11 +198,11 @@
 - 어원: with(함께)+out(밖에)의 결합, 고대 영어
 1. ~을 빼고
 
-### went through | went θruː
+### went through | wɛnt θɹu
 - 어원: go의 과거 went + through(통과)
 1. 주문이 제대로 전달됐다
 
-### wrong order | rɑːŋ ˈɔːr.dɚ
+### wrong order | ɹɑŋ ˈɔɹ.dɚ
 - 어원: wrong(고대 노르드어 rangr 비뚤어진)+order(라틴 ordo) 결합
 1. 주문한 내용과 다른 음식이나 음료
 
@@ -238,23 +230,23 @@
 - 어원: 고대 영어 wiht(무게)에서 유래
 1. 제품의 무게
 
-### warranty | ˈwɔːr.ən.t̬i
+### warranty | ˈwɔɹ.ən.t̬i
 - 어원: 고대 프랑스어 warantie ← garantir(보증)
 1. 정해진 조건에 따라 수리나 교체 등을 해 주는 제품 보증
 
-### warranty details | ˈwɔːr.ən.t̬i ˈdiː.teɪlz
+### warranty details | ˈwɔɹ.ən.t̬i ˈdi.teɪlz
 - 어원: warranty(프랑스어 garantie)+detail(프랑스어 détail) 결합
 1. 보증의 기간과 포함 범위 등 세부 내용
 
-### where to | wer tuː
+### where to | wɛɹ tu
 - 어원: where(어디)+to(~로)의 결합
 1. 기사나 운전자가 ‘어디로 가세요?’라고 묻는 말
 
-### west entrance | west ˈen.trəns
+### west entrance | wɛst ˈɛn.tɹəns
 - 어원: west(서쪽)+entrance(라틴어 intrare 들어감)
 1. 건물 서쪽에 있는 입구
 
-### window seat | ˈwɪn.doʊ siːt
+### window seat | ˈwɪn.doʊ sit
 - 어원: window(고대 노르스어 vindauga 바람눈)+seat(좌석)
 1. 창문 옆 자리
 
@@ -262,51 +254,51 @@
 - 어원: weight(고대 영어 gewiht '무게') + limit(라틴어 limes).
 1. 허용되는 무게 제한
 
-### wave you through | weɪv juː θruː
+### wave you through | weɪv ju θɹu
 - 어원: wave(고대영어 wafian 흔들다)+through(통과) 결합
 1. 통과하라고 손짓으로 알려 주다
 
-### water | ˈwɑː.t̬ɚ
+### water | ˈwɑ.t̬ɚ
 - 어원: 고대 영어 wæter(물)에서 유래
 1. 마실 물
 
-### waterfront | ˈwɑː.t̬ɚ.frʌnt
+### waterfront | ˈwɑ.t̬ɚ.fɹʌnt
 - 어원: water(물)+front(앞): 물가
 1. 강이나 바다를 끼고 있는 지역
 
-### within walking distance | wɪˈðɪn ˈwɔː.kɪŋ ˈdɪs.təns
+### within walking distance | wɪˈðɪn ˈwɔ.kɪŋ ˈdɪs.təns
 - 어원: within(고대영어 wiðinnan)+walk(wealcan)+distance 결합
 1. 걸어서 갈 만한 거리 안에 있는
 
-### walking tour | ˈwɔː.kɪŋ tʊr
+### walking tour | ˈwɔ.kɪŋ tʊɹ
 - 어원: walking(걷기)+tour(여행)의 결합
 1. 걸어 다니며 안내를 받는 도보 투어
 
-### work for you | wɝːk fɚ juː
+### work for you | wɝk fɚ ju
 - 어원: work(고대영어 weorc 일)+for+you
 1. 상대의 일정에 괜찮다
 
-### walkthrough | ˈwɑːk.θruː
+### walkthrough | ˈwɑk.θɹu
 - 어원: walk(고대 영어 wealcan)+through(고대 영어 þurh)
 1. 입주 전에 집 안을 직접 돌아보며 점검하는 일
 
-### water valve | ˈwɑː.t̬ɚ vælv
+### water valve | ˈwɑ.t̬ɚ vælv
 - 어원: water(고대 영어 wæter) + valve(라틴어 valva '문짝').
 1. 수도관의 물 흐름을 잠그는 밸브
 
-### worse | wɝːs
+### worse | wɝs
 - 어원: 고대영어 wiersa, bad의 비교급에서
 1. 상태가 더 나빠진
 
-### wrap up | ˌræp ˈʌp
+### wrap up | ˌɹæp ˈʌp
 - 어원: wrap(싸다)+up(완전히)의 결합, '마무리하다'
 1. 하던 일이나 모임을 마무리하다
 
-### walk someone through | ˌwɔːk ˈsʌm.wʌn ˈθruː
+### walk someone through | ˌwɔk ˈsʌm.wʌn ˈθɹu
 - 어원: walk(걷다)+someone(누군가)+through(통해)
 1. 누군가에게 일을 하나씩 설명하며 알려 주다
 
-### workshop | ˈwɝːk.ʃɑːp
+### workshop | ˈwɝk.ʃɑp
 - 어원: work(고대영어 weorc)+shop(고대영어 sceoppa) 결합
 1. 특정 기술을 배우는 짧은 수업
 
@@ -314,7 +306,7 @@
 - 어원: 고대 영어 hāl(온전한)에서 유래
 1. 전체의, 모두의
 
-### worth it | ˌwɝːθ ˈɪt
+### worth it | ˌwɝθ ˈɪt
 - 어원: worth(고대영어 weorþ 가치)+it
 1. 힘든 만큼 가치가 있다
 
@@ -322,27 +314,27 @@
 - 어원: wipe(고대 영어 wīpian)+out, '완전히 지침'
 1. 기운이 다 빠질 만큼 지친
 
-### wrong call | ˌrɔːŋ ˈkɔːl
+### wrong call | ˌɹɔŋ ˈkɔl
 - 어원: wrong(고대 노르드어 rangr) + call(고대 노르드어 kalla '부르다').
 1. 내린 판단이 틀린 것
 
-### welcome to the team | ˈwel.kəm tə ðə tiːm
+### welcome to the team | ˈwɛl.kəm tə ðə tim
 - 어원: welcome(고대영어 wilcuma 기꺼운 손님)+team(무리) 결합
 1. 새 팀원을 맞이하는 말인 ‘팀에 오신 걸 환영해요’
 
-### will do | wɪl duː
+### will do | wɪl du
 - 어원: will(할 것이다)+do(하다)의 결합
 1. 부탁이나 지시를 듣고 ‘그렇게 할게요’
 
-### welcome materials | ˈwel.kəm məˈtɪr.i.əlz
+### welcome materials | ˈwɛl.kəm məˈtɪɹ.i.əlz
 - 어원: welcome(환영)+materials(자료)
 1. 새 고객이나 팀원에게 처음 건네는 안내 자료
 
-### workload | ˈwɝːk.loʊd
+### workload | ˈwɝk.loʊd
 - 어원: work(고대영어 weorc)+load(고대영어 lād 길·짐) 결합
 1. 한 사람이 맡고 있는 업무의 양
 
-### walk through | ˈwɔːk θruː
+### walk through | ˈwɔk θɹu
 - 어원: walk(걷다)+through(통과)의 구동사
 1. 절차나 내용을 하나씩 설명해 주다
 
@@ -350,47 +342,47 @@
 - 어원: 고대 노르드어 vindauga(바람 눈)에서
 1. 어떤 일을 할 수 있도록 정해진 시간
 
-### weekly update | ˈwiː.kli ˈʌp.deɪt
+### weekly update | ˈwi.kli ˈʌp.deɪt
 - 어원: week(고대 영어 wice)+-ly; update(up+date)
 1. 매주 하는 짧은 진행 보고
 
-### weekly active users | ˈwiː.kli ˈæk.tɪv ˈjuː.zɚz
+### weekly active users | ˈwi.kli ˈæk.tɪv ˈju.zɚz
 - 어원: weekly(고대 영어 wice '주') + active(라틴어 agere) + users.
 1. 일주일에 한 번 이상 사용한 사용자
 
-### workable | ˈwɝː.kə.bəl
+### workable | ˈwɝ.kə.bəl
 - 어원: work(고대영어 weorc)+-able(가능) 결합
 1. 실제로 실행할 수 있는
 
-### wording | ˈwɝː.dɪŋ
+### wording | ˈwɝ.dɪŋ
 - 어원: word(말)+-ing(명사형)의 결합
 1. 문장을 이루는 구체적인 단어 선택
 
-### workstream | ˈwɝːk.striːm
+### workstream | ˈwɝk.stɹim
 - 어원: work(일)+stream(흐름): 업무 흐름
 1. 프로젝트 안에서 따로 관리하는 작업 묶음
 
-### workaround | ˈwɝːk.ə.raʊnd
+### workaround | ˈwɝk.ə.ɹaʊnd
 - 어원: work(고대영어 weorc)+around(고대영어 onbūtan) 결합
 1. 정식 수정 전에 임시로 쓰는 우회 방법
 
-### wanna | ˈwɑː.nə
+### wanna | ˈwɑ.nə
 - 어원: want to의 구어 축약형
 1. `want to`의 구어 축약
 
-### walk | wɔːk
+### walk | wɔk
 - 어원: 고대 영어 wealcan(굴리다, 걷다)에서
 1. 걸어가다, 도보 거리
 
-### worrying | ˈwɝː.i.ɪŋ
+### worrying | ˈwɝ.i.ɪŋ
 - 어원: worry(고대 영어 wyrgan 목졸라 죽이다)+-ing
 1. 걱정되는
 
-### weird | wɪrd
+### weird | wɪɹd
 - 어원: 고대 영어 wyrd('운명')에서.
 1. 이상한
 
-### what's the word | ˌwʌts ðə ˈwɝːd
+### what's the word | ˌwʌts ðə ˈwɝd
 - 어원: what+the+word(고대영어 word 말) 결합, 소식이 뭐야
 1. 뭐라고 하지, 그 단어가 뭐더라
 
@@ -398,19 +390,19 @@
 - 어원: wonder(궁금해하다)+-ing(진행형)의 결합
 1. 궁금해하는, 혹시 ~할까 생각하는
 
-### where things stand | ˌwer θɪŋz ˈstænd
+### where things stand | ˌwɛɹ θɪŋz ˈstænd
 - 어원: where(어디)+things(일들)+stand(서다)
 1. 일이 현재 어떤 상태인지
 
-### what I'm trying to say | ˌwʌt aɪm ˈtraɪ.ɪŋ tə seɪ
+### what I'm trying to say | ˌwʌt aɪm ˈtɹaɪ.ɪŋ tə seɪ
 - 어원: what(고대영어 hwæt)+try(프랑스어 trier)+say(secgan) 결합
 1. 내가 말하려는 것은
 
-### wallet | ˈwɑː.lɪt
+### wallet | ˈwɑ.lɪt
 - 어원: 중세 영어 walet(가방)에서 유래
 1. 지갑
 
-### worried | ˈwɝː.id
+### worried | ˈwɝ.id
 - 어원: worry(고대영어 wyrgan 목졸라 죽이다)에서
 1. 걱정되는
 
@@ -426,11 +418,11 @@
 - 어원: 라틴어 vastus(텅 빈) → 고대 프랑스어 wast에서
 1. 쓸모없이 버려지는 물질
 
-### warm-up | ˈwɔːrm.ʌp
+### warm-up | ˈwɔɹm.ʌp
 - 어원: warm(따뜻하게)+up(위로)의 결합, '준비 운동'
 1. 본론 전에 분위기를 푸는 도입 질문
 
-### weekend | ˈwiːkɛnd
+### weekend | ˈwikɛnd
 - 어원: week(주)+end(끝)의 결합
 1. 주말
 
@@ -468,7 +460,7 @@
 1. 이겼다
 2. (win의 과거)
 
-### Weekends | ˈwiːkɛndz
+### weekends | ˈwikɛndz
 - 어원: weekend(주말)+-s
 1. 주말(마다)
 
@@ -476,7 +468,7 @@
 - 어원: 라틴 vinum→고대영어 wīn
 1. 와인, 포도주
 
-### weakens | ˈwiːkənz
+### weakens | ˈwikənz
 - 어원: weaken(약해지다, weak+-en)의 3인칭
 1. 약해지다, 약화시키다
 
@@ -535,7 +527,7 @@
 1. 이기다, 승리하다
 2. (선택에서) 낫다
 
-### Watch | wɑtʃ
+### watch | wɑtʃ
 - 어원: 고대 영어 wæccan(깨어 있다)에서
 1. 지켜보다, 보다
 
@@ -607,17 +599,17 @@
 - 어원: 고대 영어 Wōdnesdæg ← Woden(신)+day
 1. 수요일
 
-### written | ˈrɪtən
+### written | ˈɹɪtən
 - 어원: write(고대영어 wrītan 새기다)의 과거분사
 1. 서면의, 문서로 된
 2. 쓰인
 
-### write | raɪt
+### write | ɹaɪt
 - 어원: 고대 영어 wrītan(새기다)에서 유래
 1. 쓰다, 적다
 2. 작성하다
 
-### Welcome | ˈwɛlkəm
+### welcome | ˈwɛlkəm
 - 어원: well(잘)+come(오다) 잘 오셨습니다
 1. 환영합니다, 어서 오세요
 
@@ -633,11 +625,11 @@
 - 어원: 고대영어 wæt, 게르만어 공통 조어에서
 1. 젖은, 물기 있는
 
-### Whoever | huˈɛvɚ
+### whoever | huˈɛvɚ
 - 어원: who(누구)+ever(든지)의 결합
 1. 누구든지, ~하는 사람은 누구나
 
-### warehousing | ˈwɛrhaʊzɪŋ
+### warehousing | ˈwɛɹhaʊzɪŋ
 - 어원: warehouse(창고)+-ing; ware(물품)+house
 1. 창고 보관, 물류 보관
 
@@ -649,14 +641,15 @@
 - 어원: 고대 영어 wierrest(가장 나쁜)에서 유래
 1. 최악의, 가장 나쁜
 
-### wear | wɛr
+### wear | wɛɹ
 - 어원: 고대 영어 werian(입다)에서
 1. 착용하다, 입다
 
-### whereas | wɛrˈæz
+### whereas | wɛɹˈæz
 - 어원: where(고대 영어 hwǣr)+as(고대 영어 ealswā)
 1. 반면에, …인 데 반해
 
 ### world | wɝld
 - 어원: 고대 영어 weorold(wer '사람'+eald '세월').
 1. 세상, 세계
+

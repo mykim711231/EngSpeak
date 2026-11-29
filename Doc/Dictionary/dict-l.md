@@ -53,7 +53,7 @@
 - 출처: common-words
 1. 나중에
 
-### landmarks | ˈlændmɑrks
+### landmarks | ˈlændmɑɹks
 - 어원: land(고대 영어 land) + mark(고대 영어 mearc '경계').
 1. 명소, 주요 지표
 
@@ -73,7 +73,7 @@
 - 어원: 고대영어 lǣnan(빌려주다)의 과거·과거분사
 1. 빌려주었다 (lend의 과거·과거분사)
 
-### large | lɑːrdʒ
+### large | lɑɹdʒ
 - 어원: 라틴어 largus(넉넉한)에서 프랑스어 거쳐 유래
 1. 큰 사이즈
 
@@ -85,7 +85,7 @@
 - 어원: 고대 영어 libban '살다', 게르만어 기원
 1. 어느 곳에 살다
 
-### last year | læst jɪr
+### last year | læst jɪɹ
 - 어원: last(고대 영어 latost '가장 늦은') + year(고대 영어 gēar).
 1. 작년에
 
@@ -97,11 +97,11 @@
 - 어원: listen(듣다)+to(에)의 결합
 1. 귀 기울여 ~을 듣다
 
-### leave home | liːv hoʊm
+### leave home | liv hoʊm
 - 어원: leave(떠나다)+home(집)
 1. 집에서 나오다
 
-### lunch break | ˈlʌntʃ ˌbreɪk
+### lunch break | ˈlʌntʃ ˌbɹeɪk
 - 어원: lunch(16세기 luncheon 준말, 어원 불확실)+break 결합
 1. 점심을 먹거나 쉬는 시간
 
@@ -117,31 +117,31 @@
 - 어원: look(고대 영어 lōcian)+same(고대 노르스어 samr)
 1. 겉모양이 똑같아 보이다
 
-### last part | læst pɑːrt
+### last part | læst pɑɹt
 - 어원: last(고대 영어 latost) + part(라틴어 pars).
 1. 들은 말의 마지막 부분
 
-### leave a message | liːv ə ˈmes.ɪdʒ
+### leave a message | liv ə ˈmɛs.ɪdʒ
 - 어원: leave(고대영어 læfan 남기다)+message(라틴어 mittere 보내다)
 1. 메시지를 남기다
 
-### large drink | lɑːrdʒ drɪŋk
+### large drink | lɑɹdʒ dɹɪŋk
 - 어원: large(큰)+drink(음료)의 결합
 1. 큰 사이즈의 음료
 
-### leave soon | liːv suːn
+### leave soon | liv sun
 - 어원: leave(떠나다)+soon(곧)
 1. 곧 나가야 하다
 
-### leftovers | ˈleftˌoʊ.vɚz
+### leftovers | ˈlɛftˌoʊ.vɚz
 - 어원: leave(고대영어 lǣfan)+over(고대영어 ofer)+-s 결합
 1. 먹고 남은 음식
 
-### larger size | ˈlɑːr.dʒɚ saɪz
+### larger size | ˈlɑɹ.dʒɚ saɪz
 - 어원: large(큰)+-er 비교급+size(크기)의 결합
 1. 더 큰 사이즈
 
-### loose | luːs
+### loose | lus
 - 어원: 고대 노르드어 lauss(풀린)에서
 1. 몸에 달라붙지 않고 넉넉한
 
@@ -161,7 +161,7 @@
 - 어원: 라틴어 locatio(배치)에서, locus(장소) 파생
 1. 여러 지점 중 하나의 매장
 
-### library | ˈlaɪ.brer.i
+### library | ˈlaɪ.bɹɛɹ.i
 - 어원: 라틴어 librarium ← liber(책)
 1. 도서관
 
@@ -169,11 +169,11 @@
 - 어원: license(라틴 licentia 허가)+plate(프랑스어 plat) 결합
 1. 차량 번호판
 
-### later train | ˈleɪ.t̬ɚ treɪn
+### later train | ˈleɪ.t̬ɚ tɹeɪn
 - 어원: later(더 늦은)+train(기차)의 결합
 1. 출발 시각이 더 늦은 열차
 
-### lost | lɑːst
+### lost | lɑst
 - 어원: lose(고대영어 losian 잃다) 과거분사
 1. 어디로 가야 하는지 몰라 길을 잃은
 
@@ -185,27 +185,27 @@
 - 어원: 고대 영어 liste('띠, 명단').
 1. 여러 항목을 적은 목록
 
-### left | left
+### left | lɛft
 - 어원: 고대영어 left(약한), lyft(약함)에서
 1. 왼쪽
 
-### longer | ˈlɑːŋ.ɡɚ
+### longer | ˈlɑŋ.ɡɚ
 - 어원: long(긴)의 비교급, 고대 영어 lengra에서
 1. 길이가 더 긴
 
-### length | leŋθ
+### length | lɛŋθ
 - 어원: 고대 영어 lengþu ← lang(긴)
 1. 머리카락을 남기거나 자를 길이
 
-### library card | ˈlaɪ.brer.i kɑːrd
+### library card | ˈlaɪ.bɹɛɹ.i kɑɹd
 - 어원: library(라틴 liber 책)+card(그리스 khartēs) 결합
 1. 도서관에서 대출할 때 쓰는 회원증
 
-### left sleeve | left sliːv
+### left sleeve | lɛft sliv
 - 어원: left(왼쪽)+sleeve(소매)의 결합
 1. 옷의 왼쪽 소매
 
-### lost and found | lɑːst ən faʊnd
+### lost and found | lɑst ən faʊnd
 - 어원: lost(잃은)+found(찾은) 분실물 보관
 1. 발견한 물건을 모아 주인에게 돌려주는 곳
 
@@ -213,11 +213,11 @@
 - 어원: look(보다)+like(고대 영어 gelīc 같은)
 1. 겉으로 어떻게 생겼는지
 
-### last see | læst siː
+### last see | læst si
 - 어원: last(고대 영어 latost) + see(고대 영어 sēon).
 1. 마지막으로 목격하다
 
-### lobby | ˈlɑː.bi
+### lobby | ˈlɑ.bi
 - 어원: 중세 라틴어 lobia(회랑·현관)에서
 1. 건물 안의 현관 홀인 로비
 
@@ -233,7 +233,7 @@
 - 어원: 고대영어 lane(좁은 길); 라틴에서 온 게르만어
 1. 줄을 서서 통과하는 검색 통로
 
-### leave it in | liːv ɪt ɪn
+### leave it in | liv ɪt ɪn
 - 어원: leave(두다)+it+in(안에)의 결합
 1. 안에 들어 있는 물건을 그대로 두다
 
@@ -241,23 +241,23 @@
 - 어원: last(마지막)+shuttle(직조 북→왕복차)
 1. 그날의 마지막 셔틀
 
-### long drive | lɑːŋ draɪv
+### long drive | lɑŋ dɹaɪv
 - 어원: long(고대 영어 lang)+drive(고대 영어 drīfan)
 1. 차로 오랜 시간이 걸리는 이동
 
-### late checkout | leɪt ˈtʃek.aʊt
+### late checkout | leɪt ˈtʃɛk.aʊt
 - 어원: late(고대 영어 læt) + checkout(check+out).
 1. 원래 시각보다 늦게 객실을 비우는 것
 
-### leave my bags | liːv maɪ bæɡz
+### leave my bags | liv maɪ bæɡz
 - 어원: leave(남기다)+my+bag(고대 노르드어 baggi 자루) 결합
 1. 가방을 한 곳에 두거나 맡기다
 
-### last entry | læst ˈen.tri
+### last entry | læst ˈɛn.tɹi
 - 어원: last(마지막)+entry(입장)의 결합
 1. 손님이 마지막으로 들어갈 수 있는 시각
 
-### last saw | læst sɔː
+### last saw | læst sɔ
 - 어원: last(마지막)+saw(see의 과거)
 1. 마지막으로 봤다
 
@@ -265,39 +265,39 @@
 - 어원: list(고대영어 liste 가장자리→목록)+-ing
 1. 임대 사이트에 올라온 매물 정보
 
-### lease | liːs
+### lease | lis
 - 어원: 프랑스어 laissier(맡기다)에서 유래
 1. 집을 빌리는 기간과 조건을 정한 계약
 
-### landlord | ˈlænd.lɔːrd
+### landlord | ˈlænd.lɔɹd
 - 어원: land(땅)+lord(고대영어 hlāford 주인)
 1. 집을 빌려주는 집주인
 
-### lease terms | liːs tɝːmz
+### lease terms | lis tɝmz
 - 어원: lease(프랑스어 laissier 놓아주다)+term(라틴 terminus)
 1. 계약 기간, 요금, 갱신 조건 같은 계약 내용
 
-### leak | liːk
+### leak | lik
 - 어원: 중세 네덜란드어 lekken('새다') 설.
 1. 물이나 기체가 틈으로 새다
 
-### lock | lɑːk
+### lock | lɑk
 - 어원: 고대영어 loc(빗장)에서
 1. 문을 잠그는 장치
 
-### lockbox | ˈlɑːk.bɑːks
+### lockbox | ˈlɑk.bɑks
 - 어원: lock(잠금)+box(상자)의 결합
 1. 열쇠를 넣어 두고 비밀번호로 여는 상자
 
-### late fee | leɪt fiː
+### late fee | leɪt fi
 - 어원: late(늦은)+fee(요금)
 1. 납부 기한을 넘겨 추가로 내는 돈
 
-### laundry room | ˈlɔːn.dri ruːm
+### laundry room | ˈlɔn.dɹi ɹum
 - 어원: laundry(프랑스어 lavanderie, 라틴 lavare)+room 결합
 1. 입주민이 함께 쓰는 세탁 공간
 
-### laundry card | ˈlɔːn.dri kɑːrd
+### laundry card | ˈlɔn.dɹi kɑɹd
 - 어원: laundry(세탁)+card(카드)의 결합
 1. 세탁기와 건조기를 작동시키는 충전 카드
 
@@ -309,23 +309,23 @@
 - 어원: 라틴 licentia, licere(허락되다)에서
 1. 정해진 영업이나 활동을 허가하는 증서
 
-### laundry | ˈlɔːn.dri
+### laundry | ˈlɔn.dɹi
 - 어원: 프랑스어 lavanderie(라틴어 lavare '씻다').
 1. 빨래나 빨래하는 일
 
-### lens | lenz
+### lens | lɛnz
 - 어원: 라틴어 lens(렌즈콩)에서, 모양이 비슷해
 1. 카메라에 끼우는 렌즈
 
-### layoff | ˈleɪ.ɑːf
+### layoff | ˈleɪ.ɑf
 - 어원: lay(놓다)+off(떼어)의 결합, '해고'의 뜻
 1. 회사 사정으로 직원을 내보내는 일
 
-### lead | liːd
+### lead | lid
 - 어원: 고대 영어 lædan(이끌다)에서 유래
 1. 팀이나 일을 이끌다
 
-### leave out | ˌliːv ˈaʊt
+### leave out | ˌliv ˈaʊt
 - 어원: leave(고대영어 lǣfan)+out(고대영어 ūt) 결합
 1. 함께할 사람에서 빼다
 
@@ -333,11 +333,11 @@
 - 어원: last(마지막)+minute(분)의 결합
 1. 일이 일어나기 직전의 마지막 순간
 
-### let down | ˌlet ˈdaʊn
+### let down | ˌlɛt ˈdaʊn
 - 어원: let(두다)+down(아래) 실망시키다
 1. 기대를 저버려 실망시키다
 
-### let me know | ˌlet mi ˈnoʊ
+### let me know | ˌlɛt mi ˈnoʊ
 - 어원: let(고대 영어 lǣtan)+know(고대 영어 cnāwan)
 1. 결정이나 소식을 알려 주다
 
@@ -345,23 +345,23 @@
 - 어원: life(고대 영어 līf) + saver(라틴어 salvare '구하다').
 1. 큰 도움을 준 사람을 고맙게 부르는 말
 
-### least I can do | ˌliːst aɪ kən ˈduː
+### least I can do | ˌlist aɪ kən ˈdu
 - 어원: least(고대영어 læst 최소)+can+do 결합
 1. 그 정도는 당연히 해야 하는 최소한의 일
 
-### long distance | ˌlɔːŋ ˈdɪs.təns
+### long distance | ˌlɔŋ ˈdɪs.təns
 - 어원: long(긴)+distance(거리)의 결합
 1. 멀리 떨어져 있는 관계나 거리
 
-### looking forward to | ˈlʊk.ɪŋ ˈfɔːr.wɚd tə
+### looking forward to | ˈlʊk.ɪŋ ˈfɔɹ.wɚd tə
 - 어원: look(보다)+forward(앞으로)+to
 1. 앞으로 할 일을 기대하다
 
-### login | ˈlɑːɡ.ɪn
+### login | ˈlɑɡ.ɪn
 - 어원: log(중세 영어 logge 통나무)+in; 항해 일지에서
 1. 시스템에 들어가기 위해 아이디와 비밀번호를 입력하는 일
 
-### legal | ˈliː.ɡəl
+### legal | ˈli.ɡəl
 - 어원: 라틴어 legalis(법의)에서 유래
 1. 계약과 규정을 검토하는 법무 부서
 
@@ -369,31 +369,31 @@
 - 어원: 고대 노르드어 hlekkr(사슬 고리)에서
 1. 파일이나 폴더로 이동하는 인터넷 주소
 
-### launch date | lɔːntʃ deɪt
+### launch date | lɔntʃ deɪt
 - 어원: launch(프랑스어 lancier 던지다)+date(라틴 data)
 1. 제품이나 서비스를 시작하는 날짜
 
-### logs | lɔːɡz
+### logs | lɔɡz
 - 어원: 중세 영어 logge('통나무')에서 '기록'.
 1. 시스템 작동 기록을 남긴 자료
 
-### launch plan | ˈlɔːntʃ plæn
+### launch plan | ˈlɔntʃ plæn
 - 어원: launch(프랑스어 lancier 던지다)+plan(라틴어 planus 평평한)
 1. 제품이나 서비스를 시작하기 위한 계획
 
-### land well | ˌlænd ˈwel
+### land well | ˌlænd ˈwɛl
 - 어원: land(착지하다)+well(잘)의 결합
 1. 말이나 발표가 상대에게 잘 전달되다
 
-### launch | lɔːntʃ
+### launch | lɔntʃ
 - 어원: 고대 프랑스어 lancher ← 라틴어 lancea(창)
 1. 제품이나 시스템을 정식으로 시작하다
 
-### limited launch | ˈlɪm.ə.t̬ɪd lɔːntʃ
+### limited launch | ˈlɪm.ə.t̬ɪd lɔntʃ
 - 어원: limit(라틴 limes 경계)+-ed, launch(프랑스어 lancier) 결합
 1. 일부 사용자에게만 먼저 출시하는 것
 
-### legal review | ˈliː.ɡəl rɪˈvjuː
+### legal review | ˈli.ɡəl ɹɪˈvju
 - 어원: legal(법적)+review(검토)의 결합
 1. 법무 담당자가 내용을 검토하는 절차
 
@@ -401,7 +401,7 @@
 - 어원: land(땅)+-ing+page(라틴어 pagina 쪽)
 1. 광고나 검색을 통해 방문자가 처음 보는 페이지
 
-### limited to | ˈlɪm.ə.t̬ɪd tuː
+### limited to | ˈlɪm.ə.t̬ɪd tu
 - 어원: limit(라틴 limes 경계)+-ed
 1. 특정 범위에만 국한된
 
@@ -409,15 +409,15 @@
 - 어원: likely(고대 노르드어 líkligr) + -hood.
 1. 어떤 일이 일어날 가능성
 
-### leadership meeting | ˈliː.dɚ.ʃɪp ˈmiː.t̬ɪŋ
+### leadership meeting | ˈli.dɚ.ʃɪp ˈmi.t̬ɪŋ
 - 어원: leadership(lead+-ship)+meeting(고대영어 metan 만나다)
 1. 경영진이 참석하는 회의
 
-### legal team | ˈliː.ɡəl tiːm
+### legal team | ˈli.ɡəl tim
 - 어원: legal(법무)+team(팀)의 결합
 1. 계약과 법률 문제를 검토하는 부서
 
-### locked | lɑːkt
+### locked | lɑkt
 - 어원: lock(잠그다)+-ed, 고대 영어 loc
 1. 더 이상 바꾸지 않기로 확정된
 
@@ -425,23 +425,23 @@
 - 어원: 라틴 limes(경계, 길)→프랑스어 limite
 1. 넘을 수 없는 범위
 
-### log | lɑːɡ
+### log | lɑɡ
 - 어원: 중세 영어 logge(통나무)에서 기록 뜻 파생
 1. 처리를 위해 기록하다
 
-### level | ˈlev.əl
+### level | ˈlɛv.əl
 - 어원: 라틴어 libella(수준기)에서
 1. 서비스나 계약의 단계
 
-### lesson | ˈles.ən
+### lesson | ˈlɛs.ən
 - 어원: 프랑스어 leçon, 라틴 lectio(읽음)에서
 1. 경험에서 얻은 배울 점
 
-### long time no see | ˌlɔːŋ taɪm noʊ ˈsiː
+### long time no see | ˌlɔŋ taɪm noʊ ˈsi
 - 어원: long(고대 영어 lang) + time(고대 영어 tīma) + see.
 1. 오랜만에 만났을 때 하는 인사
 
-### last stop | ˌlæst ˈstɑːp
+### last stop | ˌlæst ˈstɑp
 - 어원: last(고대영어 latost 최후)+stop(멈춤) 결합
 1. 버스나 기차의 종점
 
@@ -457,19 +457,19 @@
 - 어원: 고대영어 hlūd(큰 소리의)
 1. 소리가 큰
 
-### lend | lend
+### lend | lɛnd
 - 어원: 고대 영어 lǣnan(빌려주다)에서 유래
 1. 빌려주다
 
-### loosen up | ˈluː.sən ʌp
+### loosen up | ˈlu.sən ʌp
 - 어원: loose(풀린)+-en+up 긴장 풀다
 1. 긴장을 풀다, 분위기를 부드럽게 하다
 
-### leap | liːp
+### leap | lip
 - 어원: 고대 영어 hlēapan '뛰다'
 1. 근거에 비해 성큼 뛰어넘는 결론, 비약
 
-### learner | ˈlɝː.nɚ
+### learner | ˈlɝ.nɚ
 - 어원: learn(고대 영어 leornian) + -er.
 1. 배우는 사람
 
@@ -477,15 +477,15 @@
 - 어원: 고대영어 land, 게르만어 공통 조어에서
 1. 말이나 행동이 상대에게 받아들여지다
 
-### leading question | ˌliː.dɪŋ ˈkwes.tʃən
+### leading question | ˌli.dɪŋ ˈkwɛs.tʃən
 - 어원: leading(유도하는)+question(질문)의 결합
 1. 원하는 답을 암시하는 유도 질문
 
-### lock in | ˌlɑːk ˈɪn
+### lock in | ˌlɑk ˈɪn
 - 어원: lock(잠그다)+in(안에): 확정하다
 1. 장기간 바꿀 수 없게 확정하다
 
-### leakage | ˈliː.kɪdʒ
+### leakage | ˈli.kɪdʒ
 - 어원: leak(중세 네덜란드어 lek, 어원 불확실)+-age
 1. 새어 나가는 비용이나 손실
 
@@ -498,7 +498,7 @@
 1. 충성도, 단골
 2. 로열티
 
-### least | liːst
+### least | list
 - 어원: 고대 영어 lǣst, '작은'의 최상급
 1. (at least) 적어도
 2. 가장 적은
@@ -519,7 +519,7 @@
 - 어원: low(낮은)+-est 최상급
 1. 가장 낮은, 최저의
 
-### Lee | liː
+### Lee | li
 - 어원: 중국계 성씨 李 또는 영어권 Lee(고대영어 lēah 초원)
 1. 리 (성씨, Ms. Lee)
 
@@ -532,11 +532,11 @@
 1. 지렛대
 2. 수단, 지렛대
 
-### loosen | ˈluːsən
+### loosen | ˈlusən
 - 어원: loose(고대 노르스어 lauss)+-en 동사화
 1. 느슨하게 하다, 완화하다
 
-### law | lɔː
+### law | lɔ
 - 어원: 고대 노르드어 lagu('놓인 것, 법').
 1. 법, 법률
 
@@ -585,7 +585,7 @@
 - 어원: 고유 지명·성, 어원 불확실
 1. 링컨 (학교·사람 이름)
 
-### Laura | ˈlɔrə
+### Laura | ˈlɔɹə
 - 어원: 라틴어 laurus(월계수)에서 유래한 이름
 1. 로라 (여자 이름)
 
@@ -728,3 +728,4 @@
 ### loses | ˈluzɪz
 - 어원: lose(잃다)+-s, 고대 영어 losian
 1. 잃다, 잃는다
+

@@ -47,27 +47,27 @@
 - 어원: polite(라틴 politus 다듬어진)+-ly
 1. 정중하게, 공손히
 
-### pharmacy | ˈfɑrməsi
+### pharmacy | ˈfɑɹməsi
 - 어원: 그리스어 pharmakon(약)에서 유래
 1. 약국
 
-### participant | pɑrˈtɪsəpənt
+### participant | pɑɹˈtɪsəpənt
 - 어원: 라틴어 particeps(참여하는)에서
 1. 참가자
 
-### prefacing | ˈprɛfəsɪŋ
+### prefacing | ˈpɹɛfəsɪŋ
 - 어원: preface(라틴 praefatio 서문)+-ing
 1. 서두를 붙이는 것
 
-### privacy | ˈpraɪvəsi
+### privacy | ˈpɹaɪvəsi
 - 어원: private(라틴어 privatus '개인') + -cy.
 1. 사생활, 프라이버시
 
-### persuading | pərˈsweɪdɪŋ
+### persuading | pəɹˈsweɪdɪŋ
 - 어원: persuade(라틴어 persuadere 권하다)+-ing 결합
 1. 설득하는
 
-### preparation | ˌprɛpəˈreɪʃən
+### preparation | ˌpɹɛpəˈɹeɪʃən
 - 어원: 라틴어 praeparatio(준비)에서, praeparare 파생
 1. 준비
 
@@ -75,15 +75,15 @@
 - 어원: pay(지불하다)의 과거분사, 라틴어 pacare
 1. 지불했다 (pay의 과거·과거분사)
 
-### part-time | ˌpɑːrtˈtaɪm
+### part-time | ˌpɑɹtˈtaɪm
 - 어원: part(라틴 pars 부분)+time(고대영어 tīma) 결합
 1. 시간제로, 풀타임보다 짧은 시간으로
 
-### parents | ˈper.ənts
+### parents | ˈpɛɹ.ənts
 - 어원: 라틴어 parens(부모)에서 온 복수
 1. 부모님
 
-### podcasts | ˈpɑːd.kæsts
+### podcasts | ˈpɑd.kæsts
 - 어원: pod(Pod 줄임)+cast(방송) 결합 신조어
 1. 인터넷에서 들을 수 있는 팟캐스트 방송
 
@@ -91,11 +91,11 @@
 - 어원: plan(라틴 planum 평면)+-s 복수형
 1. 이미 잡혀 있는 일정
 
-### paragraph | ˈper.ə.ɡræf
+### paragraph | ˈpɛɹ.ə.ɡɹæf
 - 어원: 그리스어 paragraphos(para+graphein '옆에 쓰다').
 1. 글의 문단
 
-### party of four | ˈpɑːr.t̬i əv fɔːr
+### party of four | ˈpɑɹ.t̬i əv fɔɹ
 - 어원: party(라틴어 pars 부분·무리)+of+four 결합, 4인 일행
 1. 함께 식사할 네 사람
 
@@ -103,15 +103,15 @@
 - 어원: put(적다)+us down(우리를)의 결합
 1. 우리 이름을 명단에 올리다
 
-### popular | ˈpɑː.pjə.lɚ
+### popular | ˈpɑ.pjə.lɚ
 - 어원: 라틴어 popularis ← populus(민중)
 1. 많은 손님이 좋아하거나 고르는
 
-### peanut allergy | ˈpiː.nʌt ˈæl.ɚ.dʒi
+### peanut allergy | ˈpi.nʌt ˈæl.ɚ.dʒi
 - 어원: peanut(pea+nut)+allergy(그리스 allos+ergon) 결합
 1. 땅콩 알레르기
 
-### peanuts | ˈpiː.nʌts
+### peanuts | ˈpi.nʌts
 - 어원: pea(콩)+nut(견과) 결합, '푼돈' 은유
 1. 땅콩
 
@@ -123,7 +123,7 @@
 - 어원: per(라틴 per 통해)+pound(라틴 pondus 무게)
 1. 파운드당
 
-### pay by card | peɪ baɪ kɑːrd
+### pay by card | peɪ baɪ kɑɹd
 - 어원: pay(라틴어 pacare '달래다') + card(그리스어 chartēs).
 1. 카드로 결제하다
 
@@ -131,7 +131,7 @@
 - 어원: pay(라틴어 pacare 만족시키다)+phone(그리스어 phone 소리)
 1. 휴대전화로 결제하다
 
-### paper receipt | ˈpeɪ.pɚ rɪˈsiːt
+### paper receipt | ˈpeɪ.pɚ ɹɪˈsit
 - 어원: paper(종이)+receipt(영수증)의 결합
 1. 종이에 인쇄해 받은 영수증
 
@@ -143,7 +143,7 @@
 - 어원: pull(고대영어 pullian)+over(고대영어 ofer) 결합
 1. 차를 길가에 대다
 
-### pickup spot | ˈpɪk.ʌp spɑːt
+### pickup spot | ˈpɪk.ʌp spɑt
 - 어원: pickup(픽업)+spot(장소)의 결합
 1. 차를 타기로 한 지점
 
@@ -151,19 +151,19 @@
 - 어원: pull(당기다)+up(위로) 차를 세우다
 1. 차가 장소에 다가와 멈추다
 
-### platform | ˈplæt.fɔːrm
+### platform | ˈplæt.fɔɹm
 - 어원: 프랑스어 plateforme, plat(평평)+forme(형태)
 1. 열차에 타고 내리는 승강장
 
-### park | pɑːrk
+### park | pɑɹk
 - 어원: 고대 프랑스어 parc('울타리 친 땅').
 1. 차량을 주차하다
 
-### parking garage | ˈpɑːr.kɪŋ ɡəˈrɑːʒ
+### parking garage | ˈpɑɹ.kɪŋ ɡəˈɹɑʒ
 - 어원: parking(주차)+garage(프랑스어 garer 보관하다) 결합
 1. 차를 세우는 건물형 또는 실내 주차장
 
-### parking ticket | ˈpɑːr.kɪŋ ˈtɪk.ɪt
+### parking ticket | ˈpɑɹ.kɪŋ ˈtɪk.ɪt
 - 어원: parking(주차)+ticket(벌금 딱지)의 결합
 1. 이 대화에서는 입차 기록이 있는 주차권
 
@@ -175,7 +175,7 @@
 - 어원: 고대영어 pinn(못); 라틴 pinna에서
 1. 지도에서 선택한 지점을 표시한 핀
 
-### print | prɪnt
+### print | pɹɪnt
 - 어원: 라틴어 premere(누르다)에서 프랑스어 거쳐 유래
 1. 종이에 인쇄하다
 
@@ -183,7 +183,7 @@
 - 어원: pack(묶음)+-age(집합)
 1. 물건을 넣어 발송하는 소포
 
-### pharmacist | ˈfɑːr.mə.sɪst
+### pharmacist | ˈfɑɹ.mə.sɪst
 - 어원: pharmacy(그리스 pharmakon 약)+-ist
 1. 약국에서 상담하는 약사
 
@@ -191,11 +191,11 @@
 - 어원: 라틴어 pondo('무게').
 1. 여러 파운드의 무게
 
-### proceed to | prəˈsiːd tə
+### proceed to | pɹəˈsid tə
 - 어원: proceed(라틴어 procedere 나아가다)+to(~로) 결합
 1. 안내받은 장소로 이동하다
 
-### purpose | ˈpɝː.pəs
+### purpose | ˈpɝ.pəs
 - 어원: 라틴어 propositum(목적)에서, pro+ponere
 1. 방문하거나 행동하는 목적
 
@@ -203,7 +203,7 @@
 - 어원: pick(집다)+up(위로)+-s
 1. 정해진 지점에서 승객을 태운다
 
-### pick them up | pɪk ðem ʌp
+### pick them up | pɪk ðɛm ʌp
 - 어원: pick(중세 영어 picken)+them(고대 노르드어 þeim)+up 결합
 1. 보관한 가방을 가지러 가다
 
@@ -211,39 +211,39 @@
 - 어원: pick(집다)+up(위로)의 구동사
 1. 예약해 둔 자동차를 받다
 
-### photography | fəˈtɑː.ɡrə.fi
+### photography | fəˈtɑ.ɡɹə.fi
 - 어원: 그리스어 phōs(빛)+graphia(기록)
 1. 사진 촬영
 
-### passport | ˈpæs.pɔːrt
+### passport | ˈpæs.pɔɹt
 - 어원: pass(라틴 passus)+port(라틴 portus 항구)
 1. 해외여행에서 신원을 확인하는 여권
 
-### parking | ˈpɑːr.kɪŋ
+### parking | ˈpɑɹ.kɪŋ
 - 어원: park(고대 프랑스어 parc) + -ing.
 1. 차를 세울 수 있는 공간이나 허가
 
-### property manager | ˈprɑː.pɚ.t̬i ˈmæn.ɪ.dʒɚ
+### property manager | ˈpɹɑ.pɚ.t̬i ˈmæn.ɪ.dʒɚ
 - 어원: property(라틴어 proprietas 소유)+manager(관리자) 결합
 1. 건물이나 임대 매물을 관리하는 사람
 
-### prorated | ˈproʊ.reɪ.t̬ɪd
+### prorated | ˈpɹoʊ.ɹeɪ.t̬ɪd
 - 어원: pro(비례하여)+rate(요금)+-ed의 결합
 1. 사용한 날짜에 맞춰 계산한
 
-### prorate | ˈproʊ.reɪt
+### prorate | ˈpɹoʊ.ɹeɪt
 - 어원: pro(비례)+rate(비율): 비례 배분
 1. 실제 사용한 날짜에 맞춰 요금을 계산하다
 
-### package room | ˈpæk.ɪdʒ ruːm
+### package room | ˈpæk.ɪdʒ ɹum
 - 어원: package(프랑스어 pacquet 묶음)+room(고대영어 rūm) 결합
 1. 택배를 보관하는 공용 공간
 
-### provider | prəˈvaɪ.dɚ
+### provider | pɹəˈvaɪ.dɚ
 - 어원: provide(제공하다, 라틴어)+-er 파생
 1. 전기나 인터넷 서비스를 공급하는 회사
 
-### process | ˈprɑː.ses
+### process | ˈpɹɑ.sɛs
 - 어원: 라틴어 procedere(나아가다)에서
 1. 결제나 신청을 실제로 처리하다
 
@@ -259,27 +259,28 @@
 - 어원: pilot(라틴어 gubernator 조타수·점화)+light(빛), 점화불
 1. 가스 보일러에 불을 붙이는 작은 불꽃
 
-### parent-teacher meeting | ˈper.ənt ˈtiː.tʃɚ ˈmiː.t̬ɪŋ
+### parent-teacher meeting | ˈpɛɹ.ənt ˈti.tʃɚ ˈmi.t̬ɪŋ
 - 어원: 학부모+교사+면담(meeting)의 결합
 1. 학부모와 담임 교사가 만나는 면담
 
-### phone meeting | foʊn ˈmiː.t̬ɪŋ
+### phone meeting | foʊn ˈmi.t̬ɪŋ
 - 어원: phone(전화)+meeting(회의)
 1. 직접 만나지 않고 전화로 하는 면담
 
-### progress | ˈprɑː.ɡres
+### progress | ˈpɹɑ.ɡɹɛs
 - 어원: 라틴 progressus(progredi 앞으로 걷다)
 1. 학습이나 발달이 나아간 정도
 
 ### plan | plæn
 - 어원: 라틴어 planum(평면)에서 프랑스어 거쳐 유래
 1. 보험 회사가 제공하는 가입 상품
+2. 계획, 계획하다
 
-### primary doctor | ˈpraɪ.mer.i ˈdɑːk.tɚ
+### primary doctor | ˈpɹaɪ.mɛɹ.i ˈdɑk.tɚ
 - 어원: primary(라틴어 primus 첫째)+doctor
 1. 환자의 기본 진료를 맡는 주치의
 
-### proof of address | ˌpruːf əv əˈdres
+### proof of address | ˌpɹuf əv əˈdɹɛs
 - 어원: proof(라틴 probare 증명)+of address
 1. 현재 사는 곳을 보여 주는 서류
 
@@ -287,7 +288,7 @@
 - 어원: pack(중세 네덜란드어 pak '묶음') + -ed.
 1. 사람이 가득 찬
 
-### pottery | ˈpɑː.t̬ɚ.i
+### pottery | ˈpɑ.t̬ɚ.i
 - 어원: pot(고대영어 pott)+-ery(집합·공예)에서
 1. 흙을 빚어 그릇을 만드는 공예
 
@@ -295,7 +296,7 @@
 - 어원: 스페인어 patio(안뜰)에서 유래
 1. 집 밖에 붙은 야외 공간
 
-### pretty | ˈprɪt̬.i
+### pretty | ˈpɹɪt̬.i
 - 어원: 고대 영어 prættig(교활한)에서 뜻 변화
 1. 생각보다 꽤, 제법
 
@@ -303,15 +304,15 @@
 - 어원: 라틴 plata(평평한 것)→프랑스어 plat
 1. 음식을 담는 접시, 또는 한 사람 몫
 
-### properly | ˈprɑː.pɚ.li
+### properly | ˈpɹɑ.pɚ.li
 - 어원: proper(적절한, 라틴어)+-ly 파생
 1. 충분히, 제대로
 
-### proper | ˈprɑː.pɚ
+### proper | ˈpɹɑ.pɚ
 - 어원: 라틴어 proprius(자기 자신의)에서
 1. 제대로 된, 알맞은
 
-### pot | pɑːt
+### pot | pɑt
 - 어원: 고대 영어 pott, 라틴 pottus에서
 1. 식물을 심는 화분
 
@@ -323,19 +324,19 @@
 - 어원: pitch(던지다)+in(안으로) 결합, 함께 돕다
 1. 함께 힘을 보태다
 
-### pressured | ˈpreʃ.ɚd
+### pressured | ˈpɹɛʃ.ɚd
 - 어원: pressure(압박)의 과거분사, 라틴어 pressura
 1. 해야 한다는 부담을 느끼는
 
-### private | ˈpraɪ.vət
+### private | ˈpɹaɪ.vət
 - 어원: 라틴어 privatus ← privare(빼앗다)
 1. 다른 사람과 나누지 않는 사적인
 
-### promotion | prəˈmoʊ.ʃən
+### promotion | pɹəˈmoʊ.ʃən
 - 어원: 라틴 promotio(pro-+movere 움직이다)+프랑스어
 1. 직장에서 더 높은 자리로 오르는 일
 
-### put on the spot | ˌpʊt ɑːn ðə ˈspɑːt
+### put on the spot | ˌpʊt ɑn ðə ˈspɑt
 - 어원: put(놓다)+on the spot(곤경)의 결합
 1. 대답하기 곤란하게 만들다
 
@@ -347,19 +348,19 @@
 - 어원: pile(라틴 pila 기둥)+up, '쌓이다'
 1. 물건이나 일이 쌓이다
 
-### prep | prep
+### prep | pɹɛp
 - 어원: preparation의 축약, 라틴어 praeparare.
 1. 요리나 작업을 하기 위해 준비하다
 
-### pull off | ˌpʊl ˈɔːf
+### pull off | ˌpʊl ˈɔf
 - 어원: pull(고대영어 pullian 당기다)+off(떨어져) 결합, 해내다
 1. 어려운 일을 끝내 해내다
 
-### promise | ˈprɑː.mɪs
+### promise | ˈpɹɑ.mɪs
 - 어원: 라틴어 promissum(약속)에서, promittere 파생
 1. 앞으로 꼭 하겠다고 약속하다
 
-### prepare | prɪˈper
+### prepare | pɹɪˈpɛɹ
 - 어원: 라틴어 praeparare ← prae(앞)+parare(준비)
 1. 자료나 일을 미리 준비하다
 
@@ -371,15 +372,15 @@
 - 어원: 의성어 ping(핑)에서 온 네트워크 용어
 1. 메신저로 짧게 알리거나 연락하다
 
-### priority | praɪˈɔːr.ə.t̬i
+### priority | pɹaɪˈɔɹ.ə.t̬i
 - 어원: 라틴어 prior(앞선)에서
 1. 여러 일 가운데 먼저 처리해야 하는 정도
 
-### put off | pʊt ɔːf
+### put off | pʊt ɔf
 - 어원: put(고대 영어 putian)+off, '미루다'
 1. 하던 일을 나중으로 미루다
 
-### pending | ˈpen.dɪŋ
+### pending | ˈpɛn.dɪŋ
 - 어원: 라틴어 pendere('매달리다').
 1. 아직 처리되지 않고 기다리는 상태
 
@@ -391,31 +392,31 @@
 - 어원: page(쪽)의 복수형, 라틴어 pagina에서
 1. 문서의 쪽 수
 
-### proposal | prəˈpoʊ.zəl
+### proposal | pɹəˈpoʊ.zəl
 - 어원: 라틴어 proponere ← pro(앞)+ponere(놓다)
 1. 제안이나 계획을 담은 문서
 
-### praise | preɪz
+### praise | pɹeɪz
 - 어원: 프랑스어 preisier(라틴 pretium 값)에서
 1. 잘한 점에 대한 칭찬
 
-### price sheet | ˈpraɪs ʃiːt
+### price sheet | ˈpɹaɪs ʃit
 - 어원: price(가격)+sheet(표)의 결합
 1. 제품 가격을 정리한 표나 문서
 
-### prevention | prɪˈven.ʃən
+### prevention | pɹɪˈvɛn.ʃən
 - 어원: 라틴어 praevenire(먼저 오다)에서
 1. 같은 문제가 다시 생기지 않게 막는 일
 
-### pause | pɔːz
+### pause | pɔz
 - 어원: 그리스 pausis '멈춤', pauein(멈추다)
 1. 하던 일을 잠시 멈추다
 
-### prioritize | praɪˈɔːr.ə.taɪz
+### prioritize | pɹaɪˈɔɹ.ə.taɪz
 - 어원: 라틴어 prior('앞선')에서.
 1. 여러 일 가운데 먼저 할 것을 정하다
 
-### possible | ˈpɑː.sə.bəl
+### possible | ˈpɑ.sə.bəl
 - 어원: 라틴어 possibilis, posse(할 수 있다)에서
 1. 할 수 있는, 실현 가능한
 
@@ -423,7 +424,7 @@
 - 어원: 프랑스어 pilote(조타수)에서, '시범 사업'의 뜻
 1. 새 제품이나 서비스를 시험 운영하는 것
 
-### parking lot | ˈpɑːr.kɪŋ ˌlɑːt
+### parking lot | ˈpɑɹ.kɪŋ ˌlɑt
 - 어원: parking(주차)+lot(부지)
 1. 나중에 다루기로 하고 잠시 보류해 둔 주제 목록
 
@@ -431,7 +432,7 @@
 - 어원: pilot(그리스 pēdon 노젓는 사람→이탈리아어 pilota)+data 결합
 1. 시험 운영에서 나온 데이터
 
-### pricing page | ˈpraɪ.sɪŋ peɪdʒ
+### pricing page | ˈpɹaɪ.sɪŋ peɪdʒ
 - 어원: pricing(가격 책정)+page(페이지)의 결합
 1. 제품 가격을 안내하는 페이지
 
@@ -439,23 +440,23 @@
 - 어원: 라틴어 publicare(공표하다)에서
 1. 자료를 공개해 다른 사람이 볼 수 있게 하다
 
-### production | prəˈdʌk.ʃən
+### production | pɹəˈdʌk.ʃən
 - 어원: 라틴 producere(이끌어내다)+-tion
 1. 실제 서비스가 운영되는 환경
 
-### permissions error | pɚˈmɪʃ.ənz ˈer.ɚ
+### permissions error | pɚˈmɪʃ.ənz ˈɛɹ.ɚ
 - 어원: permission(라틴어 permittere '허락') + error(라틴어 errare).
 1. 접근 권한 설정이 잘못된 오류
 
-### phased launch | feɪzd lɔːntʃ
+### phased launch | feɪzd lɔntʃ
 - 어원: phased(그리스어 phasis 단계)+launch(프랑스어 lancier)
 1. 단계를 나누어 출시하는 방식
 
-### provisional | prəˈvɪʒ.ə.nəl
+### provisional | pɹəˈvɪʒ.ə.nəl
 - 어원: provision(준비)+-al(형용사형)의 결합
 1. 임시로 정한
 
-### preview | ˈpriː.vjuː
+### preview | ˈpɹi.vju
 - 어원: pre-(미리)+view(보다)
 1. 앞으로 다룰 내용을 미리 보여 주다
 
@@ -463,7 +464,7 @@
 - 어원: pay(라틴 pacare 만족시키다)+-ment
 1. 결제
 
-### pricing update | ˈpraɪ.sɪŋ ˈʌp.deɪt
+### pricing update | ˈpɹaɪ.sɪŋ ˈʌp.deɪt
 - 어원: pricing(가격)+update(갱신)의 결합
 1. 가격 정보를 최신으로 고치는 일
 
@@ -471,11 +472,11 @@
 - 어원: pilot(그리스어 pēdon 노)→시범+scope
 1. 시험 운영의 범위
 
-### phased migration | feɪzd maɪˈɡreɪ.ʃən
+### phased migration | feɪzd maɪˈɡɹeɪ.ʃən
 - 어원: phase(그리스 phasis)+migrate(라틴 migrare)
 1. 단계를 나누어 옮기는 방식
 
-### place an order | ˌpleɪs ən ˈɔːr.dɚ
+### place an order | ˌpleɪs ən ˈɔɹ.dɚ
 - 어원: place(라틴어 platea '넓은 길') + order(라틴어 ordo).
 1. 주문을 넣다
 
@@ -487,7 +488,7 @@
 - 어원: 이탈리아어 paletta(작은 삽)에서, '색조'의 뜻
 1. 디자인에 쓰는 색상 조합
 
-### phase two | ˌfeɪz ˈtuː
+### phase two | ˌfeɪz ˈtu
 - 어원: phase(단계)+two(2)
 1. 두 번째 개발 단계
 
@@ -503,27 +504,27 @@
 - 어원: push(밀다)+update(갱신)
 1. 앱이 먼저 보내 주는 알림이나 갱신
 
-### predictable | prɪˈdɪk.tə.bəl
+### predictable | pɹɪˈdɪk.tə.bəl
 - 어원: predict(라틴 praedicere 예고)+-able
 1. 미리 예상할 수 있는
 
-### push service | ˈpʊʃ ˌsɝː.vɪs
+### push service | ˈpʊʃ ˌsɝ.vɪs
 - 어원: push(라틴어 pulsare '밀다') + service(라틴어 servitium).
 1. 앱 알림을 기기로 보내 주는 서비스
 
-### pursue | pɚˈsuː
+### pursue | pɚˈsu
 - 어원: 라틴어 prosequi(따라가다)에서
 1. 어떤 안을 선택해 진행하다
 
-### points tracking | ˈpɔɪnts ˌtræk.ɪŋ
+### points tracking | ˈpɔɪnts ˌtɹæk.ɪŋ
 - 어원: points(포인트)+tracking(추적)의 결합
 1. 적립 포인트를 기록하고 관리하는 일
 
-### pilot store | ˈpaɪ.lət stɔːr
+### pilot store | ˈpaɪ.lət stɔɹ
 - 어원: pilot(시범)+store(가게)
 1. 정식 출시 전에 먼저 시험 운영하는 매장
 
-### pass criteria | ˈpæs kraɪˈtɪr.i.ə
+### pass criteria | ˈpæs kɹaɪˈtɪɹ.i.ə
 - 어원: pass(라틴 passus 걸음)+criteria(그리스 kritērion) 결합
 1. 합격으로 인정하는 조건
 
@@ -531,11 +532,11 @@
 - 어원: 라틴어 platea(넓은 길)에서 유래
 1. 집, 사는 곳
 
-### proof | pruːf
+### proof | pɹuf
 - 어원: 라틴어 probare(시험하다)에서
 1. 증거, 증빙
 
-### payment record | ˈpeɪ.mənt ˌrek.ɚd
+### payment record | ˈpeɪ.mənt ˌɹɛk.ɚd
 - 어원: pay(라틴 pacare)+ment; record(라틴 recordari)
 1. 결제 기록
 
@@ -551,15 +552,15 @@
 - 어원: push(밀다)+back(뒤로)의 결합
 1. 일정을 뒤로 미루다
 
-### phrasal verb | ˈfreɪ.zəl vɝːb
+### phrasal verb | ˈfɹeɪ.zəl vɝb
 - 어원: phrasal(구의)+verb(동사)
 1. 동사와 전치사·부사가 결합한 구동사
 
-### pressure | ˈpreʃ.ɚ
+### pressure | ˈpɹɛʃ.ɚ
 - 어원: 라틴 pressura(premere 누르다)→프랑스어
 1. 부담, 압박
 
-### pull someone's leg | ˌpʊl ˈsʌm.wʌnz leɡ
+### pull someone's leg | ˌpʊl ˈsʌm.wʌnz lɛɡ
 - 어원: pull(당기다)+leg(다리), '놀리다' 관용
 1. 누군가를 놀리다, 장난치다
 
@@ -567,11 +568,11 @@
 - 어원: 그리스어 panikos(판 신의 공포)에서
 1. 당황하다, 허둥대다
 
-### press release | ˈpres rɪˌliːs
+### press release | ˈpɹɛs ɹɪˌlis
 - 어원: press(라틴 premere 누르다)+release(프랑스어 relascher)
 1. 보도자료
 
-### protect | prəˈtekt
+### protect | pɹəˈtɛkt
 - 어원: 라틴어 protegere(pro+tegere '덮다').
 1. 지키다, 보호하다
 
@@ -579,55 +580,55 @@
 - 어원: 중세 네덜란드어 polle(머리·정상)에서 투표 의미
 1. 여론조사
 
-### pool | puːl
+### pool | pul
 - 어원: 고대 영어 pol(웅덩이)에서 유래
 1. 여러 자료의 수치를 하나로 합산하다
 
-### period | ˈpɪr.i.əd
+### period | ˈpɪɹ.i.əd
 - 어원: 그리스어 periodos ← peri(주위)+hodos(길)
 1. 특정한 기간
 
-### precise | prɪˈsaɪs
+### precise | pɹɪˈsaɪs
 - 어원: 라틴 praecisus(praecidere 잘라내다)→프랑스어
 1. 정확하고 분명한
 
-### plausible | ˈplɔː.zə.bəl
+### plausible | ˈplɔ.zə.bəl
 - 어원: 라틴어 plausibilis(박수받을 만한)에서 유래
 1. 그럴듯한, 말이 되는
 
-### promising | ˈprɑː.mɪ.sɪŋ
+### promising | ˈpɹɑ.mɪ.sɪŋ
 - 어원: 라틴어 promittere(약속하다)에서
 1. 좋은 결과로 이어질 가능성이 있는
 
-### permanent | ˈpɝː.mə.nənt
+### permanent | ˈpɝ.mə.nənt
 - 어원: 라틴 permanere, per+manere(머물다)
 1. 없어지지 않고 계속되는
 
-### provided | prəˈvaɪ.dɪd
+### provided | pɹəˈvaɪ.dɪd
 - 어원: 라틴어 providere(pro+videre '보다').
 1. ~라는 조건이 충족된다면
 
-### parking space | ˈpɑːr.kɪŋ ˌspeɪs
+### parking space | ˈpɑɹ.kɪŋ ˌspeɪs
 - 어원: parking(주차)+space(라틴어 spatium 공간) 결합
 1. 차 한 대를 세울 수 있는 자리
 
-### project-based | ˈprɑː.dʒekt ˌbeɪst
+### project-based | ˈpɹɑ.dʒɛkt ˌbeɪst
 - 어원: project(과제)+based(기반의)의 결합
 1. 정해진 과제 단위로 일이 진행되는
 
-### property | ˈprɑː.pɚ.t̬i
+### property | ˈpɹɑ.pɚ.t̬i
 - 어원: 라틴어 proprietas ← proprius(자기만의)
 1. 건물이나 땅 같은 재산
 
-### per | pɝː
+### per | pɝ
 - 어원: 라틴 per(…을 통하여, …마다)
 1. ~당, ~마다
 
-### prediction | prɪˈdɪk.ʃən
+### prediction | pɹɪˈdɪk.ʃən
 - 어원: 라틴어 praedicere(미리 말하다)에서 파생
 1. 앞으로 일어날 일에 대한 예측
 
-### preference | ˈpref.ɚ.əns
+### preference | ˈpɹɛf.ɚ.əns
 - 어원: 라틴어 praeferre(앞세우다)에서
 1. 무엇을 더 좋아하는지
 
@@ -639,7 +640,7 @@
 - 어원: play(고대 영어 plegan) + out(고대 영어 ūt).
 1. 일이 실제로 전개되다
 
-### put words in someone's mouth | ˌpʊt ˈwɝːdz ɪn ˌsʌm.wʌnz ˈmaʊθ
+### put words in someone's mouth | ˌpʊt ˈwɝdz ɪn ˌsʌm.wʌnz ˈmaʊθ
 - 어원: put+word(고대영어 word 말)+mouth(고대영어 muth 입) 결합
 1. 상대가 하지 않은 말을 대신 넣다
 
@@ -647,23 +648,23 @@
 - 어원: pin(못박다)+down(아래로)의 결합, '확정하다'
 1. 모호한 것을 정확히 짚어 확인하다
 
-### premise | ˈprem.ɪs
+### premise | ˈpɹɛm.ɪs
 - 어원: 라틴어 praemittere ← prae(앞)+mittere(보내다)
 1. 질문이나 조사의 출발점이 되는 전제
 
-### pick route | ˈpɪk ruːt
+### pick route | ˈpɪk ɹut
 - 어원: pick(중세 영어 picken)+route(프랑스어 route 길) 결합
 1. 창고에서 물건을 골라 이동하는 동선
 
-### put in one sentence | ˌpʊt ɪn wʌn ˈsen.təns
+### put in one sentence | ˌpʊt ɪn wʌn ˈsɛn.təns
 - 어원: put(넣다)+one sentence(한 문장)의 결합
 1. 한 문장으로 간단히 정리하다
 
-### purchase order | ˈpɝː.tʃəs ˌɔːr.dɚ
+### purchase order | ˈpɝ.tʃəs ˌɔɹ.dɚ
 - 어원: purchase(프랑스어 pourchacier 추구)+order
 1. 구매 전에 발행하는 주문서
 
-### parallel | ˈper.ə.lel
+### parallel | ˈpɛɹ.ə.lɛl
 - 어원: 그리스 parallēlos, para(옆)+allēlōn(서로)
 1. 두 시스템을 동시에 운영하는
 
@@ -735,11 +736,11 @@
 - 어원: 라틴어 pretium(값)에서
 1. 가격, 요금
 
-### phase-two | ˈfeɪz ˈtuː
+### phase-two | ˈfeɪz ˈtu
 - 어원: phase(그리스 phasis)+two(고대 영어 twā)
 1. 2단계(의), 2차
 
-### Paws | pɔːz
+### Paws | pɔz
 - 어원: paw(고대 프랑스어 powe '발') + -s, 애칭.
 1. 포스 (동물병원 이름)
 
@@ -776,11 +777,11 @@
 - 어원: pair(라틴어 paria '짝') + -ed.
 1. 짝을 지어 배치한, 함께 묶은
 
-### peaches | ˈpiːtʃɪz
+### peaches | ˈpitʃɪz
 - 어원: peach(라틴어 persica 페르시아 과일)+-es(복수)
 1. 복숭아들
 
-### phone-free | ˈfoʊn ˈfɹiː
+### phone-free | ˈfoʊn ˈfɹi
 - 어원: phone(전화)+free(없는)의 결합
 1. 휴대폰 없는, 휴대폰 금지의
 
@@ -804,7 +805,7 @@
 - 어원: 라틴 protestari, pro+testari(증언하다)
 1. 항의, 시위
 
-### price | praɪs
+### price | pɹaɪs
 - 어원: 라틴어 pretium('값').
 1. 가격, 값
 
@@ -814,7 +815,7 @@
 2. (일정을) 늦추다, 미루다
 3. 밀어붙이다, 추진하다
 
-### program | ˈproʊˌɡræm
+### program | ˈpɹoʊˌɡɹæm
 - 어원: 그리스어 programma(공고)에서, '계획'의 뜻
 1. 프로그램, 계획
 2. (교육·지원) 과정
@@ -823,11 +824,11 @@
 - 어원: 그리스어 phōs(빛)+-graph(그림)
 1. 사진, 사진들
 
-### prefer | prɪˈfɝ
+### prefer | pɹɪˈfɝ
 - 어원: 라틴 praeferre(prae-+ferre 나르다)
 1. 더 좋아하다, 선호하다
 
-### probably | ˈprɑbəbli
+### probably | ˈpɹɑbəbli
 - 어원: 라틴어 probabilis(그럴듯한)에서 파생
 1. 아마, 아마도
 
@@ -836,7 +837,7 @@
 1. 종이
 2. 서류
 
-### partner | ˈpɑrtnɚ
+### partner | ˈpɑɹtnɚ
 - 어원: 프랑스어 parçonier, 라틴 partitio(나눔)
 1. 동료, 파트너
 2. 제휴사
@@ -845,7 +846,7 @@
 - 어원: 라틴어 passus('걸음, 지나감').
 1. 지나서, 과거의
 
-### presentation | ˌprɛzənˈteɪʃən
+### presentation | ˌpɹɛzənˈteɪʃən
 - 어원: 라틴어 praesentatio, praesentare(보여주다)에서
 1. 발표, 프레젠테이션
 
@@ -862,7 +863,7 @@
 - 어원: 라틴 passus(걸음)에서 온 pass의 3인칭 단수
 1. 통과하다, 합격하다
 
-### party | ˈpɑrti
+### party | ˈpɑɹti
 - 어원: 라틴어 pars(부분)에서 프랑스어 거쳐 유래
 1. 파티, 모임
 
@@ -871,7 +872,7 @@
 1. 작품, 조각
 2. 글(기사)
 
-### proposing | prəˈpoʊzɪŋ
+### proposing | pɹəˈpoʊzɪŋ
 - 어원: propose(라틴 proponere)+-ing
 1. 제안하는, 제시하는
 
@@ -883,12 +884,12 @@
 - 어원: 라틴어 poenalitas, poena(벌)에서
 1. 위약금, 벌칙
 
-### Power | ˈpaʊɚ
+### power | ˈpaʊɚ
 - 어원: 라틴어 posse에서, 프랑스어 poeir 경유
 1. 전력
 2. (City Power) 전력 회사
 
-### Priority-wise | praɪˈɔrətiˌwaɪz
+### priority-wise | pɹaɪˈɔɹətiˌwaɪz
 - 어원: priority(우선순위)+-wise(면에서)
 1. 우선순위상
 
@@ -904,7 +905,7 @@
 - 어원: 라틴어 personalis(인격의)에서
 1. 개인의, 개인용의
 
-### Photographs | ˈfoʊtəˌɡræfs
+### photographs | ˈfoʊtəˌɡɹæfs
 - 어원: 그리스 phōs(빛)+graphein(쓰다)+-s
 1. 사진들
 
@@ -912,15 +913,15 @@
 - 어원: 어원 불확실. 16세기 '던지다' 설.
 1. 제안, 영업 설명
 
-### Portland | ˈpɔrtlənd
+### Portland | ˈpɔɹtlənd
 - 어원: port(라틴어 portus 항구)+land(땅) 결합 지명
 1. 포틀랜드
 
-### prefers | prɪˈfɝz
+### prefers | pɹɪˈfɝz
 - 어원: prefer(선호하다)의 3인칭 단수, praeferre
 1. …을 더 좋아하다, 선호하다
 
-### prevents | prɪˈvɛnts
+### prevents | pɹɪˈvɛnts
 - 어원: 라틴어 praevenire ← prae(앞)+venire(오다)
 1. 막다, 예방하다
 
@@ -937,16 +938,16 @@
 1. 전화, 휴대폰
 2. 전화하다
 
-### pricing | ˈpraɪsɪŋ
+### pricing | ˈpɹaɪsɪŋ
 - 어원: price(라틴 pretium)+-ing
 1. 가격, 요금
 2. 가격 책정
 
-### propose | prəˈpoʊz
+### propose | pɹəˈpoʊz
 - 어원: 라틴어 proponere(pro+ponere '놓다').
 1. 제안하다, 제시하다
 
-### prevent | prɪˈvɛnt
+### prevent | pɹɪˈvɛnt
 - 어원: 라틴어 praevenire(먼저 와서 막다)에서
 1. 막다, 예방하다
 2. 방지하다
@@ -959,15 +960,15 @@
 - 어원: 고대 프랑스어 piece ← 라틴어 petia
 1. 조각, 한 개
 
-### Partly | ˈpɑrtli
+### partly | ˈpɑɹtli
 - 어원: part(라틴 pars)+-ly(고대영어 -līce)
 1. 부분적으로, 일부는
 
-### Priya | ˈprijə
+### Priya | ˈpɹijə
 - 어원: 산스크리트어 priya(사랑스러운)에서 온 이름
 1. 프리야 (사람 이름)
 
-### proven | ˈpruvən
+### proven | ˈpɹuvən
 - 어원: 라틴어 probare(증명하다) 과거분사
 1. 입증된, 증명된
 
@@ -975,7 +976,7 @@
 - 어원: purchase order의 약자
 1. 구매 주문서(PO)
 
-### partial | ˈpɑrʃəl
+### partial | ˈpɑɹʃəl
 - 어원: 라틴어 partialis(pars '부분').
 1. 부분적인, 일부의
 
@@ -987,11 +988,11 @@
 - 어원: plant(식물)의 복수형, 라틴어 planta에서
 1. 공장, 설비
 
-### proud | praʊd
+### proud | pɹaʊd
 - 어원: 고대 프랑스어 prud(용감한)에서
 1. 자랑스러운, 뿌듯한
 
-### Pairing | ˈpɛrɪŋ
+### pairing | ˈpɛɹɪŋ
 - 어원: pair(라틴 paria 같은 것)+-ing
 1. 짝짓기, 페어링
 
@@ -1003,11 +1004,11 @@
 - 어원: 어원 불확실, 중세 스코틀랜드어 유래설
 1. 반려동물
 
-### preferred | prɪˈfɝd
+### preferred | pɹɪˈfɝd
 - 어원: prefer(라틴 praeferre)+-ed
 1. 선호했다, 더 좋아했다
 
-### P-A-R-K | ˌpi ˌeɪ ˌɑr ˈkeɪ
+### P-A-R-K | ˌpi ˌeɪ ˌɑɹ ˈkeɪ
 - 어원: 철자로 부르는 'park'(고대 프랑스어 parc).
 1. 박(Park)의 철자
 
@@ -1019,7 +1020,7 @@
 - 어원: personal(개인적)+-ly(부사형)의 결합
 1. 직접, 개인적으로
 
-### phrase | freɪz
+### phrase | fɹeɪz
 - 어원: 그리스어 phrasis(표현) ← phrazein(말하다)
 1. 표현, 구
 
@@ -1031,11 +1032,11 @@
 - 어원: potluck(각자 음식 지참)+style의 결합
 1. 각자 음식을 가져오는 방식의
 
-### presentations | ˌprɛzənˈteɪʃənz
+### presentations | ˌpɹɛzənˈteɪʃənz
 - 어원: 라틴어 praesentare(보여주다)에서
 1. 발표
 
-### privately | ˈpraɪvətli
+### privately | ˈpɹaɪvətli
 - 어원: private(라틴 privatus)+-ly
 1. 개인적으로, 따로
 
@@ -1043,7 +1044,7 @@
 - 어원: 라틴어 pulsare('밀다').
 1. 밀어내다, 몰아내다
 
-### Perfect | ˈpɝfɪkt
+### perfect | ˈpɝfɪkt
 - 어원: 라틴어 perfectus, perficere(완성하다)에서
 1. 완벽한, 더할 나위 없는
 2. 좋아요, 완벽해요
@@ -1052,12 +1053,12 @@
 - 어원: 라틴어 pinus(소나무)에서 유래
 1. 파인 (거리 이름, Pine Street)
 
-### product | ˈprɑdəkt
+### product | ˈpɹɑdəkt
 - 어원: 라틴어 producere ← pro(앞)+ducere(이끌다)
 1. 제품, 상품
 2. 결과물, 성과
 
-### partners | ˈpɑrtnɚz
+### partners | ˈpɑɹtnɚz
 - 어원: partner(프랑스어 parçonier, 라틴 partitio 나눔)+-s
 1. 협력사, 파트너
 2. 동업자
@@ -1066,15 +1067,15 @@
 - 어원: 그리스어 phōnē(소리)에서 온 phone 복수
 1. 전화기, 휴대폰들
 
-### productivity | ˌproʊdʌkˈtɪvəti
+### productivity | ˌpɹoʊdʌkˈtɪvəti
 - 어원: 라틴어 producere(이끌어내다)에서
 1. 생산성
 
-### pair | pɛr
+### pair | pɛɹ
 - 어원: 라틴 paria '같은 것들', par(같은)
 1. 한 쌍, 두 개
 
-### prove | pruv
+### prove | pɹuv
 - 어원: 라틴어 probare('시험하다').
 1. 증명하다
 
@@ -1083,11 +1084,11 @@
 1. 고르다
 2. 데리러 가다
 
-### proves | pruvz
+### proves | pɹuvz
 - 어원: prove(증명하다)의 3인칭 단수, 라틴어 probare
 1. 증명하다, 입증하다
 
-### products | ˈprɑdəkts
+### products | ˈpɹɑdəkts
 - 어원: product(제품)+-s 복수
 1. 제품, 상품
 
@@ -1112,7 +1113,7 @@
 1. 식물
 2. 공장
 
-### preventive | prɪˈvɛntɪv
+### preventive | pɹɪˈvɛntɪv
 - 어원: prevent(라틴어 praevenire)+-ive 결합
 1. 예방의, 예방적인
 
@@ -1140,10 +1141,11 @@
 - 어원: 고대 프랑스어 poche '주머니', 게르만어 기원
 1. 작은 주머니, 파우치
 
-### pretend | prɪˈtɛnd
+### pretend | pɹɪˈtɛnd
 - 어원: 라틴어 praetendere(prae+tendere '펼치다').
 1. …인 척하다
 
-### protection | prəˈtɛkʃən
+### protection | pɹəˈtɛkʃən
 - 어원: 라틴어 protectio, protegere(앞을 가리다)에서
 1. 보호, 방지
+

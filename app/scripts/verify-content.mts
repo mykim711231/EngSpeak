@@ -46,6 +46,37 @@ if (!isDeepStrictEqual(meta, expectedMeta)) errors.push('meta: differs from less
 const words = JSON.parse(readFileSync(join(DATA, 'word-index.json'), 'utf8'));
 const commonWords = JSON.parse(readFileSync(join(DATA, 'common-words.json'), 'utf8'));
 if (!isDeepStrictEqual(commonWords, readCommonWordsMd(join(DOC, 'Dictionary')))) errors.push('common words: differs from the dictionary source');
+
+// 공통 사전 md 검증: 표제어 중복·IPA·뜻 누락과 표기 혼용(ASCII r, 길이부호, DRESS e)을 막는다.
+const dictDir = join(DOC, 'Dictionary');
+const dictTerms = new Map<string, string>();
+for (const name of readdirSync(dictDir).filter((file) => /^dict-[a-z]\.md$/.test(file))) {
+  const text = readFileSync(join(dictDir, name), 'utf8').replace(/\r\n/g, '\n');
+  for (const block of text.split(/^### /m).slice(1)) {
+    const lines = block.split('\n');
+    const head = lines[0];
+    const bar = head.indexOf('|');
+    const term = (bar >= 0 ? head.slice(0, bar) : head).trim();
+    const ipa = bar >= 0 ? head.slice(bar + 1).trim() : '';
+    const key = term.normalize('NFC').toLowerCase().replace(/[’‘]/g, "'");
+    if (!term || !ipa) errors.push(`dictionary: invalid entry ${name}:${term}`);
+    if (dictTerms.has(key)) errors.push(`dictionary: duplicate ${term}`);
+    dictTerms.set(key, ipa);
+    if (!lines.some((line) => /^\d+\.\s+/.test(line))) errors.push(`dictionary: no sense ${term}`);
+    if (/r/.test(ipa)) errors.push(`dictionary: ASCII r in ${term}`);
+    if (/ː/.test(ipa)) errors.push(`dictionary: length mark in ${term}`);
+    if (/e(?!ɪ)/.test(ipa)) errors.push(`dictionary: e not before ɪ in ${term}`);
+  }
+}
+const commonMd = readFileSync(join(dictDir, 'common-words.md'), 'utf8').replace(/\r\n/g, '\n');
+for (const line of commonMd.split('\n')) {
+  if (!line.trim().startsWith('|') || /^\|\s*(표제어|---)/.test(line.trim())) continue;
+  const term = line.trim().replace(/^\||\|$/g, '').split('|')[0]?.trim();
+  if (!term) continue;
+  const key = term.normalize('NFC').toLowerCase().replace(/[’‘]/g, "'");
+  if (!dictTerms.has(key)) errors.push(`dictionary: common word missing ${term}`);
+}
+
 const byId = new Map(lessons.map((lesson) => [lesson.id, lesson]));
 const indexed = new Set();
 for (const [term, references] of Object.entries(words)) {
