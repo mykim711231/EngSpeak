@@ -6,7 +6,7 @@ let glossary: Promise<Map<string, AiGloss>> | undefined;
 
 function loadGlossary() {
   glossary ??= fetch(`${import.meta.env.BASE_URL}data/ai-glosses.json`).then(async (response) => {
-    if (!response.ok) throw new Error('AI 뜻을 불러올 수 없습니다.');
+    if (!response.ok) throw new Error('뜻을 불러올 수 없습니다.');
     const data = (await response.json()) as AiGlossFile;
     return new Map(data.entries.map((entry) => [wordKey(entry.term), entry]));
   }).catch((error) => {

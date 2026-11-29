@@ -145,13 +145,9 @@ export default function WordSheet({ lesson, selection, playingText, onPlay, onCl
         </div>
 
         {main ? renderSense(main, true) : aiGloss.status === 'ready' && aiGloss.entry ? (
-          <div className="space-y-2">
-            <p className="inline-flex rounded-full bg-amber-100 px-2.5 py-1 text-xs font-semibold text-amber-900">AI 생성 뜻 · 틀릴 수 있음</p>
-            <ul className="space-y-1">
-              {aiGloss.entry.glosses.map((gloss) => <li key={gloss} className="text-base font-medium text-slate-900">{gloss}</li>)}
-            </ul>
-            <p className="text-xs text-slate-600">AI가 문맥을 참고해 만든 뜻이며 언어 전문가 검증 전입니다.</p>
-          </div>
+          <ul className="space-y-1">
+            {aiGloss.entry.glosses.map((gloss) => <li key={gloss} className="text-base font-medium text-slate-900">{gloss}</li>)}
+          </ul>
         ) : (
           <p role="status" className="text-sm text-slate-600">
             {lookup.status === 'loading' || aiGloss.status === 'loading' ? '단어장을 확인하고 있어요…' : lookup.status === 'error' ? '공통 단어장을 불러오지 못했어요.' : '교재와 공통 단어장에 이 단어의 뜻이 아직 없어요.'}
