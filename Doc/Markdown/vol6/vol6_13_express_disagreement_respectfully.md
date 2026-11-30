@@ -87,14 +87,14 @@ A와 B는 친구 넷이 함께 떠나는 여행을 준비합니다. A는 차를 
 
 ### concern
 
-- 발음 (미국식 IPA) · /kənˈsɝːn/
+- 발음 (미국식 IPA) · /kənˈsɝn/
 - 뜻 · 마음에 걸리는 걱정거리
 - 예문 · My concern is time, though.
 - 번역 · 그래도 내 걱정은 시간이야.
 
 ### trail
 
-- 발음 (미국식 IPA) · /treɪl/
+- 발음 (미국식 IPA) · /tɹeɪl/
 - 뜻 · 산이나 들을 걷도록 난 길
 - 예문 · The trails are far from town.
 - 번역 · 등산로가 시내에서 멀어.
@@ -108,7 +108,7 @@ A와 B는 친구 넷이 함께 떠나는 여행을 준비합니다. A는 차를 
 
 ### compromise
 
-- 발음 (미국식 IPA) · /ˈkɑːm.prə.maɪz/
+- 발음 (미국식 IPA) · /ˈkɑm.pɹə.maɪz/
 - 뜻 · 서로 양보해 중간안을 찾다
 - 예문 · Maybe we can compromise.
 - 번역 · 우리 절충해 보자.
@@ -129,7 +129,7 @@ A와 B는 친구 넷이 함께 떠나는 여행을 준비합니다. A는 차를 
 
 ### thrilled
 
-- 발음 (미국식 IPA) · /θrɪld/
+- 발음 (미국식 IPA) · /θɹɪld/
 - 뜻 · 아주 만족하고 기쁜
 - 예문 · I'm still not thrilled about the price.
 - 번역 · 가격이 아직 마음에 썩 들지는 않아.
@@ -143,7 +143,7 @@ A와 B는 친구 넷이 함께 떠나는 여행을 준비합니다. A는 차를 
 
 ### fair point
 
-- 발음 (미국식 IPA) · /ˈfer ˌpɔɪnt/
+- 발음 (미국식 IPA) · /ˈfeɹ ˌpɔɪnt/
 - 뜻 · 충분히 일리가 있는 지적
 - 예문 · That's a fair point.
 - 번역 · 타당한 지적이야.
@@ -157,14 +157,14 @@ A와 B는 친구 넷이 함께 떠나는 여행을 준비합니다. A는 차를 
 
 ### pressured
 
-- 발음 (미국식 IPA) · /ˈpreʃ.ɚd/
+- 발음 (미국식 IPA) · /ˈpɹeʃ.ɚd/
 - 뜻 · 해야 한다는 부담을 느끼는
 - 예문 · I don't want her to feel pressured.
 - 번역 · 부담을 느끼게 하고 싶지 않아.
 
 ### leave out
 
-- 발음 (미국식 IPA) · /ˌliːv ˈaʊt/
+- 발음 (미국식 IPA) · /ˌliv ˈaʊt/
 - 뜻 · 함께할 사람에서 빼다
 - 예문 · I'd rather ask than leave her out.
 - 번역 · 빼 놓기보다는 물어보는 게 낫지.

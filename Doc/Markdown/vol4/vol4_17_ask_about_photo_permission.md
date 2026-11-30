@@ -54,6 +54,11 @@ B는 미술관 상설 전시에서 사진을 찍기 전에 A에게 질문합니�
 - Where can I take photos?
   - 어디에서 사진을 찍을 수 있나요?
 - You can take photos in the main hall.
+  - 중앙 홀에서는 사진을 찍어도 돼요.
+- Is it okay to photograph the signs?
+  - 안내판을 사진으로 찍어도 되나요?
+- Please ask the staff before you shoot.
+  - 촬영 전에 직원에게 물어보세요.
   - 중앙 홀에서 사진을 찍을 수 있어요.
 
 ## 문장 구조와 바꿔 말하기
@@ -67,7 +72,7 @@ B는 미술관 상설 전시에서 사진을 찍기 전에 A에게 질문합니�
 
 ### photography
 
-- 발음 (미국식 IPA) · /fəˈtɑː.ɡrə.fi/
+- 발음 (미국식 IPA) · /fəˈtɑ.ɡɹə.fi/
 - 뜻 · 사진 촬영
 - 예문 · Is photography allowed here?
 - 번역 · 여기서 사진을 찍어도 되나요?
@@ -95,14 +100,14 @@ B는 미술관 상설 전시에서 사진을 찍기 전에 A에게 질문합니�
 
 ### turn off
 
-- 발음 (미국식 IPA) · /tɝːn ɔːf/
+- 발음 (미국식 IPA) · /tɝn ɔf/
 - 뜻 · 기기의 기능을 끄다
 - 예문 · Yes. Just turn off the flash first.
 - 번역 · 네. 먼저 플래시를 꺼 주세요.
 
 ### record video
 
-- 발음 (미국식 IPA) · /rɪˈkɔːrd ˈvɪd.i.oʊ/
+- 발음 (미국식 IPA) · /ɹɪˈkɔɹd ˈvɪd.i.oʊ/
 - 뜻 · 영상을 촬영하다
 - 예문 · Can I record video, too?
 - 번역 · 영상도 찍어도 되나요?
@@ -130,10 +135,45 @@ B는 미술관 상설 전시에서 사진을 찍기 전에 A에게 질문합니�
 
 ### main hall
 
-- 발음 (미국식 IPA) · /meɪn hɑːl/
+- 발음 (미국식 IPA) · /meɪn hɑl/
 - 뜻 · 건물의 중심이 되는 넓은 공간
 - 예문 · You can take photos in the main hall.
 - 번역 · 중앙 홀에서 사진을 찍을 수 있어요.
+
+### selfie stick
+
+- 발음 (미국식 IPA) · /ˈsel.fi stɪk/
+- 뜻 · 휴대전화를 달아 사진을 찍는 막대
+- 예문 · Can I use a selfie stick?
+- 번역 · 셀카봉을 써도 되나요?
+
+### staff
+
+- 발음 (미국식 IPA) · /stæf/
+- 뜻 · 시설에서 일하는 직원들
+- 예문 · Please ask the staff before you shoot.
+- 번역 · 촬영 전에 직원에게 물어보세요.
+
+### shoot
+
+- 발음 (미국식 IPA) · /ʃut/
+- 뜻 · 사진이나 영상을 찍다
+- 예문 · Please ask the staff before you shoot.
+- 번역 · 촬영 전에 직원에게 물어보세요.
+
+### sign
+
+- 발음 (미국식 IPA) · /saɪn/
+- 뜻 · 안내 문구가 적힌 판
+- 예문 · Is it okay to photograph the signs?
+- 번역 · 안내판을 사진으로 찍어도 되나요?
+
+### photograph
+
+- 발음 (미국식 IPA) · /ˈfoʊ.tə.ɡɹæf/
+- 뜻 · 사진으로 찍다
+- 예문 · Is it okay to photograph the signs?
+- 번역 · 안내판을 사진으로 찍어도 되나요?
 
 ## 발음 포인트
 
@@ -153,6 +193,10 @@ B는 상설 전시에서 사진 촬영이 허용된다는 말을 듣고 특별 �
   - 알겠습니다. 여기 근처 어디에서 사진을 찍을 수 있나요?
 - **A** You can take photos in the main hall.
   - 중앙 홀에서 사진을 찍을 수 있어요.
+- **B** Can I use a selfie stick?
+  - 셀카봉을 써도 되나요?
+- **A** No, long sticks aren't allowed in the galleries.
+  - 아니요, 전시실에서는 긴 막대는 안 돼요.
 - **B** Thank you. I'll wait until we get there.
   - 감사합니다. 거기 가서 찍을게요.
 

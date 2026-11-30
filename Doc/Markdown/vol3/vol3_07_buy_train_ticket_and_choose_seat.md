@@ -54,6 +54,11 @@ B는 매표소의 직원 A에게 리버턴까지 가는 기차표를 구매합�
 - Is there a later train?
   - 더 늦은 열차가 있나요?
 - We'll take the later train.
+  - 더 늦은 기차를 탈게요.
+- Can I change the date on my ticket?
+  - 표 날짜를 바꿀 수 있나요?
+- The quiet car is at the front.
+  - 조용한 칸은 맨 앞에 있어요.
   - 더 늦은 열차로 할게요.
 
 ## 문장 구조와 바꿔 말하기
@@ -81,21 +86,21 @@ B는 매표소의 직원 A에게 리버턴까지 가는 기차표를 구매합�
 
 ### round trip
 
-- 발음 (미국식 IPA) · /raʊnd trɪp/
+- 발음 (미국식 IPA) · /ɹaʊnd tɹɪp/
 - 뜻 · 갔다 돌아오는 왕복
 - 예문 · One-way or round trip?
 - 번역 · 편도인가요, 왕복인가요?
 
 ### this afternoon
 
-- 발음 (미국식 IPA) · /ðɪs ˌæf.tɚˈnuːn/
+- 발음 (미국식 IPA) · /ðɪs ˌæf.tɚˈnun/
 - 뜻 · 오늘 오후에
 - 예문 · Is there a train this afternoon?
 - 번역 · 오늘 오후에 기차가 있나요?
 
 ### window seat
 
-- 발음 (미국식 IPA) · /ˈwɪn.doʊ siːt/
+- 발음 (미국식 IPA) · /ˈwɪn.doʊ sit/
 - 뜻 · 창문 옆 자리
 - 예문 · Could I get a window seat?
 - 번역 · 창가 자리로 받을 수 있을까요?
@@ -109,31 +114,66 @@ B는 매표소의 직원 A에게 리버턴까지 가는 기차표를 구매합�
 
 ### aisle seat
 
-- 발음 (미국식 IPA) · /aɪl siːt/
+- 발음 (미국식 IPA) · /aɪl sit/
 - 뜻 · 통로 옆 자리
 - 예문 · I'd prefer an aisle seat.
 - 번역 · 통로 자리가 더 좋아요.
 
 ### two seats together
 
-- 발음 (미국식 IPA) · /tuː siːts təˈɡeð.ɚ/
+- 발음 (미국식 IPA) · /tu sits təˈɡeð.ɚ/
 - 뜻 · 붙어 있는 두 좌석
 - 예문 · Do you have two seats together?
 - 번역 · 붙어 있는 자리가 두 개 있나요?
 
 ### across the aisle
 
-- 발음 (미국식 IPA) · /əˈkrɑːs ði aɪl/
+- 발음 (미국식 IPA) · /əˈkɹɑs ði aɪl/
 - 뜻 · 통로를 사이에 두고 반대쪽에
 - 예문 · There are two seats across the aisle.
 - 번역 · 통로를 사이에 두고 자리가 두 개 있어요.
 
 ### later train
 
-- 발음 (미국식 IPA) · /ˈleɪ.t̬ɚ treɪn/
+- 발음 (미국식 IPA) · /ˈleɪ.t̬ɚ tɹeɪn/
 - 뜻 · 출발 시각이 더 늦은 열차
 - 예문 · Is there a later train?
 - 번역 · 더 늦은 열차가 있나요?
+
+### cafe car
+
+- 발음 (미국식 IPA) · /kæˈfeɪ kɑɹ/
+- 뜻 · 열차 안의 식당·카페 칸
+- 예문 · Yes, there's a cafe car near the middle.
+- 번역 · 네, 가운데쯤에 카페 칸이 있어요.
+
+### food
+
+- 발음 (미국식 IPA) · /fud/
+- 뜻 · 먹을 것
+- 예문 · Is there food on the train?
+- 번역 · 열차 안에서 음식을 살 수 있나요?
+
+### change the date
+
+- 발음 (미국식 IPA) · /tʃeɪndʒ ðə deɪt/
+- 뜻 · 표에 적힌 날짜를 바꾸다
+- 예문 · Can I change the date on my ticket?
+- 번역 · 표 날짜를 바꿀 수 있나요?
+
+### quiet car
+
+- 발음 (미국식 IPA) · /ˈkwaɪ.ət kɑɹ/
+- 뜻 · 조용히 있어야 하는 객차
+- 예문 · The quiet car is at the front.
+- 번역 · 조용한 칸은 맨 앞에 있어요.
+
+### front
+
+- 발음 (미국식 IPA) · /fɹʌnt/
+- 뜻 · 앞쪽
+- 예문 · The quiet car is at the front.
+- 번역 · 조용한 칸은 맨 앞에 있어요.
 
 ## 발음 포인트
 
@@ -153,6 +193,10 @@ B는 일행과 붙어 앉고 싶습니다. 가까운 시각의 열차에는 통�
   - 더 늦은 열차에는 붙은 자리가 있나요?
 - **A** Yes, there are two seats together at three fifteen.
   - 네, 세 시 십오 분 열차에 붙은 자리가 있어요.
+- **B** Is there food on the train?
+  - 열차 안에서 음식을 살 수 있나요?
+- **A** Yes, there's a cafe car near the middle.
+  - 네, 가운데쯤에 카페 칸이 있어요.
 - **B** We'll take the later train.
   - 더 늦은 열차로 할게요.
 

@@ -87,14 +87,14 @@ A는 프로젝트 리드 Maya이고 B는 팀원 Jisoo입니다. Maya가 출시 �
 
 ### launch
 
-- 발음 (미국식 IPA) · /lɔːntʃ/
+- 발음 (미국식 IPA) · /lɔntʃ/
 - 뜻 · 제품이나 서비스를 처음 선보이는 일
 - 예문 · The launch date is the main item today.
 - 번역 · 오늘의 핵심 안건은 출시일입니다.
 
 ### in progress
 
-- 발음 (미국식 IPA) · /ɪn ˈprɑː.ɡres/
+- 발음 (미국식 IPA) · /ɪn ˈpɹɑ.ɡɹes/
 - 뜻 · 일이 아직 진행 중인 상태
 - 예문 · Testing is still in progress.
 - 번역 · 테스트는 아직 진행 중입니다.
@@ -115,7 +115,7 @@ A는 프로젝트 리드 Maya이고 B는 팀원 Jisoo입니다. Maya가 출시 �
 
 ### open issues
 
-- 발음 (미국식 IPA) · /ˌoʊ.pən ˈɪʃ.uːz/
+- 발음 (미국식 IPA) · /ˌoʊ.pən ˈɪʃ.uz/
 - 뜻 · 아직 해결되지 않아 남은 쟁점
 - 예문 · Let's put the email under open issues.
 - 번역 · 메일은 남은 쟁점에 넣죠.
@@ -129,14 +129,14 @@ A는 프로젝트 리드 Maya이고 B는 팀원 Jisoo입니다. Maya가 출시 �
 
 ### keep us on schedule
 
-- 발음 (미국식 IPA) · /ˌkiːp əs ɑːn ˈskedʒ.uːl/
+- 발음 (미국식 IPA) · /ˌkip əs ɑn ˈskedʒ.ul/
 - 뜻 · 우리가 정한 일정에 맞춰 진행되게 하다
 - 예문 · This keeps us on schedule.
 - 번역 · 이러면 일정에 맞출 수 있겠네요.
 
 ### recap
 
-- 발음 (미국식 IPA) · /ˈriː.kæp/
+- 발음 (미국식 IPA) · /ˈɹi.kæp/
 - 뜻 · 중요한 내용을 짧게 다시 정리한 것
 - 예문 · I'll send a short recap today.
 - 번역 · 오늘 짧은 요약을 보낼게요.
@@ -150,7 +150,7 @@ A는 프로젝트 리드 Maya이고 B는 팀원 Jisoo입니다. Maya가 출시 �
 
 ### focus on
 
-- 발음 (미국식 IPA) · /ˈfoʊ.kəs ɑːn/
+- 발음 (미국식 IPA) · /ˈfoʊ.kəs ɑn/
 - 뜻 · 한 가지 주제에 집중하다
 - 예문 · Then let's focus on the date.
 - 번역 · 그럼 출시일에 집중하죠.
@@ -161,6 +161,20 @@ A는 프로젝트 리드 Maya이고 B는 팀원 Jisoo입니다. Maya가 출시 �
 - 뜻 · 발표에 쓰는 슬라이드 자료
 - 예문 · The status update is already in the deck.
 - 번역 · 현황 공유는 이미 발표 자료에 들어 있어요.
+
+### timebox
+
+- 발음 (미국식 IPA) · /ˈtaɪm.bɑks/
+- 뜻 · 특정 활동에 쓸 시간을 미리 정하다
+- 예문 · Let's timebox the discussion to ten minutes.
+- 번역 · 논의 시간을 10분으로 정하죠.
+
+### action item
+
+- 발음 (미국식 IPA) · /ˈæk.ʃən ˌaɪ.təm/
+- 뜻 · 회의 뒤에 처리하기로 한 일
+- 예문 · I'll send the action items after the call.
+- 번역 · 통화 후에 후속 조치 항목을 보낼게요.
 
 ## 발음 포인트
 

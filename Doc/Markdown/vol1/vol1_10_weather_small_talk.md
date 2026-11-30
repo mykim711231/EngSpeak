@@ -57,6 +57,8 @@ A와 B는 아침에 건물 앞에서 만난 이웃입니다. 평소보다 따뜻
   - 날씨 앱에는 곧 개겠다고 나와요.
 - I go for a walk after lunch.
   - 점심 먹고 산책해요.
+- It's freezing out today.
+  - 오늘 밖이 몹시 추워요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -90,7 +92,7 @@ A와 B는 아침에 건물 앞에서 만난 이웃입니다. 평소보다 따뜻
 
 ### warmer
 
-- 발음 (미국식 IPA) · /ˈwɔːr.mɚ/
+- 발음 (미국식 IPA) · /ˈwɔɹ.mɚ/
 - 뜻 · 비교 대상보다 더 따뜻한
 - 예문 · It's warmer than yesterday.
 - 번역 · 어제보다 따뜻해요.
@@ -104,21 +106,21 @@ A와 B는 아침에 건물 앞에서 만난 이웃입니다. 평소보다 따뜻
 
 ### humid
 
-- 발음 (미국식 IPA) · /ˈhjuː.mɪd/
+- 발음 (미국식 IPA) · /ˈhju.mɪd/
 - 뜻 · 공기 중 수분이 많아 습한
 - 예문 · It's pretty humid today.
 - 번역 · 오늘은 꽤 습해요.
 
 ### rain
 
-- 발음 (미국식 IPA) · /reɪn/
+- 발음 (미국식 IPA) · /ɹeɪn/
 - 뜻 · 비가 오다
 - 예문 · It's starting to rain.
 - 번역 · 비가 오기 시작했어요.
 
 ### umbrella
 
-- 발음 (미국식 IPA) · /ʌmˈbrel.ə/
+- 발음 (미국식 IPA) · /ʌmˈbɹel.ə/
 - 뜻 · 우산
 - 예문 · I forgot my umbrella.
 - 번역 · 우산을 두고 왔어요.
@@ -132,17 +134,45 @@ A와 B는 아침에 건물 앞에서 만난 이웃입니다. 평소보다 따뜻
 
 ### go for a walk
 
-- 발음 (미국식 IPA) · /ɡoʊ fɚ ə wɑːk/
+- 발음 (미국식 IPA) · /ɡoʊ fɚ ə wɑk/
 - 뜻 · 산책하러 가다
 - 예문 · I go for a walk after lunch.
 - 번역 · 점심 먹고 산책해요.
 
 ### clear up
 
-- 발음 (미국식 IPA) · /klɪr ʌp/
+- 발음 (미국식 IPA) · /klɪɹ ʌp/
 - 뜻 · 비가 그치거나 구름이 걷혀 날씨가 개다
 - 예문 · The weather app says it'll clear up soon.
 - 번역 · 날씨 앱에는 곧 개겠다고 나와요.
+
+### temperature
+
+- 발음 (미국식 IPA) · /ˈtem.pɹə.tʃɚ/
+- 뜻 · 기온, 온도
+- 예문 · The temperature is dropping.
+- 번역 · 기온이 떨어지고 있어요.
+
+### cloudy
+
+- 발음 (미국식 IPA) · /ˈklaʊ.di/
+- 뜻 · 구름이 낀, 흐린
+- 예문 · It's cloudy this morning.
+- 번역 · 오늘 아침은 흐려요.
+
+### forecast
+
+- 발음 (미국식 IPA) · /ˈfɔɹ.kæst/
+- 뜻 · 일기 예보
+- 예문 · The forecast looks good for the weekend.
+- 번역 · 주말 일기 예보가 좋아 보여요.
+
+### coat
+
+- 발음 (미국식 IPA) · /koʊt/
+- 뜻 · 코트, 외투
+- 예문 · You should wear a coat.
+- 번역 · 코트를 입는 게 좋겠어요.
 
 ## 발음 포인트
 
@@ -164,6 +194,10 @@ A와 B는 야외 테이블에서 잠깐 이야기하려 했습니다. 비가 오
   - 날씨 앱에는 곧 개겠다고 나와요.
 - **B** Good. We can come back out later.
   - 다행이네요. 나중에 다시 밖으로 나와요.
+- **A** Sounds good. / I'll get us some coffee.
+  - 좋아요. 제가 커피를 좀 가져올게요.
+- **B** Perfect. / Thanks a lot.
+  - 좋겠네요. 정말 고마워요.
 
 날씨 이야기로 말을 열고 싶으면 `Nice day, isn't it?`처럼 짧게 시작할 수 있습니다. 상대가 대화를 이어 갈 분위기라면 `Do you have plans for today?`처럼 가벼운 질문을 하나 덧붙입니다.
 

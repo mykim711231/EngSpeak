@@ -73,21 +73,21 @@ A는 프로젝트 리드 Maya이고 B는 매니저 Daniel입니다. Maya가 결�
 
 ### on track
 
-- 발음 (미국식 IPA) · /ˌɑːn ˈtræk/
+- 발음 (미국식 IPA) · /ˌɑn ˈtɹæk/
 - 뜻 · 예정대로 진행되는
 - 예문 · The checkout redesign is on track.
 - 번역 · 결제 화면 재설계는 예정대로 진행 중입니다.
 
 ### weekly update
 
-- 발음 (미국식 IPA) · /ˈwiː.kli ˈʌp.deɪt/
+- 발음 (미국식 IPA) · /ˈwi.kli ˈʌp.deɪt/
 - 뜻 · 매주 하는 짧은 진행 보고
 - 예문 · Quick weekly update.
 - 번역 · 짧게 주간 업데이트하겠습니다.
 
 ### complete
 
-- 발음 (미국식 IPA) · /kəmˈpliːt/
+- 발음 (미국식 IPA) · /kəmˈplit/
 - 뜻 · 필요한 부분까지 다 된
 - 예문 · It's about seventy percent complete.
 - 번역 · 약 70퍼센트 완료됐습니다.
@@ -101,28 +101,28 @@ A는 프로젝트 리드 Maya이고 B는 매니저 Daniel입니다. Maya가 결�
 
 ### refund flow
 
-- 발음 (미국식 IPA) · /ˈriː.fʌnd floʊ/
+- 발음 (미국식 IPA) · /ˈɹi.fʌnd floʊ/
 - 뜻 · 환불이 처리되는 절차
 - 예문 · We're testing the refund flow now.
 - 번역 · 지금 환불 절차를 테스트하고 있습니다.
 
 ### blocker
 
-- 발음 (미국식 IPA) · /ˈblɑː.kɚ/
+- 발음 (미국식 IPA) · /ˈblɑ.kɚ/
 - 뜻 · 진행을 막는 문제
 - 예문 · Any blockers?
 - 번역 · 막힌 부분이 있나요?
 
 ### security approval
 
-- 발음 (미국식 IPA) · /sɪˈkjʊr.ə.t̬i əˈpruː.vəl/
+- 발음 (미국식 IPA) · /sɪˈkjʊɹ.ə.t̬i əˈpɹu.vəl/
 - 뜻 · 보안 팀의 승인
 - 예문 · The refund API is still waiting for security approval.
 - 번역 · 환불 API는 아직 보안 승인을 기다리고 있습니다.
 
 ### production
 
-- 발음 (미국식 IPA) · /prəˈdʌk.ʃən/
+- 발음 (미국식 IPA) · /pɹəˈdʌk.ʃən/
 - 뜻 · 실제 서비스가 운영되는 환경
 - 예문 · Testing can't move to production yet.
 - 번역 · 테스트를 아직 실제 운영 환경으로 옮길 수 없습니다.
@@ -136,14 +136,14 @@ A는 프로젝트 리드 Maya이고 B는 매니저 Daniel입니다. Maya가 결�
 
 ### follow up
 
-- 발음 (미국식 IPA) · /ˌfɑː.loʊ ˈʌp/
+- 발음 (미국식 IPA) · /ˌfɑ.loʊ ˈʌp/
 - 뜻 · 진행 상황을 다시 확인하다
 - 예문 · We'll follow up with legal.
 - 번역 · 법무 팀에 후속 확인을 하겠습니다.
 
 ### prioritize
 
-- 발음 (미국식 IPA) · /praɪˈɔːr.ə.taɪz/
+- 발음 (미국식 IPA) · /pɹaɪˈɔɹ.ə.taɪz/
 - 뜻 · 우선순위를 높여 먼저 처리하다
 - 예문 · Could you ask them to prioritize it?
 - 번역 · 우선 처리해 달라고 부탁해 주시겠어요?
@@ -161,6 +161,20 @@ A는 프로젝트 리드 Maya이고 B는 매니저 Daniel입니다. Maya가 결�
 - 뜻 · 확인해야 할 항목을 정리한 목록
 - 예문 · The new checklist is ready.
 - 번역 · 새 체크리스트가 준비됐습니다.
+
+### at risk
+
+- 발음 (미국식 IPA) · /æt ɹɪsk/
+- 뜻 · 일정이나 목표 달성이 위태로운
+- 예문 · The launch is now at risk.
+- 번역 · 출시가 이제 위태로워요.
+
+### green light
+
+- 발음 (미국식 IPA) · /ˈɡɹin laɪt/
+- 뜻 · 진행해도 된다는 승인
+- 예문 · We got the green light from legal.
+- 번역 · 법무팀에서 진행 승인을 받았어요.
 
 ## 발음 포인트
 

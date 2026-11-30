@@ -71,14 +71,14 @@ A는 전력 회사 상담원이고 B는 새집에 입주하는 사람입니다. 
 
 ### electricity
 
-- 발음 (미국식 IPA) · /ɪˌlekˈtrɪs.ə.t̬i/
+- 발음 (미국식 IPA) · /ɪˌlekˈtɹɪs.ə.t̬i/
 - 뜻 · 집 안의 조명과 가전제품을 움직이는 전력
 - 예문 · I'd like to set up electricity.
 - 번역 · 전기를 개통하고 싶어요.
 
 ### service address
 
-- 발음 (미국식 IPA) · /ˈsɝː.vɪs əˈdres/
+- 발음 (미국식 IPA) · /ˈsɝ.vɪs əˈdɹes/
 - 뜻 · 전기나 인터넷 서비스를 제공할 집 주소
 - 예문 · What's the service address?
 - 번역 · 서비스 주소가 어떻게 되나요?
@@ -92,42 +92,42 @@ A는 전력 회사 상담원이고 B는 새집에 입주하는 사람입니다. 
 
 ### provider
 
-- 발음 (미국식 IPA) · /prəˈvaɪ.dɚ/
+- 발음 (미국식 IPA) · /pɹəˈvaɪ.dɚ/
 - 뜻 · 전기나 인터넷 서비스를 공급하는 회사
 - 예문 · You can choose a provider separately.
 - 번역 · 통신사는 따로 선택할 수 있어요.
 
 ### deposit
 
-- 발음 (미국식 IPA) · /dɪˈpɑː.zɪt/
+- 발음 (미국식 IPA) · /dɪˈpɑ.zɪt/
 - 뜻 · 서비스 가입 전에 맡겨 두는 보증금
 - 예문 · Will I need to pay a deposit?
 - 번역 · 보증금을 내야 하나요?
 
 ### credit check
 
-- 발음 (미국식 IPA) · /ˈkred.ɪt tʃek/
+- 발음 (미국식 IPA) · /ˈkɹed.ɪt tʃek/
 - 뜻 · 신용 상태를 확인하는 절차
 - 예문 · It depends on your credit check.
 - 번역 · 신용 조회 결과에 따라 달라요.
 
 ### activation fee
 
-- 발음 (미국식 IPA) · /ˌæk.təˈveɪ.ʃən fiː/
+- 발음 (미국식 IPA) · /ˌæk.təˈveɪ.ʃən fi/
 - 뜻 · 서비스를 처음 켤 때 내는 개통 수수료
 - 예문 · Is there an activation fee?
 - 번역 · 개통비가 있나요?
 
 ### start date
 
-- 발음 (미국식 IPA) · /stɑːrt deɪt/
+- 발음 (미국식 IPA) · /stɑɹt deɪt/
 - 뜻 · 서비스가 시작되는 날
 - 예문 · What's the start date for the service?
 - 번역 · 서비스 시작일은 언제인가요?
 
 ### confirm
 
-- 발음 (미국식 IPA) · /kənˈfɝːm/
+- 발음 (미국식 IPA) · /kənˈfɝm/
 - 뜻 · 예약이나 내용이 맞는지 확실히 알려 주다
 - 예문 · We'll confirm by email.
 - 번역 · 이메일로 확인해 드릴게요.
@@ -148,10 +148,31 @@ A는 전력 회사 상담원이고 B는 새집에 입주하는 사람입니다. 
 
 ### move in
 
-- 발음 (미국식 IPA) · /muːv ɪn/
+- 발음 (미국식 IPA) · /muv ɪn/
 - 뜻 · 새집으로 들어가 살기 시작하다
 - 예문 · I'm moving in on June first.
 - 번역 · 6월 1일에 이사합니다.
+
+### router
+
+- 발음 (미국식 IPA) · /ˈɹu.t̬ɚ/
+- 뜻 · 인터넷 신호를 집 안으로 보내는 공유기
+- 예문 · Do you already have a router?
+- 번역 · 공유기는 이미 가지고 계신가요?
+
+### activate
+
+- 발음 (미국식 IPA) · /ˈæk.tə.veɪt/
+- 뜻 · 서비스를 실제로 쓸 수 있게 켜다
+- 예문 · We can activate it on your move-in date.
+- 번역 · 입주일에 개통할 수 있어요.
+
+### install
+
+- 발음 (미국식 IPA) · /ɪnˈstɑl/
+- 뜻 · 장비를 설치해 쓸 수 있게 하다
+- 예문 · When can the internet be installed?
+- 번역 · 인터넷은 언제 설치될 수 있나요?
 
 ## 발음 포인트
 

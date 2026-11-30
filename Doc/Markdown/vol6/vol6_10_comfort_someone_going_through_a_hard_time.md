@@ -73,14 +73,14 @@ A는 B의 해고 소식을 듣고 연락한 친구이고, B는 최근에 일자�
 
 ### layoff
 
-- 발음 (미국식 IPA) · /ˈleɪ.ɑːf/
+- 발음 (미국식 IPA) · /ˈleɪ.ɑf/
 - 뜻 · 회사 사정으로 직원을 내보내는 일
 - 예문 · I'm really sorry about the layoff.
 - 번역 · 해고 소식 정말 안타깝다.
 
 ### process
 
-- 발음 (미국식 IPA) · /ˈprɑː.ses/
+- 발음 (미국식 IPA) · /ˈpɹɑ.ses/
 - 뜻 · 마음속에서 겪은 일을 받아들이고 정리하다
 - 예문 · I'm still processing it.
 - 번역 · 아직 받아들이는 중이야.
@@ -94,7 +94,7 @@ A는 B의 해고 소식을 듣고 연락한 친구이고, B는 최근에 일자�
 
 ### mean well
 
-- 발음 (미국식 IPA) · /ˌmiːn ˈwel/
+- 발음 (미국식 IPA) · /ˌmin ˈwel/
 - 뜻 · 좋은 마음으로 하는 말이나 행동이다
 - 예문 · People mean well, but the advice gets exhausting.
 - 번역 · 다들 좋은 뜻이겠지만 조언이 쌓이면 지쳐.
@@ -108,14 +108,14 @@ A는 B의 해고 소식을 듣고 연락한 친구이고, B는 최근에 일자�
 
 ### exhausting
 
-- 발음 (미국식 IPA) · /ɪɡˈzɔː.stɪŋ/
+- 발음 (미국식 IPA) · /ɪɡˈzɔ.stɪŋ/
 - 뜻 · 기운이 빠질 만큼 지치게 하는
 - 예문 · It's exhausting to hear the same advice.
 - 번역 · 같은 조언을 듣는 건 지치게 해.
 
 ### right away
 
-- 발음 (미국식 IPA) · /ˌraɪt əˈweɪ/
+- 발음 (미국식 IPA) · /ˌɹaɪt əˈweɪ/
 - 뜻 · 바로, 즉시
 - 예문 · Everyone wants you to be okay right away.
 - 번역 · 다들 네가 당장 괜찮아지길 바라.
@@ -143,7 +143,7 @@ A는 B의 해고 소식을 듣고 연락한 친구이고, B는 최근에 일자�
 
 ### resume
 
-- 발음 (미국식 IPA) · /ˈrez.ə.meɪ/
+- 발음 (미국식 IPA) · /ˈɹez.ə.meɪ/
 - 뜻 · 경력과 학력을 적은 이력서
 - 예문 · Could you send me your resume?
 - 번역 · 이력서를 보내 줄 수 있어?
@@ -157,17 +157,24 @@ A는 B의 해고 소식을 듣고 연락한 친구이고, B는 최근에 일자�
 
 ### appreciate
 
-- 발음 (미국식 IPA) · /əˈpriː.ʃi.eɪt/
+- 발음 (미국식 IPA) · /əˈpɹi.ʃi.eɪt/
 - 뜻 · 상대의 배려나 도움에 고마움을 느끼다
 - 예문 · I appreciate that.
 - 번역 · 그렇게 말해 주니 고맙다.
 
 ### on your plate
 
-- 발음 (미국식 IPA) · /ɑːn jɔːr ˈpleɪt/
+- 발음 (미국식 IPA) · /ɑn jɔɹ ˈpleɪt/
 - 뜻 · 감당해야 할 일이 많은 상황
 - 예문 · That's a lot on your plate.
 - 번역 · 정말 감당할 일이 많으시네요.
+
+### stable
+
+- 발음 (미국식 IPA) · /ˈsteɪ.bəl/
+- 뜻 · 상태가 급격히 나빠지지 않고 유지되는
+- 예문 · She's stable, but they want to run more tests.
+- 번역 · 안정적이시긴 한데 검사를 더 해 보자고 하세요.
 
 ## 발음 포인트
 

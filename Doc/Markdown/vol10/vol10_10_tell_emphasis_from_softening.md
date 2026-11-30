@@ -55,6 +55,10 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 토요일 근무를 대신해 달라�
   - 진짜 못 빠져.
 - Maybe soften that next time.
   - 다음엔 좀 부드럽게 말해.
+- What's going on?
+  - 무슨 일인데?
+- I'll text you after dinner.
+  - 저녁 먹고 문자할게.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -83,21 +87,21 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 토요일 근무를 대신해 달라�
 
 ### day off
 
-- 발음 (미국식 IPA) · /ˌdeɪ ˈɔːf/
+- 발음 (미국식 IPA) · /ˌdeɪ ˈɔf/
 - 뜻 · 쉬는 날
 - 예문 · I really need the day off.
 - 번역 · 그날 꼭 쉬어야 하거든.
 
 ### graduation
 
-- 발음 (미국식 IPA) · /ˌɡrædʒ.uˈeɪ.ʃən/
+- 발음 (미국식 IPA) · /ˌɡɹædʒ.uˈeɪ.ʃən/
 - 뜻 · 졸업식
 - 예문 · My sister's graduation is that morning.
 - 번역 · 그날 아침에 동생 졸업식이 있어.
 
 ### check my schedule
 
-- 발음 (미국식 IPA) · /ˌtʃek maɪ ˈskedʒ.uːl/
+- 발음 (미국식 IPA) · /ˌtʃek maɪ ˈskedʒ.ul/
 - 뜻 · 내 일정을 확인하다
 - 예문 · Let me check my schedule.
 - 번역 · 내 스케줄 좀 확인해 볼게.
@@ -118,7 +122,7 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 토요일 근무를 대신해 달라�
 
 ### stressed
 
-- 발음 (미국식 IPA) · /strest/
+- 발음 (미국식 IPA) · /stɹest/
 - 뜻 · 스트레스 받는
 - 예문 · I'm just stressed.
 - 번역 · 그냥 스트레스 받아서.
@@ -132,21 +136,21 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 토요일 근무를 대신해 달라�
 
 ### deal
 
-- 발음 (미국식 IPA) · /diːl/
+- 발음 (미국식 IPA) · /dil/
 - 뜻 · 합의, 거래
 - 예문 · Deal. I'll buy dinner.
 - 번역 · 좋아. 저녁 내가 살게.
 
 ### soften
 
-- 발음 (미국식 IPA) · /ˈsɔː.fən/
+- 발음 (미국식 IPA) · /ˈsɔ.fən/
 - 뜻 · 말투를 부드럽게 하다
 - 예문 · Maybe soften that next time.
 - 번역 · 다음엔 좀 부드럽게 말해.
 
 ### boss
 
-- 발음 (미국식 IPA) · /bɔːs/
+- 발음 (미국식 IPA) · /bɔs/
 - 뜻 · 상사, 사장
 - 예문 · Especially with the boss.
 - 번역 · 특히 사장님한테는.
@@ -164,6 +168,13 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 토요일 근무를 대신해 달라�
 - 뜻 · 강조
 - 예문 · The emphasis is on "really."
 - 번역 · "really"에 강조가 있어.
+
+### what's up
+
+- 발음 (미국식 IPA) · /ˌwʌts ˈʌp/
+- 뜻 · 무슨 일이야, 무슨 일 있어
+- 예문 · Sure. What's up?
+- 번역 · 그래. 무슨 일이야?
 
 ## 발음 포인트
 

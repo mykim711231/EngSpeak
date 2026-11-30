@@ -73,28 +73,28 @@ A는 Alex(지원자), B는 Dana(면접 코치)입니다. 네트워킹 행사 전
 
 ### compress
 
-- 발음 (미국식 IPA) · /kəmˈpres/
+- 발음 (미국식 IPA) · /kəmˈpɹes/
 - 뜻 · 내용을 짧고 밀도 있게 줄이다
 - 예문 · Compress the intro to three sentences.
 - 번역 · 자기 소개를 세 문장으로 압축하세요.
 
 ### self-introduction
 
-- 발음 (미국식 IPA) · /ˌself ɪn.trəˈdʌk.ʃən/
+- 발음 (미국식 IPA) · /ˌself ɪn.tɹəˈdʌk.ʃən/
 - 뜻 · 자신의 역할과 경험을 소개하는 말
 - 예문 · A good self-introduction starts with a result.
 - 번역 · 좋은 자기 소개는 성과에서 시작합니다.
 
 ### concrete
 
-- 발음 (미국식 IPA) · /ˈkɑːn.kriːt/
+- 발음 (미국식 IPA) · /ˈkɑn.kɹit/
 - 뜻 · 막연하지 않고 구체적인
 - 예문 · I can back that up with a concrete example.
 - 번역 · 구체적인 사례로 뒷받침할 수 있습니다.
 
 ### forecast
 
-- 발음 (미국식 IPA) · /ˈfɔːr.kæst/
+- 발음 (미국식 IPA) · /ˈfɔɹ.kæst/
 - 뜻 · 앞으로의 수요나 실적을 예측한 것
 - 예문 · I rebuilt the weekly forecast for 120 stores.
 - 번역 · 120개 매장의 주간 수요 예측을 다시 만들었습니다.
@@ -108,21 +108,21 @@ A는 Alex(지원자), B는 Dana(면접 코치)입니다. 네트워킹 행사 전
 
 ### rebuild
 
-- 발음 (미국식 IPA) · /ˌriːˈbɪld/
+- 발음 (미국식 IPA) · /ˌɹiˈbɪld/
 - 뜻 · 기존의 것을 다시 설계해 만들다
 - 예문 · We rebuilt the forecast store by store.
 - 번역 · 매장별로 수요 예측을 다시 만들었습니다.
 
 ### target role
 
-- 발음 (미국식 IPA) · /ˈtɑːr.ɡɪt roʊl/
+- 발음 (미국식 IPA) · /ˈtɑɹ.ɡɪt ɹoʊl/
 - 뜻 · 지원하거나 원하는 직무
 - 예문 · Name the target role before you stop.
 - 번역 · 마치기 전에 원하는 직무를 밝히세요.
 
 ### relevant
 
-- 발음 (미국식 IPA) · /ˈrel.ə.vənt/
+- 발음 (미국식 IPA) · /ˈɹel.ə.vənt/
 - 뜻 · 지금 이야기와 직접 관련 있는
 - 예문 · Keep only the relevant experience.
 - 번역 · 관련 있는 경험만 남기세요.
@@ -143,21 +143,42 @@ A는 Alex(지원자), B는 Dana(면접 코치)입니다. 네트워킹 행사 전
 
 ### rushed
 
-- 발음 (미국식 IPA) · /rʌʃt/
+- 발음 (미국식 IPA) · /ɹʌʃt/
 - 뜻 · 시간에 쫓겨 서두르는
 - 예문 · I don't want to sound rushed.
 - 번역 · 서두르는 것처럼 들리고 싶지 않습니다.
 
 ### earn its place
 
-- 발음 (미국식 IPA) · /ˌɝːn ɪts ˈpleɪs/
+- 발음 (미국식 IPA) · /ˌɝn ɪts ˈpleɪs/
 - 뜻 · 들어갈 만한 가치가 있다
 - 예문 · Every sentence should earn its place.
 - 번역 · 모든 문장이 제 역할을 해야 합니다.
 
+### pitch
+
+- 발음 (미국식 IPA) · /pɪtʃ/
+- 뜻 · 자신이나 아이디어를 짧게 소개하는 말
+- 예문 · That's a clear pitch.
+- 번역 · 명확한 소개입니다.
+
+### highlight
+
+- 발음 (미국식 IPA) · /ˈhaɪ.laɪt/
+- 뜻 · 여러 내용 중 특정 부분을 두드러지게 하다
+- 예문 · Highlight one result, not every task.
+- 번역 · 모든 과업이 아니라 성과 하나를 강조하세요.
+
+### track record
+
+- 발음 (미국식 IPA) · /ˈtɹæk ˌɹek.ɚd/
+- 뜻 · 지금까지 쌓아 온 실적
+- 예문 · My track record is in retail analytics.
+- 번역 · 제 실적은 리테일 분석 분야에 있습니다.
+
 ## 발음 포인트
 
-`I cut forecast errors by eighteen percent.`는 `I cut`을 `I-CUT`으로 또렷하게, `forecast errors`는 `FORE-cast-ER-ers`처럼 붙여 말합니다. 가장 중요한 구분은 `eighteen` /eɪˈtiːn/과 `eighty` /ˈeɪ.t̬i/입니다. `eighteen`은 끝에 강세가 있고, `eighty`는 앞에 강세가 있습니다. `by eighteen percent`는 `by-ay-TEEN-per-CENT`로, `-teen`과 `perCENT`를 살립니다. 이어서 `I led a three-person team`은 `three-PER-son`으로 묶고, `120 stores`는 `one-twenty stores`로 읽습니다. 먼저 `I cut forecast errors / by eighteen percent`로 끊어 말한 뒤, 숫자를 또렷하게 살려 다시 말해 봅니다.
+`I cut forecast errors by eighteen percent.`는 `I cut`을 `I-CUT`으로 또렷하게, `forecast errors`는 `FORE-cast-ER-erz`처럼 붙여 말합니다. 가장 중요한 구분은 `eighteen` /eɪˈtin/과 `eighty` /ˈeɪ.t̬i/입니다. `eighteen`은 끝에 강세가 있고, `eighty`는 앞에 강세가 있습니다. `by eighteen percent`는 `by-ay-TEEN-per-CENT`로, `-teen`과 `perCENT`를 살립니다. 이어서 `I led a three-person team`은 `three-PER-son`으로 묶고, `120 stores`는 `one-twenty stores`로 읽습니다. 먼저 `I cut forecast errors / by eighteen percent`로 끊어 말한 뒤, 숫자를 또렷하게 살려 다시 말해 봅니다.
 
 ## 응용 대화
 

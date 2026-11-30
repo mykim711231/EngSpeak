@@ -23,6 +23,10 @@ B는 식사를 마친 뒤 남은 파스타를 가져갈 용기를 부탁합니�
   - 여기요. 봉투도 드릴까요?
 - **B** Yes, please.
   - 네, 부탁드려요.
+- **A** Of course. / Do you need forks or napkins?
+  - 물론이죠. 포크나 냅킨 필요하세요?
+- **B** No, I'm all set. / Thanks.
+  - 아니요, 다 됐어요. 감사합니다.
 
 ## 핵심 문장
 
@@ -51,6 +55,10 @@ B는 식사를 마친 뒤 남은 파스타를 가져갈 용기를 부탁합니�
   - 용기 하나 드릴까요, 두 개 드릴까요?
 - Two boxes, please.
   - 용기 두 개 주세요.
+- Could I get a lid for this?
+  - 이것 뚜껑 좀 주실래요?
+- Please pack it to go.
+  - 포장해 주세요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -63,28 +71,28 @@ B는 식사를 마친 뒤 남은 파스타를 가져갈 용기를 부탁합니�
 
 ### clear your plate
 
-- 발음 (미국식 IPA) · /klɪr jʊr pleɪt/
+- 발음 (미국식 IPA) · /klɪɹ jʊɹ pleɪt/
 - 뜻 · 식탁에서 손님 접시를 치우다
 - 예문 · Can I clear your plate?
 - 번역 · 접시를 치워 드릴까요?
 
 ### box
 
-- 발음 (미국식 IPA) · /bɑːks/
+- 발음 (미국식 IPA) · /bɑks/
 - 뜻 · 음식을 담아 가져가는 용기
 - 예문 · Would you like one box or two?
 - 번역 · 용기 하나 드릴까요, 두 개 드릴까요?
 
 ### the rest
 
-- 발음 (미국식 IPA) · /ðə rest/
+- 발음 (미국식 IPA) · /ðə ɹest/
 - 뜻 · 먹고 남은 부분
 - 예문 · Could I get a box for the rest?
 - 번역 · 남은 음식 담을 용기를 주실래요?
 
 ### small one
 
-- 발음 (미국식 IPA) · /smɑːl wʌn/
+- 발음 (미국식 IPA) · /smɑl wʌn/
 - 뜻 · 여기서는 작은 용기
 - 예문 · A small one is fine.
 - 번역 · 작은 걸로 괜찮아요.
@@ -119,7 +127,7 @@ B는 식사를 마친 뒤 남은 파스타를 가져갈 용기를 부탁합니�
 
 ### sauce
 
-- 발음 (미국식 IPA) · /sɔːs/
+- 발음 (미국식 IPA) · /sɔs/
 - 뜻 · 음식과 함께 먹는 소스
 - 예문 · Could you put the sauce in a separate container?
 - 번역 · 소스를 다른 용기에 따로 담아 주실래요?
@@ -137,6 +145,34 @@ B는 식사를 마친 뒤 남은 파스타를 가져갈 용기를 부탁합니�
 - 뜻 · 다른 사람에게 맡기지 않고 ‘내가 직접’
 - 예문 · I'll pack it myself.
 - 번역 · 제가 직접 담을게요.
+
+### napkin
+
+- 발음 (미국식 IPA) · /ˈnæp.kɪn/
+- 뜻 · 냅킨
+- 예문 · Could I get an extra napkin?
+- 번역 · 냅킨 하나 더 주실래요?
+
+### fork
+
+- 발음 (미국식 IPA) · /fɔɹk/
+- 뜻 · 포크
+- 예문 · We need two more forks.
+- 번역 · 포크 두 개가 더 필요해요.
+
+### spill
+
+- 발음 (미국식 IPA) · /spɪl/
+- 뜻 · 쏟다, 흘리다
+- 예문 · I don't want the sauce to spill.
+- 번역 · 소스가 쏟아지지 않게 하고 싶어요.
+
+### doggy bag
+
+- 발음 (미국식 IPA) · /ˈdɔ.ɡi bæɡ/
+- 뜻 · 남은 음식을 싸 가는 봉투
+- 예문 · Could we get a doggy bag?
+- 번역 · 남은 음식 싸 갈 봉투 주실래요?
 
 ## 발음 포인트
 
@@ -158,6 +194,10 @@ B는 식사를 마친 뒤 남은 파스타를 가져갈 용기를 부탁합니�
   - 그럼요. 작은 용기랑 봉투 여기 있어요.
 - **B** Great. Thank you.
   - 좋아요. 감사합니다.
+- **A** You're welcome. / Do you need anything else?
+  - 천만에요. 더 필요한 건 없으세요?
+- **B** No, that's all. / Have a good night.
+  - 아니요, 이게 전부예요. 좋은 밤 보내세요.
 
 직원이 용기만 건네줄 수도 있습니다. 그럴 때는 `I'll pack it myself.`처럼 직접 담겠다고 답하고 필요한 작은 용기나 봉투를 부탁합니다.
 

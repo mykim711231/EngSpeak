@@ -94,7 +94,7 @@ A는 업체 지원 담당자이고 B는 결제 시스템 장애를 겪는 Jisoo�
 
 ### logs
 
-- 발음 (미국식 IPA) · /lɔːɡz/
+- 발음 (미국식 IPA) · /lɔɡz/
 - 뜻 · 시스템 작동 기록을 남긴 자료
 - 예문 · I'm checking the logs now.
 - 번역 · 지금 로그를 확인하고 있어요.
@@ -108,28 +108,28 @@ A는 업체 지원 담당자이고 B는 결제 시스템 장애를 겪는 Jisoo�
 
 ### resolve
 
-- 발음 (미국식 IPA) · /rɪˈzɑːlv/
+- 발음 (미국식 IPA) · /ɹɪˈzɑlv/
 - 뜻 · 문제를 완전히 해결하다
 - 예문 · We're working to resolve it.
 - 번역 · 해결하려고 작업 중입니다.
 
 ### ETA
 
-- 발음 (미국식 IPA) · /ˌiː tiː ˈeɪ/
+- 발음 (미국식 IPA) · /ˌi ti ˈeɪ/
 - 뜻 · 완료나 도착까지 걸리는 예상 시간
 - 예문 · I don't have an ETA yet.
 - 번역 · 아직 예상 시간은 몰라요.
 
 ### raise
 
-- 발음 (미국식 IPA) · /reɪz/
+- 발음 (미국식 IPA) · /ɹeɪz/
 - 뜻 · 문제를 상위 담당자나 팀에 알리다
 - 예문 · I've raised it with our engineering team.
 - 번역 · 엔지니어링 팀에 올려 뒀어요.
 
 ### engineering team
 
-- 발음 (미국식 IPA) · /ˌen.dʒəˈnɪr.ɪŋ tiːm/
+- 발음 (미국식 IPA) · /ˌen.dʒəˈnɪɹ.ɪŋ tim/
 - 뜻 · 기술적인 문제를 고치는 개발·기술 팀
 - 예문 · The engineering team is on it.
 - 번역 · 엔지니어링 팀이 처리하고 있어요.
@@ -154,6 +154,27 @@ A는 업체 지원 담당자이고 B는 결제 시스템 장애를 겪는 Jisoo�
 - 뜻 · 실제로 돈을 내고 서비스를 쓰는 고객
 - 예문 · Paying customers can't check out.
 - 번역 · 유료 고객이 결제를 못 하고 있어요.
+
+### escalate
+
+- 발음 (미국식 IPA) · /ˈes.kə.leɪt/
+- 뜻 · 문제를 더 높은 담당자에게 올리다
+- 예문 · We should escalate this to the manager.
+- 번역 · 이 문제를 매니저에게 올려야 해요.
+
+### status page
+
+- 발음 (미국식 IPA) · /ˈsteɪ.t̬əs peɪdʒ/
+- 뜻 · 서비스 장애와 복구 상황을 알리는 페이지
+- 예문 · The status page says the issue is fixed.
+- 번역 · 상태 페이지에 문제가 해결됐다고 나와요.
+
+### customer impact
+
+- 발음 (미국식 IPA) · /ˈkʌs.tə.mɚ ˈɪm.pækt/
+- 뜻 · 고객이 실제로 겪는 영향
+- 예문 · The customer impact is still small.
+- 번역 · 고객 영향은 아직 작아요.
 
 ## 발음 포인트
 

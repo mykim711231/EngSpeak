@@ -57,6 +57,8 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 카페에서 만나 이야기하�
   - 수정된 예산도 포함해 줄 수 있어?
 - Is there anything else you need before I go?
   - 제가 가기 전에 더 필요한 게 있을까요?
+- Thanks for your time.
+  - 시간 내 줘서 고마워요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -92,7 +94,7 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 카페에서 만나 이야기하�
 
 ### take care
 
-- 발음 (미국식 IPA) · /ˌteɪk ˈker/
+- 발음 (미국식 IPA) · /ˌteɪk ˈkeɹ/
 - 뜻 · 잘 지내, 조심해
 - 예문 · I will. Take care!
 - 번역 · 응. 잘 지내!
@@ -106,7 +108,7 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 카페에서 만나 이야기하�
 
 ### walk through
 
-- 발음 (미국식 IPA) · /ˈwɔːk θruː/
+- 발음 (미국식 IPA) · /ˈwɔk θɹu/
 - 뜻 · 하나씩 짚어 설명하다
 - 예문 · Thanks for walking me through the timeline.
 - 번역 · 일정을 하나씩 설명해 줘서 고마워.
@@ -127,7 +129,7 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 카페에서 만나 이야기하�
 
 ### follow up
 
-- 발음 (미국식 IPA) · /ˌfɑː.loʊ ˈʌp/
+- 발음 (미국식 IPA) · /ˌfɑ.loʊ ˈʌp/
 - 뜻 · 후속 연락을 하다
 - 예문 · I'll follow up on Friday.
 - 번역 · 금요일에 다시 연락할게.
@@ -148,10 +150,31 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 카페에서 만나 이야기하�
 
 ### afternoon
 
-- 발음 (미국식 IPA) · /ˌæf.tɚˈnuːn/
+- 발음 (미국식 IPA) · /ˌæf.tɚˈnun/
 - 뜻 · 오후
 - 예문 · Have a good afternoon.
 - 번역 · 좋은 오후 보내세요.
+
+### meeting
+
+- 발음 (미국식 IPA) · /ˈmi.tɪŋ/
+- 뜻 · 회의
+- 예문 · I have a meeting in twenty minutes.
+- 번역 · 20분 뒤에 회의가 있어.
+
+### talk soon
+
+- 발음 (미국식 IPA) · /ˌtɔk ˈsun/
+- 뜻 · 곧 또 이야기해요
+- 예문 · You too. Talk soon.
+- 번역 · 네, 당신도요. 곧 또 이야기해요.
+
+### that's all
+
+- 발음 (미국식 IPA) · /ˌðæts ˈɔl/
+- 뜻 · 그게 다야, 그게 전부야
+- 예문 · No, that's all.
+- 번역 · 아니요, 그게 다예요.
 
 ## 발음 포인트
 

@@ -73,42 +73,42 @@ A는 운영 책임자, B는 재무 분석가 Ms. Rivera입니다. 배송 차량 
 
 ### alternative
 
-- 발음 (미국식 IPA) · /ɔːlˈtɝː.nə.t̬ɪv/
+- 발음 (미국식 IPA) · /ɔlˈtɝ.nə.t̬ɪv/
 - 뜻 · 다른 선택지
 - 예문 · We compared three alternatives.
 - 번역 · 세 가지 대안을 비교했습니다.
 
 ### upfront
 
-- 발음 (미국식 IPA) · /ˌʌpˈfrʌnt/
+- 발음 (미국식 IPA) · /ˌʌpˈfɹʌnt/
 - 뜻 · 처음에 한꺼번에 드는
 - 예문 · The upfront cost is lower.
 - 번역 · 초기 비용이 더 낮습니다.
 
 ### operating cost
 
-- 발음 (미국식 IPA) · /ˈɑː.pə.reɪ.t̬ɪŋ kɔːst/
+- 발음 (미국식 IPA) · /ˈɑ.pə.ɹeɪ.t̬ɪŋ kɔst/
 - 뜻 · 운영하면서 계속 드는 비용
 - 예문 · Electric would win on operating cost.
 - 번역 · 전기차가 운영 비용에서 이길 것입니다.
 
 ### lease
 
-- 발음 (미국식 IPA) · /liːs/
+- 발음 (미국식 IPA) · /lis/
 - 뜻 · 소유하지 않고 일정 기간 빌려 쓰는 계약
 - 예문 · I'd recommend leasing ten hybrids.
 - 번역 · 하이브리드 10대를 리스하는 것을 추천합니다.
 
 ### depot
 
-- 발음 (미국식 IPA) · /ˈdiː.poʊ/
+- 발음 (미국식 IPA) · /ˈdi.poʊ/
 - 뜻 · 차량을 보관하고 충전하는 기지
 - 예문 · If we had depot charging, electric would win.
 - 번역 · 차고에 충전 시설이 있었다면 전기차가 이겼을 것입니다.
 
 ### charging
 
-- 발음 (미국식 IPA) · /ˈtʃɑːr.dʒɪŋ/
+- 발음 (미국식 IPA) · /ˈtʃɑɹ.dʒɪŋ/
 - 뜻 · 전기차에 전기를 채우는 일
 - 예문 · The charging build hasn't been approved.
 - 번역 · 충전 설비 공사는 승인되지 않았습니다.
@@ -136,28 +136,49 @@ A는 운영 책임자, B는 재무 분석가 Ms. Rivera입니다. 배송 차량 
 
 ### lock in
 
-- 발음 (미국식 IPA) · /ˌlɑːk ˈɪn/
+- 발음 (미국식 IPA) · /ˌlɑk ˈɪn/
 - 뜻 · 장기간 바꿀 수 없게 확정하다
 - 예문 · I don't want to lock in for five years.
 - 번역 · 5년 동안 확정하고 싶지 않습니다.
 
 ### fuel
 
-- 발음 (미국식 IPA) · /ˈfjuː.əl/
+- 발음 (미국식 IPA) · /ˈfju.əl/
 - 뜻 · 차량을 움직이는 연료
 - 예문 · If fuel prices rise, the hybrid case weakens.
 - 번역 · 유가가 오르면 하이브리드 근거는 약해집니다.
 
 ### decision request
 
-- 발음 (미국식 IPA) · /dɪˈsɪʒ.ən rɪˈkwest/
+- 발음 (미국식 IPA) · /dɪˈsɪʒ.ən ɹɪˈkwest/
 - 뜻 · 상대에게 명확히 요청하는 결정 사항
 - 예문 · End with a clear decision request.
 - 번역 · 명확한 의사결정 요청으로 마무리하세요.
 
+### sensitivity
+
+- 발음 (미국식 IPA) · /ˌsen.səˈtɪv.ə.t̬i/
+- 뜻 · 가정이 바뀔 때 결과가 얼마나 달라지는지
+- 예문 · Run a sensitivity check on fuel prices.
+- 번역 · 유가에 대한 민감도 점검을 해 보세요.
+
+### resale value
+
+- 발음 (미국식 IPA) · /ˈɹi.seɪl ˌvæl.ju/
+- 뜻 · 다시 팔 때 인정받는 가치
+- 예문 · Hybrids hold their resale value better.
+- 번역 · 하이브리드는 재판매 가치를 더 잘 유지합니다.
+
+### dominate
+
+- 발음 (미국식 IPA) · /ˈdɑm.ə.neɪt/
+- 뜻 · 다른 요인보다 크게 작용하다
+- 예문 · The charging cost still dominates.
+- 번역 · 충전 비용이 여전히 더 크게 작용합니다.
+
 ## 발음 포인트
 
-`Hybrids run about eighty thousand a year; electric is a hundred twenty thousand in year one.`은 `Hybrids run`을 `HY-bridz-run`, `about eighty`를 `uh-BOUT-AY-dee`처럼 붙입니다. `eighty` /ˈeɪ.t̬i/는 앞에 강세를 두고, `eighteen` /eɪˈtiːn/과 구분하세요. `a hundred twenty`는 `uh-HUN-drid-TWEN-dee`로, `twenty`를 또렷하게 말합니다. 강조는 `EIGHty`, `HUNdred TWENty`, `YEAR ONE`에 두어 두 대안의 비용 차이가 분명해지게 하세요. `then ninety after that`은 `then-NYNE-dee-AF-ter-that`으로 이어 말하고 살짝 내립니다. 먼저 `Hybrids run / about eighty thousand a year / electric is a hundred twenty thousand / in year one`으로 끊어 말한 뒤, 숫자를 살려 다시 말해 봅니다.
+`Hybrids run about eighty thousand a year; electric is a hundred twenty thousand in year one.`은 `Hybrids run`을 `HY-bridz-run`, `about eighty`를 `uh-BOUT-AY-dee`처럼 붙입니다. `eighty` /ˈeɪ.t̬i/는 앞에 강세를 두고, `eighteen` /eɪˈtin/과 구분하세요. `a hundred twenty`는 `uh-HUN-drid-TWEN-dee`로, `twenty`를 또렷하게 말합니다. 강조는 `EIGHty`, `HUNdred TWENty`, `YEAR ONE`에 두어 두 대안의 비용 차이가 분명해지게 하세요. `then ninety after that`은 `then-NYNE-dee-AF-ter-that`으로 이어 말하고 살짝 내립니다. 먼저 `Hybrids run / about eighty thousand a year / electric is a hundred twenty thousand / in year one`으로 끊어 말한 뒤, 숫자를 살려 다시 말해 봅니다.
 
 ## 응용 대화
 

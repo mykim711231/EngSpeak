@@ -54,6 +54,11 @@ B가 호텔에 도착해 A에게 예약을 확인합니다.
 - When will the hold be released?
   - 가승인은 언제 풀리나요?
 - Can I get a copy of that information?
+  - 그 정보를 복사해 받을 수 있나요?
+- Could I get a receipt for the deposit?
+  - 보증금 영수증을 받을 수 있을까요?
+- Is there a safe in the room?
+  - 객실에 금고가 있나요?
   - 그 안내를 받아볼 수 있을까요?
 
 ## 문장 구조와 바꿔 말하기
@@ -67,7 +72,7 @@ B가 호텔에 도착해 A에게 예약을 확인합니다.
 
 ### reservation
 
-- 발음 (미국식 IPA) · /ˌrez.ɚˈveɪ.ʃən/
+- 발음 (미국식 IPA) · /ˌɹez.ɚˈveɪ.ʃən/
 - 뜻 · 호텔 객실을 미리 잡아 둔 예약
 - 예문 · I have a reservation under Mina Park.
 - 번역 · 박미나 이름으로 예약했어요.
@@ -81,28 +86,28 @@ B가 호텔에 도착해 A에게 예약을 확인합니다.
 
 ### two nights
 
-- 발음 (미국식 IPA) · /tuː naɪts/
+- 발음 (미국식 IPA) · /tu naɪts/
 - 뜻 · 호텔에서 자는 밤이 두 번인 2박
 - 예문 · I'm staying for two nights.
 - 번역 · 2박 묵을 예정이에요.
 
 ### breakfast
 
-- 발음 (미국식 IPA) · /ˈbrek.fəst/
+- 발음 (미국식 IPA) · /ˈbɹek.fəst/
 - 뜻 · 아침 식사
 - 예문 · Is breakfast included?
 - 번역 · 아침 식사가 포함돼 있나요?
 
 ### included
 
-- 발음 (미국식 IPA) · /ɪnˈkluː.dɪd/
+- 발음 (미국식 IPA) · /ɪnˈklu.dɪd/
 - 뜻 · 예약 요금에 들어 있는
 - 예문 · Is breakfast included?
 - 번역 · 아침 식사가 포함돼 있나요?
 
 ### temporary hold
 
-- 발음 (미국식 IPA) · /ˈtem.pə.rer.i hoʊld/
+- 발음 (미국식 IPA) · /ˈtem.pə.ɹeɹ.i hoʊld/
 - 뜻 · 카드에 금액을 임시로 잡아 두는 처리
 - 예문 · Yes. We'll also place a temporary hold on your card for incidentals.
 - 번역 · 네. 추가 비용에 대비해 카드에 가승인도 해 둘 거예요.
@@ -116,31 +121,59 @@ B가 호텔에 도착해 A에게 예약을 확인합니다.
 
 ### charge
 
-- 발음 (미국식 IPA) · /tʃɑːrdʒ/
+- 발음 (미국식 IPA) · /tʃɑɹdʒ/
 - 뜻 · 실제로 부과하는 요금
 - 예문 · Is that a hold or a charge?
 - 번역 · 가승인인가요, 실제 청구인가요?
 
 ### room key
 
-- 발음 (미국식 IPA) · /ruːm kiː/
+- 발음 (미국식 IPA) · /ɹum ki/
 - 뜻 · 객실 문을 여는 열쇠나 카드
 - 예문 · Here's your room key.
 - 번역 · 여기 객실 열쇠예요.
 
 ### deposit
 
-- 발음 (미국식 IPA) · /dɪˈpɑː.zɪt/
+- 발음 (미국식 IPA) · /dɪˈpɑ.zɪt/
 - 뜻 · 필요한 비용을 담보로 미리 맡기는 보증금
 - 예문 · Is there a deposit?
 - 번역 · 보증금이 있나요?
 
 ### released
 
-- 발음 (미국식 IPA) · /rɪˈliːst/
+- 발음 (미국식 IPA) · /ɹɪˈlist/
 - 뜻 · 일시적으로 잡아 두었던 금액이 풀린
 - 예문 · When will the hold be released?
 - 번역 · 가승인은 언제 풀리나요?
+
+### receipt
+
+- 발음 (미국식 IPA) · /ɹɪˈsit/
+- 뜻 · 결제나 보증금을 확인하는 영수증
+- 예문 · Could I get a receipt for the deposit?
+- 번역 · 보증금 영수증을 받을 수 있을까요?
+
+### safe
+
+- 발음 (미국식 IPA) · /seɪf/
+- 뜻 · 귀중품을 넣어 두는 금고
+- 예문 · Is there a safe in the room?
+- 번역 · 객실에 금고가 있나요?
+
+### card issuer
+
+- 발음 (미국식 IPA) · /kɑɹd ˈɪʃ.u.ɚ/
+- 뜻 · 카드를 발급한 회사나 은행
+- 예문 · Your card issuer may take longer to show it.
+- 번역 · 카드 내역에 반영되기까지는 더 걸릴 수 있어요.
+
+### copy
+
+- 발음 (미국식 IPA) · /ˈkɑ.pi/
+- 뜻 · 문서나 안내의 사본
+- 예문 · Can I get a copy of that information?
+- 번역 · 그 안내를 받아볼 수 있을까요?
 
 ## 발음 포인트
 
@@ -162,6 +195,10 @@ B는 카드에 잡힐 금액과 언제 풀리는지 확인합니다. A는 호텔
   - 저희는 체크아웃 뒤에 풀어요. 카드 내역에 반영되기까지는 더 걸릴 수 있어요.
 - **B** Can I get a copy of that information?
   - 그 안내를 받아볼 수 있을까요?
+- **A** Of course. I'll print a summary for you.
+  - 물론이죠. 요약본을 인쇄해 드릴게요.
+- **B** Thanks. That's helpful.
+  - 감사합니다. 도움이 되네요.
 
 호텔의 카드 가승인과 실제 청구는 구분해서 물어볼 수 있습니다. 금액과 해제 시점은 그 호텔과 카드사의 안내로 확인합니다.
 

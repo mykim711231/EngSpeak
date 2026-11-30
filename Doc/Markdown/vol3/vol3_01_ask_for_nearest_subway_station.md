@@ -55,6 +55,11 @@
   - 신호등에서 길을 건너세요.
 - It's next to the coffee shop.
   - 커피숍 옆에 있어요.
+- Take the stairs down to the platform.
+  - 계단으로 내려가 승강장으로 가세요.
+- The station is just around the corner.
+  - 역은 바로 모퉁이를 돌면 있어요.
+  - 커피숍 옆에 있어요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -68,7 +73,7 @@
 
 ### nearest
 
-- 발음 (미국식 IPA) · /ˈnɪr.əst/
+- 발음 (미국식 IPA) · /ˈnɪɹ.əst/
 - 뜻 · 가장 가까운
 - 예문 · Where's the nearest subway station?
 - 번역 · 가장 가까운 지하철역이 어디예요?
@@ -82,56 +87,56 @@
 
 ### go straight
 
-- 발음 (미국식 IPA) · /ɡoʊ streɪt/
+- 발음 (미국식 IPA) · /ɡoʊ stɹeɪt/
 - 뜻 · 직진하다
 - 예문 · Go straight for two blocks.
 - 번역 · 두 블록 직진하세요.
 
 ### blocks
 
-- 발음 (미국식 IPA) · /blɑːks/
+- 발음 (미국식 IPA) · /blɑks/
 - 뜻 · 길과 길 사이의 구획들
 - 예문 · Go straight for two blocks.
 - 번역 · 두 블록 직진하세요.
 
 ### turn right
 
-- 발음 (미국식 IPA) · /tɝːn raɪt/
+- 발음 (미국식 IPA) · /tɝn ɹaɪt/
 - 뜻 · 오른쪽으로 돌다
 - 예문 · Turn right at the bank.
 - 번역 · 은행에서 오른쪽으로 도세요.
 
 ### entrance
 
-- 발음 (미국식 IPA) · /ˈen.trəns/
+- 발음 (미국식 IPA) · /ˈen.tɹəns/
 - 뜻 · 안으로 들어가는 입구
 - 예문 · This entrance is closed.
 - 번역 · 이 입구는 닫혀 있어요.
 
 ### on your left
 
-- 발음 (미국식 IPA) · /ɑːn jʊr left/
+- 발음 (미국식 IPA) · /ɑn jʊɹ left/
 - 뜻 · 가는 사람의 왼쪽에
 - 예문 · The station entrance is on your left.
 - 번역 · 역 입구는 왼쪽에 있어요.
 
 ### far from here
 
-- 발음 (미국식 IPA) · /fɑːr frəm hɪr/
+- 발음 (미국식 IPA) · /fɑɹ fɹəm hɪɹ/
 - 뜻 · 여기에서 먼
 - 예문 · Is it far from here?
 - 번역 · 여기서 멀어요?
 
 ### five-minute walk
 
-- 발음 (미국식 IPA) · /faɪv ˈmɪn.ɪt wɔːk/
+- 발음 (미국식 IPA) · /faɪv ˈmɪn.ɪt wɔk/
 - 뜻 · 걸어서 오 분 걸리는 거리
 - 예문 · It's about a five-minute walk.
 - 번역 · 걸어서 오 분 정도예요.
 
 ### cross the street
 
-- 발음 (미국식 IPA) · /krɑːs ðə striːt/
+- 발음 (미국식 IPA) · /kɹɑs ðə stɹit/
 - 뜻 · 길을 건너다
 - 예문 · Cross the street at the light.
 - 번역 · 신호등에서 길을 건너세요.
@@ -142,6 +147,34 @@
 - 뜻 · 바로 옆에
 - 예문 · It's next to the coffee shop.
 - 번역 · 커피숍 옆에 있어요.
+
+### across the street
+
+- 발음 (미국식 IPA) · /əˈkɹɔs ðə stɹit/
+- 뜻 · 길 건너편에
+- 예문 · Across the street, next to the coffee shop.
+- 번역 · 길 건너편 커피숍 옆에 있어요.
+
+### platform
+
+- 발음 (미국식 IPA) · /ˈplæt.fɚm/
+- 뜻 · 승강장
+- 예문 · Take the stairs down to the platform.
+- 번역 · 계단으로 내려가 승강장으로 가세요.
+
+### corner
+
+- 발음 (미국식 IPA) · /ˈkɔɹ.nɚ/
+- 뜻 · 두 길이 만나는 모퉁이
+- 예문 · The station is just around the corner.
+- 번역 · 역은 바로 모퉁이를 돌면 있어요.
+
+### open
+
+- 발음 (미국식 IPA) · /ˈoʊ.pən/
+- 뜻 · 문이 열려 있는
+- 예문 · Is the other entrance open right now?
+- 번역 · 다른 입구는 지금 열려 있나요?
 
 ## 발음 포인트
 
@@ -161,6 +194,10 @@
   - 여기서 건너갈 수 있나요?
 - **A** Cross the street at the light.
   - 신호등에서 길을 건너세요.
+- **B** Is the other entrance open right now?
+  - 다른 입구는 지금 열려 있나요?
+- **A** Yes, it's open until midnight.
+  - 네, 자정까지 열려 있어요.
 - **B** Got it. Thanks for your help.
   - 알겠습니다. 도와주셔서 감사합니다.
 

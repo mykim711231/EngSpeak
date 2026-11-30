@@ -73,14 +73,14 @@ A는 프로젝트 리드 Maya이고 B는 동료 Daniel입니다. Maya가 회의 
 
 ### follow-up
 
-- 발음 (미국식 IPA) · /ˈfɑː.loʊ.ʌp/
+- 발음 (미국식 IPA) · /ˈfɑ.loʊ.ʌp/
 - 뜻 · 회의 뒤 결정과 할 일을 정리해 보내는 것
 - 예문 · I've drafted the follow-up from today's meeting.
 - 번역 · 오늘 회의 후속 메일 초안을 작성했습니다.
 
 ### draft
 
-- 발음 (미국식 IPA) · /dræft/
+- 발음 (미국식 IPA) · /dɹæft/
 - 뜻 · 보내기 전에 작성한 초안
 - 예문 · I've drafted the follow-up.
 - 번역 · 후속 메일 초안을 작성했습니다.
@@ -94,14 +94,14 @@ A는 프로젝트 리드 Maya이고 B는 동료 Daniel입니다. Maya가 회의 
 
 ### pricing update
 
-- 발음 (미국식 IPA) · /ˈpraɪ.sɪŋ ˈʌp.deɪt/
+- 발음 (미국식 IPA) · /ˈpɹaɪ.sɪŋ ˈʌp.deɪt/
 - 뜻 · 가격 정보를 최신으로 고치는 일
 - 예문 · Jisoo owns the pricing update.
 - 번역 · 가격 업데이트는 지수 씨가 맡습니다.
 
 ### due
 
-- 발음 (미국식 IPA) · /duː/
+- 발음 (미국식 IPA) · /du/
 - 뜻 · 마감 기한이 정해진
 - 예문 · The pricing update is due Friday.
 - 번역 · 가격 업데이트는 금요일 마감입니다.
@@ -115,14 +115,14 @@ A는 프로젝트 리드 Maya이고 B는 동료 Daniel입니다. Maya가 회의 
 
 ### correction
 
-- 발음 (미국식 IPA) · /kəˈrek.ʃən/
+- 발음 (미국식 IPA) · /kəˈɹek.ʃən/
 - 뜻 · 잘못된 내용을 바로잡는 것
 - 예문 · Please reply with corrections by tomorrow.
 - 번역 · 내일까지 정정 사항을 회신해 주세요.
 
 ### reply
 
-- 발음 (미국식 IPA) · /rɪˈplaɪ/
+- 발음 (미국식 IPA) · /ɹɪˈplaɪ/
 - 뜻 · 메일이나 메시지에 답장하다
 - 예문 · Please reply with corrections.
 - 번역 · 정정 사항을 회신해 주세요.
@@ -136,14 +136,14 @@ A는 프로젝트 리드 Maya이고 B는 동료 Daniel입니다. Maya가 회의 
 
 ### promise
 
-- 발음 (미국식 IPA) · /ˈprɑː.mɪs/
+- 발음 (미국식 IPA) · /ˈpɹɑ.mɪs/
 - 뜻 · 앞으로 하기로 한 약속
 - 예문 · What did we promise?
 - 번역 · 우리가 무엇을 약속했나요?
 
 ### security summary
 
-- 발음 (미국식 IPA) · /sɪˈkjur.ə.t̬i ˈsʌm.ɚ.i/
+- 발음 (미국식 IPA) · /sɪˈkjuɹ.ə.t̬i ˈsʌm.ɚ.i/
 - 뜻 · 보안 검토 결과를 요약한 자료
 - 예문 · We've agreed to send the security summary.
 - 번역 · 보안 요약 자료를 보내기로 했습니다.
@@ -157,17 +157,24 @@ A는 프로젝트 리드 Maya이고 B는 동료 Daniel입니다. Maya가 회의 
 
 ### meeting link
 
-- 발음 (미국식 IPA) · /ˈmiː.t̬ɪŋ lɪŋk/
+- 발음 (미국식 IPA) · /ˈmi.t̬ɪŋ lɪŋk/
 - 뜻 · 화상회의 접속 링크
 - 예문 · Add the meeting link before you send it.
 - 번역 · 보내기 전에 회의 링크를 추가하세요.
 
 ### training session
 
-- 발음 (미국식 IPA) · /ˈtreɪ.nɪŋ ˈseʃ.ən/
+- 발음 (미국식 IPA) · /ˈtɹeɪ.nɪŋ ˈseʃ.ən/
 - 뜻 · 교육을 진행하는 한 번의 시간
 - 예문 · Whether the client wants a separate training session.
 - 번역 · 고객이 별도 교육 세션을 원하는지 여부입니다.
+
+### action item
+
+- 발음 (미국식 IPA) · /ˈæk.ʃən ˌaɪ.təm/
+- 뜻 · 회의 뒤에 처리하기로 한 일
+- 예문 · I'll put each action item under its owner.
+- 번역 · 각 후속 조치 항목을 담당자 아래에 넣을게요.
 
 ## 발음 포인트
 

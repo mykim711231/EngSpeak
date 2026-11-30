@@ -73,7 +73,7 @@ A는 Nora, B는 푸드뱅크 물류 관리자 Mr. Fitz입니다. Nora는 창고 
 
 ### ramble
 
-- 발음 (미국식 IPA) · /ˈræm.bəl/
+- 발음 (미국식 IPA) · /ˈɹæm.bəl/
 - 뜻 · 핵심에서 벗어나 길게 두서없이 말하다
 - 예문 · When he rambles, I summarize and check.
 - 번역 · 그가 두서없이 길게 말하면, 저는 요약하고 확인합니다.
@@ -87,7 +87,7 @@ A는 Nora, B는 푸드뱅크 물류 관리자 Mr. Fitz입니다. Nora는 창고 
 
 ### summarize
 
-- 발음 (미국식 IPA) · /ˈsʌm.ə.raɪz/
+- 발음 (미국식 IPA) · /ˈsʌm.ə.ɹaɪz/
 - 뜻 · 긴 내용을 짧게 정리하다
 - 예문 · I want to make sure I'm summarizing this correctly.
 - 번역 · 제가 제대로 요약하고 있는지 확인하고 싶습니다.
@@ -101,7 +101,7 @@ A는 Nora, B는 푸드뱅크 물류 관리자 Mr. Fitz입니다. Nora는 창고 
 
 ### pick route
 
-- 발음 (미국식 IPA) · /ˈpɪk ruːt/
+- 발음 (미국식 IPA) · /ˈpɪk ɹut/
 - 뜻 · 창고에서 물건을 골라 이동하는 동선
 - 예문 · The new pick route slowed us down at first.
 - 번역 · 새 피킹 동선이 처음에는 우리를 느리게 했습니다.
@@ -122,7 +122,7 @@ A는 Nora, B는 푸드뱅크 물류 관리자 Mr. Fitz입니다. Nora는 창고 
 
 ### error rate
 
-- 발음 (미국식 IPA) · /ˈer.ɚ reɪt/
+- 발음 (미국식 IPA) · /ˈeɹ.ɚ ɹeɪt/
 - 뜻 · 전체에서 오류가 차지하는 비율
 - 예문 · Pairing kept the error rate down.
 - 번역 · 짝지어 일한 것이 오류율을 낮게 유지했습니다.
@@ -136,14 +136,14 @@ A는 Nora, B는 푸드뱅크 물류 관리자 Mr. Fitz입니다. Nora는 창고 
 
 ### confirm
 
-- 발음 (미국식 IPA) · /kənˈfɝːm/
+- 발음 (미국식 IPA) · /kənˈfɝm/
 - 뜻 · 맞는지 다시 확인하다
 - 예문 · Confirm the summary before you move on.
 - 번역 · 다음으로 넘어가기 전에 요약이 맞는지 확인하세요.
 
 ### leave out
 
-- 발음 (미국식 IPA) · /ˌliːv ˈaʊt/
+- 발음 (미국식 IPA) · /ˌliv ˈaʊt/
 - 뜻 · 빼다, 포함하지 않다
 - 예문 · Is there anything important I'm leaving out?
 - 번역 · 제가 빠뜨린 중요한 내용이 있나요?
@@ -154,6 +154,27 @@ A는 Nora, B는 푸드뱅크 물류 관리자 Mr. Fitz입니다. Nora는 창고 
 - 뜻 · 한 주제에 머물러 더 이야기하다
 - 예문 · That's the part I'd like to stay with for a moment.
 - 번역 · 그 부분에서 잠깐 더 머물고 싶습니다.
+
+### jump in
+
+- 발음 (미국식 IPA) · /ˌdʒʌmp ˈɪn/
+- 뜻 · 대화에 끼어들다
+- 예문 · Sorry to jump in, but which change mattered most?
+- 번역 · 끼어들어 죄송하지만, 어떤 변화가 가장 중요했나요?
+
+### takeaway
+
+- 발음 (미국식 IPA) · /ˈteɪk.ə.weɪ/
+- 뜻 · 답에서 얻어야 할 핵심 요점
+- 예문 · The takeaway is that the route caused the delay.
+- 번역 · 핵심은 동선이 지연을 일으켰다는 것입니다.
+
+### stagger
+
+- 발음 (미국식 IPA) · /ˈstæɡ.ɚ/
+- 뜻 · 시간을 서로 엇갈리게 하다
+- 예문 · We staggered start times to keep coverage.
+- 번역 · 커버리지를 유지하려고 시작 시간을 나눴습니다.
 
 ## 발음 포인트
 

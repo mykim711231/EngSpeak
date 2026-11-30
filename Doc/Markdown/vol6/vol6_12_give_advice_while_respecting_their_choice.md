@@ -80,14 +80,14 @@ A는 이직을 고민하는 B의 이야기를 들어 주는 친구입니다. A�
 
 ### nowhere to grow
 
-- 발음 (미국식 IPA) · /ˌnoʊ.wer tə ˈɡroʊ/
+- 발음 (미국식 IPA) · /ˌnoʊ.weɹ tə ˈɡɹoʊ/
 - 뜻 · 더 성장할 자리가 없는 상태
 - 예문 · There's nowhere to grow.
 - 번역 · 성장할 곳이 없어.
 
 ### talk through
 
-- 발음 (미국식 IPA) · /ˌtɔːk ˈθruː/
+- 발음 (미국식 IPA) · /ˌtɔk ˈθɹu/
 - 뜻 · 차근차근 이야기로 정리하다
 - 예문 · Would it help to talk it through out loud?
 - 번역 · 소리 내서 같이 정리해 보면 도움이 될까?
@@ -115,21 +115,21 @@ A는 이직을 고민하는 B의 이야기를 들어 주는 친구입니다. A�
 
 ### lead
 
-- 발음 (미국식 IPA) · /liːd/
+- 발음 (미국식 IPA) · /lid/
 - 뜻 · 팀이나 일을 이끌다
 - 예문 · I'd get to lead a team.
 - 번역 · 팀을 이끌 수 있게 돼.
 
 ### job security
 
-- 발음 (미국식 IPA) · /ˈdʒɑːb sɪˌkjʊr.ə.t̬i/
+- 발음 (미국식 IPA) · /ˈdʒɑb sɪˌkjʊɹ.ə.t̬i/
 - 뜻 · 일자리를 계속 유지할 수 있는 안정성
 - 예문 · I keep worrying about job security.
 - 번역 · 고용 안정성이 자꾸 걱정돼.
 
 ### on your side
 
-- 발음 (미국식 IPA) · /ɑːn jɔːr ˈsaɪd/
+- 발음 (미국식 IPA) · /ɑn jɔɹ ˈsaɪd/
 - 뜻 · 상대의 편에 서서 지지하는
 - 예문 · Whatever you decide, I'm on your side.
 - 번역 · 네가 어떻게 정하든 나는 네 편이야.
@@ -150,24 +150,31 @@ A는 이직을 고민하는 B의 이야기를 들어 주는 친구입니다. A�
 
 ### option
 
-- 발음 (미국식 IPA) · /ˈɑːp.ʃən/
+- 발음 (미국식 IPA) · /ˈɑp.ʃən/
 - 뜻 · 고를 수 있는 선택지
 - 예문 · Both options cost something.
 - 번역 · 두 선택지 모두 대가가 있어.
 
 ### sleep on it
 
-- 발음 (미국식 IPA) · /ˌsliːp ˈɑːn ɪt/
+- 발음 (미국식 IPA) · /ˌslip ˈɑn ɪt/
 - 뜻 · 하룻밤 생각해 보고 결정하다
 - 예문 · I want to sleep on it.
 - 번역 · 하룻밤 생각해 보고 싶어.
 
 ### remote
 
-- 발음 (미국식 IPA) · /rɪˈmoʊt/
+- 발음 (미국식 IPA) · /ɹɪˈmoʊt/
 - 뜻 · 사무실에 나가지 않고 멀리서 일하는
 - 예문 · He could work remotely.
 - 번역 · 그는 원격으로 일할 수 있어.
+
+### have your back
+
+- 발음 (미국식 IPA) · /hæv jɔɹ ˈbæk/
+- 뜻 · 상대를 뒤에서 지지하고 돕다
+- 예문 · Whatever you choose, I've got your back.
+- 번역 · 네가 뭘 고르든 나는 네 편이야.
 
 ## 발음 포인트
 

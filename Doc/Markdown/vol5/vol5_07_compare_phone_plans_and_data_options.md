@@ -57,6 +57,8 @@ A는 통신사 매장 직원이고 B는 새 요금제를 고르는 손님입니�
   - 나중에 요금제를 바꿀 수 있나요?
 - Is there a discount for autopay?
   - 자동 결제 할인이 있나요?
+- Can I keep my current number?
+  - 지금 쓰는 번호를 그대로 쓸 수 있나요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -90,14 +92,14 @@ A는 통신사 매장 직원이고 B는 새 요금제를 고르는 손님입니�
 
 ### hotspot
 
-- 발음 (미국식 IPA) · /ˈhɑːt.spɑːt/
+- 발음 (미국식 IPA) · /ˈhɑt.spɑt/
 - 뜻 · 휴대폰 데이터를 다른 기기와 나누는 기능
 - 예문 · Does the middle plan support hotspot use?
 - 번역 · 중간 요금제도 핫스팟을 쓸 수 있나요?
 
 ### contract
 
-- 발음 (미국식 IPA) · /ˈkɑːn.trækt/
+- 발음 (미국식 IPA) · /ˈkɑn.tɹækt/
 - 뜻 · 일정 기간 요금제를 유지하기로 하는 약정
 - 예문 · The unlimited plan requires a twelve-month contract.
 - 번역 · 무제한 요금제는 12개월 약정이 필요해요.
@@ -111,28 +113,28 @@ A는 통신사 매장 직원이고 B는 새 요금제를 고르는 손님입니�
 
 ### monthly cost
 
-- 발음 (미국식 IPA) · /ˈmʌnθ.li kɔːst/
+- 발음 (미국식 IPA) · /ˈmʌnθ.li kɔst/
 - 뜻 · 한 달에 내는 총비용
 - 예문 · What's the monthly cost?
 - 번역 · 월 비용은 얼마인가요?
 
 ### taxes and fees
 
-- 발음 (미국식 IPA) · /ˈtæk.sɪz ən fiːz/
+- 발음 (미국식 IPA) · /ˈtæk.sɪz ən fiz/
 - 뜻 · 요금제 가격에 더해지는 세금과 각종 수수료
 - 예문 · Could you compare the total with taxes and fees?
 - 번역 · 세금과 수수료를 포함한 총액을 비교해 주시겠어요?
 
 ### activation fee
 
-- 발음 (미국식 IPA) · /ˌæk.təˈveɪ.ʃən fiː/
+- 발음 (미국식 IPA) · /ˌæk.təˈveɪ.ʃən fi/
 - 뜻 · 새 회선이나 요금제를 시작할 때 내는 비용
 - 예문 · What's the activation fee?
 - 번역 · 개통비는 얼마인가요?
 
 ### autopay
 
-- 발음 (미국식 IPA) · /ˈɔː.t̬oʊ.peɪ/
+- 발음 (미국식 IPA) · /ˈɔ.t̬oʊ.peɪ/
 - 뜻 · 매달 카드나 계좌에서 자동으로 결제하는 방식
 - 예문 · Is there a discount for autopay?
 - 번역 · 자동 결제 할인이 있나요?
@@ -150,6 +152,27 @@ A는 통신사 매장 직원이고 B는 새 요금제를 고르는 손님입니�
 - 뜻 · 특정 지역에서 통신 신호가 닿는 범위
 - 예문 · Is the coverage good in my neighborhood?
 - 번역 · 우리 동네는 통신 신호가 잘 터지나요?
+
+### line
+
+- 발음 (미국식 IPA) · /laɪn/
+- 뜻 · 휴대폰 요금제에 연결된 개별 회선
+- 예문 · My partner and I need two lines.
+- 번역 · 배우자와 저, 두 회선이 필요해요.
+
+### add-on
+
+- 발음 (미국식 IPA) · /ˈæd.ɑn/
+- 뜻 · 기본 요금제에 추가로 붙이는 옵션
+- 예문 · How much is the international add-on?
+- 번역 · 해외 데이터 추가 요금은 얼마인가요?
+
+### international
+
+- 발음 (미국식 IPA) · /ˌɪn.t̬ɚˈnæʃ.ən.əl/
+- 뜻 · 다른 나라에서 쓰기 위한
+- 예문 · You can add international data for trips.
+- 번역 · 여행을 위해 해외 데이터를 추가할 수 있어요.
 
 ## 발음 포인트
 

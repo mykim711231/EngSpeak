@@ -143,7 +143,7 @@ A는 토요일 저녁에 친구 몇 명과 모이려는 사람이고, B는 초�
 
 ### brunch
 
-- 발음 (미국식 IPA) · /brʌntʃ/
+- 발음 (미국식 IPA) · /bɹʌntʃ/
 - 뜻 · 아침과 점심 사이에 먹는 식사
 - 예문 · How about Sunday brunch next weekend?
 - 번역 · 다음 주 일요일 브런치는 어때?
@@ -157,7 +157,7 @@ A는 토요일 저녁에 친구 몇 명과 모이려는 사람이고, B는 초�
 
 ### properly
 
-- 발음 (미국식 IPA) · /ˈprɑː.pɚ.li/
+- 발음 (미국식 IPA) · /ˈpɹɑ.pɚ.li/
 - 뜻 · 충분히, 제대로
 - 예문 · Let's sit down and talk properly.
 - 번역 · 앉아서 제대로 이야기해요.
@@ -168,6 +168,13 @@ A는 토요일 저녁에 친구 몇 명과 모이려는 사람이고, B는 초�
 - 뜻 · 얼마 동안의 시간
 - 예문 · It's been a while since we all saw each other.
 - 번역 · 다 같이 못 본 지 꽤 됐어.
+
+### fly out
+
+- 발음 (미국식 IPA) · /flaɪ ˈaʊt/
+- 뜻 · 일 때문에 비행기로 다른 곳으로 떠나다
+- 예문 · I'm flying out Sunday morning for work.
+- 번역 · 일요일 아침에 출장 가느라 비행기를 타요.
 
 ## 발음 포인트
 

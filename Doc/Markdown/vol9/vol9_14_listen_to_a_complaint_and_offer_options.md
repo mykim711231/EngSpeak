@@ -57,6 +57,8 @@ A는 Harbor Market의 매장 운영 관리자 Karen이고, B는 Pinecrest의 담
   - SMS 보조 알림은 즉시 켤 수 있고, 비용은 2,400달러 한 번만 청구됩니다.
 - Monitoring will help us spot delays earlier while we investigate the cause.
   - 원인을 조사하는 동안 모니터링으로 지연을 더 일찍 발견할 수 있습니다.
+- It happened on Tuesday and Thursday, mostly during the morning rush.
+  - 화요일과 목요일에 일어났고, 주로 아침 혼잡 시간이었습니다.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -78,14 +80,14 @@ A는 Harbor Market의 매장 운영 관리자 Karen이고, B는 Pinecrest의 담
 
 ### raise
 
-- 발음 (미국식 IPA) · /reɪz/
+- 발음 (미국식 IPA) · /ɹeɪz/
 - 뜻 · 문제를 공식적으로 꺼내다
 - 예문 · I need to raise something about last week.
 - 번역 · 지난주 일로 문제를 제기해야겠습니다.
 
 ### rush hour
 
-- 발음 (미국식 IPA) · /ˈrʌʃ aʊ.ɚ/
+- 발음 (미국식 IPA) · /ˈɹʌʃ aʊ.ɚ/
 - 뜻 · 손님이나 차량이 가장 붐비는 시간
 - 예문 · It happened mostly during the morning rush.
 - 번역 · 주로 아침 혼잡 시간에 일어났습니다.
@@ -120,14 +122,14 @@ A는 Harbor Market의 매장 운영 관리자 Karen이고, B는 Pinecrest의 담
 
 ### temporary
 
-- 발음 (미국식 IPA) · /ˈtem.pə.rer.i/
+- 발음 (미국식 IPA) · /ˈtem.pə.ɹeɹ.i/
 - 뜻 · 일정 기간만 쓰는
 - 예문 · The manual checks are temporary.
 - 번역 · 수동 확인은 임시 조치입니다.
 
 ### immediate
 
-- 발음 (미국식 IPA) · /ɪˈmiː.di.ət/
+- 발음 (미국식 IPA) · /ɪˈmi.di.ət/
 - 뜻 · 바로 적용되는
 - 예문 · SMS backup alerts are available for immediate use.
 - 번역 · SMS 보조 알림은 바로 사용할 수 있습니다.
@@ -141,14 +143,14 @@ A는 Harbor Market의 매장 운영 관리자 Karen이고, B는 Pinecrest의 담
 
 ### at no cost
 
-- 발음 (미국식 IPA) · /ət noʊ kɑːst/
+- 발음 (미국식 IPA) · /ət noʊ kɑst/
 - 뜻 · 추가 비용 없이
 - 예문 · Dedicated monitoring is available at no cost.
 - 번역 · 전용 모니터링은 추가 비용 없이 제공됩니다.
 
 ### schedule
 
-- 발음 (미국식 IPA) · /ˈskedʒ.uːl/
+- 발음 (미국식 IPA) · /ˈskedʒ.ul/
 - 뜻 · 일을 언제 할지 정한 계획
 - 예문 · I'll send the schedule by Wednesday.
 - 번역 · 수요일까지 일정을 보내겠습니다.
@@ -159,6 +161,20 @@ A는 Harbor Market의 매장 운영 관리자 Karen이고, B는 Pinecrest의 담
 - 뜻 · 원인이나 경위를 조사하다
 - 예문 · We're investigating what caused the delays.
 - 번역 · 지연의 원인을 조사하고 있습니다.
+
+### review
+
+- 발음 (미국식 IPA) · /ɹɪˈvju/
+- 뜻 · 고객이 남기는 평가나 후기
+- 예문 · Could you tell me what the review says?
+- 번역 · 후기에 어떤 내용이 있는지 알려 주시겠어요?
+
+### credit
+
+- 발음 (미국식 IPA) · /ˈkɹed.ɪt/
+- 뜻 · 사과나 보상으로 얹어 주는 금액
+- 예문 · Would a direct apology and a small credit help?
+- 번역 · 직접 사과와 소액 보상이 도움이 될까요?
 
 ## 발음 포인트
 

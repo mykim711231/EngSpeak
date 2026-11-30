@@ -57,6 +57,8 @@ A는 임대 매물을 관리하는 사람이고 B는 입주를 알아보는 사�
   - 그 내용을 서면으로 받을 수 있을까요?
 - Are utilities included?
   - 공과금이 포함되어 있나요?
+- Are there any other monthly fees?
+  - 그 밖에 매달 내는 비용이 또 있나요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -69,56 +71,56 @@ A는 임대 매물을 관리하는 사람이고 B는 입주를 알아보는 사�
 
 ### rent
 
-- 발음 (미국식 IPA) · /rent/
+- 발음 (미국식 IPA) · /ɹent/
 - 뜻 · 집을 빌려 쓰는 대가로 매달 내는 돈
 - 예문 · The rent is twelve hundred a month.
 - 번역 · 월세는 한 달에 천이백 달러입니다.
 
 ### utilities
 
-- 발음 (미국식 IPA) · /juːˈtɪl.ə.t̬iz/
+- 발음 (미국식 IPA) · /juˈtɪl.ə.t̬iz/
 - 뜻 · 전기·수도·가스처럼 집에서 쓰는 공과금
 - 예문 · Are utilities included in the rent?
 - 번역 · 공과금이 월세에 포함되어 있나요?
 
 ### included
 
-- 발음 (미국식 IPA) · /ɪnˈkluː.dɪd/
+- 발음 (미국식 IPA) · /ɪnˈklu.dɪd/
 - 뜻 · 월세나 계약에 이미 들어 있는
 - 예문 · Water and trash are included.
 - 번역 · 수도와 쓰레기 처리비는 포함됩니다.
 
 ### security deposit
 
-- 발음 (미국식 IPA) · /sɪˈkjʊr.ə.t̬i dɪˈpɑː.zɪt/
+- 발음 (미국식 IPA) · /sɪˈkjʊɹ.ə.t̬i dɪˈpɑ.zɪt/
 - 뜻 · 집을 빌릴 때 맡기고 나중에 돌려받는 보증금
 - 예문 · The security deposit is one month's rent.
 - 번역 · 보증금은 한 달 치 월세입니다.
 
 ### application fee
 
-- 발음 (미국식 IPA) · /ˌæp.ləˈkeɪ.ʃən fiː/
+- 발음 (미국식 IPA) · /ˌæp.ləˈkeɪ.ʃən fi/
 - 뜻 · 입주 신청서를 낼 때 내는 수수료
 - 예문 · There's a fifty-dollar application fee.
 - 번역 · 신청비 오십 달러가 있습니다.
 
 ### move-in cost
 
-- 발음 (미국식 IPA) · /ˈmuːv.ɪn kɔːst/
+- 발음 (미국식 IPA) · /ˈmuv.ɪn kɔst/
 - 뜻 · 입주할 때 처음 내야 하는 전체 비용
 - 예문 · The move-in cost is two thousand four hundred fifty dollars.
 - 번역 · 입주 비용은 이천사백오십 달러입니다.
 
 ### prorated
 
-- 발음 (미국식 IPA) · /ˈproʊ.reɪ.t̬ɪd/
+- 발음 (미국식 IPA) · /ˈpɹoʊ.ɹeɪ.t̬ɪd/
 - 뜻 · 사용한 날짜에 맞춰 계산한
 - 예문 · If you move in mid-month, rent is prorated.
 - 번역 · 월 중순에 입주하면 월세는 일할 계산합니다.
 
 ### lease
 
-- 발음 (미국식 IPA) · /liːs/
+- 발음 (미국식 IPA) · /lis/
 - 뜻 · 집을 빌리는 기간과 조건을 정한 계약
 - 예문 · The lease is for twelve months.
 - 번역 · 계약 기간은 12개월입니다.
@@ -132,24 +134,45 @@ A는 임대 매물을 관리하는 사람이고 B는 입주를 알아보는 사�
 
 ### landlord
 
-- 발음 (미국식 IPA) · /ˈlænd.lɔːrd/
+- 발음 (미국식 IPA) · /ˈlænd.lɔɹd/
 - 뜻 · 집을 빌려주는 집주인
 - 예문 · The landlord pays for water.
 - 번역 · 집주인이 수도 요금을 냅니다.
 
 ### trash
 
-- 발음 (미국식 IPA) · /træʃ/
+- 발음 (미국식 IPA) · /tɹæʃ/
 - 뜻 · 생활 쓰레기와 그 처리
 - 예문 · Trash service is included.
 - 번역 · 쓰레기 처리 서비스가 포함되어 있어요.
 
 ### in writing
 
-- 발음 (미국식 IPA) · /ɪn ˈraɪ.t̬ɪŋ/
+- 발음 (미국식 IPA) · /ɪn ˈɹaɪ.t̬ɪŋ/
 - 뜻 · 말이 아니라 문서나 문자로 남긴
 - 예문 · Could I get that in writing?
 - 번역 · 그 내용을 서면으로 받을 수 있을까요?
+
+### due
+
+- 발음 (미국식 IPA) · /du/
+- 뜻 · 납부 기한이 되어야 하는
+- 예문 · Rent is due on the first of the month.
+- 번역 · 월세는 매달 1일에 내야 합니다.
+
+### estimate
+
+- 발음 (미국식 IPA) · /ˈes.tə.mət/
+- 뜻 · 비용을 미리 계산한 견적
+- 예문 · Could you put the costs in a written estimate?
+- 번역 · 비용을 서면 견적으로 정리해 주시겠어요?
+
+### cover
+
+- 발음 (미국식 IPA) · /ˈkʌv.ɚ/
+- 뜻 · 비용에 포함해 부담하다
+- 예문 · The rent covers water and trash.
+- 번역 · 월세에는 수도와 쓰레기 처리비가 포함됩니다.
 
 ## 발음 포인트
 

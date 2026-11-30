@@ -57,6 +57,8 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
   - 모든 요청은 기록되고 티켓으로 추적됩니다.
 - Please send the support guide.
   - 지원 안내서를 보내 주세요.
+- Standard requests are answered within one business day.
+  - 일반 요청은 영업일 기준 하루 이내에 답변합니다.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -85,28 +87,28 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
 
 ### warranty
 
-- 발음 (미국식 IPA) · /ˈwɔːr.ən.t̬i/
+- 발음 (미국식 IPA) · /ˈwɔɹ.ən.t̬i/
 - 뜻 · 납품 뒤 일정 기간 문제를 무상으로 처리해 주는 보증
 - 예문 · And the warranty?
 - 번역 · 보증은 어떻게 되나요?
 
 ### support window
 
-- 발음 (미국식 IPA) · /səˈpɔːrt ˌwɪn.doʊ/
+- 발음 (미국식 IPA) · /səˈpɔɹt ˌwɪn.doʊ/
 - 뜻 · 지원을 제공하기로 정한 기간
 - 예문 · Your support window is thirty days.
 - 번역 · 지원 기간은 30일입니다.
 
 ### critical issue
 
-- 발음 (미국식 IPA) · /ˈkrɪt̬.ɪ.kəl ˈɪʃ.uː/
+- 발음 (미국식 IPA) · /ˈkɹɪt̬.ɪ.kəl ˈɪʃ.u/
 - 뜻 · 서비스 사용을 막는 심각한 문제
 - 예문 · Critical issues are answered within one hour.
 - 번역 · 치명적 문제는 1시간 이내에 답변합니다.
 
 ### high-priority
 
-- 발음 (미국식 IPA) · /ˌhaɪ praɪˈɔːr.ə.t̬i/
+- 발음 (미국식 IPA) · /ˌhaɪ pɹaɪˈɔɹ.ə.t̬i/
 - 뜻 · 우선적으로 처리해야 하는
 - 예문 · High-priority issues are answered within four business hours.
 - 번역 · 높은 우선순위 문제는 영업시간 기준 4시간 이내에 답변합니다.
@@ -120,7 +122,7 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
 
 ### support portal
 
-- 발음 (미국식 IPA) · /səˈpɔːrt ˈpɔːr.t̬əl/
+- 발음 (미국식 IPA) · /səˈpɔɹt ˈpɔɹ.t̬əl/
 - 뜻 · 지원 요청을 접수하고 처리하는 온라인 창구
 - 예문 · Use the support portal for standard requests.
 - 번역 · 일반 요청은 지원 포털을 이용하세요.
@@ -134,21 +136,21 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
 
 ### log
 
-- 발음 (미국식 IPA) · /lɑːɡ/
+- 발음 (미국식 IPA) · /lɑɡ/
 - 뜻 · 처리를 위해 기록하다
 - 예문 · All requests are logged in the system.
 - 번역 · 모든 요청은 시스템에 기록됩니다.
 
 ### track
 
-- 발음 (미국식 IPA) · /træk/
+- 발음 (미국식 IPA) · /tɹæk/
 - 뜻 · 진행 상황을 계속 따라가다
 - 예문 · Requests are tracked by ticket.
 - 번역 · 요청은 티켓으로 추적됩니다.
 
 ### install
 
-- 발음 (미국식 IPA) · /ɪnˈstɔːl/
+- 발음 (미국식 IPA) · /ɪnˈstɔl/
 - 뜻 · 기기에 프로그램을 설정해 사용할 수 있게 하다
 - 예문 · The tablet view is installed in all five stores.
 - 번역 · 태블릿 화면은 다섯 매장 모두에 설치되었습니다.
@@ -159,6 +161,20 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
 - 뜻 · 사용 방법을 정리한 안내 문서
 - 예문 · Please send the support guide.
 - 번역 · 지원 안내서를 보내 주세요.
+
+### coverage
+
+- 발음 (미국식 IPA) · /ˈkʌv.ɚ.ɪdʒ/
+- 뜻 · 지원이나 보호를 제공하는 범위
+- 예문 · We can add weekend coverage if you need it.
+- 번역 · 필요하시면 주말 지원을 추가할 수 있습니다.
+
+### around the clock
+
+- 발음 (미국식 IPA) · /əˌɹaʊnd ðə ˈklɑk/
+- 뜻 · 하루 24시간 내내
+- 예문 · Critical calls are covered around the clock.
+- 번역 · 치명적 문제 전화는 24시간 대응합니다.
 
 ## 발음 포인트
 

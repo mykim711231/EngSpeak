@@ -73,21 +73,21 @@ A는 제품 매니저 Maya이고 B는 엔지니어링 리드 Daniel입니다. �
 
 ### common ground
 
-- 발음 (미국식 IPA) · /ˈkɑː.mən ɡraʊnd/
+- 발음 (미국식 IPA) · /ˈkɑ.mən ɡɹaʊnd/
 - 뜻 · 서로 동의할 수 있는 공통의 기반
 - 예문 · I'd like to find some common ground.
 - 번역 · 접점을 찾고 싶어요.
 
 ### see differently
 
-- 발음 (미국식 IPA) · /ˌsiː ˈdɪf.rənt.li/
+- 발음 (미국식 IPA) · /ˌsi ˈdɪf.ɹənt.li/
 - 뜻 · 같은 문제를 다른 관점에서 보다
 - 예문 · I know we see this differently.
 - 번역 · 우리가 이 문제를 다르게 본다는 건 알아요.
 
 ### crash report
 
-- 발음 (미국식 IPA) · /ˈkræʃ rɪˌpɔːrt/
+- 발음 (미국식 IPA) · /ˈkɹæʃ ɹɪˌpɔɹt/
 - 뜻 · 앱이나 시스템이 멈춘 사례를 기록한 보고
 - 예문 · My concern is the crash reports from last week.
 - 번역 · 지난주 충돌 보고서가 걱정입니다.
@@ -108,7 +108,7 @@ A는 제품 매니저 Maya이고 B는 엔지니어링 리드 Daniel입니다. �
 
 ### crash rate
 
-- 발음 (미국식 IPA) · /ˈkræʃ reɪt/
+- 발음 (미국식 IPA) · /ˈkɹæʃ ɹeɪt/
 - 뜻 · 전체 사용 중 충돌이 발생한 비율
 - 예문 · The crash rate is under one percent.
 - 번역 · 충돌률이 1퍼센트 미만입니다.
@@ -122,28 +122,28 @@ A는 제품 매니저 Maya이고 B는 엔지니어링 리드 Daniel입니다. �
 
 ### limited launch
 
-- 발음 (미국식 IPA) · /ˈlɪm.ə.t̬ɪd lɔːntʃ/
+- 발음 (미국식 IPA) · /ˈlɪm.ə.t̬ɪd lɔntʃ/
 - 뜻 · 일부 사용자에게만 먼저 출시하는 것
 - 예문 · What if we do a limited launch first?
 - 번역 · 먼저 제한적으로 출시하면 어떨까요?
 
 ### share a goal
 
-- 발음 (미국식 IPA) · /ˌʃer ə ˈɡoʊl/
+- 발음 (미국식 IPA) · /ˌʃeɹ ə ˈɡoʊl/
 - 뜻 · 같은 목표를 함께 가지고 있다
 - 예문 · We share the same goal—a stable launch.
 - 번역 · 우리는 안정적인 출시라는 같은 목표를 가지고 있어요.
 
 ### contractor
 
-- 발음 (미국식 IPA) · /ˈkɑːn.træk.tɚ/
+- 발음 (미국식 IPA) · /ˈkɑn.tɹæk.tɚ/
 - 뜻 · 기간을 정해 일하는 외부 계약 직원
 - 예문 · I don't think we should hire a contractor for the rollout.
 - 번역 · 전개 작업을 위해 외부 계약 직원을 채용하는 건 반대합니다.
 
 ### workload
 
-- 발음 (미국식 IPA) · /ˈwɝːk.loʊd/
+- 발음 (미국식 IPA) · /ˈwɝk.loʊd/
 - 뜻 · 맡고 있는 일의 양
 - 예문 · My concern is the team's workload.
 - 번역 · 팀의 업무량이 걱정입니다.
@@ -157,17 +157,24 @@ A는 제품 매니저 Maya이고 B는 엔지니어링 리드 Daniel입니다. �
 
 ### onboard
 
-- 발음 (미국식 IPA) · /ˈɑːn.bɔːrd/
+- 발음 (미국식 IPA) · /ˈɑn.bɔɹd/
 - 뜻 · 새 사람이나 시스템을 업무에 적응시키다
 - 예문 · A contractor takes time to onboard.
 - 번역 · 외부 직원은 적응하는 데 시간이 걸려요.
 
 ### trial
 
-- 발음 (미국식 IPA) · /ˈtraɪ.əl/
+- 발음 (미국식 IPA) · /ˈtɹaɪ.əl/
 - 뜻 · 효과를 확인하려고 정해진 기간 동안 시험하는 것
 - 예문 · What if we hire one for a one-month trial?
 - 번역 · 한 달 시험 기간으로 한 명 채용하면 어떨까요?
+
+### middle ground
+
+- 발음 (미국식 IPA) · /ˈmɪd.əl ɡɹaʊnd/
+- 뜻 · 양쪽이 받아들일 수 있는 절충점
+- 예문 · Let's find a middle ground on the date.
+- 번역 · 날짜에서 절충점을 찾죠.
 
 ## 발음 포인트
 

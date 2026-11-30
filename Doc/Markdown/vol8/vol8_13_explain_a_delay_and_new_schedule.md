@@ -73,7 +73,7 @@ A는 프로젝트 리드 Maya이고 B는 고객 측 책임자 Daniel입니다. A
 
 ### schedule
 
-- 발음 (미국식 IPA) · /ˈskedʒ.uːl/
+- 발음 (미국식 IPA) · /ˈskedʒ.ul/
 - 뜻 · 일을 언제 할지 정한 계획
 - 예문 · I want to update you on the launch schedule.
 - 번역 · 출시 일정을 업데이트해 드리겠습니다.
@@ -87,63 +87,63 @@ A는 프로젝트 리드 Maya이고 B는 고객 측 책임자 Daniel입니다. A
 
 ### API
 
-- 발음 (미국식 IPA) · /ˌeɪ piː ˈaɪ/
+- 발음 (미국식 IPA) · /ˌeɪ pi ˈaɪ/
 - 뜻 · 시스템끼리 데이터를 주고받는 연결 규칙
 - 예문 · The vendor changed their API last week.
 - 번역 · 지난주에 공급업체가 API를 바꿨습니다.
 
 ### integration design
 
-- 발음 (미국식 IPA) · /ˌɪn.t̬əˈɡreɪ.ʃən dɪˈzaɪn/
+- 발음 (미국식 IPA) · /ˌɪn.t̬əˈɡɹeɪ.ʃən dɪˈzaɪn/
 - 뜻 · 두 시스템을 연결하는 설계
 - 예문 · We've already updated the integration design.
 - 번역 · 통합 설계는 이미 업데이트했습니다.
 
 ### tradeoff
 
-- 발음 (미국식 IPA) · /ˈtreɪd.ɔːf/
+- 발음 (미국식 IPA) · /ˈtɹeɪd.ɔf/
 - 뜻 · 하나를 얻기 위해 다른 하나를 포기하는 것
 - 예문 · What's the tradeoff if we keep the original date?
 - 번역 · 원래 날짜를 지키면 어떤 절충이 필요하나요?
 
 ### leave out
 
-- 발음 (미국식 IPA) · /ˌliːv ˈaʊt/
+- 발음 (미국식 IPA) · /ˌliv ˈaʊt/
 - 뜻 · 포함하지 않고 빼다
 - 예문 · We'd have to leave out two reports.
 - 번역 · 보고서 두 개를 빼야 합니다.
 
 ### target date
 
-- 발음 (미국식 IPA) · /ˈtɑːr.ɡət deɪt/
+- 발음 (미국식 IPA) · /ˈtɑɹ.ɡət deɪt/
 - 뜻 · 목표로 정한 날짜
 - 예문 · The new target date is September 30.
 - 번역 · 새 목표 날짜는 9월 30일입니다.
 
 ### required
 
-- 발음 (미국식 IPA) · /rɪˈkwaɪɚd/
+- 발음 (미국식 IPA) · /ɹɪˈkwaɪɚd/
 - 뜻 · 반드시 있어야 하는
 - 예문 · If those reports are required, we need the extra two weeks.
 - 번역 · 그 보고서가 반드시 필요하다면 2주가 더 필요합니다.
 
 ### priority
 
-- 발음 (미국식 IPA) · /praɪˈɔːr.ə.t̬i/
+- 발음 (미국식 IPA) · /pɹaɪˈɔɹ.ə.t̬i/
 - 뜻 · 먼저 처리해야 하는 중요도
 - 예문 · I'll confirm the priority by Thursday.
 - 번역 · 목요일까지 우선순위를 확인하겠습니다.
 
 ### provisional
 
-- 발음 (미국식 IPA) · /prəˈvɪʒ.ə.nəl/
+- 발음 (미국식 IPA) · /pɹəˈvɪʒ.ə.nəl/
 - 뜻 · 임시로 정한
 - 예문 · We'd have to run the first session with a provisional checklist.
 - 번역 · 첫 세션을 임시 체크리스트로 진행해야 합니다.
 
 ### revise
 
-- 발음 (미국식 IPA) · /rɪˈvaɪz/
+- 발음 (미국식 IPA) · /ɹɪˈvaɪz/
 - 뜻 · 내용을 고쳐 다듬다
 - 예문 · We've already revised the document.
 - 번역 · 문서는 이미 수정했습니다.
@@ -157,10 +157,24 @@ A는 프로젝트 리드 Maya이고 B는 고객 측 책임자 Daniel입니다. A
 
 ### start date
 
-- 발음 (미국식 IPA) · /ˈstɑːrt deɪt/
+- 발음 (미국식 IPA) · /ˈstɑɹt deɪt/
 - 뜻 · 일을 시작하는 날짜
 - 예문 · The new start date is October 7.
 - 번역 · 새 시작 날짜는 10월 7일입니다.
+
+### blocker
+
+- 발음 (미국식 IPA) · /ˈblɑk.ɚ/
+- 뜻 · 일이 진행되지 못하게 막는 요인
+- 예문 · The missing API key is a blocker.
+- 번역 · 빠진 API 키가 차질 요인이에요.
+
+### slippage
+
+- 발음 (미국식 IPA) · /ˈslɪp.ɪdʒ/
+- 뜻 · 계획보다 일정이 늦어지는 것
+- 예문 · We're seeing two days of slippage.
+- 번역 · 일정이 이틀 늦어지고 있어요.
 
 ## 발음 포인트
 

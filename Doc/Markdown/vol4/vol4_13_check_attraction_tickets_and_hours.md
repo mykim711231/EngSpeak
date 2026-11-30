@@ -54,6 +54,11 @@ B는 오후에 미술관에 도착해서 매표 담당자 A에게 입장 조건�
 - Is there a later time available?
   - 더 늦게 입장할 수 있는 시간이 있나요?
 - Can I buy the ticket online?
+  - 표를 온라인으로 살 수 있나요?
+- Are there discounts for students?
+  - 학생 할인이 있나요?
+- The gallery is closed on Mondays.
+  - 미술관은 월요일마다 문을 닫아요.
   - 입장권을 온라인으로 살 수 있나요?
 
 ## 문장 구조와 바꿔 말하기
@@ -89,14 +94,14 @@ B는 오후에 미술관에 도착해서 매표 담당자 A에게 입장 조건�
 
 ### last entry
 
-- 발음 (미국식 IPA) · /læst ˈen.tri/
+- 발음 (미국식 IPA) · /læst ˈen.tɹi/
 - 뜻 · 손님이 마지막으로 들어갈 수 있는 시각
 - 예문 · What time is the last entry?
 - 번역 · 마지막 입장은 몇 시예요?
 
 ### right now
 
-- 발음 (미국식 IPA) · /raɪt naʊ/
+- 발음 (미국식 IPA) · /ɹaɪt naʊ/
 - 뜻 · 지금 바로
 - 예문 · Can I go in right now?
 - 번역 · 지금 들어갈 수 있나요?
@@ -117,7 +122,7 @@ B는 오후에 미술관에 도착해서 매표 담당자 A에게 입장 조건�
 
 ### slot
 
-- 발음 (미국식 IPA) · /slɑːt/
+- 발음 (미국식 IPA) · /slɑt/
 - 뜻 · 예약 가능한 일정 시간대
 - 예문 · There's a slot at three.
 - 번역 · 세 시에 입장할 수 있어요.
@@ -138,10 +143,38 @@ B는 오후에 미술관에 도착해서 매표 담당자 A에게 입장 조건�
 
 ### online
 
-- 발음 (미국식 IPA) · /ˈɑːn.laɪn/
+- 발음 (미국식 IPA) · /ˈɑn.laɪn/
 - 뜻 · 인터넷을 통해
 - 예문 · Can I buy the ticket online?
 - 번역 · 입장권을 온라인으로 살 수 있나요?
+
+### discount
+
+- 발음 (미국식 IPA) · /ˈdɪs.kaʊnt/
+- 뜻 · 가격을 깎아 주는 할인
+- 예문 · Are there discounts for students?
+- 번역 · 학생 할인이 있나요?
+
+### student
+
+- 발음 (미국식 IPA) · /ˈstu.dənt/
+- 뜻 · 학교에 다니는 학생
+- 예문 · Are there discounts for students?
+- 번역 · 학생 할인이 있나요?
+
+### closed
+
+- 발음 (미국식 IPA) · /kloʊzd/
+- 뜻 · 문을 닫은
+- 예문 · The gallery is closed on Mondays.
+- 번역 · 미술관은 월요일마다 문을 닫아요.
+
+### spend
+
+- 발음 (미국식 IPA) · /spend/
+- 뜻 · 시간을 보내다
+- 예문 · Most people spend about an hour.
+- 번역 · 대부분 한 시간 정도 머물러요.
 
 ## 발음 포인트
 
@@ -161,6 +194,10 @@ B는 오후에 미술관에 도착해서 매표 담당자 A에게 입장 조건�
   - 더 늦게 입장할 수 있는 시간이 있나요?
 - **A** There's a slot at three.
   - 세 시에 입장할 수 있어요.
+- **B** How long does the exhibit take?
+  - 전시를 보는 데 얼마나 걸리나요?
+- **A** Most people spend about an hour.
+  - 대부분 한 시간 정도 머물러요.
 - **B** Great. Can I buy the ticket online?
   - 좋아요. 입장권을 온라인으로 살 수 있나요?
 

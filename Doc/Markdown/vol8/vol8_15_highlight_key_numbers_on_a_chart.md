@@ -73,7 +73,7 @@ A는 데이터 분석가 Maya이고 B는 매니저 Daniel입니다. Maya가 주�
 
 ### chart
 
-- 발음 (미국식 IPA) · /tʃɑːrt/
+- 발음 (미국식 IPA) · /tʃɑɹt/
 - 뜻 · 수치를 그래프로 나타낸 자료
 - 예문 · This chart shows weekly active users.
 - 번역 · 이 그래프는 주간 활성 사용자를 보여 줍니다.
@@ -87,35 +87,35 @@ A는 데이터 분석가 Maya이고 B는 매니저 Daniel입니다. Maya가 주�
 
 ### unit
 
-- 발음 (미국식 IPA) · /ˈjuː.nɪt/
+- 발음 (미국식 IPA) · /ˈju.nɪt/
 - 뜻 · 수치의 단위
 - 예문 · What are the units on the vertical axis?
 - 번역 · 세로축 단위는 무엇인가요?
 
 ### vertical
 
-- 발음 (미국식 IPA) · /ˈvɝː.t̬ɪ.kəl/
+- 발음 (미국식 IPA) · /ˈvɝ.t̬ɪ.kəl/
 - 뜻 · 세로의
 - 예문 · What are the units on the vertical axis?
 - 번역 · 세로축 단위는 무엇인가요?
 
 ### horizontal
 
-- 발음 (미국식 IPA) · /ˌhɔːr.əˈzɑːn.t̬əl/
+- 발음 (미국식 IPA) · /ˌhɔɹ.əˈzɑn.t̬əl/
 - 뜻 · 가로의
 - 예문 · The horizontal axis is months.
 - 번역 · 가로축은 월입니다.
 
 ### weekly active users
 
-- 발음 (미국식 IPA) · /ˈwiː.kli ˈæk.tɪv ˈjuː.zɚz/
+- 발음 (미국식 IPA) · /ˈwi.kli ˈæk.tɪv ˈju.zɚz/
 - 뜻 · 일주일에 한 번 이상 사용한 사용자
 - 예문 · This chart shows weekly active users.
 - 번역 · 이 그래프는 주간 활성 사용자를 보여 줍니다.
 
 ### organic growth
 
-- 발음 (미국식 IPA) · /ɔːrˈɡæn.ɪk ɡroʊθ/
+- 발음 (미국식 IPA) · /ɔɹˈɡæn.ɪk ɡɹoʊθ/
 - 뜻 · 광고나 프로모션 없이 생긴 성장
 - 예문 · Is that all organic growth?
 - 번역 · 그게 전부 자연 성장인가요?
@@ -129,7 +129,7 @@ A는 데이터 분석가 Maya이고 B는 매니저 Daniel입니다. Maya가 주�
 
 ### trend
 
-- 발음 (미국식 IPA) · /trend/
+- 발음 (미국식 IPA) · /tɹend/
 - 뜻 · 일정 기간 이어지는 변화 방향
 - 예문 · The trend has held for two months.
 - 번역 · 추세가 두 달째 이어지고 있습니다.
@@ -150,7 +150,7 @@ A는 데이터 분석가 Maya이고 B는 매니저 Daniel입니다. Maya가 주�
 
 ### attribute
 
-- 발음 (미국식 IPA) · /əˈtrɪb.juːt/
+- 발음 (미국식 IPA) · /əˈtɹɪb.jut/
 - 뜻 · 원인을 특정 요인에 돌리다
 - 예문 · We can't attribute all of it to staffing.
 - 번역 · 전부 인력 배치 때문이라고 볼 수는 없습니다.
@@ -168,6 +168,13 @@ A는 데이터 분석가 Maya이고 B는 매니저 Daniel입니다. Maya가 주�
 - 뜻 · 변동이 줄고 안정되다
 - 예문 · The cost should stabilize next quarter.
 - 번역 · 비용은 다음 분기에 안정될 겁니다.
+
+### plateau
+
+- 발음 (미국식 IPA) · /plæˈtoʊ/
+- 뜻 · 오르던 수치가 잠시 멈춘 구간
+- 예문 · User growth hit a plateau in June.
+- 번역 · 사용자 증가가 6월에 정체 구간에 들어갔어요.
 
 ## 발음 포인트
 

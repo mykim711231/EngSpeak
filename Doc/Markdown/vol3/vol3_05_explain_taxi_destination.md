@@ -54,6 +54,11 @@ A는 택시 기사이고 B는 호텔로 갑니다. 같은 이름을 쓰는 호�
 - Could you let me out at the corner?
   - 모퉁이에서 내려 주실래요?
 - I can walk from there.
+  - 거기서부터는 걸어갈 수 있어요.
+- Please take the fastest route.
+  - 가장 빠른 길로 가 주세요.
+- I'm in a bit of a hurry.
+  - 저 좀 급해요.
   - 거기서 걸어갈 수 있어요.
 
 ## 문장 구조와 바꿔 말하기
@@ -67,42 +72,42 @@ A는 택시 기사이고 B는 호텔로 갑니다. 같은 이름을 쓰는 호�
 
 ### where to
 
-- 발음 (미국식 IPA) · /wer tuː/
+- 발음 (미국식 IPA) · /weɹ tu/
 - 뜻 · 기사나 운전자가 ‘어디로 가세요?’라고 묻는 말
 - 예문 · Hi. Where to?
 - 번역 · 안녕하세요. 어디로 가세요?
 
 ### take me to
 
-- 발음 (미국식 IPA) · /teɪk miː tə/
+- 발음 (미국식 IPA) · /teɪk mi tə/
 - 뜻 · 나를 ~까지 데려다주다
 - 예문 · Could you take me to the Park Hotel?
 - 번역 · 파크 호텔로 가 주실래요?
 
 ### address
 
-- 발음 (미국식 IPA) · /ˈæd.res/
+- 발음 (미국식 IPA) · /ˈæd.ɹes/
 - 뜻 · 건물이나 장소의 주소
 - 예문 · Here's the address.
 - 번역 · 여기 주소가 있어요.
 
 ### drop me off
 
-- 발음 (미국식 IPA) · /drɑːp miː ɔːf/
+- 발음 (미국식 IPA) · /dɹɑp mi ɔf/
 - 뜻 · 차를 세우고 나를 내려주다
 - 예문 · Please drop me off at the main entrance.
 - 번역 · 정문에서 내려 주세요.
 
 ### main entrance
 
-- 발음 (미국식 IPA) · /meɪn ˈen.trəns/
+- 발음 (미국식 IPA) · /meɪn ˈen.tɹəns/
 - 뜻 · 정문
 - 예문 · Okay. Do you want the main entrance?
 - 번역 · 알겠습니다. 정문으로 가실 건가요?
 
 ### on this side
 
-- 발음 (미국식 IPA) · /ɑːn ðɪs saɪd/
+- 발음 (미국식 IPA) · /ɑn ðɪs saɪd/
 - 뜻 · 길 이쪽에
 - 예문 · Is the entrance on this side of the street?
 - 번역 · 입구가 길 이쪽에 있나요?
@@ -123,24 +128,52 @@ A는 택시 기사이고 B는 호텔로 갑니다. 같은 이름을 쓰는 호�
 
 ### blocked
 
-- 발음 (미국식 IPA) · /blɑːkt/
+- 발음 (미국식 IPA) · /blɑkt/
 - 뜻 · 길이 막혀서 지나갈 수 없는
 - 예문 · The street is blocked.
 - 번역 · 길이 막혀 있어요.
 
 ### corner
 
-- 발음 (미국식 IPA) · /ˈkɔːr.nɚ/
+- 발음 (미국식 IPA) · /ˈkɔɹ.nɚ/
 - 뜻 · 두 길이 만나는 모퉁이
 - 예문 · Okay. I'll stop by the corner.
 - 번역 · 알겠습니다. 모퉁이 근처에 세울게요.
 
 ### right building
 
-- 발음 (미국식 IPA) · /raɪt ˈbɪl.dɪŋ/
+- 발음 (미국식 IPA) · /ɹaɪt ˈbɪl.dɪŋ/
 - 뜻 · 가려던 곳이 맞는 건물
 - 예문 · Yes, that's the right building.
 - 번역 · 네, 저 건물이 맞아요.
+
+### meter
+
+- 발음 (미국식 IPA) · /ˈmi.tɚ/
+- 뜻 · 요금을 계산하는 미터기
+- 예문 · Sure, the meter takes cards.
+- 번역 · 네, 미터기가 카드를 받아요.
+
+### pay by card
+
+- 발음 (미국식 IPA) · /peɪ baɪ kɑɹd/
+- 뜻 · 카드로 결제하다
+- 예문 · Can I pay by card?
+- 번역 · 카드로 결제할 수 있나요?
+
+### fastest route
+
+- 발음 (미국식 IPA) · /ˈfæst.ɪst ɹut/
+- 뜻 · 가장 빠른 길
+- 예문 · Please take the fastest route.
+- 번역 · 가장 빠른 길로 가 주세요.
+
+### in a hurry
+
+- 발음 (미국식 IPA) · /ɪn ə ˈhɝ.i/
+- 뜻 · 서두르는, 급한
+- 예문 · I'm in a bit of a hurry.
+- 번역 · 저 좀 급해요.
 
 ## 발음 포인트
 
@@ -162,6 +195,10 @@ A는 택시 기사이고 B는 호텔로 갑니다. 같은 이름을 쓰는 호�
   - 네, 저 건물이 맞아요. 여기서 걸어갈 수 있어요.
 - **A** Okay. I'll stop by the corner.
   - 알겠습니다. 모퉁이 근처에 세울게요.
+- **B** Can I pay by card?
+  - 카드로 결제할 수 있나요?
+- **A** Sure, the meter takes cards.
+  - 네, 미터기가 카드를 받아요.
 - **B** Great. Thank you.
   - 좋습니다. 감사합니다.
 

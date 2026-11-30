@@ -57,6 +57,8 @@ A는 Pinecrest의 비즈니스 분석가 Jisoo이고, B는 Harbor Market 운영 
   - 색상 작업은 선택 항목입니다.
 - A prioritized list by Thursday would help us sign off.
   - 목요일까지 우선순위를 표시한 목록을 주시면 승인하는 데 도움이 되겠습니다.
+- Then we'll split them into two requirements.
+  - 그럼 두 개의 요구사항으로 나누겠습니다.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -71,7 +73,7 @@ A는 Pinecrest의 비즈니스 분석가 Jisoo이고, B는 Harbor Market 운영 
 
 ### requirement
 
-- 발음 (미국식 IPA) · /rɪˈkwaɪr.mənt/
+- 발음 (미국식 IPA) · /ɹɪˈkwaɪɹ.mənt/
 - 뜻 · 반드시 충족해야 하는 조건
 - 예문 · I've turned your requests into a first list of requirements.
 - 번역 · 요청 사항을 첫 요구사항 목록으로 정리했습니다.
@@ -92,28 +94,28 @@ A는 Pinecrest의 비즈니스 분석가 Jisoo이고, B는 Harbor Market 운영 
 
 ### acceptance criteria
 
-- 발음 (미국식 IPA) · /əkˈsep.təns kraɪˈtɪr.i.ə/
+- 발음 (미국식 IPA) · /əkˈsep.təns kɹaɪˈtɪɹ.i.ə/
 - 뜻 · 완료 여부를 판단하는 합의된 기준
 - 예문 · We agreed on acceptance criteria for each must-have.
 - 번역 · 필수 항목마다 인수 기준을 합의했습니다.
 
 ### translate
 
-- 발음 (미국식 IPA) · /trænsˈleɪt/
+- 발음 (미국식 IPA) · /tɹænsˈleɪt/
 - 뜻 · 말이나 요청을 다른 형태로 옮기다
 - 예문 · How did you translate "make it simple"?
 - 번역 · "간단하게 만들어 달라"는 요청은 어떻게 옮겼나요?
 
 ### repeat order
 
-- 발음 (미국식 IPA) · /rɪˈpiːt ˌɔːr.dɚ/
+- 발음 (미국식 IPA) · /ɹɪˈpit ˌɔɹ.dɚ/
 - 뜻 · 이전과 같은 주문을 다시 하는 것
 - 예문 · A repeat order is placed in three taps or fewer.
 - 번역 · 재주문은 세 번 이내의 탭으로 완료됩니다.
 
 ### confirmation
 
-- 발음 (미국식 IPA) · /ˌkɑːn.fɚˈmeɪ.ʃən/
+- 발음 (미국식 IPA) · /ˌkɑn.fɚˈmeɪ.ʃən/
 - 뜻 · 주문이 접수됐다는 확인
 - 예문 · Would a one-minute confirmation count as fast enough?
 - 번역 · 1분 이내 확인이면 충분히 빠른 것으로 볼 수 있을까요?
@@ -127,7 +129,7 @@ A는 Pinecrest의 비즈니스 분석가 Jisoo이고, B는 Harbor Market 운영 
 
 ### sign off
 
-- 발음 (미국식 IPA) · /ˌsaɪn ˈɑːf/
+- 발음 (미국식 IPA) · /ˌsaɪn ˈɑf/
 - 뜻 · 검토 후 최종 승인하다
 - 예문 · A prioritized list by Thursday would help us sign off.
 - 번역 · 목요일까지 우선순위를 표시한 목록을 주시면 승인하는 데 도움이 되겠습니다.
@@ -148,17 +150,31 @@ A는 Pinecrest의 비즈니스 분석가 Jisoo이고, B는 Harbor Market 운영 
 
 ### priority
 
-- 발음 (미국식 IPA) · /praɪˈɔːr.ə.t̬i/
+- 발음 (미국식 IPA) · /pɹaɪˈɔɹ.ə.t̬i/
 - 뜻 · 먼저 처리해야 하는 중요도
 - 예문 · Is that the right priority?
 - 번역 · 이 우선순위가 맞나요?
 
 ### phase two
 
-- 발음 (미국식 IPA) · /ˌfeɪz ˈtuː/
+- 발음 (미국식 IPA) · /ˌfeɪz ˈtu/
 - 뜻 · 두 번째 개발 단계
 - 예문 · The color palette can wait for phase two.
 - 번역 · 색상 팔레트는 2단계로 미뤄도 됩니다.
+
+### baseline
+
+- 발음 (미국식 IPA) · /ˈbeɪs.laɪn/
+- 뜻 · 비교나 판단의 기준이 되는 기본값
+- 예문 · Let's make the ten-minute sync the baseline.
+- 번역 · 10분 동기화를 기본으로 하죠.
+
+### sync
+
+- 발음 (미국식 IPA) · /sɪŋk/
+- 뜻 · 두 시스템의 데이터를 같게 맞추다
+- 예문 · Orders can be synced every ten minutes.
+- 번역 · 주문은 10분마다 동기화될 수 있습니다.
 
 ## 발음 포인트
 

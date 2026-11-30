@@ -55,6 +55,10 @@ A는 Yuna, B는 Owen입니다. Yuna가 친구 파티에 가는 길을 Owen에게
   - 파란 문이 있는 건물이야.
 - Sorry, could you say that again?
   - 미안, 다시 한번 말해 줄래?
+- It goes to the library, and then you walk for two blocks.
+  - 도서관까지 가고, 그다음 두 블록 걸어.
+- Turn left at the bank, and it's across from the park.
+  - 은행에서 왼쪽으로 돌면, 공원 맞은편이야.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -76,14 +80,14 @@ A는 Yuna, B는 Owen입니다. Yuna가 친구 파티에 가는 길을 Owen에게
 
 ### last stop
 
-- 발음 (미국식 IPA) · /ˌlæst ˈstɑːp/
+- 발음 (미국식 IPA) · /ˌlæst ˈstɑp/
 - 뜻 · 버스나 기차의 종점
 - 예문 · Take the 12 bus to the last stop.
 - 번역 · 12번 버스 타고 종점까지 가.
 
 ### corner
 
-- 발음 (미국식 IPA) · /ˈkɔːr.nɚ/
+- 발음 (미국식 IPA) · /ˈkɔɹ.nɚ/
 - 뜻 · 길이 만나는 모퉁이
 - 예문 · The place is on the corner of Pine and Third.
 - 번역 · 장소는 파인과 서드 모퉁이에 있어.
@@ -97,28 +101,28 @@ A는 Yuna, B는 Owen입니다. Yuna가 친구 파티에 가는 길을 Owen에게
 
 ### blue door
 
-- 발음 (미국식 IPA) · /ˌbluː ˈdɔːr/
+- 발음 (미국식 IPA) · /ˌblu ˈdɔɹ/
 - 뜻 · 파란색 문
 - 예문 · Look for the building with the blue door.
 - 번역 · 파란 문이 있는 건물을 찾아.
 
 ### block
 
-- 발음 (미국식 IPA) · /blɑːk/
+- 발음 (미국식 IPA) · /blɑk/
 - 뜻 · 도시에서 길과 길 사이의 구간
 - 예문 · Then you walk for two blocks.
 - 번역 · 그다음 두 블록 걸어.
 
 ### across from
 
-- 발음 (미국식 IPA) · /əˈkrɔːs frəm/
+- 발음 (미국식 IPA) · /əˈkɹɔs fɹəm/
 - 뜻 · ~ 맞은편에
 - 예문 · It's across from the park.
 - 번역 · 공원 맞은편에 있어.
 
 ### construction
 
-- 발음 (미국식 IPA) · /kənˈstrʌk.ʃən/
+- 발음 (미국식 IPA) · /kənˈstɹʌk.ʃən/
 - 뜻 · 공사
 - 예문 · There's construction on Pine.
 - 번역 · 파인에 공사가 있어.
@@ -146,10 +150,31 @@ A는 Yuna, B는 Owen입니다. Yuna가 친구 파티에 가는 길을 Owen에게
 
 ### walk
 
-- 발음 (미국식 IPA) · /wɔːk/
+- 발음 (미국식 IPA) · /wɔk/
 - 뜻 · 걸어가다, 도보 거리
 - 예문 · Then walk for about five minutes.
 - 번역 · 그다음 5분쯤 걸어.
+
+### turn left
+
+- 발음 (미국식 IPA) · /ˌtɝn ˈleft/
+- 뜻 · 왼쪽으로 돌다
+- 예문 · Turn left at the bank.
+- 번역 · 은행에서 왼쪽으로 돌아.
+
+### next to
+
+- 발음 (미국식 IPA) · /ˈnekst tu/
+- 뜻 · ~ 바로 옆에
+- 예문 · The one on the corner, next to the coffee shop.
+- 번역 · 모퉁이에 있는 곳, 커피숍 옆.
+
+### library
+
+- 발음 (미국식 IPA) · /ˈlaɪ.bɹeɹ.i/
+- 뜻 · 책을 빌리고 읽는 도서관
+- 예문 · It goes to the library, and then you walk for two blocks.
+- 번역 · 도서관까지 가고, 그다음 두 블록 걸어.
 
 ## 발음 포인트
 

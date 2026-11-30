@@ -73,21 +73,21 @@ A는 매니저 Daniel이고 B는 직원 Jisoo입니다. Jisoo가 고객에게 �
 
 ### price sheet
 
-- 발음 (미국식 IPA) · /ˈpraɪs ʃiːt/
+- 발음 (미국식 IPA) · /ˈpɹaɪs ʃit/
 - 뜻 · 제품 가격을 정리한 표나 문서
 - 예문 · I sent the wrong price sheet.
 - 번역 · 잘못된 가격표를 보냈어요.
 
 ### apologize
 
-- 발음 (미국식 IPA) · /əˈpɑː.lə.dʒaɪz/
+- 발음 (미국식 IPA) · /əˈpɑ.lə.dʒaɪz/
 - 뜻 · 잘못에 대해 사과하다
 - 예문 · I've already apologized to the client.
 - 번역 · 고객에게 이미 사과했어요.
 
 ### correct
 
-- 발음 (미국식 IPA) · /kəˈrekt/
+- 발음 (미국식 IPA) · /kəˈɹekt/
 - 뜻 · 틀리지 않고 맞는
 - 예문 · I sent the correct file.
 - 번역 · 올바른 파일을 보냈어요.
@@ -122,14 +122,14 @@ A는 매니저 Daniel이고 B는 직원 Jisoo입니다. Jisoo가 고객에게 �
 
 ### prevention
 
-- 발음 (미국식 IPA) · /prɪˈven.ʃən/
+- 발음 (미국식 IPA) · /pɹɪˈven.ʃən/
 - 뜻 · 같은 문제가 다시 생기지 않게 막는 일
 - 예문 · I'll suggest a preventive measure.
 - 번역 · 재발 방지책을 제안할게요.
 
 ### verify
 
-- 발음 (미국식 IPA) · /ˈver.ə.faɪ/
+- 발음 (미국식 IPA) · /ˈveɹ.ə.faɪ/
 - 뜻 · 사실인지 확인하다
 - 예문 · I'm calling them now to verify.
 - 번역 · 지금 전화해서 확인하고 있어요.
@@ -150,10 +150,31 @@ A는 매니저 Daniel이고 B는 직원 Jisoo입니다. Jisoo가 고객에게 �
 
 ### old prices
 
-- 발음 (미국식 IPA) · /oʊld ˈpraɪ.sɪz/
+- 발음 (미국식 IPA) · /oʊld ˈpɹaɪ.sɪz/
 - 뜻 · 수정 전에 쓰던 예전 가격
 - 예문 · Did the client see the old prices?
 - 번역 · 고객이 예전 가격을 봤나요?
+
+### oversight
+
+- 발음 (미국식 IPA) · /ˈoʊ.vɚ.saɪt/
+- 뜻 · 실수나 감독 소홀
+- 예문 · The error was an oversight on my part.
+- 번역 · 그 오류는 제 부주의였습니다.
+
+### root cause
+
+- 발음 (미국식 IPA) · /ˈɹut kɔz/
+- 뜻 · 문제가 생긴 근본 원인
+- 예문 · We found the root cause of the error.
+- 번역 · 오류의 근본 원인을 찾았어요.
+
+### transparency
+
+- 발음 (미국식 IPA) · /tɹænsˈpeɹ.ən.si/
+- 뜻 · 상황을 숨기지 않고 투명하게 공개하는 것
+- 예문 · Our customers value transparency.
+- 번역 · 고객은 투명성을 중요하게 여겨요.
 
 ## 발음 포인트
 

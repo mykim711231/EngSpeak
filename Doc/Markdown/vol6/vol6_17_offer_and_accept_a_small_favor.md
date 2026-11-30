@@ -101,7 +101,7 @@ A는 같은 건물에 사는 이웃이고 B는 장을 많이 봐서 봉투를 �
 
 ### floor
 
-- 발음 (미국식 IPA) · /flɔːr/
+- 발음 (미국식 IPA) · /flɔɹ/
 - 뜻 · 건물의 층
 - 예문 · Which floor are you on?
 - 번역 · 몇 층이세요?
@@ -115,21 +115,21 @@ A는 같은 건물에 사는 이웃이고 B는 장을 많이 봐서 봉투를 �
 
 ### soup
 
-- 발음 (미국식 IPA) · /suːp/
+- 발음 (미국식 IPA) · /sup/
 - 뜻 · 채소나 고기를 끓여 만든 국
 - 예문 · Could I bring you some soup later?
 - 번역 · 나중에 수프 좀 가져다드려도 될까요?
 
 ### drop by
 
-- 발음 (미국식 IPA) · /ˌdrɑːp ˈbaɪ/
+- 발음 (미국식 IPA) · /ˌdɹɑp ˈbaɪ/
 - 뜻 · 잠깐 들르다
 - 예문 · I'll drop by around six.
 - 번역 · 여섯 시쯤에 들를게요.
 
 ### least I can do
 
-- 발음 (미국식 IPA) · /ˌliːst aɪ kən ˈduː/
+- 발음 (미국식 IPA) · /ˌlist aɪ kən ˈdu/
 - 뜻 · 그 정도는 당연히 해야 하는 최소한의 일
 - 예문 · It's the least I can do.
 - 번역 · 그 정도는 해야죠.
@@ -157,21 +157,21 @@ A는 같은 건물에 사는 이웃이고 B는 장을 많이 봐서 봉투를 �
 
 ### offer
 
-- 발음 (미국식 IPA) · /ˈɔː.fɚ/
+- 발음 (미국식 IPA) · /ˈɔ.fɚ/
 - 뜻 · 상대에게 무언가를 주겠다고 제안하다
 - 예문 · Can I offer you something in return?
 - 번역 · 뭐라도 답례하고 싶은데 될까?
 
 ### grateful
 
-- 발음 (미국식 IPA) · /ˈɡreɪt.fəl/
+- 발음 (미국식 IPA) · /ˈɡɹeɪt.fəl/
 - 뜻 · 고마운 마음이 큰
 - 예문 · I'm really grateful.
 - 번역 · 정말 고마워.
 
 ### hallway
 
-- 발음 (미국식 IPA) · /ˈhɔːl.weɪ/
+- 발음 (미국식 IPA) · /ˈhɔl.weɪ/
 - 뜻 · 건물 안에서 방들을 잇는 복도
 - 예문 · I'll leave it in the hallway by your door.
 - 번역 · 네 문 앞 복도에 둘게.

@@ -55,6 +55,11 @@ B는 공공시설의 이층에 가려고 합니다. A는 계단을 쓰지 않는
   - 계단을 이용하지 않고 거기에 갈 수 있나요?
 - Follow the signs to the lobby.
   - 안내 표지를 따라 로비로 가세요.
+- The ramp is around the corner.
+  - 경사로는 모퉁이를 돌면 있어요.
+- Press two for the second floor.
+  - 이층은 2번 버튼을 누르세요.
+  - 안내 표지를 따라 로비로 가세요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -67,35 +72,35 @@ B는 공공시설의 이층에 가려고 합니다. A는 계단을 쓰지 않는
 
 ### second floor
 
-- 발음 (미국식 IPA) · /ˈsek.ənd flɔːr/
+- 발음 (미국식 IPA) · /ˈsek.ənd flɔɹ/
 - 뜻 · 건물의 이층
 - 예문 · Does it go to the second floor?
 - 번역 · 이층까지 가나요?
 
 ### step-free route
 
-- 발음 (미국식 IPA) · /step friː ruːt/
+- 발음 (미국식 IPA) · /step fɹi ɹut/
 - 뜻 · 계단을 사용하지 않고 이동할 수 있는 길
 - 예문 · I need a step-free route.
 - 번역 · 계단 없는 길이 필요해요.
 
 ### accessible entrance
 
-- 발음 (미국식 IPA) · /əkˈses.ə.bəl ˈen.trəns/
+- 발음 (미국식 IPA) · /əkˈses.ə.bəl ˈen.tɹəns/
 - 뜻 · 이동 보조기구 등으로도 접근할 수 있는 입구
 - 예문 · Where's the accessible entrance?
 - 번역 · 접근 가능한 입구는 어디인가요?
 
 ### east side
 
-- 발음 (미국식 IPA) · /iːst saɪd/
+- 발음 (미국식 IPA) · /ist saɪd/
 - 뜻 · 건물의 동쪽
 - 예문 · There's an accessible entrance on the east side.
 - 번역 · 동쪽에 접근 가능한 입구가 있어요.
 
 ### ramp
 
-- 발음 (미국식 IPA) · /ræmp/
+- 발음 (미국식 IPA) · /ɹæmp/
 - 뜻 · 높이가 다른 두 곳을 연결하는 경사로
 - 예문 · Is there a ramp up to the door?
 - 번역 · 문까지 경사로가 연결되어 있나요?
@@ -109,14 +114,14 @@ B는 공공시설의 이층에 가려고 합니다. A는 계단을 쓰지 않는
 
 ### on your right
 
-- 발음 (미국식 IPA) · /ɑːn jʊr raɪt/
+- 발음 (미국식 IPA) · /ɑn jʊɹ ɹaɪt/
 - 뜻 · 들어가는 사람의 오른쪽에
 - 예문 · The elevator is on your right.
 - 번역 · 엘리베이터는 오른쪽에 있어요.
 
 ### out of service
 
-- 발음 (미국식 IPA) · /aʊt əv ˈsɝː.vɪs/
+- 발음 (미국식 IPA) · /aʊt əv ˈsɝ.vɪs/
 - 뜻 · 일시적으로 이용할 수 없는
 - 예문 · This elevator is out of service.
 - 번역 · 이 엘리베이터는 운행하지 않아요.
@@ -130,17 +135,45 @@ B는 공공시설의 이층에 가려고 합니다. A는 계단을 쓰지 않는
 
 ### stairs
 
-- 발음 (미국식 IPA) · /sterz/
+- 발음 (미국식 IPA) · /steɹz/
 - 뜻 · 오르내리는 계단
 - 예문 · Can I get there without using stairs?
 - 번역 · 계단을 이용하지 않고 거기에 갈 수 있나요?
 
 ### lobby
 
-- 발음 (미국식 IPA) · /ˈlɑː.bi/
+- 발음 (미국식 IPA) · /ˈlɑ.bi/
 - 뜻 · 건물 안의 현관 홀인 로비
 - 예문 · Follow the signs to the lobby.
 - 번역 · 안내 표지를 따라 로비로 가세요.
+
+### around the corner
+
+- 발음 (미국식 IPA) · /əˈɹaʊnd ðə ˈkɔɹ.nɚ/
+- 뜻 · 모퉁이를 돌면
+- 예문 · The ramp is around the corner.
+- 번역 · 경사로는 모퉁이를 돌면 있어요.
+
+### press
+
+- 발음 (미국식 IPA) · /pɹes/
+- 뜻 · 버튼을 누르다
+- 예문 · Press two for the second floor.
+- 번역 · 이층은 2번 버튼을 누르세요.
+
+### button
+
+- 발음 (미국식 IPA) · /ˈbʌt.ən/
+- 뜻 · 엘리베이터의 층 버튼
+- 예문 · Press the button for the second floor.
+- 번역 · 이층 버튼을 누르세요.
+
+### level
+
+- 발음 (미국식 IPA) · /ˈlev.əl/
+- 뜻 · 같은 층, 층
+- 예문 · Stay on this level and follow the signs to the lobby.
+- 번역 · 이 층에 그대로 있으면서 안내 표지를 따라 로비로 가세요.
 
 ## 발음 포인트
 

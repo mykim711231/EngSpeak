@@ -55,6 +55,10 @@ A는 직원이고 B는 처음 보는 곡물 볼에 어떤 재료가 들어가는
   - 순한 맛이에요.
 - I'll try the grain bowl.
   - 곡물 볼로 할게요.
+- Does it have any nuts?
+  - 견과류가 들어 있나요?
+- Is it very spicy?
+  - 많이 매운가요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -67,28 +71,28 @@ A는 직원이고 B는 처음 보는 곡물 볼에 어떤 재료가 들어가는
 
 ### grain bowl
 
-- 발음 (미국식 IPA) · /ɡreɪn boʊl/
+- 발음 (미국식 IPA) · /ɡɹeɪn boʊl/
 - 뜻 · 곡물에 채소나 다른 재료를 얹은 한 그릇 메뉴
 - 예문 · I'll try the grain bowl.
 - 번역 · 곡물 볼로 할게요.
 
 ### brown rice
 
-- 발음 (미국식 IPA) · /braʊn raɪs/
+- 발음 (미국식 IPA) · /bɹaʊn ɹaɪs/
 - 뜻 · 현미
 - 예문 · It has brown rice, roasted vegetables, and a lemon dressing.
 - 번역 · 현미와 구운 채소, 레몬 드레싱이 들어가요.
 
 ### roasted vegetables
 
-- 발음 (미국식 IPA) · /ˈroʊ.stɪd ˈvedʒ.tə.bəlz/
+- 발음 (미국식 IPA) · /ˈɹoʊ.stɪd ˈvedʒ.tə.bəlz/
 - 뜻 · 구운 채소
 - 예문 · It has roasted vegetables.
 - 번역 · 구운 채소가 들어가요.
 
 ### dressing
 
-- 발음 (미국식 IPA) · /ˈdres.ɪŋ/
+- 발음 (미국식 IPA) · /ˈdɹes.ɪŋ/
 - 뜻 · 샐러드나 볼에 곁들이는 드레싱
 - 예문 · Is the dressing spicy?
 - 번역 · 드레싱은 매워요?
@@ -109,14 +113,14 @@ A는 직원이고 B는 처음 보는 곡물 볼에 어떤 재료가 들어가는
 
 ### cheese
 
-- 발음 (미국식 IPA) · /tʃiːz/
+- 발음 (미국식 IPA) · /tʃiz/
 - 뜻 · 치즈
 - 예문 · Does it have cheese?
 - 번역 · 치즈가 들어 있나요?
 
 ### soup
 
-- 발음 (미국식 IPA) · /suːp/
+- 발음 (미국식 IPA) · /sup/
 - 뜻 · 수프
 - 예문 · What's in the soup?
 - 번역 · 수프에는 뭐가 들어가요?
@@ -130,7 +134,7 @@ A는 직원이고 B는 처음 보는 곡물 볼에 어떤 재료가 들어가는
 
 ### sweet
 
-- 발음 (미국식 IPA) · /swiːt/
+- 발음 (미국식 IPA) · /swit/
 - 뜻 · 단맛이 나는
 - 예문 · It's a little sweet.
 - 번역 · 약간 달아요.
@@ -141,6 +145,34 @@ A는 직원이고 B는 처음 보는 곡물 볼에 어떤 재료가 들어가는
 - 뜻 · 양념이나 매운맛이 강하지 않은
 - 예문 · It's mild.
 - 번역 · 순한 맛이에요.
+
+### ingredient
+
+- 발음 (미국식 IPA) · /ɪnˈɡɹi.di.ənt/
+- 뜻 · 재료
+- 예문 · All the ingredients are fresh.
+- 번역 · 재료가 모두 신선해요.
+
+### flavor
+
+- 발음 (미국식 IPA) · /ˈfleɪ.vɚ/
+- 뜻 · 맛, 풍미
+- 예문 · It has a light lemon flavor.
+- 번역 · 레몬 향이 가볍게 나요.
+
+### sour
+
+- 발음 (미국식 IPA) · /ˈsaʊ.ɚ/
+- 뜻 · 신, 시큼한
+- 예문 · The soup tastes a little sour.
+- 번역 · 수프가 조금 시큼한 맛이 나요.
+
+### salty
+
+- 발음 (미국식 IPA) · /ˈsɔl.ti/
+- 뜻 · 짠
+- 예문 · Is the broth salty?
+- 번역 · 국물이 짠가요?
 
 ## 발음 포인트
 
@@ -162,6 +194,10 @@ B는 사진에서 색이 진한 소스를 보고 매울지 판단하기 어려�
   - 아니요, 순한 맛이에요.
 - **B** That sounds good. I'll have that.
   - 맛있겠네요. 그걸로 주세요.
+- **A** Great choice. / Would you like a drink with that?
+  - 좋은 선택이에요. 음료도 드릴까요?
+- **B** Just water, please.
+  - 물만 주세요.
 
 재료 이름을 모르겠다면 메뉴를 가리키면서 `What's in this?`라고 묻습니다. `mild`는 여기서 매운맛이 강하지 않다는 뜻입니다.
 

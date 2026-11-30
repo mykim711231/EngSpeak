@@ -23,6 +23,10 @@ B는 매장에 진열된 셔츠에서 파란색 중간 사이즈를 찾고 있�
   - 네. 여기 파란색 중간 사이즈가 있어요.
 - **B** Thanks. Can I take a look?
   - 고마워요. 한번 볼 수 있을까요?
+- **A** Of course. / The fitting room is right there.
+  - 그럼요. 탈의실은 바로 저쪽이에요.
+- **B** Great. / I'll try it on.
+  - 좋아요. 한번 입어 볼게요.
 
 ## 핵심 문장
 
@@ -51,6 +55,10 @@ B는 매장에 진열된 셔츠에서 파란색 중간 사이즈를 찾고 있�
   - 온라인 재고를 확인해 주실래요?
 - I'll take the gray one.
   - 회색으로 할게요.
+- Do you have a smaller size?
+  - 더 작은 사이즈 있나요?
+- Can I try this in black?
+  - 이거 검은색으로 입어 볼 수 있나요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -70,21 +78,21 @@ B는 매장에 진열된 셔츠에서 파란색 중간 사이즈를 찾고 있�
 
 ### shirt
 
-- 발음 (미국식 IPA) · /ʃɝːt/
+- 발음 (미국식 IPA) · /ʃɝt/
 - 뜻 · 셔츠
 - 예문 · Do you have this shirt in a medium?
 - 번역 · 이 셔츠 중간 사이즈 있나요?
 
 ### medium
 
-- 발음 (미국식 IPA) · /ˈmiː.di.əm/
+- 발음 (미국식 IPA) · /ˈmi.di.əm/
 - 뜻 · 옷의 중간 사이즈
 - 예문 · We're out of medium in blue.
 - 번역 · 파란색 중간 사이즈는 재고가 없어요.
 
 ### blue
 
-- 발음 (미국식 IPA) · /bluː/
+- 발음 (미국식 IPA) · /blu/
 - 뜻 · 파란색
 - 예문 · Do you have it in blue?
 - 번역 · 파란색으로 있나요?
@@ -105,38 +113,66 @@ B는 매장에 진열된 셔츠에서 파란색 중간 사이즈를 찾고 있�
 
 ### larger size
 
-- 발음 (미국식 IPA) · /ˈlɑːr.dʒɚ saɪz/
+- 발음 (미국식 IPA) · /ˈlɑɹ.dʒɚ saɪz/
 - 뜻 · 더 큰 사이즈
 - 예문 · I'm looking for a larger size.
 - 번역 · 더 큰 사이즈를 찾고 있어요.
 
 ### out of medium
 
-- 발음 (미국식 IPA) · /aʊt əv ˈmiː.di.əm/
+- 발음 (미국식 IPA) · /aʊt əv ˈmi.di.əm/
 - 뜻 · 중간 사이즈가 다 나가고 없는
 - 예문 · We're out of medium in blue.
 - 번역 · 파란색 중간 사이즈는 재고가 없어요.
 
 ### gray
 
-- 발음 (미국식 IPA) · /ɡreɪ/
+- 발음 (미국식 IPA) · /ɡɹeɪ/
 - 뜻 · 회색
 - 예문 · I'll take the gray one.
 - 번역 · 회색으로 할게요.
 
 ### stock
 
-- 발음 (미국식 IPA) · /stɑːk/
+- 발음 (미국식 IPA) · /stɑk/
 - 뜻 · 매장에서 판매할 수 있도록 남아 있는 재고
 - 예문 · Could you check the stock online?
 - 번역 · 온라인 재고를 확인해 주실래요?
 
 ### online
 
-- 발음 (미국식 IPA) · /ˈɑːn.laɪn/
+- 발음 (미국식 IPA) · /ˈɑn.laɪn/
 - 뜻 · 인터넷을 통해
 - 예문 · Could you check the stock online?
 - 번역 · 온라인 재고를 확인해 주실래요?
+
+### try on
+
+- 발음 (미국식 IPA) · /tɹaɪ ɑn/
+- 뜻 · 입어 보다
+- 예문 · Can I try on these jeans?
+- 번역 · 이 청바지 입어 봐도 될까요?
+
+### small
+
+- 발음 (미국식 IPA) · /smɔl/
+- 뜻 · 작은 사이즈
+- 예문 · Do you have this in a small?
+- 번역 · 이거 작은 사이즈 있나요?
+
+### black
+
+- 발음 (미국식 IPA) · /blæk/
+- 뜻 · 검은색
+- 예문 · I'd prefer it in black.
+- 번역 · 검은색이 더 좋아요.
+
+### exchange
+
+- 발음 (미국식 IPA) · /ɪksˈtʃeɪndʒ/
+- 뜻 · 교환하다
+- 예문 · Can I exchange it for a larger size?
+- 번역 · 더 큰 사이즈로 교환할 수 있나요?
 
 ## 발음 포인트
 
@@ -158,6 +194,10 @@ B는 매장에 진열된 셔츠에서 파란색 중간 사이즈를 찾고 있�
   - 네. 파란색 중간 사이즈는 온라인에서 구매할 수 있어요.
 - **B** Thanks. I'll take the gray one today.
   - 고마워요. 오늘은 회색으로 할게요.
+- **A** Great. / Do you want me to hold it for you?
+  - 좋아요. 이걸 따로 잡아 둘까요?
+- **B** Yes, please. / I'll be back in a minute.
+  - 네, 부탁해요. 금방 다시 올게요.
 
 `Do you have this in a medium?`처럼 물건을 가리키면서 크기를 말할 수 있습니다. 색도 중요하면 두 조건을 순서대로 말해 주세요.
 

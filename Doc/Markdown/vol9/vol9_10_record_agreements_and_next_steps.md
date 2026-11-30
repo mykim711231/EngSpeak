@@ -57,6 +57,8 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
   - 지원 조항 문구는 아직 법무와 논의 중입니다.
 - Please send the minutes today.
   - 오늘 회의록을 보내 주세요.
+- The payment contact is assigned to Priya.
+  - 결제 담당 연락은 프리야에게 배정됩니다.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -78,14 +80,14 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 
 ### summarize
 
-- 발음 (미국식 IPA) · /ˈsʌm.ə.raɪz/
+- 발음 (미국식 IPA) · /ˈsʌm.ə.ɹaɪz/
 - 뜻 · 핵심 내용을 짧게 정리하다
 - 예문 · Let me summarize what's been agreed today.
 - 번역 · 오늘 합의된 내용을 정리하겠습니다.
 
 ### locked
 
-- 발음 (미국식 IPA) · /lɑːkt/
+- 발음 (미국식 IPA) · /lɑkt/
 - 뜻 · 더 이상 바꾸지 않기로 확정된
 - 예문 · Phase one is locked at eighty-one thousand.
 - 번역 · 1단계는 8만 1천 달러로 확정되었습니다.
@@ -134,14 +136,14 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 
 ### record
 
-- 발음 (미국식 IPA) · /rɪˈkɔːrd/
+- 발음 (미국식 IPA) · /ɹɪˈkɔɹd/
 - 뜻 · 나중에 확인할 수 있도록 남기다
 - 예문 · Both are recorded as phase-two items.
 - 번역 · 둘 다 2단계 항목으로 기록됩니다.
 
 ### document
 
-- 발음 (미국식 IPA) · /ˈdɑː.kjə.ment/
+- 발음 (미국식 IPA) · /ˈdɑ.kjə.ment/
 - 뜻 · 문서로 남기다
 - 예문 · Every change is documented in a change order.
 - 번역 · 모든 변경은 변경 주문에 문서로 남습니다.
@@ -155,10 +157,24 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 
 ### follow-up
 
-- 발음 (미국식 IPA) · /ˈfɑː.loʊ.ʌp/
+- 발음 (미국식 IPA) · /ˈfɑ.loʊ.ʌp/
 - 뜻 · 합의 뒤에 이어지는 확인이나 후속 조치
 - 예문 · I'll send the minutes and a short follow-up by end of day.
 - 번역 · 오늘 업무 종료 전에 회의록과 짧은 후속 안내를 보내겠습니다.
+
+### swap
+
+- 발음 (미국식 IPA) · /swɑp/
+- 뜻 · 서로 자리를 맞바꾸다
+- 예문 · I saw your email about swapping notifications for loyalty in June.
+- 번역 · 6월 알림을 로열티로 바꾸자는 메일을 봤습니다.
+
+### log
+
+- 발음 (미국식 IPA) · /lɔɡ/
+- 뜻 · 나중에 확인하도록 기록으로 남기다
+- 예문 · I've logged your request as an open item.
+- 번역 · 요청은 미결 항목으로 기록해 두었습니다.
 
 ## 발음 포인트
 

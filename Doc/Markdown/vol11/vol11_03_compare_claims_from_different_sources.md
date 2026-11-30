@@ -74,7 +74,7 @@ A는 Priya, B는 Tom입니다. 두 사람은 팀 보고서에 넣을 원격 근�
 
 ### contradict
 
-- 발음 (미국식 IPA) · /ˌkɑːn.trəˈdɪkt/
+- 발음 (미국식 IPA) · /ˌkɑn.tɹəˈdɪkt/
 - 뜻 · 서로 맞지 않다, 반대되다
 - 예문 · The two sources seem to contradict each other.
 - 번역 · 두 출처가 서로 모순되는 것처럼 보입니다.
@@ -116,21 +116,21 @@ A는 Priya, B는 Tom입니다. 두 사람은 팀 보고서에 넣을 원격 근�
 
 ### rating
 
-- 발음 (미국식 IPA) · /ˈreɪ.t̬ɪŋ/
+- 발음 (미국식 IPA) · /ˈɹeɪ.t̬ɪŋ/
 - 뜻 · 관리자 등이 매긴 평가 점수
 - 예문 · The other source uses manager ratings.
 - 번역 · 다른 출처는 관리자 평가를 씁니다.
 
 ### pool
 
-- 발음 (미국식 IPA) · /puːl/
+- 발음 (미국식 IPA) · /pul/
 - 뜻 · 여러 자료의 수치를 하나로 합산하다
 - 예문 · I wouldn't pool the numbers.
 - 번역 · 수치를 합산하지 않겠습니다.
 
 ### comparable
 
-- 발음 (미국식 IPA) · /ˈkɑːm.pɚ.ə.bəl/
+- 발음 (미국식 IPA) · /ˈkɑm.pɚ.ə.bəl/
 - 뜻 · 서로 견줄 만한
 - 예문 · The two samples aren't really comparable.
 - 번역 · 두 표본은 사실상 견주기 어렵습니다.
@@ -144,21 +144,21 @@ A는 Priya, B는 Tom입니다. 두 사람은 팀 보고서에 넣을 원격 근�
 
 ### support
 
-- 발음 (미국식 IPA) · /səˈpɔːrt/
+- 발음 (미국식 IPA) · /səˈpɔɹt/
 - 뜻 · 근거가 결론을 뒷받침하다
 - 예문 · The data supports only a limited claim.
 - 번역 · 자료는 제한적인 주장만 뒷받침합니다.
 
 ### narrow
 
-- 발음 (미국식 IPA) · /ˈner.oʊ/
+- 발음 (미국식 IPA) · /ˈneɹ.oʊ/
 - 뜻 · 범위를 좁힌, 제한된
 - 예문 · That's a narrower claim than the headline.
 - 번역 · 제목보다 범위를 좁힌 주장입니다.
 
 ### period
 
-- 발음 (미국식 IPA) · /ˈpɪr.i.əd/
+- 발음 (미국식 IPA) · /ˈpɪɹ.i.əd/
 - 뜻 · 특정한 기간
 - 예문 · The two studies cover different periods.
 - 번역 · 두 연구는 서로 다른 기간을 다룹니다.

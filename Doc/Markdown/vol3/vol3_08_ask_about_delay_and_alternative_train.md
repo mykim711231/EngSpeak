@@ -54,6 +54,11 @@ B는 전광판에 지연 표시가 떠서 역 직원 A에게 물어봅니다.
 - You'll need to change trains at Union Station.
   - 유니언역에서 갈아타셔야 해요.
 - You need a new ticket for that train.
+  - 그 기차를 타려면 새 표가 필요해요.
+- Let me check the departure board.
+  - 출발 안내판을 확인해 볼게요.
+- The next train leaves in half an hour.
+  - 다음 열차는 삼십 분 뒤에 출발해요.
   - 그 열차는 새 표가 필요해요.
 
 ## 문장 구조와 바꿔 말하기
@@ -82,21 +87,21 @@ B는 전광판에 지연 표시가 떠서 역 직원 A에게 물어봅니다.
 
 ### expected to leave
 
-- 발음 (미국식 IPA) · /ɪkˈspek.tɪd tə liːv/
+- 발음 (미국식 IPA) · /ɪkˈspek.tɪd tə liv/
 - 뜻 · 출발할 것으로 예상되는
 - 예문 · What time is it expected to leave?
 - 번역 · 몇 시에 출발할 예정인가요?
 
 ### platform
 
-- 발음 (미국식 IPA) · /ˈplæt.fɔːrm/
+- 발음 (미국식 IPA) · /ˈplæt.fɔɹm/
 - 뜻 · 열차에 타고 내리는 승강장
 - 예문 · Does it still leave from Platform Four?
 - 번역 · 여전히 사 번 승강장에서 출발하나요?
 
 ### board
 
-- 발음 (미국식 IPA) · /bɔːrd/
+- 발음 (미국식 IPA) · /bɔɹd/
 - 뜻 · 운행 정보나 변경을 알려 주는 전광판
 - 예문 · Check the board for updates.
 - 번역 · 변경 사항은 전광판을 확인하세요.
@@ -110,7 +115,7 @@ B는 전광판에 지연 표시가 떠서 역 직원 A에게 물어봅니다.
 
 ### connecting train
 
-- 발음 (미국식 IPA) · /kəˈnek.tɪŋ treɪn/
+- 발음 (미국식 IPA) · /kəˈnek.tɪŋ tɹeɪn/
 - 뜻 · 다른 열차에서 갈아타는 연결 열차
 - 예문 · Your connecting train is canceled.
 - 번역 · 타실 연결 열차는 운행이 취소됐어요.
@@ -124,7 +129,7 @@ B는 전광판에 지연 표시가 떠서 역 직원 A에게 물어봅니다.
 
 ### change trains
 
-- 발음 (미국식 IPA) · /tʃeɪndʒ treɪnz/
+- 발음 (미국식 IPA) · /tʃeɪndʒ tɹeɪnz/
 - 뜻 · 다른 열차로 갈아타다
 - 예문 · You'll need to change trains at Union Station.
 - 번역 · 유니언역에서 갈아타셔야 해요.
@@ -135,6 +140,41 @@ B는 전광판에 지연 표시가 떠서 역 직원 A에게 물어봅니다.
 - 뜻 · 처음 가지고 있던 것과 같은 표
 - 예문 · Can I use the same ticket?
 - 번역 · 같은 표를 쓸 수 있나요?
+
+### ticket counter
+
+- 발음 (미국식 IPA) · /ˈtɪk.ɪt ˌkaʊn.tɚ/
+- 뜻 · 표를 사는 창구
+- 예문 · You can buy one at the ticket counter upstairs.
+- 번역 · 위층 매표소에서 살 수 있어요.
+
+### upstairs
+
+- 발음 (미국식 IPA) · /ˌʌpˈsteɹz/
+- 뜻 · 위층에
+- 예문 · You can buy one at the ticket counter upstairs.
+- 번역 · 위층 매표소에서 살 수 있어요.
+
+### half an hour
+
+- 발음 (미국식 IPA) · /hæf ən aʊɹ/
+- 뜻 · 삼십 분
+- 예문 · The next train leaves in half an hour.
+- 번역 · 다음 열차는 삼십 분 뒤에 출발해요.
+
+### another
+
+- 발음 (미국식 IPA) · /əˈnʌð.ɚ/
+- 뜻 · 또 다른 하나
+- 예문 · Is there another train I can take?
+- 번역 · 제가 탈 수 있는 다른 열차가 있나요?
+
+### go up
+
+- 발음 (미국식 IPA) · /ɡoʊ ʌp/
+- 뜻 · 위층으로 올라가다
+- 예문 · Great. I'll go up there now.
+- 번역 · 좋아요. 지금 올라갈게요.
 
 ## 발음 포인트
 
@@ -156,6 +196,10 @@ B는 연결 열차가 취소됐다는 안내를 받았습니다. 같은 표로 �
   - 아니요. 그 열차는 새 표가 필요해요.
 - **B** Okay. Where can I get one?
   - 알겠습니다. 어디에서 표를 살 수 있나요?
+- **A** You can buy one at the ticket counter upstairs.
+  - 위층 매표소에서 살 수 있어요.
+- **B** Great. I'll go up there now.
+  - 좋아요. 지금 올라갈게요.
 
 대체편의 경로를 들은 다음 가지고 있는 표가 유효한지도 물으세요. 답은 실제 서비스와 상황에 따라 달라질 수 있습니다.
 

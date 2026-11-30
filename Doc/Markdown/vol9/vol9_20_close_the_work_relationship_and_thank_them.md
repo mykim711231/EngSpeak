@@ -57,6 +57,8 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
   - 장애를 처리한 방식에 감사드립니다.
 - The support portal is open after that.
   - 그 이후에는 지원 포털을 이용하시면 됩니다.
+- I'll remain your commercial contact.
+  - 저는 상업적 담당자로 남겠습니다.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -85,7 +87,7 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 
 ### reach
 
-- 발음 (미국식 IPA) · /riːtʃ/
+- 발음 (미국식 IPA) · /ɹitʃ/
 - 뜻 · 목표 수준에 도달하다
 - 예문 · Online orders reached thirty-four percent.
 - 번역 · 온라인 주문이 34퍼센트에 도달했습니다.
@@ -99,66 +101,80 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 
 ### contact
 
-- 발음 (미국식 IPA) · /ˈkɑːn.tækt/
+- 발음 (미국식 IPA) · /ˈkɑn.tækt/
 - 뜻 · 일이 생겼을 때 연락하는 담당자
 - 예문 · Alex stays your day-to-day contact.
 - 번역 · 알렉스가 일상 담당자로 남습니다.
 
 ### commercial
 
-- 발음 (미국식 IPA) · /kəˈmɝː.ʃəl/
+- 발음 (미국식 IPA) · /kəˈmɝ.ʃəl/
 - 뜻 · 가격이나 계약처럼 상업적인 부분의
 - 예문 · I'll remain your commercial contact.
 - 번역 · 저는 상업적 담당자로 남겠습니다.
 
 ### keep in touch
 
-- 발음 (미국식 IPA) · /ˌkiːp ɪn ˈtʌtʃ/
+- 발음 (미국식 IPA) · /ˌkip ɪn ˈtʌtʃ/
 - 뜻 · 앞으로도 연락하며 지내다
 - 예문 · Let's keep in touch.
 - 번역 · 계속 연락하고 지내죠.
 
 ### appreciate
 
-- 발음 (미국식 IPA) · /əˈpriː.ʃi.eɪt/
+- 발음 (미국식 IPA) · /əˈpɹi.ʃi.eɪt/
 - 뜻 · 가치를 인정하고 고마워하다
 - 예문 · We appreciate the way you handled the incident.
 - 번역 · 장애를 처리한 방식에 감사드립니다.
 
 ### properly
 
-- 발음 (미국식 IPA) · /ˈprɑː.pɚ.li/
+- 발음 (미국식 IPA) · /ˈpɹɑ.pɚ.li/
 - 뜻 · 제대로, 마땅히 갖추어
 - 예문 · I wanted to close the project properly.
 - 번역 · 프로젝트를 제대로 마무리하고 싶었습니다.
 
 ### results
 
-- 발음 (미국식 IPA) · /rɪˈzʌlts/
+- 발음 (미국식 IPA) · /ɹɪˈzʌlts/
 - 뜻 · 일의 최종 성과
 - 예문 · Let's look at the final results together.
 - 번역 · 최종 결과를 함께 보겠습니다.
 
 ### trust
 
-- 발음 (미국식 IPA) · /trʌst/
+- 발음 (미국식 IPA) · /tɹʌst/
 - 뜻 · 상대를 믿는 마음
 - 예문 · It built trust.
 - 번역 · 신뢰가 쌓였습니다.
 
 ### feedback
 
-- 발음 (미국식 IPA) · /ˈfiːd.bæk/
+- 발음 (미국식 IPA) · /ˈfid.bæk/
 - 뜻 · 결과를 더 낫게 만드는 의견
 - 예문 · Thank you for your testing and feedback.
 - 번역 · 테스트와 피드백에 감사드립니다.
 
 ### remain
 
-- 발음 (미국식 IPA) · /rɪˈmeɪn/
+- 발음 (미국식 IPA) · /ɹɪˈmeɪn/
 - 뜻 · 어떤 상태나 역할로 계속 남다
 - 예문 · I'll remain your commercial contact.
 - 번역 · 저는 상업적 담당자로 남겠습니다.
+
+### handoff
+
+- 발음 (미국식 IPA) · /ˈhænd.ɑf/
+- 뜻 · 업무를 다음 담당자에게 넘기는 시점
+- 예문 · No critical defects were open at handoff.
+- 번역 · 인계 시점에 열려 있던 치명적 결함은 없었습니다.
+
+### check in
+
+- 발음 (미국식 IPA) · /ˌtʃek ˈɪn/
+- 뜻 · 정기적으로 연락해 상황을 확인하다
+- 예문 · Will you still check in with us?
+- 번역 · 그래도 저희와 정기적으로 소통해 주시나요?
 
 ## 발음 포인트
 

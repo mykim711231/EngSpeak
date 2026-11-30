@@ -57,6 +57,8 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
   - 푸시 서비스 계정이 4월 20일까지 준비되어야 합니다.
 - Which option would you like us to pursue?
   - 어느 안을 진행할까요?
+- The app review takes five to seven days.
+  - 앱 심사에 5~7일이 걸립니다.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -71,14 +73,14 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
 
 ### alternative
 
-- 발음 (미국식 IPA) · /ɔːlˈtɝː.nə.t̬ɪv/
+- 발음 (미국식 IPA) · /ɔlˈtɝ.nə.t̬ɪv/
 - 뜻 · 하나를 고를 수 있는 다른 선택지
 - 예문 · The alternative keeps the original price.
 - 번역 · 다른 선택지는 원래 가격을 유지합니다.
 
 ### tradeoff
 
-- 발음 (미국식 IPA) · /ˈtreɪd.ɔːf/
+- 발음 (미국식 IPA) · /ˈtɹeɪd.ɔf/
 - 뜻 · 하나를 얻기 위해 다른 것을 포기하는 것
 - 예문 · The tradeoff is six extra weeks and a smaller feature set.
 - 번역 · 절충은 6주 지연과 축소된 기능입니다.
@@ -99,49 +101,49 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
 
 ### contract developer
 
-- 발음 (미국식 IPA) · /ˈkɑːn.trækt dɪˈvel.ə.pɚ/
+- 발음 (미국식 IPA) · /ˈkɑn.tɹækt dɪˈvel.ə.pɚ/
 - 뜻 · 기간을 정해 계약으로 고용한 개발자
 - 예문 · It needs two contract developers.
 - 번역 · 계약 개발자 두 명이 필요합니다.
 
 ### feature set
 
-- 발음 (미국식 IPA) · /ˈfiː.tʃɚ set/
+- 발음 (미국식 IPA) · /ˈfi.tʃɚ set/
 - 뜻 · 한 제품에 들어가는 기능의 묶음
 - 예문 · The tradeoff is a smaller feature set.
 - 번역 · 절충은 축소된 기능입니다.
 
 ### app review
 
-- 발음 (미국식 IPA) · /ˈæp rɪˌvjuː/
+- 발음 (미국식 IPA) · /ˈæp ɹɪˌvju/
 - 뜻 · 앱 스토어가 앱을 검토하고 승인하는 절차
 - 예문 · The app review takes five to seven days.
 - 번역 · 앱 심사에 5~7일이 걸립니다.
 
 ### clean build
 
-- 발음 (미국식 IPA) · /ˌkliːn ˈbɪld/
+- 발음 (미국식 IPA) · /ˌklin ˈbɪld/
 - 뜻 · 오류 없이 새로 만든 테스트용 버전
 - 예문 · QA needs a clean build by May 1.
 - 번역 · QA가 5월 1일까지 정상 빌드를 받아야 합니다.
 
 ### QA
 
-- 발음 (미국식 IPA) · /ˌkjuː ˈeɪ/
+- 발음 (미국식 IPA) · /ˌkju ˈeɪ/
 - 뜻 · 품질을 확인하는 테스트 담당이나 절차
 - 예문 · QA needs a clean build by May 1.
 - 번역 · QA가 5월 1일까지 정상 빌드를 받아야 합니다.
 
 ### push service
 
-- 발음 (미국식 IPA) · /ˈpʊʃ ˌsɝː.vɪs/
+- 발음 (미국식 IPA) · /ˈpʊʃ ˌsɝ.vɪs/
 - 뜻 · 앱 알림을 기기로 보내 주는 서비스
 - 예문 · Your push service account has to be ready by April 20.
 - 번역 · 푸시 서비스 계정이 4월 20일까지 준비되어야 합니다.
 
 ### pursue
 
-- 발음 (미국식 IPA) · /pɚˈsuː/
+- 발음 (미국식 IPA) · /pɚˈsu/
 - 뜻 · 어떤 안을 선택해 진행하다
 - 예문 · Which option would you like us to pursue?
 - 번역 · 어느 안을 진행할까요?
@@ -159,6 +161,20 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
 - 뜻 · 가격이나 수치가 크게 오르는 것
 - 예문 · That's a big jump.
 - 번역 · 차이가 크네요.
+
+### submit
+
+- 발음 (미국식 IPA) · /səbˈmɪt/
+- 뜻 · 심사나 검토를 위해 제출하다
+- 예문 · A May 6 build has to be submitted by April 28.
+- 번역 · 5월 6일 빌드는 4월 28일까지 제출해야 합니다.
+
+### partial release
+
+- 발음 (미국식 IPA) · /ˈpɑɹ.ʃəl ɹɪˈlis/
+- 뜻 · 일부 기능만 담아 먼저 내놓는 출시
+- 예문 · A partial release: order-ready alerts only, at ten thousand five hundred.
+- 번역 · 부분 출시입니다. 주문 준비 알림만 담고 1만 5백 달러입니다.
 
 ## 발음 포인트
 

@@ -54,6 +54,11 @@ A는 관광 안내소 직원입니다. B는 저녁까지 약 네 시간만 자�
 - Can I fit both places into three hours?
   - 세 시간 안에 두 곳 다 볼 수 있을까요?
 - I'll save the park for another day.
+  - 공원은 다음 날에 가려고요.
+- Is the market open in the evening?
+  - 시장은 저녁에도 열어요?
+- I'd like a route with fewer crowds.
+  - 사람이 덜 붐비는 코스로 부탁해요.
   - 공원은 다음에 갈게요.
 
 ## 문장 구조와 바꿔 말하기
@@ -74,56 +79,56 @@ A는 관광 안내소 직원입니다. B는 저녁까지 약 네 시간만 자�
 
 ### recommend
 
-- 발음 (미국식 IPA) · /ˌrek.əˈmend/
+- 발음 (미국식 IPA) · /ˌɹek.əˈmend/
 - 뜻 · 좋은 장소나 일정을 추천하다
 - 예문 · What would you recommend?
 - 번역 · 무엇을 추천하세요?
 
 ### museums
 
-- 발음 (미국식 IPA) · /mjuːˈziː.əmz/
+- 발음 (미국식 IPA) · /mjuˈzi.əmz/
 - 뜻 · 박물관이나 미술관
 - 예문 · Do you prefer museums or outdoor places?
 - 번역 · 박물관과 야외 장소 중 어디가 더 좋으세요?
 
 ### outdoors
 
-- 발음 (미국식 IPA) · /ˌaʊtˈdɔːrz/
+- 발음 (미국식 IPA) · /ˌaʊtˈdɔɹz/
 - 뜻 · 건물 바깥, 야외에서
 - 예문 · I'd like to see something outdoors.
 - 번역 · 야외에서 볼 만한 것에 관심이 있어요.
 
 ### waterfront
 
-- 발음 (미국식 IPA) · /ˈwɑː.t̬ɚ.frʌnt/
+- 발음 (미국식 IPA) · /ˈwɑ.t̬ɚ.fɹʌnt/
 - 뜻 · 강이나 바다를 끼고 있는 지역
 - 예문 · Great. I'll start at the waterfront.
 - 번역 · 좋아요. 물가에서 시작할게요.
 
 ### market
 
-- 발음 (미국식 IPA) · /ˈmɑːr.kɪt/
+- 발음 (미국식 IPA) · /ˈmɑɹ.kɪt/
 - 뜻 · 여러 판매자와 가게가 모이는 시장
 - 예문 · It's about ten minutes to the market.
 - 번역 · 시장까지 약 십 분이에요.
 
 ### within walking distance
 
-- 발음 (미국식 IPA) · /wɪˈðɪn ˈwɔː.kɪŋ ˈdɪs.təns/
+- 발음 (미국식 IPA) · /wɪˈðɪn ˈwɔ.kɪŋ ˈdɪs.təns/
 - 뜻 · 걸어서 갈 만한 거리 안에 있는
 - 예문 · Are they within walking distance?
 - 번역 · 두 곳은 걸을 만한 거리에 있나요?
 
 ### it rains
 
-- 발음 (미국식 IPA) · /ɪt reɪnz/
+- 발음 (미국식 IPA) · /ɪt ɹeɪnz/
 - 뜻 · 비가 온다
 - 예문 · What can I do if it rains?
 - 번역 · 비가 오면 뭘 할 수 있나요?
 
 ### indoor option
 
-- 발음 (미국식 IPA) · /ˈɪn.dɔːr ˈɑːp.ʃən/
+- 발음 (미국식 IPA) · /ˈɪn.dɔɹ ˈɑp.ʃən/
 - 뜻 · 실내에서 할 수 있는 선택지
 - 예문 · The museum is a good indoor option.
 - 번역 · 박물관은 좋은 실내 선택지예요.
@@ -134,6 +139,41 @@ A는 관광 안내소 직원입니다. B는 저녁까지 약 네 시간만 자�
 - 뜻 · 오늘과 다른 날, 다음 기회
 - 예문 · I'll save the park for another day.
 - 번역 · 공원은 다음에 갈게요.
+
+### bus
+
+- 발음 (미국식 IPA) · /bʌs/
+- 뜻 · 여러 사람이 함께 타는 버스
+- 예문 · Should I take a bus or walk?
+- 번역 · 버스를 타야 하나요, 걸어야 하나요?
+
+### evening
+
+- 발음 (미국식 IPA) · /ˈiv.nɪŋ/
+- 뜻 · 저녁때
+- 예문 · Is the market open in the evening?
+- 번역 · 시장은 저녁에도 열어요?
+
+### crowds
+
+- 발음 (미국식 IPA) · /kɹaʊdz/
+- 뜻 · 붐비는 많은 사람들
+- 예문 · I'd like a route with fewer crowds.
+- 번역 · 사람이 덜 붐비는 코스로 부탁해요.
+
+### route
+
+- 발음 (미국식 IPA) · /ɹut/
+- 뜻 · 방문하는 길이나 코스
+- 예문 · I'd like a route with fewer crowds.
+- 번역 · 사람이 덜 붐비는 코스로 부탁해요.
+
+### weather
+
+- 발음 (미국식 IPA) · /ˈweð.ɚ/
+- 뜻 · 날씨
+- 예문 · The park is nice if the weather stays clear.
+- 번역 · 날씨가 계속 맑으면 공원이 좋아요.
 
 ## 발음 포인트
 
@@ -153,6 +193,10 @@ B가 날씨가 변할 경우를 대비해 실내에서 즐길 일정을 묻습�
   - 세 시간 안에 두 곳 다 볼 수 있을까요?
 - **A** Yes, if you spend about an hour at each place.
   - 네, 각 장소에서 한 시간 정도씩 보내면요.
+- **B** Should I take a bus or walk?
+  - 버스를 타야 하나요, 걸어야 하나요?
+- **A** Walking is easy between those two stops.
+  - 그 두 곳 사이는 걸어가기 쉬워요.
 - **B** Great. I'll save the park for another day.
   - 좋아요. 공원은 다음에 갈게요.
 

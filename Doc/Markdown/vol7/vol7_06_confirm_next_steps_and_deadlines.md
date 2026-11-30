@@ -73,7 +73,7 @@ A는 프로젝트 리드 Maya이고 B는 팀원 Jisoo입니다. 회의를 마무
 
 ### wrap up
 
-- 발음 (미국식 IPA) · /ˌræp ˈʌp/
+- 발음 (미국식 IPA) · /ˌɹæp ˈʌp/
 - 뜻 · 하던 일이나 회의를 마무리하다
 - 예문 · Before we wrap up, let's confirm the next steps.
 - 번역 · 마무리하기 전에 다음 행동을 확인해 볼게요.
@@ -115,7 +115,7 @@ A는 프로젝트 리드 Maya이고 B는 팀원 Jisoo입니다. 회의를 마무
 
 ### depend on
 
-- 발음 (미국식 IPA) · /dɪˈpend ɑːn/
+- 발음 (미국식 IPA) · /dɪˈpend ɑn/
 - 뜻 · 다른 일이 되어야만 가능하도록 영향을 받다
 - 예문 · The update depends on the design files.
 - 번역 · 업데이트는 디자인 파일에 달려 있어요.
@@ -150,10 +150,31 @@ A는 프로젝트 리드 Maya이고 B는 팀원 Jisoo입니다. 회의를 마무
 
 ### ready
 
-- 발음 (미국식 IPA) · /ˈred.i/
+- 발음 (미국식 IPA) · /ˈɹed.i/
 - 뜻 · 바로 쓸 수 있게 준비된
 - 예문 · The design files will be ready Friday.
 - 번역 · 디자인 파일은 금요일에 준비될 거예요.
+
+### action item
+
+- 발음 (미국식 IPA) · /ˈæk.ʃən ˌaɪ.təm/
+- 뜻 · 회의나 대화 뒤에 처리하기로 한 일
+- 예문 · I'll add it as an action item.
+- 번역 · 그것을 후속 조치 항목으로 넣을게요.
+
+### touch base
+
+- 발음 (미국식 IPA) · /tʌtʃ beɪs/
+- 뜻 · 짧게 연락해 상황을 확인하다
+- 예문 · Let's touch base on Friday.
+- 번역 · 금요일에 잠깐 연락해 상황을 확인하죠.
+
+### buffer
+
+- 발음 (미국식 IPA) · /ˈbʌf.ɚ/
+- 뜻 · 일정에 생길 지연을 대비한 여유 시간
+- 예문 · Leave a one-day buffer before the launch.
+- 번역 · 출시 전에 하루 여유를 두세요.
 
 ## 발음 포인트
 

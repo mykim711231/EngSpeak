@@ -54,6 +54,11 @@ B는 박물관에서 가방을 잃어버려 안내 데스크의 A에게 문의�
 - No one's turned it in yet.
   - 아직 가져다준 사람이 없어요.
 - I'll note that on the report.
+  - 그 내용을 신고서에 적어 둘게요.
+- It has my initials on the strap.
+  - 어깨끈에 제 이니셜이 있어요.
+- Can I check back tomorrow?
+  - 내일 다시 확인해 봐도 될까요?
   - 그 내용을 신고 기록에 적을게요.
 
 ## 문장 구조와 바꿔 말하기
@@ -67,7 +72,7 @@ B는 박물관에서 가방을 잃어버려 안내 데스크의 A에게 문의�
 
 ### lost
 
-- 발음 (미국식 IPA) · /lɑːst/
+- 발음 (미국식 IPA) · /lɑst/
 - 뜻 · 물건을 잃어버렸다
 - 예문 · I lost my backpack.
 - 번역 · 배낭을 잃어버렸어요.
@@ -81,7 +86,7 @@ B는 박물관에서 가방을 잃어버려 안내 데스크의 A에게 문의�
 
 ### lost and found
 
-- 발음 (미국식 IPA) · /lɑːst ən faʊnd/
+- 발음 (미국식 IPA) · /lɑst ən faʊnd/
 - 뜻 · 발견한 물건을 모아 주인에게 돌려주는 곳
 - 예문 · Is this the lost and found?
 - 번역 · 여기가 분실물 센터인가요?
@@ -95,14 +100,14 @@ B는 박물관에서 가방을 잃어버려 안내 데스크의 A에게 문의�
 
 ### keychain
 
-- 발음 (미국식 IPA) · /ˈkiː.tʃeɪn/
+- 발음 (미국식 IPA) · /ˈki.tʃeɪn/
 - 뜻 · 열쇠를 묶는 열쇠고리
 - 예문 · It's a small black backpack with a red keychain.
 - 번역 · 빨간 열쇠고리가 달린 작은 검은색 배낭이에요.
 
 ### last see
 
-- 발음 (미국식 IPA) · /læst siː/
+- 발음 (미국식 IPA) · /læst si/
 - 뜻 · 마지막으로 목격하다
 - 예문 · Where did you last see it?
 - 번역 · 마지막으로 어디에서 보셨어요?
@@ -116,31 +121,59 @@ B는 박물관에서 가방을 잃어버려 안내 데스크의 A에게 문의�
 
 ### blue patch
 
-- 발음 (미국식 IPA) · /bluː pætʃ/
+- 발음 (미국식 IPA) · /blu pætʃ/
 - 뜻 · 겉면에 붙인 파란색 천 조각
 - 예문 · There's a blue patch on the front pocket.
 - 번역 · 앞 주머니에 파란색 천 조각이 붙어 있어요.
 
 ### front pocket
 
-- 발음 (미국식 IPA) · /frʌnt ˈpɑː.kɪt/
+- 발음 (미국식 IPA) · /fɹʌnt ˈpɑ.kɪt/
 - 뜻 · 앞쪽에 달린 주머니
 - 예문 · There's a blue patch on the front pocket.
 - 번역 · 앞 주머니에 파란색 천 조각이 붙어 있어요.
 
 ### turned it in
 
-- 발음 (미국식 IPA) · /tɝːnd ɪt ɪn/
+- 발음 (미국식 IPA) · /tɝnd ɪt ɪn/
 - 뜻 · 발견한 물건을 맡겼다
 - 예문 · No one's turned it in yet.
 - 번역 · 아직 가져다준 사람이 없어요.
 
 ### contact information
 
-- 발음 (미국식 IPA) · /ˈkɑːn.tækt ˌɪn.fɚˈmeɪ.ʃən/
+- 발음 (미국식 IPA) · /ˈkɑn.tækt ˌɪn.fɚˈmeɪ.ʃən/
 - 뜻 · 다시 연락할 전화나 이메일 정보
 - 예문 · Can I leave my contact information?
 - 번역 · 연락처를 남겨도 될까요?
+
+### initials
+
+- 발음 (미국식 IPA) · /ɪˈnɪʃ.əlz/
+- 뜻 · 이름의 첫 글자들
+- 예문 · It has my initials on the strap.
+- 번역 · 어깨끈에 제 이니셜이 있어요.
+
+### strap
+
+- 발음 (미국식 IPA) · /stɹæp/
+- 뜻 · 가방을 메는 어깨끈
+- 예문 · It has my initials on the strap.
+- 번역 · 어깨끈에 제 이니셜이 있어요.
+
+### hours
+
+- 발음 (미국식 IPA) · /aʊɹz/
+- 뜻 · 가게나 시설의 운영 시간
+- 예문 · What are your hours?
+- 번역 · 운영 시간은 어떻게 되나요?
+
+### check back
+
+- 발음 (미국식 IPA) · /tʃek bæk/
+- 뜻 · 나중에 다시 확인하다
+- 예문 · Can I check back tomorrow?
+- 번역 · 내일 다시 확인해 봐도 될까요?
 
 ## 발음 포인트
 
@@ -160,6 +193,10 @@ B는 박물관에서 가방을 잃어버려 안내 데스크의 A에게 문의�
   - 연락처를 남겨도 될까요?
 - **A** Yes. We'll contact you if it turns up.
   - 네. 가방이 들어오면 연락드릴게요.
+- **B** What are your hours?
+  - 운영 시간은 어떻게 되나요?
+- **A** We're open until six today.
+  - 오늘은 여섯 시까지 문을 열어요.
 - **B** Thank you. I'll write down my email address.
   - 감사합니다. 이메일 주소를 적을게요.
 

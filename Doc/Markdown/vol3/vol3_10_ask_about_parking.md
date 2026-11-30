@@ -55,6 +55,11 @@ B는 행사장으로 차를 몰고 가기 전에 직원 A에게 주차 위치를
   - 주차 확인을 받으면 첫 한 시간은 무료예요.
 - Where do I pay when I leave?
   - 나갈 때 어디서 결제하나요?
+- Park on the third level.
+  - 삼 층에 주차하세요.
+- Keep your ticket with you at all times.
+  - 주차권을 항상 가지고 다니세요.
+  - 나갈 때 어디서 결제하나요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -67,14 +72,14 @@ B는 행사장으로 차를 몰고 가기 전에 직원 A에게 주차 위치를
 
 ### park
 
-- 발음 (미국식 IPA) · /pɑːrk/
+- 발음 (미국식 IPA) · /pɑɹk/
 - 뜻 · 차량을 주차하다
 - 예문 · Where can I park?
 - 번역 · 어디에 주차할 수 있나요?
 
 ### parking garage
 
-- 발음 (미국식 IPA) · /ˈpɑːr.kɪŋ ɡəˈrɑːʒ/
+- 발음 (미국식 IPA) · /ˈpɑɹ.kɪŋ ɡəˈɹɑʒ/
 - 뜻 · 차를 세우는 건물형 또는 실내 주차장
 - 예문 · There's a parking garage behind the building.
 - 번역 · 건물 뒤에 주차장이 있어요.
@@ -88,14 +93,14 @@ B는 행사장으로 차를 몰고 가기 전에 직원 A에게 주차 위치를
 
 ### three dollars an hour
 
-- 발음 (미국식 IPA) · /θriː ˈdɑː.lɚz ən aʊr/
+- 발음 (미국식 IPA) · /θɹi ˈdɑ.lɚz ən aʊɹ/
 - 뜻 · 시간당 삼 달러
 - 예문 · It's three dollars an hour.
 - 번역 · 시간당 삼 달러예요.
 
 ### garage entrance
 
-- 발음 (미국식 IPA) · /ɡəˈrɑːʒ ˈen.trəns/
+- 발음 (미국식 IPA) · /ɡəˈɹɑʒ ˈen.tɹəns/
 - 뜻 · 주차장 차량 진입로
 - 예문 · Where's the garage entrance?
 - 번역 · 주차장 입구는 어디예요?
@@ -109,14 +114,14 @@ B는 행사장으로 차를 몰고 가기 전에 직원 A에게 주차 위치를
 
 ### validate parking
 
-- 발음 (미국식 IPA) · /ˈvæl.ə.deɪt ˈpɑːr.kɪŋ/
+- 발음 (미국식 IPA) · /ˈvæl.ə.deɪt ˈpɑɹ.kɪŋ/
 - 뜻 · 시설 방문을 확인해 주차 요금 할인 등을 받게 하다
 - 예문 · Do you validate parking?
 - 번역 · 주차 요금을 할인받을 수 있나요?
 
 ### parking ticket
 
-- 발음 (미국식 IPA) · /ˈpɑːr.kɪŋ ˈtɪk.ɪt/
+- 발음 (미국식 IPA) · /ˈpɑɹ.kɪŋ ˈtɪk.ɪt/
 - 뜻 · 이 대화에서는 입차 기록이 있는 주차권
 - 예문 · Bring your parking ticket with you.
 - 번역 · 주차권을 가지고 오세요.
@@ -130,7 +135,7 @@ B는 행사장으로 차를 몰고 가기 전에 직원 A에게 주차 위치를
 
 ### first hour
 
-- 발음 (미국식 IPA) · /fɝːst aʊr/
+- 발음 (미국식 IPA) · /fɝst aʊɹ/
 - 뜻 · 입차 후 첫 한 시간
 - 예문 · The first hour is free with validation.
 - 번역 · 주차 확인을 받으면 첫 한 시간은 무료예요.
@@ -141,6 +146,34 @@ B는 행사장으로 차를 몰고 가기 전에 직원 A에게 주차 위치를
 - 뜻 · 요금을 내다
 - 예문 · Where do I pay when I leave?
 - 번역 · 나갈 때 어디서 결제하나요?
+
+### level
+
+- 발음 (미국식 IPA) · /ˈlev.əl/
+- 뜻 · 주차장의 층
+- 예문 · Park on the third level.
+- 번역 · 삼 층에 주차하세요.
+
+### twenty-four hours
+
+- 발음 (미국식 IPA) · /ˌtwen.ti fɔɹ aʊɹz/
+- 뜻 · 이십사 시간 내내
+- 예문 · The garage is open twenty-four hours.
+- 번역 · 주차장은 이십사 시간 열려 있어요.
+
+### space
+
+- 발음 (미국식 IPA) · /speɪs/
+- 뜻 · 차를 세울 수 있는 자리
+- 예문 · There's an empty space on the left.
+- 번역 · 왼쪽에 빈자리가 있어요.
+
+### at all times
+
+- 발음 (미국식 IPA) · /ət ɔl taɪmz/
+- 뜻 · 항상, 언제나
+- 예문 · Keep your ticket with you at all times.
+- 번역 · 주차권을 항상 가지고 다니세요.
 
 ## 발음 포인트
 

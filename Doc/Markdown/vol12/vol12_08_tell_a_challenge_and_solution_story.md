@@ -108,7 +108,7 @@ A는 Grace(면접관), B는 Marcus(지원자)입니다. Grace가 도전 경험�
 
 ### release
 
-- 발음 (미국식 IPA) · /rɪˈliːs/
+- 발음 (미국식 IPA) · /ɹɪˈlis/
 - 뜻 · 제품을 세상에 내놓는 한 번의 배포
 - 예문 · I split the launch into two releases.
 - 번역 · 출시를 두 번의 릴리스로 나눴습니다.
@@ -154,6 +154,27 @@ A는 Grace(면접관), B는 Marcus(지원자)입니다. Grace가 도전 경험�
 - 뜻 · 반드시 지켜야 하는 마감 시한
 - 예문 · That decision protected the deadline.
 - 번역 · 그 결정이 마감일을 지켰습니다.
+
+### penalty clause
+
+- 발음 (미국식 IPA) · /ˈpen.əl.ti ˌklɔz/
+- 뜻 · 약속을 어겼을 때 물어야 하는 손해 배상 조항
+- 예문 · The penalty clause made the decision for us.
+- 번역 · 위약 조항이 우리 대신 결정을 해 주었습니다.
+
+### escalation
+
+- 발음 (미국식 IPA) · /ˌes.kəˈleɪ.ʃən/
+- 뜻 · 고객 불만이 상부로 올라가는 일
+- 예문 · We shipped with no customer escalations.
+- 번역 · 고객 항의 없이 출시했습니다.
+
+### pushback
+
+- 발음 (미국식 IPA) · /ˈpʊʃ.bæk/
+- 뜻 · 상대가 보이는 반발이나 반대
+- 예문 · I handled the pushback from sales.
+- 번역 · 영업팀의 반발을 제가 처리했습니다.
 
 ## 발음 포인트
 

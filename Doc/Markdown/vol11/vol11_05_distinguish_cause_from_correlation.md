@@ -73,21 +73,21 @@ A는 Nia, B는 Ben입니다. 두 사람은 동네 계획 모임에서 공유 킥
 
 ### correlation
 
-- 발음 (미국식 IPA) · /ˌkɔːr.əˈleɪ.ʃən/
+- 발음 (미국식 IPA) · /ˌkɔɹ.əˈleɪ.ʃən/
 - 뜻 · 두 변수가 함께 움직이는 관계
 - 예문 · There's a correlation between trips and crashes.
 - 번역 · 이용량과 사고 사이에는 상관관계가 있습니다.
 
 ### causation
 
-- 발음 (미국식 IPA) · /kɔːˈzeɪ.ʃən/
+- 발음 (미국식 IPA) · /kɔˈzeɪ.ʃən/
 - 뜻 · 하나가 다른 하나를 일으키는 인과관계
 - 예문 · Correlation is real, but causation is unproven.
 - 번역 · 상관관계는 실제지만 인과관계는 입증되지 않았습니다.
 
 ### leap
 
-- 발음 (미국식 IPA) · /liːp/
+- 발음 (미국식 IPA) · /lip/
 - 뜻 · 근거에 비해 성큼 뛰어넘는 결론, 비약
 - 예문 · That seems like a leap.
 - 번역 · 그것은 비약처럼 보입니다.
@@ -101,14 +101,14 @@ A는 Nia, B는 Ben입니다. 두 사람은 동네 계획 모임에서 공유 킥
 
 ### speed limit
 
-- 발음 (미국식 IPA) · /ˈspiːd ˌlɪm.ɪt/
+- 발음 (미국식 IPA) · /ˈspid ˌlɪm.ɪt/
 - 뜻 · 도로에서 허용되는 최고 속도
 - 예문 · The city lowered speed limits on two streets.
 - 번역 · 시가 두 도로의 제한속도를 낮췄습니다.
 
 ### reporting
 
-- 발음 (미국식 IPA) · /rɪˈpɔːr.t̬ɪŋ/
+- 발음 (미국식 IPA) · /ɹɪˈpɔɹ.t̬ɪŋ/
 - 뜻 · 사건이나 수치를 신고하고 기록하는 방식
 - 예문 · Crash reporting changed in 2023.
 - 번역 · 2023년에 사고 신고 방식이 바뀌었습니다.
@@ -122,28 +122,28 @@ A는 Nia, B는 Ben입니다. 두 사람은 동네 계획 모임에서 공유 킥
 
 ### proof
 
-- 발음 (미국식 IPA) · /pruːf/
+- 발음 (미국식 IPA) · /pɹuf/
 - 뜻 · 결론을 확정하는 증명
 - 예문 · That's consistent with the claim, not proof of it.
 - 번역 · 그것은 주장과 일치할 뿐 증명은 아닙니다.
 
 ### plausible
 
-- 발음 (미국식 IPA) · /ˈplɔː.zə.bəl/
+- 발음 (미국식 IPA) · /ˈplɔ.zə.bəl/
 - 뜻 · 그럴듯한, 말이 되는
 - 예문 · Lower speed limits are a plausible alternative.
 - 번역 · 제한속도 하향은 그럴듯한 대안 설명입니다.
 
 ### alternative
 
-- 발음 (미국식 IPA) · /ɔːlˈtɝː.nə.t̬ɪv/
+- 발음 (미국식 IPA) · /ɔlˈtɝ.nə.t̬ɪv/
 - 뜻 · 다른 가능성이나 설명
 - 예문 · Let's list the alternatives first.
 - 번역 · 먼저 다른 설명들을 나열해 봅시다.
 
 ### rule out
 
-- 발음 (미국식 IPA) · /ˌruːl ˈaʊt/
+- 발음 (미국식 IPA) · /ˌɹul ˈaʊt/
 - 뜻 · 가능성을 배제하다
 - 예문 · We'd need more data to rule that out.
 - 번역 · 그것을 배제하려면 자료가 더 필요합니다.
@@ -157,7 +157,7 @@ A는 Nia, B는 Ben입니다. 두 사람은 동네 계획 모임에서 공유 킥
 
 ### trend
 
-- 발음 (미국식 IPA) · /trend/
+- 발음 (미국식 IPA) · /tɹend/
 - 뜻 · 일정 기간 이어지는 변화의 방향
 - 예문 · The trend looks encouraging.
 - 번역 · 그 추세는 고무적으로 보입니다.
@@ -171,7 +171,7 @@ A는 Nia, B는 Ben입니다. 두 사람은 동네 계획 모임에서 공유 킥
 
 ## 발음 포인트
 
-`The data is consistent with the claim, not proof of it.`에서 `data is`는 `DAY-tə-z`, `consistent with`는 `kən-SIS-tən-wɪth`처럼 붙여 말합니다. 쉼표 앞에서 짧게 멈추고, `NOT PROOF of it`에서 `NOT`과 `PROOF`를 세게 눌러 대조를 만드세요. `correlation`은 /ˌkɔːr.əˈleɪ.ʃən/로 셋째 음절 `LAY`에 강세를 두고, `causation`은 /kɔːˈzeɪ.ʃən/로 `ZAY`를 살립니다. 두 단어를 나란히 말할 때 강세 위치가 다르므로, `corre-LAY-tion, cau-ZAY-tion`처럼 리듬을 나눠 연습하면 구분이 쉽습니다.
+`The data is consistent with the claim, not proof of it.`에서 `data is`는 `DAY-tə-z`, `consistent with`는 `kən-SIS-tən-wɪth`처럼 붙여 말합니다. 쉼표 앞에서 짧게 멈추고, `NOT PROOF of it`에서 `NOT`과 `PROOF`를 세게 눌러 대조를 만드세요. `correlation`은 /ˌkɔr.əˈleɪ.ʃən/로 셋째 음절 `LAY`에 강세를 두고, `causation`은 /kɔˈzeɪ.ʃən/로 `ZAY`를 살립니다. 두 단어를 나란히 말할 때 강세 위치가 다르므로, `corre-LAY-tion, cau-ZAY-tion`처럼 리듬을 나눠 연습하면 구분이 쉽습니다.
 
 ## 응용 대화
 

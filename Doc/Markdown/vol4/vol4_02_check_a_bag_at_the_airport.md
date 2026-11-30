@@ -54,6 +54,11 @@ A는 항공사 체크인 직원이고 B는 여행 가방 한 개를 부칩니다
 - Could you weigh it again?
   - 다시 무게를 재 주실래요?
 - Do I need to collect it during the layover?
+  - 환승할 때 짐을 찾아야 하나요?
+- Can I pay for the extra bag here?
+  - 추가 짐 요금을 여기서 낼 수 있나요?
+- Your bag will arrive at baggage claim.
+  - 짐은 수하물 찾는 곳에 도착할 거예요.
   - 경유할 때 이 짐을 찾아야 하나요?
 
 ## 문장 구조와 바꿔 말하기
@@ -74,7 +79,7 @@ A는 항공사 체크인 직원이고 B는 여행 가방 한 개를 부칩니다
 
 ### suitcase
 
-- 발음 (미국식 IPA) · /ˈsuːt.keɪs/
+- 발음 (미국식 IPA) · /ˈsut.keɪs/
 - 뜻 · 여행용 가방
 - 예문 · I'd like to check one suitcase.
 - 번역 · 여행 가방 하나를 부칠게요.
@@ -102,14 +107,14 @@ A는 항공사 체크인 직원이고 B는 여행 가방 한 개를 부칩니다
 
 ### baggage receipt
 
-- 발음 (미국식 IPA) · /ˈbæɡ.ɪdʒ rɪˈsiːt/
+- 발음 (미국식 IPA) · /ˈbæɡ.ɪdʒ ɹɪˈsit/
 - 뜻 · 부친 짐의 정보를 담은 접수표
 - 예문 · Here's your baggage receipt.
 - 번역 · 여기 수하물 접수표입니다.
 
 ### boarding pass
 
-- 발음 (미국식 IPA) · /ˈbɔːr.dɪŋ pæs/
+- 발음 (미국식 IPA) · /ˈbɔɹ.dɪŋ pæs/
 - 뜻 · 비행기에 탑승할 때 쓰는 탑승권
 - 예문 · Thank you. I'll keep it with my boarding pass.
 - 번역 · 감사합니다. 탑승권과 같이 보관할게요.
@@ -130,7 +135,7 @@ A는 항공사 체크인 직원이고 B는 여행 가방 한 개를 부칩니다
 
 ### carry-on
 
-- 발음 (미국식 IPA) · /ˈker.i.ɑːn/
+- 발음 (미국식 IPA) · /ˈkeɹ.i.ɑn/
 - 뜻 · 비행기에 들고 타는 가방
 - 예문 · Can I move something to my carry-on?
 - 번역 · 기내 가방으로 일부 짐을 옮겨도 될까요?
@@ -141,6 +146,34 @@ A는 항공사 체크인 직원이고 B는 여행 가방 한 개를 부칩니다
 - 뜻 · 무게를 재다
 - 예문 · Could you weigh it again?
 - 번역 · 다시 무게를 재 주실래요?
+
+### extra bag
+
+- 발음 (미국식 IPA) · /ˈek.stɹə bæɡ/
+- 뜻 · 무료 개수를 넘는 추가 수하물
+- 예문 · Can I pay for the extra bag here?
+- 번역 · 추가 짐 요금을 여기서 낼 수 있나요?
+
+### baggage claim
+
+- 발음 (미국식 IPA) · /ˈbæɡ.ɪdʒ kleɪm/
+- 뜻 · 도착한 짐을 찾는 곳
+- 예문 · Your bag will arrive at baggage claim.
+- 번역 · 짐은 수하물 찾는 곳에 도착할 거예요.
+
+### repack
+
+- 발음 (미국식 IPA) · /ˌɹiˈpæk/
+- 뜻 · 짐을 다시 싸다
+- 예문 · You can repack it over there.
+- 번역 · 저쪽에서 짐을 다시 싸실 수 있어요.
+
+### item
+
+- 발음 (미국식 IPA) · /ˈaɪ.təm/
+- 뜻 · 하나의 물품
+- 예문 · Ask us if you're unsure about an item.
+- 번역 · 물건이 애매하면 저희에게 물어보세요.
 
 ## 발음 포인트
 

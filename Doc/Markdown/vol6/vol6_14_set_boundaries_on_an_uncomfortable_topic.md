@@ -73,21 +73,21 @@ A는 명절에 만난 이모이고 B는 오랜만에 얼굴을 비춘 조카입�
 
 ### seeing someone
 
-- 발음 (미국식 IPA) · /ˈsiː.ɪŋ ˈsʌm.wʌn/
+- 발음 (미국식 IPA) · /ˈsi.ɪŋ ˈsʌm.wʌn/
 - 뜻 · 연애 중인 사람이 있다
 - 예문 · Are you seeing anyone these days?
 - 번역 · 요즘 만나는 사람 있니?
 
 ### private
 
-- 발음 (미국식 IPA) · /ˈpraɪ.vət/
+- 발음 (미국식 IPA) · /ˈpɹaɪ.vət/
 - 뜻 · 다른 사람과 나누지 않는 사적인
 - 예문 · I'd rather keep that part of my life private.
 - 번역 · 그 부분은 사적으로 남겨 두고 싶어요.
 
 ### curious
 
-- 발음 (미국식 IPA) · /ˈkjʊr.i.əs/
+- 발음 (미국식 IPA) · /ˈkjʊɹ.i.əs/
 - 뜻 · 알고 싶어 하는
 - 예문 · I'm just curious.
 - 번역 · 그냥 궁금해서.
@@ -108,21 +108,21 @@ A는 명절에 만난 이모이고 B는 오랜만에 얼굴을 비춘 조카입�
 
 ### drop it
 
-- 발음 (미국식 IPA) · /ˈdrɑːp ɪt/
+- 발음 (미국식 IPA) · /ˈdɹɑp ɪt/
 - 뜻 · 더 이상 그 이야기를 꺼내지 않다
 - 예문 · All right, I'll drop it.
 - 번역 · 알았다, 그만 물을게.
 
 ### raise
 
-- 발음 (미국식 IPA) · /reɪz/
+- 발음 (미국식 IPA) · /ɹeɪz/
 - 뜻 · 직장에서 받는 임금 인상
 - 예문 · Did you get a big raise with the promotion?
 - 번역 · 승진하면서 연봉 많이 올랐어요?
 
 ### promotion
 
-- 발음 (미국식 IPA) · /prəˈmoʊ.ʃən/
+- 발음 (미국식 IPA) · /pɹəˈmoʊ.ʃən/
 - 뜻 · 직장에서 더 높은 자리로 오르는 일
 - 예문 · She got a promotion after leading the project.
 - 번역 · 그녀는 프로젝트를 이끈 뒤 승진했어요.
@@ -136,21 +136,21 @@ A는 명절에 만난 이모이고 B는 오랜만에 얼굴을 비춘 조카입�
 
 ### put on the spot
 
-- 발음 (미국식 IPA) · /ˌpʊt ɑːn ðə ˈspɑːt/
+- 발음 (미국식 IPA) · /ˌpʊt ɑn ðə ˈspɑt/
 - 뜻 · 대답하기 곤란하게 만들다
 - 예문 · I didn't mean to put you on the spot.
 - 번역 · 곤란하게 만들 생각은 아니었어요.
 
 ### keep to myself
 
-- 발음 (미국식 IPA) · /ˌkiːp tə maɪˈself/
+- 발음 (미국식 IPA) · /ˌkip tə maɪˈself/
 - 뜻 · 남에게 굳이 말하지 않고 혼자 간직하다
 - 예문 · It's just something I keep to myself.
 - 번역 · 그냥 제가 속으로만 생각하는 부분이라서요.
 
 ### keep that private
 
-- 발음 (미국식 IPA) · /kiːp ðæt ˈpraɪ.vət/
+- 발음 (미국식 IPA) · /kip ðæt ˈpɹaɪ.vət/
 - 뜻 · 그 일은 사적인 이야기로 남겨 두다
 - 예문 · I'd rather keep that private, too.
 - 번역 · 그 얘기도 개인적인 일이라 말씀드리지 않을게요.

@@ -57,6 +57,8 @@ A는 동물병원 접수 직원이고 B는 사흘째 귀를 긁는 반려견을 
   - 진정제가 필요할 경우를 대비해 정오 이후에는 먹이를 주지 마세요.
 - The vet will check his ears first.
   - 수의사 선생님이 먼저 귀를 확인할 거예요.
+- Do you take walk-ins?
+  - 예약 없이 가도 진료받을 수 있나요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -76,14 +78,14 @@ A는 동물병원 접수 직원이고 B는 사흘째 귀를 긁는 반려견을 
 
 ### scratch
 
-- 발음 (미국식 IPA) · /skrætʃ/
+- 발음 (미국식 IPA) · /skɹætʃ/
 - 뜻 · 가려워서 발톱으로 긁다
 - 예문 · My dog has been scratching his ears.
 - 번역 · 강아지가 귀를 긁고 있어요.
 
 ### ear
 
-- 발음 (미국식 IPA) · /ɪr/
+- 발음 (미국식 IPA) · /ɪɹ/
 - 뜻 · 소리를 듣고 균형을 잡는 몸의 기관
 - 예문 · His left ear looks red inside.
 - 번역 · 왼쪽 귀 안쪽이 빨갛게 보여요.
@@ -104,21 +106,21 @@ A는 동물병원 접수 직원이고 B는 사흘째 귀를 긁는 반려견을 
 
 ### shot
 
-- 발음 (미국식 IPA) · /ʃɑːt/
+- 발음 (미국식 IPA) · /ʃɑt/
 - 뜻 · 병을 예방하려고 맞는 주사
 - 예문 · He gets his shots every year.
 - 번역 · 그는 매년 예방주사를 맞아요.
 
 ### rabies
 
-- 발음 (미국식 IPA) · /ˈreɪ.biːz/
+- 발음 (미국식 IPA) · /ˈɹeɪ.biz/
 - 뜻 · 동물에게서 옮을 수 있는 치명적인 바이러스 병
 - 예문 · The rabies vaccine is required by law.
 - 번역 · 광견병 백신은 법으로 정해져 있어요.
 
 ### record
 
-- 발음 (미국식 IPA) · /ˈrek.ɚd/
+- 발음 (미국식 IPA) · /ˈɹek.ɚd/
 - 뜻 · 예방접종과 치료 내용을 적어 둔 기록
 - 예문 · Please bring the vaccination record.
 - 번역 · 예방접종 기록을 가져와 주세요.
@@ -132,7 +134,7 @@ A는 동물병원 접수 직원이고 B는 사흘째 귀를 긁는 반려견을 
 
 ### feed
 
-- 발음 (미국식 IPA) · /fiːd/
+- 발음 (미국식 IPA) · /fid/
 - 뜻 · 동물에게 먹이를 주다
 - 예문 · Don't feed him after noon.
 - 번역 · 정오 이후에는 먹이를 주지 마세요.
@@ -146,10 +148,31 @@ A는 동물병원 접수 직원이고 B는 사흘째 귀를 긁는 반려견을 
 
 ### normally
 
-- 발음 (미국식 IPA) · /ˈnɔːr.mə.li/
+- 발음 (미국식 IPA) · /ˈnɔɹ.mə.li/
 - 뜻 · 평소와 다름없이
 - 예문 · Is he eating normally?
 - 번역 · 평소처럼 먹고 있나요?
+
+### cancellation
+
+- 발음 (미국식 IPA) · /ˌkæn.səˈleɪ.ʃən/
+- 뜻 · 취소되어 다시 비게 된 예약 시간
+- 예문 · We had a cancellation at two fifteen.
+- 번역 · 두 시 십오 분에 취소가 나왔어요.
+
+### exam
+
+- 발음 (미국식 IPA) · /ɪɡˈzæm/
+- 뜻 · 동물을 살펴보고 상태를 확인하는 진찰
+- 예문 · Could you tell me roughly what the exam will cost?
+- 번역 · 진찰비가 대략 얼마인지 알려 주시겠어요?
+
+### emergency clinic
+
+- 발음 (미국식 IPA) · /ɪˈmɝ.dʒən.si ˈklɪn.ɪk/
+- 뜻 · 위급한 상태를 바로 치료하는 동물병원
+- 예문 · Should I go to an emergency clinic instead?
+- 번역 · 대신 응급 동물병원에 가야 하나요?
 
 ## 발음 포인트
 

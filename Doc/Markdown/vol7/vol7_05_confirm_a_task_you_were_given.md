@@ -80,21 +80,21 @@ A는 매니저 Daniel이고 B는 직원 Jisoo입니다. Daniel이 업체 보고�
 
 ### vendor report
 
-- 발음 (미국식 IPA) · /ˈven.dɚ rɪˈpɔːrt/
+- 발음 (미국식 IPA) · /ˈven.dɚ ɹɪˈpɔɹt/
 - 뜻 · 외부 업체와의 거래나 성과를 정리한 보고서
 - 예문 · The vendor report is due Friday.
 - 번역 · 업체 보고서는 금요일이 마감이에요.
 
 ### due
 
-- 발음 (미국식 IPA) · /duː/
+- 발음 (미국식 IPA) · /du/
 - 뜻 · 정해진 마감 시한이 된
 - 예문 · When is the report due?
 - 번역 · 보고서 마감이 언제인가요?
 
 ### format
 
-- 발음 (미국식 IPA) · /ˈfɔːr.mæt/
+- 발음 (미국식 IPA) · /ˈfɔɹ.mæt/
 - 뜻 · 문서나 결과물을 담는 정해진 형식
 - 예문 · What format do they expect?
 - 번역 · 어떤 형식을 원하나요?
@@ -108,49 +108,49 @@ A는 매니저 Daniel이고 B는 직원 Jisoo입니다. Daniel이 업체 보고�
 
 ### priority
 
-- 발음 (미국식 IPA) · /praɪˈɔːr.ə.t̬i/
+- 발음 (미국식 IPA) · /pɹaɪˈɔɹ.ə.t̬i/
 - 뜻 · 여러 일 가운데 먼저 처리해야 하는 정도
 - 예문 · Could you clarify the priority here?
 - 번역 · 여기서 우선순위를 명확히 해 주시겠어요?
 
 ### urgent
 
-- 발음 (미국식 IPA) · /ˈɝː.dʒənt/
+- 발음 (미국식 IPA) · /ˈɝ.dʒənt/
 - 뜻 · 빨리 처리해야 할 만큼 급한
 - 예문 · Is this more urgent than the budget review?
 - 번역 · 이게 예산 검토보다 급한가요?
 
 ### budget review
 
-- 발음 (미국식 IPA) · /ˈbʌdʒ.ɪt rɪˈvjuː/
+- 발음 (미국식 IPA) · /ˈbʌdʒ.ɪt ɹɪˈvju/
 - 뜻 · 예산 계획과 지출을 검토하는 업무
 - 예문 · The budget review comes first.
 - 번역 · 예산 검토가 먼저예요.
 
 ### draft
 
-- 발음 (미국식 IPA) · /dræft/
+- 발음 (미국식 IPA) · /dɹæft/
 - 뜻 · 완성 전에 먼저 공유하는 초안
 - 예문 · I'll send you a draft by Thursday.
 - 번역 · 목요일까지 초안을 보내 드릴게요.
 
 ### confirm
 
-- 발음 (미국식 IPA) · /kənˈfɝːm/
+- 발음 (미국식 IPA) · /kənˈfɝm/
 - 뜻 · 알고 있는 내용이 맞는지 다시 확인하다
 - 예문 · Just to confirm, when is it due?
 - 번역 · 확인차 여쭤보는데, 마감이 언제인가요?
 
 ### clarify
 
-- 발음 (미국식 IPA) · /ˈkler.ə.faɪ/
+- 발음 (미국식 IPA) · /ˈkleɹ.ə.faɪ/
 - 뜻 · 불분명한 내용을 분명하게 설명해 달라고 하다
 - 예문 · Could you clarify the priority?
 - 번역 · 우선순위를 명확히 해 주시겠어요?
 
 ### repeat back
 
-- 발음 (미국식 IPA) · /rɪˈpiːt bæk/
+- 발음 (미국식 IPA) · /ɹɪˈpit bæk/
 - 뜻 · 들은 내용을 자기 말로 다시 말해 확인하다
 - 예문 · Let me repeat that back to make sure.
 - 번역 · 확실히 하기 위해 다시 말씀드릴게요.
@@ -161,6 +161,20 @@ A는 매니저 Daniel이고 B는 직원 Jisoo입니다. Daniel이 업체 보고�
 - 뜻 · 문제가 될 만한 점을 미리 알리다
 - 예문 · I'll flag anything that's unclear.
 - 번역 · 불명확한 점은 알려 드릴게요.
+
+### scope
+
+- 발음 (미국식 IPA) · /skoʊp/
+- 뜻 · 업무나 프로젝트에서 다루기로 정한 범위
+- 예문 · Let's keep the scope small for now.
+- 번역 · 지금은 범위를 작게 유지하죠.
+
+### stakeholder
+
+- 발음 (미국식 IPA) · /ˈsteɪk.hoʊl.dɚ/
+- 뜻 · 업무나 결정에 이해관계가 있는 사람
+- 예문 · The stakeholder wants a short update.
+- 번역 · 이해관계자는 짧은 업데이트를 원해요.
 
 ## 발음 포인트
 

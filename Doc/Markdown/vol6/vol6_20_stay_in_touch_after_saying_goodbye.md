@@ -73,7 +73,7 @@ A와 B는 오래된 친구이고, B가 다음 달에 다른 도시로 이사합�
 
 ### reach
 
-- 발음 (미국식 IPA) · /riːtʃ/
+- 발음 (미국식 IPA) · /ɹitʃ/
 - 뜻 · 상대와 연락이 닿다
 - 예문 · What's the best way to reach you?
 - 번역 · 연락은 어떻게 하는 게 제일 좋아?
@@ -87,7 +87,7 @@ A와 B는 오래된 친구이고, B가 다음 달에 다른 도시로 이사합�
 
 ### call
 
-- 발음 (미국식 IPA) · /kɔːl/
+- 발음 (미국식 IPA) · /kɔl/
 - 뜻 · 전화를 걸어 이야기하다
 - 예문 · I'd love a call on weekends.
 - 번역 · 주말에는 통화하고 싶어.
@@ -101,21 +101,21 @@ A와 B는 오래된 친구이고, B가 다음 달에 다른 도시로 이사합�
 
 ### holidays
 
-- 발음 (미국식 IPA) · /ˈhɑː.lə.deɪz/
+- 발음 (미국식 IPA) · /ˈhɑ.lə.deɪz/
 - 뜻 · 연말의 명절 연휴
 - 예문 · I'm coming back for the holidays.
 - 번역 · 연말에는 돌아올 거야.
 
 ### address
 
-- 발음 (미국식 IPA) · /ˈæd.res/
+- 발음 (미국식 IPA) · /ˈæd.ɹes/
 - 뜻 · 집이나 건물의 주소
 - 예문 · I'll text you my address.
 - 번역 · 내 주소를 문자로 보낼게.
 
 ### promise
 
-- 발음 (미국식 IPA) · /ˈprɑː.mɪs/
+- 발음 (미국식 IPA) · /ˈpɹɑ.mɪs/
 - 뜻 · 앞으로 꼭 하겠다고 약속하다
 - 예문 · I won't promise to visit every month.
 - 번역 · 매달 만나러 가겠다고 약속하진 않을게.
@@ -129,28 +129,28 @@ A와 B는 오래된 친구이고, B가 다음 달에 다른 도시로 이사합�
 
 ### overpromise
 
-- 발음 (미국식 IPA) · /ˌoʊ.vɚˈprɑː.mɪs/
+- 발음 (미국식 IPA) · /ˌoʊ.vɚˈpɹɑ.mɪs/
 - 뜻 · 지킬 수 없는 것까지 크게 약속하다
 - 예문 · I don't want to overpromise.
 - 번역 · 과하게 약속하고 싶지 않아.
 
 ### keep in touch
 
-- 발음 (미국식 IPA) · /ˌkiːp ɪn ˈtʌtʃ/
+- 발음 (미국식 IPA) · /ˌkip ɪn ˈtʌtʃ/
 - 뜻 · 헤어진 뒤에도 연락을 이어 가다
 - 예문 · Thanks for keeping in touch.
 - 번역 · 연락 이어 줘서 고마워.
 
 ### farewell
 
-- 발음 (미국식 IPA) · /ˌferˈwel/
+- 발음 (미국식 IPA) · /ˌfeɹˈwel/
 - 뜻 · 헤어지기 전에 하는 작별 인사나 모임
 - 예문 · Thanks again for the farewell dinner.
 - 번역 · 송별 저녁도 다시 한번 고마워.
 
 ### long distance
 
-- 발음 (미국식 IPA) · /ˌlɔːŋ ˈdɪs.təns/
+- 발음 (미국식 IPA) · /ˌlɔŋ ˈdɪs.təns/
 - 뜻 · 멀리 떨어져 있는 관계나 거리
 - 예문 · Long distance is easier when we're honest about time.
 - 번역 · 시간에 대해 솔직할수록 멀리 있어도 편해.
@@ -164,14 +164,14 @@ A와 B는 오래된 친구이고, B가 다음 달에 다른 도시로 이사합�
 
 ### make it work
 
-- 발음 (미국식 IPA) · /ˌmeɪk ɪt ˈwɝːk/
+- 발음 (미국식 IPA) · /ˌmeɪk ɪt ˈwɝk/
 - 뜻 · 어려워도 방법을 찾아 해내다
 - 예문 · I'll make it work in the spring.
 - 번역 · 봄에는 꼭 시간을 낼게.
 
 ### drop a line
 
-- 발음 (미국식 IPA) · /ˌdrɑːp ə ˈlaɪn/
+- 발음 (미국식 IPA) · /ˌdɹɑp ə ˈlaɪn/
 - 뜻 · 짧은 메시지를 보내다
 - 예문 · We can drop a line anytime in between.
 - 번역 · 그 사이에는 언제든 문자 한 줄 남기고.

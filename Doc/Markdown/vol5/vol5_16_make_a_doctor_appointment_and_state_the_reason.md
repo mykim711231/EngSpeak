@@ -57,6 +57,8 @@ A는 동네 가정의학과 접수 직원이고 B는 일주일째 목이 아픈 
   - 십오 분 일찍 도착해 주세요.
 - The doctor will see you at three.
   - 의사 선생님이 세 시에 진료하실 거예요.
+- Can I request a specific doctor?
+  - 특정 의사를 지정할 수 있나요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -90,21 +92,21 @@ A는 동네 가정의학과 접수 직원이고 B는 일주일째 목이 아픈 
 
 ### sore throat
 
-- 발음 (미국식 IPA) · /ˈsɔːr θroʊt/
+- 발음 (미국식 IPA) · /ˈsɔɹ θɹoʊt/
 - 뜻 · 삼키기 불편할 만큼 아픈 목
 - 예문 · A sore throat kept me up last night.
 - 번역 · 목이 아파서 어젯밤에 잠을 설쳤어요.
 
 ### fever
 
-- 발음 (미국식 IPA) · /ˈfiː.vɚ/
+- 발음 (미국식 IPA) · /ˈfi.vɚ/
 - 뜻 · 정상보다 높아진 체온
 - 예문 · She had a mild fever this morning.
 - 번역 · 오늘 아침에 미열이 있었어요.
 
 ### cough
 
-- 발음 (미국식 IPA) · /kɔːf/
+- 발음 (미국식 IPA) · /kɔf/
 - 뜻 · 목이나 폐에서 나오는 기침
 - 예문 · My cough is worse at night.
 - 번역 · 기침이 밤에 더 심해요.
@@ -118,14 +120,14 @@ A는 동네 가정의학과 접수 직원이고 B는 일주일째 목이 아픈 
 
 ### earliest
 
-- 발음 (미국식 IPA) · /ˈɝː.li.əst/
+- 발음 (미국식 IPA) · /ˈɝ.li.əst/
 - 뜻 · 가능한 시간 중 가장 이른
 - 예문 · What's the earliest time you have?
 - 번역 · 가장 빠른 시간이 언제인가요?
 
 ### insurance card
 
-- 발음 (미국식 IPA) · /ɪnˈʃʊr.əns ˌkɑːrd/
+- 발음 (미국식 IPA) · /ɪnˈʃʊɹ.əns ˌkɑɹd/
 - 뜻 · 보험 가입과 적용 범위를 확인하는 카드
 - 예문 · Please show your insurance card at the desk.
 - 번역 · 접수처에서 보험 카드를 보여 주세요.
@@ -139,17 +141,38 @@ A는 동네 가정의학과 접수 직원이고 B는 일주일째 목이 아픈 
 
 ### form
 
-- 발음 (미국식 IPA) · /fɔːrm/
+- 발음 (미국식 IPA) · /fɔɹm/
 - 뜻 · 이름과 증상 등을 적는 서류
 - 예문 · I finished the form before my turn.
 - 번역 · 제 순서 전에 서류 작성을 마쳤어요.
 
 ### worse
 
-- 발음 (미국식 IPA) · /wɝːs/
+- 발음 (미국식 IPA) · /wɝs/
 - 뜻 · 상태가 이전보다 더 나빠진
 - 예문 · If the pain gets worse, come back in.
 - 번역 · 통증이 심해지면 다시 오세요.
+
+### urgent care
+
+- 발음 (미국식 IPA) · /ˈɝ.dʒənt keɹ/
+- 뜻 · 예약 없이 바로 진료받을 수 있는 응급 진료소
+- 예문 · Should I go to urgent care instead?
+- 번역 · 대신 응급 진료소에 가야 하나요?
+
+### mask
+
+- 발음 (미국식 IPA) · /mæsk/
+- 뜻 · 입과 코를 가려 병균을 막는 마스크
+- 예문 · Please wear a mask at the entrance.
+- 번역 · 입구에서 마스크를 써 주세요.
+
+### medication
+
+- 발음 (미국식 IPA) · /ˌmed.əˈkeɪ.ʃən/
+- 뜻 · 병을 치료하기 위해 먹는 약
+- 예문 · Please bring a list of your medications.
+- 번역 · 복용 중인 약 목록을 가져오세요.
 
 ## 발음 포인트
 

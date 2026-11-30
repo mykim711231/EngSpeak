@@ -80,7 +80,7 @@ A는 회의 진행자 Maya이고 B는 참석자 Jisoo입니다. Jisoo의 마이�
 
 ### audio settings
 
-- 발음 (미국식 IPA) · /ˈɑː.di.oʊ ˈset.ɪŋz/
+- 발음 (미국식 IPA) · /ˈɑ.di.oʊ ˈset.ɪŋz/
 - 뜻 · 마이크와 스피커를 고르는 소리 설정
 - 예문 · How can I check the audio settings?
 - 번역 · 오디오 설정을 어떻게 확인하나요?
@@ -94,21 +94,21 @@ A는 회의 진행자 Maya이고 B는 참석자 Jisoo입니다. Jisoo의 마이�
 
 ### screen share
 
-- 발음 (미국식 IPA) · /ˈskriːn ʃer/
+- 발음 (미국식 IPA) · /ˈskɹin ʃeɹ/
 - 뜻 · 내 화면을 다른 참석자에게 보여 주는 기능
 - 예문 · My screen share is frozen.
 - 번역 · 제 화면 공유가 멈췄어요.
 
 ### frozen
 
-- 발음 (미국식 IPA) · /ˈfroʊ.zən/
+- 발음 (미국식 IPA) · /ˈfɹoʊ.zən/
 - 뜻 · 화면이나 영상이 멈춰서 움직이지 않는
 - 예문 · Your screen share is still frozen.
 - 번역 · 화면 공유가 아직 멈춰 있어요.
 
 ### restart
 
-- 발음 (미국식 IPA) · /ˌriːˈstɑːrt/
+- 발음 (미국식 IPA) · /ˌɹiˈstɑɹt/
 - 뜻 · 멈춘 기능이나 프로그램을 다시 시작하다
 - 예문 · I'll restart the share.
 - 번역 · 공유를 다시 시작할게요.
@@ -122,7 +122,7 @@ A는 회의 진행자 Maya이고 B는 참석자 Jisoo입니다. Jisoo의 마이�
 
 ### meeting invite
 
-- 발음 (미국식 IPA) · /ˈmiː.t̬ɪŋ ˈɪn.vaɪt/
+- 발음 (미국식 IPA) · /ˈmi.t̬ɪŋ ˈɪn.vaɪt/
 - 뜻 · 회의 시간과 접속 정보를 담은 초대
 - 예문 · Check the meeting invite for the number.
 - 번역 · 번호는 회의 초대에서 확인하세요.
@@ -136,21 +136,21 @@ A는 회의 진행자 Maya이고 B는 참석자 Jisoo입니다. Jisoo의 마이�
 
 ### reconnect
 
-- 발음 (미국식 IPA) · /ˌriː.kəˈnekt/
+- 발음 (미국식 IPA) · /ˌɹi.kəˈnekt/
 - 뜻 · 끊긴 연결을 다시 이어 붙이다
 - 예문 · I'll reconnect and try again.
 - 번역 · 다시 연결하고 시도해 볼게요.
 
 ### mute
 
-- 발음 (미국식 IPA) · /mjuːt/
+- 발음 (미국식 IPA) · /mjut/
 - 뜻 · 마이크 소리를 꺼서 들리지 않게 하다
 - 예문 · You're muted right now.
 - 번역 · 지금 음소거돼 있어요.
 
 ### fallback
 
-- 발음 (미국식 IPA) · /ˈfɔːl.bæk/
+- 발음 (미국식 IPA) · /ˈfɔl.bæk/
 - 뜻 · 주된 방법이 안 될 때 쓰는 대안
 - 예문 · The phone line is our fallback.
 - 번역 · 전화선이 우리의 대안이에요.
@@ -161,6 +161,20 @@ A는 회의 진행자 Maya이고 B는 참석자 Jisoo입니다. Jisoo의 마이�
 - 뜻 · 한 번에 주고받을 수 있는 인터넷 데이터 양
 - 예문 · Low bandwidth can freeze the video.
 - 번역 · 대역폭이 낮으면 영상이 멈출 수 있어요.
+
+### drop out
+
+- 발음 (미국식 IPA) · /dɹɑp aʊt/
+- 뜻 · 화상회의나 통화 연결이 끊기다
+- 예문 · My video dropped out twice.
+- 번역 · 제 화상 연결이 두 번 끊겼어요.
+
+### try again
+
+- 발음 (미국식 IPA) · /tɹaɪ əˈɡen/
+- 뜻 · 실패한 일을 다시 시도하다
+- 예문 · Let me try again after I reconnect.
+- 번역 · 다시 연결한 뒤 한 번 더 해 볼게요.
 
 ## 발음 포인트
 

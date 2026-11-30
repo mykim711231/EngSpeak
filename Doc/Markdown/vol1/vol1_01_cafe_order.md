@@ -80,7 +80,7 @@ A는 카페 직원이고 B는 음료를 포장하려는 손님입니다.
 
 ### for here
 
-- 발음 (미국식 IPA) · /fɚ hɪr/
+- 발음 (미국식 IPA) · /fɚ hɪɹ/
 - 뜻 · 매장에서, 여기서 먹거나 마시려고
 - 예문 · It's for here, thanks.
 - 번역 · 여기서 마실게요. 고마워요.
@@ -94,28 +94,28 @@ A는 카페 직원이고 B는 음료를 포장하려는 손님입니다.
 
 ### what size
 
-- 발음 (미국식 IPA) · /wɑːt saɪz/
+- 발음 (미국식 IPA) · /wɑt saɪz/
 - 뜻 · 어떤 크기, 어느 사이즈
 - 예문 · What size would you like?
 - 번역 · 어떤 크기로 드릴까요?
 
 ### small
 
-- 발음 (미국식 IPA) · /smɑːl/
+- 발음 (미국식 IPA) · /smɑl/
 - 뜻 · 작은 사이즈
 - 예문 · A small coffee, please.
 - 번역 · 작은 커피 한 잔 주세요.
 
 ### medium
 
-- 발음 (미국식 IPA) · /ˈmiː.di.əm/
+- 발음 (미국식 IPA) · /ˈmi.di.əm/
 - 뜻 · 중간 사이즈
 - 예문 · I'll have a medium latte.
 - 번역 · 중간 사이즈 라테로 할게요.
 
 ### large
 
-- 발음 (미국식 IPA) · /lɑːrdʒ/
+- 발음 (미국식 IPA) · /lɑɹdʒ/
 - 뜻 · 큰 사이즈
 - 예문 · Could you make that a large?
 - 번역 · 그거 큰 사이즈로 바꿔 주실 수 있나요?
@@ -136,7 +136,7 @@ A는 카페 직원이고 B는 음료를 포장하려는 손님입니다.
 
 ### add a shot
 
-- 발음 (미국식 IPA) · /æd ə ʃɑːt/
+- 발음 (미국식 IPA) · /æd ə ʃɑt/
 - 뜻 · 에스프레소 샷 하나를 추가하다
 - 예문 · Could you add a shot to my latte?
 - 번역 · 제 라테에 샷 하나 추가해 주실 수 있을까요?
@@ -150,7 +150,7 @@ A는 카페 직원이고 B는 음료를 포장하려는 손님입니다.
 
 ### that's all
 
-- 발음 (미국식 IPA) · /ðæts ɑːl/
+- 발음 (미국식 IPA) · /ðæts ɑl/
 - 뜻 · 주문을 마치며 하는 말인 ‘더 필요한 건 없어요’
 - 예문 · That's all for me, thanks.
 - 번역 · 저는 더 필요한 게 없어요. 감사합니다.
@@ -171,7 +171,7 @@ A는 카페 직원이고 B는 음료를 포장하려는 손님입니다.
 
 ### that'll be
 
-- 발음 (미국식 IPA) · /ˈðæt̬.əl biː/
+- 발음 (미국식 IPA) · /ˈðæt̬.əl bi/
 - 뜻 · 주문 금액을 안내할 때 ‘총 ~입니다’
 - 예문 · That'll be six dollars and fifty cents.
 - 번역 · 6달러 50센트입니다.

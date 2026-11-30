@@ -55,6 +55,10 @@ B는 버거와 함께 나오는 소스와 곁들임을 자기 취향에 맞게 �
   - 곁들임 샐러드는 가능해요.
 - There's a two-dollar charge.
   - 이 달러가 더 붙어요.
+- Could I get the dressing on the side?
+  - 드레싱은 따로 주실래요?
+- Can I get extra pickles?
+  - 피클을 더 주실 수 있나요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -67,21 +71,21 @@ B는 버거와 함께 나오는 소스와 곁들임을 자기 취향에 맞게 �
 
 ### sauce
 
-- 발음 (미국식 IPA) · /sɔːs/
+- 발음 (미국식 IPA) · /sɔs/
 - 뜻 · 음식에 맛을 더하는 소스
 - 예문 · I'll have it without the sauce.
 - 번역 · 소스는 빼서 주세요.
 
 ### on the side
 
-- 발음 (미국식 IPA) · /ɑːn ðə saɪd/
+- 발음 (미국식 IPA) · /ɑn ðə saɪd/
 - 뜻 · 음식에 섞지 않고 따로
 - 예문 · Could I get the sauce on the side?
 - 번역 · 소스는 따로 주실래요?
 
 ### fries
 
-- 발음 (미국식 IPA) · /fraɪz/
+- 발음 (미국식 IPA) · /fɹaɪz/
 - 뜻 · 길게 썰어 튀긴 감자
 - 예문 · I'll keep the fries.
 - 번역 · 감자튀김은 그대로 주세요.
@@ -102,14 +106,14 @@ B는 버거와 함께 나오는 소스와 곁들임을 자기 취향에 맞게 �
 
 ### extra charge
 
-- 발음 (미국식 IPA) · /ˈek.strə tʃɑːrdʒ/
+- 발음 (미국식 IPA) · /ˈek.stɹə tʃɑɹdʒ/
 - 뜻 · 추가로 붙는 요금
 - 예문 · Is there an extra charge?
 - 번역 · 추가 요금이 있나요?
 
 ### keep
 
-- 발음 (미국식 IPA) · /kiːp/
+- 발음 (미국식 IPA) · /kip/
 - 뜻 · 여기서는 메뉴를 바꾸지 않고 그대로 두다
 - 예문 · I'll keep the fries.
 - 번역 · 감자튀김은 그대로 주세요.
@@ -123,14 +127,14 @@ B는 버거와 함께 나오는 소스와 곁들임을 자기 취향에 맞게 �
 
 ### swap
 
-- 발음 (미국식 IPA) · /swɑːp/
+- 발음 (미국식 IPA) · /swɑp/
 - 뜻 · 한 메뉴를 다른 메뉴로 바꾸다
 - 예문 · Can I swap the fries for fruit?
 - 번역 · 감자튀김을 과일로 바꿔 주실래요?
 
 ### out of fruit
 
-- 발음 (미국식 IPA) · /aʊt əv fruːt/
+- 발음 (미국식 IPA) · /aʊt əv fɹut/
 - 뜻 · 과일이 모두 떨어진
 - 예문 · We're out of fruit.
 - 번역 · 과일이 다 떨어졌어요.
@@ -141,6 +145,34 @@ B는 버거와 함께 나오는 소스와 곁들임을 자기 취향에 맞게 �
 - 뜻 · 메인에 곁들이는 작은 샐러드
 - 예문 · We can do a side salad.
 - 번역 · 곁들임 샐러드는 가능해요.
+
+### dressing
+
+- 발음 (미국식 IPA) · /ˈdɹes.ɪŋ/
+- 뜻 · 샐러드에 뿌리는 드레싱
+- 예문 · The dressing is too sweet for me.
+- 번역 · 드레싱이 저한테는 너무 달아요.
+
+### pickles
+
+- 발음 (미국식 IPA) · /ˈpɪk.əlz/
+- 뜻 · 피클
+- 예문 · I'd like extra pickles, please.
+- 번역 · 피클을 더 주세요.
+
+### upcharge
+
+- 발음 (미국식 IPA) · /ˈʌp.tʃɑɹdʒ/
+- 뜻 · 추가 요금
+- 예문 · Is there an upcharge for the salad?
+- 번역 · 샐러드로 바꾸면 추가 요금이 있나요?
+
+### order
+
+- 발음 (미국식 IPA) · /ˈɔɹ.dɚ/
+- 뜻 · 주문, 주문하다
+- 예문 · I'd like to change my order.
+- 번역 · 주문을 바꾸고 싶어요.
 
 ## 발음 포인트
 
@@ -162,6 +194,10 @@ B는 버거와 함께 나오는 소스와 곁들임을 자기 취향에 맞게 �
   - 네. 이 달러가 더 붙어요.
 - **B** Okay, I'll keep the fries.
   - 알겠어요. 감자튀김은 그대로 주세요.
+- **A** Sounds good. / Anything else?
+  - 좋아요. 더 필요한 건 없으세요?
+- **B** No, that's it. Thanks.
+  - 아니요, 그게 다예요. 고마워요.
 
 주문을 되짚을 때 `Sauce on the side, please.`처럼 핵심만 짧게 말할 수 있습니다. 대안이 마음에 들지 않으면 원래 나오는 것을 그대로 달라고 답하세요.
 

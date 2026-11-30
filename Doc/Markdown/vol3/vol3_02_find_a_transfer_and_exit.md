@@ -54,6 +54,11 @@ B는 박물관에 가려고 역 직원 A에게 갈아타는 곳과 나올 출구
 - Follow the signs for Exit Four.
   - 4번 출구 표지판을 따라가세요.
 - Walk past the ticket machines.
+  - 표 발매기를 지나서 걸어가세요.
+- The Green Line runs every six minutes.
+  - 그린 라인은 육 분마다 와요.
+- Take the escalator up to the street.
+  - 에스컬레이터를 타고 지상으로 올라가세요.
   - 표 발매기를 지나가세요.
 
 ## 문장 구조와 바꿔 말하기
@@ -75,7 +80,7 @@ B는 박물관에 가려고 역 직원 A에게 갈아타는 곳과 나올 출구
 
 ### transfer
 
-- 발음 (미국식 IPA) · /trænsˈfɝː/
+- 발음 (미국식 IPA) · /tɹænsˈfɝ/
 - 뜻 · 다른 교통편이나 노선으로 갈아타다
 - 예문 · Where do I transfer?
 - 번역 · 어디에서 갈아타나요?
@@ -89,14 +94,14 @@ B는 박물관에 가려고 역 직원 A에게 갈아타는 곳과 나올 출구
 
 ### direction
 
-- 발음 (미국식 IPA) · /dəˈrek.ʃən/
+- 발음 (미국식 IPA) · /dəˈɹek.ʃən/
 - 뜻 · 열차가 가는 쪽, 방향
 - 예문 · Which direction should I go?
 - 번역 · 어느 방향으로 가야 하나요?
 
 ### toward
 
-- 발음 (미국식 IPA) · /tɔːrd/
+- 발음 (미국식 IPA) · /tɔɹd/
 - 뜻 · ~ 쪽으로
 - 예문 · Take the train toward River Park.
 - 번역 · 리버 파크 방향 열차를 타세요.
@@ -110,7 +115,7 @@ B는 박물관에 가려고 역 직원 A에게 갈아타는 곳과 나올 출구
 
 ### museum
 
-- 발음 (미국식 IPA) · /mjuːˈziː.əm/
+- 발음 (미국식 IPA) · /mjuˈzi.əm/
 - 뜻 · 박물관
 - 예문 · Use Exit Two at Museum Station.
 - 번역 · 뮤지엄역에서 2번 출구로 나가세요.
@@ -131,17 +136,45 @@ B는 박물관에 가려고 역 직원 A에게 갈아타는 곳과 나올 출구
 
 ### follow the signs
 
-- 발음 (미국식 IPA) · /ˈfɑː.loʊ ðə saɪnz/
+- 발음 (미국식 IPA) · /ˈfɑ.loʊ ðə saɪnz/
 - 뜻 · 표지판이 알려 주는 대로 가다
 - 예문 · Follow the signs for Exit Four.
 - 번역 · 4번 출구 표지판을 따라가세요.
 
 ### ticket machines
 
-- 발음 (미국식 IPA) · /ˈtɪk.ɪt məˈʃiːnz/
+- 발음 (미국식 IPA) · /ˈtɪk.ɪt məˈʃinz/
 - 뜻 · 표를 살 수 있는 기계들
 - 예문 · Walk past the ticket machines.
 - 번역 · 표 발매기를 지나가세요.
+
+### escalator
+
+- 발음 (미국식 IPA) · /ˈes.kə.leɪ.tɚ/
+- 뜻 · 층 사이를 오르내리는 자동계단
+- 예문 · Take the escalator up to the street.
+- 번역 · 에스컬레이터를 타고 지상으로 올라가세요.
+
+### take
+
+- 발음 (미국식 IPA) · /teɪk/
+- 뜻 · 교통수단을 타다
+- 예문 · Take the train toward River Park.
+- 번역 · 리버 파크 방향 열차를 타세요.
+
+### fifteen minutes
+
+- 발음 (미국식 IPA) · /ˌfɪfˈtin ˈmɪn.ɪts/
+- 뜻 · 십오 분
+- 예문 · About fifteen minutes, including the transfer.
+- 번역 · 환승 시간 포함해서 십오 분 정도예요.
+
+### how long
+
+- 발음 (미국식 IPA) · /haʊ lɔŋ/
+- 뜻 · 시간이 얼마나 걸리는지
+- 예문 · How long does it take to get there?
+- 번역 · 거기까지 얼마나 걸리나요?
 
 ## 발음 포인트
 
@@ -161,6 +194,10 @@ B는 박물관에 가려고 역 직원 A에게 갈아타는 곳과 나올 출구
   - 박물관에 가려면 어느 출구로 나가야 하나요?
 - **A** Follow the signs for Exit Four. Walk past the ticket machines.
   - 4번 출구 표지판을 따라가세요. 표 발매기를 지나가세요.
+- **B** How long does it take to get there?
+  - 거기까지 얼마나 걸리나요?
+- **A** About fifteen minutes, including the transfer.
+  - 환승 시간 포함해서 십오 분 정도예요.
 - **B** Exit Four, past the ticket machines. Thank you.
   - 표 발매기를 지나 4번 출구로 가는 거군요. 감사합니다.
 

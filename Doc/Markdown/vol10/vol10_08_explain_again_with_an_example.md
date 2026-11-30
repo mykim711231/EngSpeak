@@ -55,6 +55,10 @@ A는 Yuna, B는 Ben입니다. Yuna가 캘린더 앱의 알림 기능을 설명�
   - 그다음 재무팀이 금액을 확인하고 환급해 줘.
 - Does that clear it up?
   - 이제 확실히 이해돼?
+- At two forty-five, your phone buzzes.
+  - 2시 45분에 네 휴대폰이 울려.
+- If you don't open it, it buzzes again at two fifty-five.
+  - 안 열면 2시 55분에 또 울려.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -69,7 +73,7 @@ A는 Yuna, B는 Ben입니다. Yuna가 캘린더 앱의 알림 기능을 설명�
 
 ### reminder
 
-- 발음 (미국식 IPA) · /rɪˈmaɪn.dɚ/
+- 발음 (미국식 IPA) · /ɹɪˈmaɪn.dɚ/
 - 뜻 · 알림, 상기시켜 주는 것
 - 예문 · The app sends you a reminder before the meeting.
 - 번역 · 그 앱이 회의 전에 알림을 보내 줘.
@@ -111,14 +115,14 @@ A는 Yuna, B는 Ben입니다. Yuna가 캘린더 앱의 알림 기능을 설명�
 
 ### following
 
-- 발음 (미국식 IPA) · /ˈfɑː.loʊ.ɪŋ/
+- 발음 (미국식 IPA) · /ˈfɑ.loʊ.ɪŋ/
 - 뜻 · (설명을) 따라가는
 - 예문 · I'm not following.
 - 번역 · 잘 못 따라가겠어.
 
 ### approval
 
-- 발음 (미국식 IPA) · /əˈpruː.vəl/
+- 발음 (미국식 IPA) · /əˈpɹu.vəl/
 - 뜻 · 승인
 - 예문 · The approval goes to your manager first.
 - 번역 · 승인은 팀장님한테 먼저 가.
@@ -139,7 +143,7 @@ A는 Yuna, B는 Ben입니다. Yuna가 캘린더 앱의 알림 기능을 설명�
 
 ### clear up
 
-- 발음 (미국식 IPA) · /ˌklɪr ˈʌp/
+- 발음 (미국식 IPA) · /ˌklɪɹ ˈʌp/
 - 뜻 · 이해되지 않던 것을 풀다
 - 예문 · Does that clear it up?
 - 번역 · 이제 확실히 이해돼?
@@ -150,6 +154,27 @@ A는 Yuna, B는 Ben입니다. Yuna가 캘린더 앱의 알림 기능을 설명�
 - 뜻 · 예, 예시
 - 예문 · Can you give me one more example?
 - 번역 · 예시 하나만 더 들어 줄래?
+
+### work trip
+
+- 발음 (미국식 IPA) · /ˈwɝk tɹɪp/
+- 뜻 · 일 때문에 떠나는 출장
+- 예문 · Let's say you buy a train ticket for a work trip.
+- 번역 · 출장에 쓸 기차표를 산다고 해 봐.
+
+### video call
+
+- 발음 (미국식 IPA) · /ˈvɪd.i.oʊ kɔl/
+- 뜻 · 화면으로 하는 화상 통화
+- 예문 · Does it work for video calls too?
+- 번역 · 영상 통화에도 돼?
+
+### amount
+
+- 발음 (미국식 IPA) · /əˈmaʊnt/
+- 뜻 · 돈의 액수, 금액
+- 예문 · Then finance checks the amount and pays you back.
+- 번역 · 그다음 재무팀이 금액을 확인하고 환급해 줘.
 
 ## 발음 포인트
 

@@ -57,6 +57,8 @@ A는 Jina, B는 Sam입니다. 여섯 달 만에 동네 카페에서 만난 두 �
   - 내가 주변에 좀 알아봐 줄까?
 - Right, that's the tricky part.
   - 맞아, 그게 까다로운 부분이지.
+- Yeah, right around the corner.
+  - 응, 바로 모퉁이만 돌면 있어.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -71,21 +73,21 @@ A는 Jina, B는 Sam입니다. 여섯 달 만에 동네 카페에서 만난 두 �
 
 ### long time no see
 
-- 발음 (미국식 IPA) · /ˌlɔːŋ taɪm noʊ ˈsiː/
+- 발음 (미국식 IPA) · /ˌlɔŋ taɪm noʊ ˈsi/
 - 뜻 · 오랜만에 만났을 때 하는 인사
 - 예문 · Hey, Sam! Long time no see.
 - 번역 · 어, 샘! 진짜 오랜만이다.
 
 ### move into
 
-- 발음 (미국식 IPA) · /ˈmuːv ˌɪn.tuː/
+- 발음 (미국식 IPA) · /ˈmuv ˌɪn.tu/
 - 뜻 · 새 집이나 사무실로 들어가 살다
 - 예문 · I just moved into a new place.
 - 번역 · 얼마 전에 새 집으로 이사했어.
 
 ### around the corner
 
-- 발음 (미국식 IPA) · /əˌraʊnd ðə ˈkɔːr.nɚ/
+- 발음 (미국식 IPA) · /əˌɹaʊnd ðə ˈkɔɹ.nɚ/
 - 뜻 · 모퉁이를 돌면 바로 있는, 아주 가까운
 - 예문 · It's right around the corner.
 - 번역 · 바로 모퉁이만 돌면 있어.
@@ -99,7 +101,7 @@ A는 Jina, B는 Sam입니다. 여섯 달 만에 동네 카페에서 만난 두 �
 
 ### so far
 
-- 발음 (미국식 IPA) · /ˌsoʊ ˈfɑːr/
+- 발음 (미국식 IPA) · /ˌsoʊ ˈfɑɹ/
 - 뜻 · 지금까지
 - 예문 · How do you like it so far?
 - 번역 · 지금까지 살아 보니 어때?
@@ -113,35 +115,35 @@ A는 Jina, B는 Sam입니다. 여섯 달 만에 동네 카페에서 만난 두 �
 
 ### rescue
 
-- 발음 (미국식 IPA) · /ˈres.kjuː/
+- 발음 (미국식 IPA) · /ˈɹes.kju/
 - 뜻 · 구조된 동물, 보호소에서 데려온 동물
 - 예문 · A rescue, probably. Something small.
 - 번역 · 아마 보호소에서 데려온 아이일 거야. 작은 걸로.
 
 ### landlord
 
-- 발음 (미국식 IPA) · /ˈlænd.lɔːrd/
+- 발음 (미국식 IPA) · /ˈlænd.lɔɹd/
 - 뜻 · 집주인
 - 예문 · My landlord has to say yes first.
 - 번역 · 집주인이 먼저 허락해야 해.
 
 ### ask around
 
-- 발음 (미국식 IPA) · /ˌæsk əˈraʊnd/
+- 발음 (미국식 IPA) · /ˌæsk əˈɹaʊnd/
 - 뜻 · 여러 사람에게 물어보다
 - 예문 · Want me to ask around?
 - 번역 · 내가 주변에 좀 알아봐 줄까?
 
 ### tricky
 
-- 발음 (미국식 IPA) · /ˈtrɪk.i/
+- 발음 (미국식 IPA) · /ˈtɹɪk.i/
 - 뜻 · 다루기 까다로운
 - 예문 · Right, that's the tricky part.
 - 번역 · 맞아, 그게 까다로운 부분이지.
 
 ### treat
 
-- 발음 (미국식 IPA) · /triːt/
+- 발음 (미국식 IPA) · /tɹit/
 - 뜻 · (어떤 방식으로) 대하다, 지내다
 - 예문 · How's the new place treating you?
 - 번역 · 새 집은 어떠니?
@@ -153,9 +155,30 @@ A는 Jina, B는 Sam입니다. 여섯 달 만에 동네 카페에서 만난 두 �
 - 예문 · Oh, really? What kind?
 - 번역 · 아, 진짜? 어떤 종류?
 
+### bakery
+
+- 발음 (미국식 IPA) · /ˈbeɪ.kɚ.i/
+- 뜻 · 빵과 과자를 만드는 가게
+- 예문 · Near the bakery?
+- 번역 · 빵집 근처지?
+
+### area
+
+- 발음 (미국식 IPA) · /ˈeɹ.i.ə/
+- 뜻 · 특정 지역이나 동네
+- 예문 · I know that area.
+- 번역 · 나 그 동네 알아.
+
+### kid
+
+- 발음 (미국식 IPA) · /kɪd/
+- 뜻 · 농담으로 놀리다
+- 예문 · You're kidding, right?
+- 번역 · 너 농담하는 거지?
+
 ## 발음 포인트
 
-`How've you been?`은 `How have you been?`을 줄인 말입니다. `How've`는 /haʊv/로 한 덩어리처럼 말하고, `you`는 약하게 /jə/로 줄여 `how-vuh-yuh`처럼 이어 말합니다. `been`도 또렷한 /biːn/보다 /bɪn/에 가깝습니다. 맞장구는 억양이 중요합니다. `No way!`는 높게 시작해 떨어뜨리고, `Really?`는 끝을 올려 들리게 합니다. `Right.`와 `Got it.`은 짧게 내려 말해 "듣고 있어"라는 신호를 줍니다. 먼저 `How've you been?`을 세 덩어리로 나눠 말한 뒤, `No way!`와 `Really?`의 억양을 살려 전체 대화를 다시 말해 보세요.
+`How've you been?`은 `How have you been?`을 줄인 말입니다. `How've`는 /haʊv/로 한 덩어리처럼 말하고, `you`는 약하게 /jə/로 줄여 `how-vuh-yuh`처럼 이어 말합니다. `been`도 또렷한 /bin/보다 /bɪn/에 가깝습니다. 맞장구는 억양이 중요합니다. `No way!`는 높게 시작해 떨어뜨리고, `Really?`는 끝을 올려 들리게 합니다. `Right.`와 `Got it.`은 짧게 내려 말해 "듣고 있어"라는 신호를 줍니다. 먼저 `How've you been?`을 세 덩어리로 나눠 말한 뒤, `No way!`와 `Really?`의 억양을 살려 전체 대화를 다시 말해 보세요.
 
 ## 응용 대화
 

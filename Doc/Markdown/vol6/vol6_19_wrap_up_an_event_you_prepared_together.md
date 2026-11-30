@@ -73,14 +73,14 @@ A와 B는 동네 행사 준비 위원이고, 행사가 끝난 직후 현장에 �
 
 ### pull off
 
-- 발음 (미국식 IPA) · /ˌpʊl ˈɔːf/
+- 발음 (미국식 IPA) · /ˌpʊl ˈɔf/
 - 뜻 · 어려운 일을 끝내 해내다
 - 예문 · We pulled it off.
 - 번역 · 해냈네.
 
 ### turnout
 
-- 발음 (미국식 IPA) · /ˈtɝːn.aʊt/
+- 발음 (미국식 IPA) · /ˈtɝn.aʊt/
 - 뜻 · 행사에 참석한 사람의 수
 - 예문 · I can't believe the turnout.
 - 번역 · 이렇게 많이 올 줄은 몰랐어.
@@ -94,7 +94,7 @@ A와 B는 동네 행사 준비 위원이고, 행사가 끝난 직후 현장에 �
 
 ### thank-you note
 
-- 발음 (미국식 IPA) · /ˈθæŋk.juː ˌnoʊt/
+- 발음 (미국식 IPA) · /ˈθæŋk.ju ˌnoʊt/
 - 뜻 · 고마움을 전하는 짧은 편지나 카드
 - 예문 · I'm going to send her a thank-you note tonight.
 - 번역 · 오늘 밤에 미나에게 감사 편지를 보낼 거야.
@@ -108,28 +108,28 @@ A와 B는 동네 행사 준비 위원이고, 행사가 끝난 직후 현장에 �
 
 ### return
 
-- 발음 (미국식 IPA) · /rɪˈtɝːn/
+- 발음 (미국식 IPA) · /ɹɪˈtɝn/
 - 뜻 · 빌린 물건을 돌려주다
 - 예문 · I'm returning the tables on Monday.
 - 번역 · 월요일에 테이블을 반납할 거야.
 
 ### schedule board
 
-- 발음 (미국식 IPA) · /ˈskedʒ.uːl ˌbɔːrd/
+- 발음 (미국식 IPA) · /ˈskedʒ.ul ˌbɔɹd/
 - 뜻 · 행사 일정과 담당을 적어 붙이는 게시판
 - 예문 · The schedule board was the best part.
 - 번역 · 일정 게시판이 제일 좋았어.
 
 ### slot
 
-- 발음 (미국식 IPA) · /slɑːt/
+- 발음 (미국식 IPA) · /slɑt/
 - 뜻 · 정해진 시간대나 자리
 - 예문 · People liked picking their own slots.
 - 번역 · 사람들이 자기 시간대를 직접 고르는 걸 좋아했어.
 
 ### debrief
 
-- 발음 (미국식 IPA) · /dɪˈbriːf/
+- 발음 (미국식 IPA) · /dɪˈbɹif/
 - 뜻 · 일이 끝난 뒤 결과를 함께 돌아보는 짧은 회의
 - 예문 · Let's do a quick debrief on Tuesday.
 - 번역 · 화요일에 짧게 평가 회의를 하자.
@@ -143,14 +143,14 @@ A와 B는 동네 행사 준비 위원이고, 행사가 끝난 직후 현장에 �
 
 ### carry over
 
-- 발음 (미국식 IPA) · /ˌkær.i ˈoʊ.vɚ/
+- 발음 (미국식 IPA) · /ˌkæɹ.i ˈoʊ.vɚ/
 - 뜻 · 다음번에도 이어 가다
 - 예문 · What should we carry over to next year?
 - 번역 · 내년에도 뭘 이어 가면 좋을까?
 
 ### receipts
 
-- 발음 (미국식 IPA) · /rɪˈsiːts/
+- 발음 (미국식 IPA) · /ɹɪˈsits/
 - 뜻 · 지출을 증명하는 영수증
 - 예문 · I'm going to send the receipts to finance tomorrow.
 - 번역 · 나는 내일 영수증을 재무팀에 보낼 거야.
@@ -164,14 +164,14 @@ A와 B는 동네 행사 준비 위원이고, 행사가 끝난 직후 현장에 �
 
 ### volunteer
 
-- 발음 (미국식 IPA) · /ˌvɑː.lənˈtɪr/
+- 발음 (미국식 IPA) · /ˌvɑ.lənˈtɪɹ/
 - 뜻 · 도움을 자원해서 하는 사람
 - 예문 · I'll email the volunteers tonight.
 - 번역 · 나는 오늘 밤 자원봉사자들에게 메일을 보낼게.
 
 ### clean up
 
-- 발음 (미국식 IPA) · /ˌkliːn ˈʌp/
+- 발음 (미국식 IPA) · /ˌklin ˈʌp/
 - 뜻 · 남은 물건을 치우고 정리하다
 - 예문 · We can clean up the storage room after.
 - 번역 · 그다음에 창고를 정리할 수 있어.

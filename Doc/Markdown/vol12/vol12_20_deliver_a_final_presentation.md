@@ -73,21 +73,21 @@ A는 발표자, B는 경영진입니다. 고객 온보딩 지연을 주제로 �
 
 ### onboarding
 
-- 발음 (미국식 IPA) · /ˈɑːn.bɔːr.dɪŋ/
+- 발음 (미국식 IPA) · /ˈɑn.bɔɹ.dɪŋ/
 - 뜻 · 새 고객이나 직원이 적응하는 도입 과정
 - 예문 · Our onboarding takes twelve days.
 - 번역 · 온보딩에 12일이 걸립니다.
 
 ### drop off
 
-- 발음 (미국식 IPA) · /ˌdrɑːp ˈɔːf/
+- 발음 (미국식 IPA) · /ˌdɹɑp ˈɔf/
 - 뜻 · 과정을 끝내지 않고 중간에 이탈하다
 - 예문 · A third of customers drop off before day five.
 - 번역 · 고객의 3분의 1이 5일째가 되기 전에 이탈합니다.
 
 ### retain
 
-- 발음 (미국식 IPA) · /rɪˈteɪn/
+- 발음 (미국식 IPA) · /ɹɪˈteɪn/
 - 뜻 · 고객이나 직원을 계속 유지하다
 - 예문 · Customers who finish early retain better.
 - 번역 · 일찍 끝낸 고객은 더 잘 유지됩니다.
@@ -115,14 +115,14 @@ A는 발표자, B는 경영진입니다. 고객 온보딩 지연을 주제로 �
 
 ### automation
 
-- 발음 (미국식 IPA) · /ˌɔː.t̬əˈmeɪ.ʃən/
+- 발음 (미국식 IPA) · /ˌɔ.t̬əˈmeɪ.ʃən/
 - 뜻 · 사람이 하던 일을 시스템이 자동으로 처리하는 것
 - 예문 · Automation removes the most steps.
 - 번역 · 자동화가 가장 많은 단계를 없앱니다.
 
 ### fallback
 
-- 발음 (미국식 IPA) · /ˈfɔːl.bæk/
+- 발음 (미국식 IPA) · /ˈfɔl.bæk/
 - 뜻 · 문제가 생겼을 때 쓰는 대체 수단
 - 예문 · We'd keep a manual fallback.
 - 번역 · 수동 대체 경로를 유지하겠습니다.
@@ -143,7 +143,7 @@ A는 발표자, B는 경영진입니다. 고객 온보딩 지연을 주제로 �
 
 ### tradeoff
 
-- 발음 (미국식 IPA) · /ˈtreɪd.ɔːf/
+- 발음 (미국식 IPA) · /ˈtɹeɪd.ɔf/
 - 뜻 · 하나를 얻기 위해 다른 하나를 포기하는 절충
 - 예문 · The tradeoff is speed versus control.
 - 번역 · 절충점은 속도와 통제 사이입니다.
@@ -154,6 +154,27 @@ A는 발표자, B는 경영진입니다. 고객 온보딩 지연을 주제로 �
 - 뜻 · 발표에서 요청하는 구체적인 결정
 - 예문 · The ask is a six-week pilot.
 - 번역 · 요청은 6주 시범 운영입니다.
+
+### lever
+
+- 발음 (미국식 IPA) · /ˈlev.ɚ/
+- 뜻 · 결과를 크게 바꿀 수 있는 핵심 지렛대
+- 예문 · Speed is the biggest lever.
+- 번역 · 속도가 가장 큰 지렛대입니다.
+
+### sum up
+
+- 발음 (미국식 IPA) · /ˌsʌm ˈʌp/
+- 뜻 · 핵심만 간추려 요약하다
+- 예문 · To sum up, one change, one measure.
+- 번역 · 요약하면 변화 하나, 측정 하나입니다.
+
+### rollout
+
+- 발음 (미국식 IPA) · /ˈɹoʊl.aʊt/
+- 뜻 · 새 제도를 전체에 펼치는 일
+- 예문 · I'm asking for a pilot, not the full rollout.
+- 번역 · 전체 확대가 아니라 시범 운영을 요청합니다.
 
 ## 발음 포인트
 

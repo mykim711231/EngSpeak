@@ -55,6 +55,10 @@ A는 Nara, B는 Ethan입니다. Ethan이 서점에 새로 취직했다는 소식
   - 금요일이 마지막 날이야.
 - I was just wondering if the place is big enough.
   - 그 집이 충분히 큰지 궁금했을 뿐이야.
+- It's a lot of customer stuff.
+  - 손님 응대를 많이 해야 하잖아.
+- You sure that's a good idea?
+  - 정말 괜찮은 생각이야?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -69,14 +73,14 @@ A는 Nara, B는 Ethan입니다. Ethan이 서점에 새로 취직했다는 소식
 
 ### bookstore
 
-- 발음 (미국식 IPA) · /ˈbʊk.stɔːr/
+- 발음 (미국식 IPA) · /ˈbʊk.stɔɹ/
 - 뜻 · 서점
 - 예문 · You got the job at the bookstore?
 - 번역 · 서점 일자리 붙은 거야?
 
 ### nervous
 
-- 발음 (미국식 IPA) · /ˈnɝː.vəs/
+- 발음 (미국식 IPA) · /ˈnɝ.vəs/
 - 뜻 · 긴장한
 - 예문 · I'm a little nervous, though.
 - 번역 · 근데 좀 긴장돼.
@@ -111,14 +115,14 @@ A는 Nara, B는 Ethan입니다. Ethan이 서점에 새로 취직했다는 소식
 
 ### worrying
 
-- 발음 (미국식 IPA) · /ˈwɝː.i.ɪŋ/
+- 발음 (미국식 IPA) · /ˈwɝ.i.ɪŋ/
 - 뜻 · 걱정되는
 - 예문 · What's worrying you?
 - 번역 · 뭐가 걱정돼?
 
 ### mean
 
-- 발음 (미국식 IPA) · /miːn/
+- 발음 (미국식 IPA) · /min/
 - 뜻 · (말이) ~라는 뜻이다
 - 예문 · I didn't mean it like that.
 - 번역 · 그런 뜻으로 말한 건 아니야.
@@ -139,7 +143,7 @@ A는 Nara, B는 Ethan입니다. Ethan이 서점에 새로 취직했다는 소식
 
 ### lease
 
-- 발음 (미국식 IPA) · /liːs/
+- 발음 (미국식 IPA) · /lis/
 - 뜻 · 임대차 계약
 - 예문 · The lease ends in June.
 - 번역 · 계약이 6월에 끝나.
@@ -160,7 +164,7 @@ A는 Nara, B는 Ethan입니다. Ethan이 서점에 새로 취직했다는 소식
 
 ### supposed to mean
 
-- 발음 (미국식 IPA) · /səˈpoʊzd tə ˈmiːn/
+- 발음 (미국식 IPA) · /səˈpoʊzd tə ˈmin/
 - 뜻 · 무슨 뜻으로 하는 말인지
 - 예문 · What's that supposed to mean?
 - 번역 · 그게 무슨 뜻이야?

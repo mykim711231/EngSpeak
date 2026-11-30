@@ -55,6 +55,10 @@ A와 B는 동네 모임에서 처음 이야기했습니다. A는 먼저 자리�
   - 이야기 나눠서 좋았어요.
 - I'll send you a message.
   - 메시지를 보낼게요.
+- Let's keep in touch.
+  - 계속 연락해요.
+- I had a great time.
+  - 즐거운 시간이었어요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -75,7 +79,7 @@ A와 B는 동네 모임에서 처음 이야기했습니다. A는 먼저 자리�
 
 ### next week
 
-- 발음 (미국식 IPA) · /nekst wiːk/
+- 발음 (미국식 IPA) · /nekst wik/
 - 뜻 · 다음 주
 - 예문 · I hope to see you next week.
 - 번역 · 다음 주에 다시 보면 좋겠어요.
@@ -89,14 +93,14 @@ A와 B는 동네 모임에서 처음 이야기했습니다. A는 먼저 자리�
 
 ### nice meeting you
 
-- 발음 (미국식 IPA) · /naɪs ˈmiː.tɪŋ juː/
+- 발음 (미국식 IPA) · /naɪs ˈmi.tɪŋ ju/
 - 뜻 · 처음 만남이 끝날 때 하는 ‘만나서 반가웠어요’
 - 예문 · It was nice meeting you.
 - 번역 · 만나서 반가웠어요.
 
 ### me too
 
-- 발음 (미국식 IPA) · /miː tuː/
+- 발음 (미국식 IPA) · /mi tu/
 - 뜻 · 나도 그렇다는 맞장구
 - 예문 · Me too. Have a good night!
 - 번역 · 저도요. 좋은 밤 보내세요!
@@ -110,31 +114,66 @@ A와 B는 동네 모임에서 처음 이야기했습니다. A는 먼저 자리�
 
 ### you too
 
-- 발음 (미국식 IPA) · /juː tuː/
+- 발음 (미국식 IPA) · /ju tu/
 - 뜻 · 상대에게도 같은 인사를 돌려주는 ‘그쪽도요’
 - 예문 · Thanks. You too.
 - 번역 · 고마워요. 그쪽도요.
 
 ### hop off
 
-- 발음 (미국식 IPA) · /hɑːp ɔːf/
+- 발음 (미국식 IPA) · /hɑp ɔf/
 - 뜻 · 여기서는 화상 통화나 온라인 회의에서 나가다
 - 예문 · I've got to hop off.
 - 번역 · 이제 통화에서 나가 봐야겠어요.
 
 ### talking with you
 
-- 발음 (미국식 IPA) · /ˈtɑː.kɪŋ wɪð juː/
+- 발음 (미국식 IPA) · /ˈtɑ.kɪŋ wɪð ju/
 - 뜻 · 상대와 이야기한 것
 - 예문 · It was great talking with you.
 - 번역 · 이야기 나눠서 좋았어요.
 
 ### send you a message
 
-- 발음 (미국식 IPA) · /send juː ə ˈmes.ɪdʒ/
+- 발음 (미국식 IPA) · /send ju ə ˈmes.ɪdʒ/
 - 뜻 · 상대에게 메시지를 보내다
 - 예문 · I'll send you a message.
 - 번역 · 메시지를 보낼게요.
+
+### goodbye
+
+- 발음 (미국식 IPA) · /ˌɡʊdˈbaɪ/
+- 뜻 · 안녕히 가세요, 작별 인사
+- 예문 · She waved goodbye.
+- 번역 · 그녀는 손을 흔들며 작별 인사를 했어요.
+
+### take care
+
+- 발음 (미국식 IPA) · /teɪk keɹ/
+- 뜻 · (헤어질 때) 잘 지내세요
+- 예문 · Take care on your way home.
+- 번역 · 집에 가는 길 조심해요.
+
+### keep in touch
+
+- 발음 (미국식 IPA) · /kip ɪn tʌtʃ/
+- 뜻 · 계속 연락하다
+- 예문 · Let's keep in touch after the class.
+- 번역 · 수업이 끝난 뒤에도 계속 연락해요.
+
+### catch you later
+
+- 발음 (미국식 IPA) · /kætʃ ju ˈleɪ.tɚ/
+- 뜻 · 나중에 봐요
+- 예문 · I have to go. Catch you later.
+- 번역 · 가 봐야 해요. 나중에 봐요.
+
+### great time
+
+- 발음 (미국식 IPA) · /ɡɹeɪt taɪm/
+- 뜻 · 즐거운 시간
+- 예문 · I had a great time tonight.
+- 번역 · 오늘 밤 즐거웠어요.
 
 ## 발음 포인트
 
@@ -156,6 +195,10 @@ A와 B는 동네 모임에서 처음 이야기했습니다. A는 먼저 자리�
   - 좋아요. 시간 내 줘서 고마워요.
 - **B** Of course. Have a good day!
   - 그럼요. 좋은 하루 보내세요!
+- **A** Thanks. Talk to you soon.
+  - 고마워요. 곧 또 얘기해요.
+- **B** Take care!
+  - 잘 지내요!
 
 먼저 가야 한다는 말 뒤에 `It was nice meeting you.`를 덧붙이면 대화를 부드럽게 끝낼 수 있습니다. 다시 대화하고 싶다면 다음 연락을 한마디로 확인하세요.
 

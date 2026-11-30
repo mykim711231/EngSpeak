@@ -23,6 +23,10 @@ A가 이사를 마치며 상자를 함께 옮겨 준 이웃 B에게 감사 인�
   - 아니요, 이게 전부예요. 다시 한번 감사해요.
 - **B** You're welcome. See you around!
   - 별말씀을요. 또 봐요!
+- **A** Let me buy you lunch sometime.
+  - 언젠가 제가 점심 한번 살게요.
+- **B** That sounds great. Take care!
+  - 좋아요. 잘 지내요!
 
 ## 핵심 문장
 
@@ -51,6 +55,10 @@ A가 이사를 마치며 상자를 함께 옮겨 준 이웃 B에게 감사 인�
   - 테이블 아래서 찾았어요.
 - Have a good day.
   - 좋은 하루 보내세요.
+- You shouldn't have.
+  - (선물 등을 받으며) 그러실 필요 없었는데요.
+- It was no trouble at all.
+  - 전혀 번거롭지 않았어요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -70,21 +78,21 @@ A가 이사를 마치며 상자를 함께 옮겨 준 이웃 B에게 감사 인�
 
 ### carry
 
-- 발음 (미국식 IPA) · /ˈker.i/
+- 발음 (미국식 IPA) · /ˈkeɹ.i/
 - 뜻 · 물건을 들고 옮기다
 - 예문 · Thanks for helping me carry these boxes.
 - 번역 · 이 상자들 옮기는 걸 도와줘서 고마워요.
 
 ### boxes
 
-- 발음 (미국식 IPA) · /ˈbɑːk.sɪz/
+- 발음 (미국식 IPA) · /ˈbɑk.sɪz/
 - 뜻 · 상자들
 - 예문 · Thanks for helping me carry these boxes.
 - 번역 · 이 상자들 옮기는 걸 도와줘서 고마워요.
 
 ### no problem
 
-- 발음 (미국식 IPA) · /noʊ ˈprɑː.bləm/
+- 발음 (미국식 IPA) · /noʊ ˈpɹɑ.bləm/
 - 뜻 · 작은 부탁에 대한 감사를 받고 ‘괜찮아요’
 - 예문 · No problem.
 - 번역 · 괜찮아요.
@@ -105,14 +113,14 @@ A가 이사를 마치며 상자를 함께 옮겨 준 이웃 B에게 감사 인�
 
 ### appreciate
 
-- 발음 (미국식 IPA) · /əˈpriː.ʃi.eɪt/
+- 발음 (미국식 IPA) · /əˈpɹi.ʃi.eɪt/
 - 뜻 · 도움을 고맙게 여기다
 - 예문 · I really appreciate it.
 - 번역 · 정말 감사해요.
 
 ### you're welcome
 
-- 발음 (미국식 IPA) · /jʊr ˈwel.kəm/
+- 발음 (미국식 IPA) · /jʊɹ ˈwel.kəm/
 - 뜻 · 감사 인사에 답하는 ‘별말씀을요’
 - 예문 · You're welcome.
 - 번역 · 별말씀을요.
@@ -138,6 +146,34 @@ A가 이사를 마치며 상자를 함께 옮겨 준 이웃 B에게 감사 인�
 - 예문 · I found it under the table.
 - 번역 · 테이블 아래서 찾았어요.
 
+### grateful
+
+- 발음 (미국식 IPA) · /ˈɡɹeɪt.fəl/
+- 뜻 · 감사하는
+- 예문 · I'm grateful for your help.
+- 번역 · 도와주셔서 감사해요.
+
+### helpful
+
+- 발음 (미국식 IPA) · /ˈhelp.fəl/
+- 뜻 · 도움이 되는
+- 예문 · That was very helpful.
+- 번역 · 정말 도움이 됐어요.
+
+### owe
+
+- 발음 (미국식 IPA) · /oʊ/
+- 뜻 · (~에게) 빚지다, 신세를 지다
+- 예문 · I owe him an apology.
+- 번역 · 그에게 사과할 빚이 있어요.
+
+### kindness
+
+- 발음 (미국식 IPA) · /ˈkaɪnd.nəs/
+- 뜻 · 친절, 다정함
+- 예문 · Thank you for your kindness.
+- 번역 · 친절에 감사드려요.
+
 ## 발음 포인트
 
 `THANKS for HELPING me.`에서 감사의 말과 행동을 따로 잡아 보세요. `for`를 길게 끊지 말고 앞뒤 단어와 이어 말합니다.
@@ -158,6 +194,10 @@ A는 카페에 두고 간 가방을 찾고 있습니다. 직원 B가 확인하�
   - 정말 감사해요.
 - **B** Of course. Have a good day!
   - 그럼요. 좋은 하루 보내세요!
+- **A** I owe you one.
+  - 신세졌네요.
+- **B** Don't mention it. Take care!
+  - 별말씀을요. 잘 가요!
 
 친구나 이웃이 작은 도움에 고마워할 때는 `No problem.`이나 `Anytime.`도 자연스럽습니다. 처음 만난 사람이나 손님에게는 `You're welcome.`이 무난합니다.
 

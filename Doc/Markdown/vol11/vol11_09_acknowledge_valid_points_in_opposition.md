@@ -73,7 +73,7 @@ A는 Priya, B는 Marcus입니다. 학군의 등교 시간을 8시 30분으로 �
 
 ### acknowledge
 
-- 발음 (미국식 IPA) · /əkˈnɑː.lɪdʒ/
+- 발음 (미국식 IPA) · /əkˈnɑ.lɪdʒ/
 - 뜻 · 상대의 지적이 맞다고 인정하다
 - 예문 · I acknowledge that practice time would be affected.
 - 번역 · 연습 시간에 영향이 있다는 점은 인정합니다.
@@ -87,7 +87,7 @@ A는 Priya, B는 Marcus입니다. 학군의 등교 시간을 8시 30분으로 �
 
 ### concern
 
-- 발음 (미국식 IPA) · /kənˈsɝːn/
+- 발음 (미국식 IPA) · /kənˈsɝn/
 - 뜻 · 걱정스러운 점
 - 예문 · My concern is the practice schedule.
 - 번역 · 제 걱정은 훈련 일정입니다.
@@ -108,21 +108,21 @@ A는 Priya, B는 Marcus입니다. 학군의 등교 시간을 8시 30분으로 �
 
 ### priority
 
-- 발음 (미국식 IPA) · /praɪˈɔːr.ə.t̬i/
+- 발음 (미국식 IPA) · /pɹaɪˈɔɹ.ə.t̬i/
 - 뜻 · 여러 일 중 먼저 두는 것
 - 예문 · We disagree on the priority.
 - 번역 · 우선순위에서 갈립니다.
 
 ### value judgment
 
-- 발음 (미국식 IPA) · /ˈvæl.juː ˌdʒʌdʒ.mənt/
+- 발음 (미국식 IPA) · /ˈvæl.ju ˌdʒʌdʒ.mənt/
 - 뜻 · 무엇이 더 중요한지에 대한 판단
 - 예문 · That's a value judgment, not a fact.
 - 번역 · 그것은 사실이 아니라 가치 판단입니다.
 
 ### inconvenience
 
-- 발음 (미국식 IPA) · /ˌɪn.kənˈviː.njəns/
+- 발음 (미국식 IPA) · /ˌɪn.kənˈvi.njəns/
 - 뜻 · 잠깐 불편한 정도
 - 예문 · That's a real cost, not just an inconvenience.
 - 번역 · 그것은 단순한 불편이 아니라 실제 비용입니다.
@@ -143,14 +143,14 @@ A는 Priya, B는 Marcus입니다. 학군의 등교 시간을 8시 30분으로 �
 
 ### concede
 
-- 발음 (미국식 IPA) · /kənˈsiːd/
+- 발음 (미국식 IPA) · /kənˈsid/
 - 뜻 · 상대 주장의 일부가 맞다고 인정하다
 - 예문 · I'd concede the schedule cost.
 - 번역 · 일정 비용은 인정하겠습니다.
 
 ### reasonable
 
-- 발음 (미국식 IPA) · /ˈriː.zən.ə.bəl/
+- 발음 (미국식 IPA) · /ˈɹi.zən.ə.bəl/
 - 뜻 · 납득할 만한, 합리적인
 - 예문 · Reasonable people can land differently.
 - 번역 · 합리적인 사람도 다르게 판단할 수 있습니다.
@@ -164,7 +164,7 @@ A는 Priya, B는 Marcus입니다. 학군의 등교 시간을 8시 30분으로 �
 
 ### field time
 
-- 발음 (미국식 IPA) · /ˈfiːld ˌtaɪm/
+- 발음 (미국식 IPA) · /ˈfild ˌtaɪm/
 - 뜻 · 운동장에서 훈련하거나 경기하는 시간
 - 예문 · I weigh the health evidence more heavily than the field time.
 - 번역 · 저는 운동장 시간보다 건강 근거에 더 무게를 둡니다.

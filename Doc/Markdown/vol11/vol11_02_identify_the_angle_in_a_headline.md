@@ -80,7 +80,7 @@ A는 Hana, B는 Owen입니다. 두 사람은 지역 식료품점이 3년 만에 
 
 ### frame
 
-- 발음 (미국식 IPA) · /freɪm/
+- 발음 (미국식 IPA) · /fɹeɪm/
 - 뜻 · 사건을 어떤 구도로 보여 줄지 정하는 틀
 - 예문 · Same facts, different frame.
 - 번역 · 같은 사실, 다른 구도입니다.
@@ -94,7 +94,7 @@ A는 Hana, B는 Owen입니다. 두 사람은 지역 식료품점이 3년 만에 
 
 ### cut losses
 
-- 발음 (미국식 IPA) · /ˌkʌt ˈlɔː.sɪz/
+- 발음 (미국식 IPA) · /ˌkʌt ˈlɔ.sɪz/
 - 뜻 · 더 큰 손실을 피하려고 손해를 감수하고 정리하다
 - 예문 · The business paper says the grocer cut its losses.
 - 번역 · 경제지는 식료품점이 손실을 줄였다고 합니다.
@@ -108,14 +108,14 @@ A는 Hana, B는 Owen입니다. 두 사람은 지역 식료품점이 3년 만에 
 
 ### leave out
 
-- 발음 (미국식 IPA) · /ˌliːv ˈaʊt/
+- 발음 (미국식 IPA) · /ˌliv ˈaʊt/
 - 뜻 · 빼다, 언급하지 않다
 - 예문 · The business piece leaves out the forty jobs.
 - 번역 · 경제지 기사는 일자리 40개를 빼고 있습니다.
 
 ### narrow
 
-- 발음 (미국식 IPA) · /ˈner.oʊ/
+- 발음 (미국식 IPA) · /ˈneɹ.oʊ/
 - 뜻 · 범위가 좁은, 제한적인
 - 예문 · Both are accurate in a narrow sense.
 - 번역 · 둘 다 좁은 의미에서는 정확합니다.
@@ -129,7 +129,7 @@ A는 Hana, B는 Owen입니다. 두 사람은 지역 식료품점이 3년 만에 
 
 ### stretch
 
-- 발음 (미국식 IPA) · /stretʃ/
+- 발음 (미국식 IPA) · /stɹetʃ/
 - 뜻 · 근거에 비해 지나친 해석, 비약
 - 예문 · It's a stretch to read it as a promise.
 - 번역 · 그걸 약속으로 읽는 것은 비약입니다.
@@ -150,28 +150,28 @@ A는 Hana, B는 Owen입니다. 두 사람은 지역 식료품점이 3년 만에 
 
 ### read into
 
-- 발음 (미국식 IPA) · /ˌriːd ˈɪn.tuː/
+- 발음 (미국식 IPA) · /ˌɹid ˈɪn.tu/
 - 뜻 · 없는 의미까지 끌어내어 해석하다
 - 예문 · Don't read too much into one word.
 - 번역 · 단어 하나에 너무 많은 의미를 담지 마세요.
 
 ### lease
 
-- 발음 (미국식 IPA) · /liːs/
+- 발음 (미국식 IPA) · /lis/
 - 뜻 · 건물이나 땅을 빌리는 계약
 - 예문 · The article is mostly about the lease ending.
 - 번역 · 기사는 대부분 임대 계약 종료에 관한 내용입니다.
 
 ### context
 
-- 발음 (미국식 IPA) · /ˈkɑːn.tekst/
+- 발음 (미국식 IPA) · /ˈkɑn.tekst/
 - 뜻 · 판단에 필요한 앞뒤 상황
 - 예문 · The headline makes sense only with the context.
 - 번역 · 그 제목은 앞뒤 상황을 알아야 이해됩니다.
 
 ## 발음 포인트
 
-`Although both are accurate in a narrow sense, each one tells you what to feel.`은 양보절과 주절을 쉼표에서 또렷이 나눕니다. `Although`는 /ɔːlˈðoʊ/로 시작해 약간 길게, `both are`는 `BO-thər`처럼 붙여 말합니다. 강조는 `BOTH`, `ACcurate`, `NARrow`에 두고 잠깐 멈춘 뒤, `EACH one TELLS you what to FEEL`에서 `EACH`와 `FEEL`을 살립니다. 제목을 비교할 때는 `ABANdons`와 `CUTS losses`를 서로 맞세우듯 강조하면 두 관점의 대비가 분명해집니다.
+`Although both are accurate in a narrow sense, each one tells you what to feel.`은 양보절과 주절을 쉼표에서 또렷이 나눕니다. `Although`는 /ɔlˈðoʊ/로 시작해 약간 길게, `both are`는 `BO-thər`처럼 붙여 말합니다. 강조는 `BOTH`, `ACcurate`, `NARrow`에 두고 잠깐 멈춘 뒤, `EACH one TELLS you what to FEEL`에서 `EACH`와 `FEEL`을 살립니다. 제목을 비교할 때는 `ABANdons`와 `CUTS losses`를 서로 맞세우듯 강조하면 두 관점의 대비가 분명해집니다.
 
 ## 응용 대화
 

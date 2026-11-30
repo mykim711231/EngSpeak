@@ -54,6 +54,11 @@ B는 머리 모양은 유지하고 끝부분만 다듬고 싶습니다. A가 원
 - That's a little shorter than I want.
   - 제가 원하는 것보다 조금 짧아요.
 - Let's take off less.
+  - 조금만 잘라 주세요.
+- Please don't use the clippers on top.
+  - 윗부분은 바리캉 쓰지 말아 주세요.
+- I part my hair on the left.
+  - 저는 머리를 왼쪽으로 가르마를 타요.
   - 조금만 더 적게 잘라요.
 
 ## 문장 구조와 바꿔 말하기
@@ -67,14 +72,14 @@ B는 머리 모양은 유지하고 끝부분만 다듬고 싶습니다. A가 원
 
 ### trim
 
-- 발음 (미국식 IPA) · /trɪm/
+- 발음 (미국식 IPA) · /tɹɪm/
 - 뜻 · 길이나 모양을 크게 바꾸지 않고 끝을 다듬는 것
 - 예문 · Just a trim, please.
 - 번역 · 끝부분만 다듬어 주세요.
 
 ### take off
 
-- 발음 (미국식 IPA) · /teɪk ɔːf/
+- 발음 (미국식 IPA) · /teɪk ɔf/
 - 뜻 · 머리에서 일정한 길이만큼 잘라내다
 - 예문 · Let's take off less.
 - 번역 · 조금만 더 적게 잘라요.
@@ -95,14 +100,14 @@ B는 머리 모양은 유지하고 끝부분만 다듬고 싶습니다. A가 원
 
 ### top
 
-- 발음 (미국식 IPA) · /tɑːp/
+- 발음 (미국식 IPA) · /tɑp/
 - 뜻 · 머리의 윗부분
 - 예문 · Keep the top a little longer, please.
 - 번역 · 윗부분은 조금 더 길게 남겨 주세요.
 
 ### longer
 
-- 발음 (미국식 IPA) · /ˈlɑːŋ.ɡɚ/
+- 발음 (미국식 IPA) · /ˈlɑŋ.ɡɚ/
 - 뜻 · 길이가 더 긴
 - 예문 · Keep the top a little longer, please.
 - 번역 · 윗부분은 조금 더 길게 남겨 주세요.
@@ -123,24 +128,52 @@ B는 머리 모양은 유지하고 끝부분만 다듬고 싶습니다. A가 원
 
 ### front
 
-- 발음 (미국식 IPA) · /frʌnt/
+- 발음 (미국식 IPA) · /fɹʌnt/
 - 뜻 · 얼굴 앞쪽 부분
 - 예문 · Please leave the front a little longer.
 - 번역 · 앞쪽은 조금 더 길게 남겨 주세요.
 
 ### shorter
 
-- 발음 (미국식 IPA) · /ˈʃɔːr.t̬ɚ/
+- 발음 (미국식 IPA) · /ˈʃɔɹ.t̬ɚ/
 - 뜻 · 길이가 더 짧은
 - 예문 · That's a little shorter than I want.
 - 번역 · 제가 원하는 것보다 조금 짧아요.
 
 ### take off less
 
-- 발음 (미국식 IPA) · /teɪk ɔːf les/
+- 발음 (미국식 IPA) · /teɪk ɔf les/
 - 뜻 · 잘라내는 양을 줄이다
 - 예문 · Let's take off less.
 - 번역 · 조금만 더 적게 잘라요.
+
+### bangs
+
+- 발음 (미국식 IPA) · /bæŋz/
+- 뜻 · 이마를 덮는 앞머리
+- 예문 · Could you also trim my bangs?
+- 번역 · 앞머리도 다듬어 주실래요?
+
+### ends
+
+- 발음 (미국식 IPA) · /endz/
+- 뜻 · 머리카락의 끝부분
+- 예문 · Sure, just a little off the ends.
+- 번역 · 네, 끝부분만 조금 다듬을게요.
+
+### clippers
+
+- 발음 (미국식 IPA) · /ˈklɪp.ɚz/
+- 뜻 · 머리를 짧게 미는 바리캉
+- 예문 · Please don't use the clippers on top.
+- 번역 · 윗부분은 바리캉 쓰지 말아 주세요.
+
+### part
+
+- 발음 (미국식 IPA) · /pɑɹt/
+- 뜻 · 머리를 가르마로 나누어 타다
+- 예문 · I part my hair on the left.
+- 번역 · 저는 머리를 왼쪽으로 가르마를 타요.
 
 ## 발음 포인트
 
@@ -160,6 +193,10 @@ A가 머리 길이를 손가락으로 보여 줍니다. B는 머리를 묶을 �
   - 감사합니다. 앞쪽도 조금 더 길게 남겨 주세요.
 - **A** Sure. I'll leave it about here.
   - 네. 이쯤까지 남겨 둘게요.
+- **B** Could you also trim my bangs?
+  - 앞머리도 다듬어 주실래요?
+- **A** Sure, just a little off the ends.
+  - 네, 끝부분만 조금 다듬을게요.
 - **B** That looks good.
   - 그 정도면 좋아요.
 

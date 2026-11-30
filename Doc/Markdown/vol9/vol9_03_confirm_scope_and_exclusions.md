@@ -57,6 +57,8 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
   - 3월 15일까지 제품 데이터 피드가 필요합니다.
 - Please put those assumptions in writing.
   - 그 가정들을 서면으로 정리해 주세요.
+- We need the store Wi-Fi upgrade finished before testing.
+  - 테스트 전에 매장 와이파이 업그레이드가 끝나야 합니다.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -78,14 +80,14 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
 
 ### included
 
-- 발음 (미국식 IPA) · /ɪnˈkluː.dɪd/
+- 발음 (미국식 IPA) · /ɪnˈklu.dɪd/
 - 뜻 · 범위에 포함된
 - 예문 · Included: the customer app and repeat ordering.
 - 번역 · 포함 항목은 고객 앱과 재주문입니다.
 
 ### exclude
 
-- 발음 (미국식 IPA) · /ɪkˈskluːd/
+- 발음 (미국식 IPA) · /ɪkˈsklud/
 - 뜻 · 범위에서 빼다
 - 예문 · Kiosks are excluded from this phase.
 - 번역 · 키오스크는 이번 단계에서 제외됩니다.
@@ -99,7 +101,7 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
 
 ### change order
 
-- 발음 (미국식 IPA) · /ˈtʃeɪndʒ ˌɔːr.dɚ/
+- 발음 (미국식 IPA) · /ˈtʃeɪndʒ ˌɔɹ.dɚ/
 - 뜻 · 범위나 조건이 바뀔 때 추가로 맺는 계약
 - 예문 · That would be a change order.
 - 번역 · 그러면 변경 주문이 됩니다.
@@ -127,21 +129,21 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
 
 ### data feed
 
-- 발음 (미국식 IPA) · /ˈdeɪ.t̬ə fiːd/
+- 발음 (미국식 IPA) · /ˈdeɪ.t̬ə fid/
 - 뜻 · 시스템으로 정기적으로 전달되는 데이터
 - 예문 · We need your product data feed by March 15.
 - 번역 · 3월 15일까지 제품 데이터 피드가 필요합니다.
 
 ### upgrade
 
-- 발음 (미국식 IPA) · /ˈʌp.ɡreɪd/
+- 발음 (미국식 IPA) · /ˈʌp.ɡɹeɪd/
 - 뜻 · 시설이나 장비를 더 나은 상태로 바꾸는 일
 - 예문 · The store Wi-Fi upgrade must finish before testing.
 - 번역 · 매장 와이파이 업그레이드는 테스트 전에 끝나야 합니다.
 
 ### in writing
 
-- 발음 (미국식 IPA) · /ɪn ˈraɪ.t̬ɪŋ/
+- 발음 (미국식 IPA) · /ɪn ˈɹaɪ.t̬ɪŋ/
 - 뜻 · 말이 아니라 문서로
 - 예문 · Please put those assumptions in writing.
 - 번역 · 그 가정들을 서면으로 정리해 주세요.
@@ -159,6 +161,20 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
 - 뜻 · 프로젝트에서 고객에게 넘기는 결과물
 - 예문 · The tablet view is a deliverable for this phase.
 - 번역 · 태블릿 화면은 이번 단계의 납품물입니다.
+
+### notification
+
+- 발음 (미국식 IPA) · /ˌnoʊ.t̬ə.fəˈkeɪ.ʃən/
+- 뜻 · 주문 상태 같은 정보를 알려 주는 메시지
+- 예문 · Included: the customer app, repeat ordering, the store tablet view, and order notifications.
+- 번역 · 포함 항목은 고객 앱, 재주문, 매장 태블릿 화면, 주문 알림입니다.
+
+### loyalty
+
+- 발음 (미국식 IPA) · /ˈlɔɪ.əl.t̬i/
+- 뜻 · 단골 고객에게 혜택을 주는 충성도 프로그램
+- 예문 · What would the loyalty change order cover?
+- 번역 · 로열티 변경 주문에는 무엇이 포함되나요?
 
 ## 발음 포인트
 

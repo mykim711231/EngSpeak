@@ -55,6 +55,10 @@ A는 Jisoo, B는 Ethan입니다. Ethan이 집을 세 군데 보고 세 번째 �
   - 기능 두 개를 줄이고 핵심 흐름에 집중했어.
 - So the early scope decision saved the launch.
   - 그럼 이른 범위 결정이 출시를 살린 거네.
+- It's closer to work, and the landlord seemed reliable.
+  - 회사에서 가깝고, 집주인도 믿을 만해 보였어.
+- The extra rent is worth it because I save an hour a day.
+  - 하루에 한 시간을 아끼니까 추가 월세가 아깝지 않아.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -83,7 +87,7 @@ A는 Jisoo, B는 Ethan입니다. Ethan이 집을 세 군데 보고 세 번째 �
 
 ### commute
 
-- 발음 (미국식 IPA) · /kəˈmjuːt/
+- 발음 (미국식 IPA) · /kəˈmjut/
 - 뜻 · 출퇴근
 - 예문 · The commute was the deciding factor.
 - 번역 · 결정적인 건 출퇴근이었어.
@@ -97,21 +101,21 @@ A는 Jisoo, B는 Ethan입니다. Ethan이 집을 세 군데 보고 세 번째 �
 
 ### reliable
 
-- 발음 (미국식 IPA) · /rɪˈlaɪ.ə.bəl/
+- 발음 (미국식 IPA) · /ɹɪˈlaɪ.ə.bəl/
 - 뜻 · 믿을 만한
 - 예문 · The landlord seemed reliable.
 - 번역 · 집주인도 믿을 만해 보였어.
 
 ### landlord
 
-- 발음 (미국식 IPA) · /ˈlænd.lɔːrd/
+- 발음 (미국식 IPA) · /ˈlænd.lɔɹd/
 - 뜻 · 집주인
 - 예문 · The landlord seemed reliable.
 - 번역 · 집주인도 믿을 만해 보였어.
 
 ### rent
 
-- 발음 (미국식 IPA) · /rent/
+- 발음 (미국식 IPA) · /ɹent/
 - 뜻 · 월세, 임대료
 - 예문 · The extra rent is worth it.
 - 번역 · 추가 월세가 아깝지 않아.
@@ -125,28 +129,28 @@ A는 Jisoo, B는 Ethan입니다. Ethan이 집을 세 군데 보고 세 번째 �
 
 ### short-handed
 
-- 발음 (미국식 IPA) · /ˌʃɔːrt ˈhæn.dɪd/
+- 발음 (미국식 IPA) · /ˌʃɔɹt ˈhæn.dɪd/
 - 뜻 · 인력이 부족한
 - 예문 · The team was short-handed.
 - 번역 · 팀은 인력이 부족했어.
 
 ### feature
 
-- 발음 (미국식 IPA) · /ˈfiː.tʃɚ/
+- 발음 (미국식 IPA) · /ˈfi.tʃɚ/
 - 뜻 · 제품의 기능
 - 예문 · We cut two features.
 - 번역 · 기능 두 개를 줄였어.
 
 ### protect
 
-- 발음 (미국식 IPA) · /prəˈtekt/
+- 발음 (미국식 IPA) · /pɹəˈtekt/
 - 뜻 · 지키다, 보호하다
 - 예문 · We protected the launch by cutting scope early.
 - 번역 · 범위를 일찍 줄여 출시를 지켰어.
 
 ### launch
 
-- 발음 (미국식 IPA) · /lɔːntʃ/
+- 발음 (미국식 IPA) · /lɔntʃ/
 - 뜻 · 출시
 - 예문 · The early scope decision saved the launch.
 - 번역 · 이른 범위 결정이 출시를 살렸어.
@@ -157,6 +161,20 @@ A는 Jisoo, B는 Ethan입니다. Ethan이 집을 세 군데 보고 세 번째 �
 - 뜻 · 고객사, 의뢰인
 - 예문 · The client wanted the launch moved up.
 - 번역 · 고객사가 출시를 앞당기길 원했어.
+
+### work out
+
+- 발음 (미국식 IPA) · /ˌwɝk ˈaʊt/
+- 뜻 · 잘 풀리다, 성사되다
+- 예문 · The first two didn't work out.
+- 번역 · 처음 두 곳은 잘 안 됐어.
+
+### save
+
+- 발음 (미국식 IPA) · /seɪv/
+- 뜻 · 시간이나 돈을 아끼다, 절약하다
+- 예문 · I save an hour a day.
+- 번역 · 하루에 한 시간을 아껴.
 
 ## 발음 포인트
 

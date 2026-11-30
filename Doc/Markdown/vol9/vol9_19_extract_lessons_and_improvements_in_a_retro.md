@@ -57,6 +57,8 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
   - 누구에게 먼저 연락해야 하는지 아무도 확실히 몰랐습니다.
 - Does that cover it?
   - 이 정도면 다 담겼나요?
+- An escalation matrix is being drafted by both of us, due July 10.
+  - 에스컬레이션 매트릭스는 두 사람이 함께 7월 10일까지 작성합니다.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -71,7 +73,7 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 
 ### retro
 
-- 발음 (미국식 IPA) · /ˈret̬.roʊ/
+- 발음 (미국식 IPA) · /ˈɹet̬.ɹoʊ/
 - 뜻 · 프로젝트가 끝난 뒤 함께 되돌아보는 회의
 - 예문 · Thanks for making time for the retro.
 - 번역 · 회고에 시간 내 주셔서 감사합니다.
@@ -85,7 +87,7 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 
 ### adoption
 
-- 발음 (미국식 IPA) · /əˈdɑːp.ʃən/
+- 발음 (미국식 IPA) · /əˈdɑp.ʃən/
 - 뜻 · 사용자가 새 서비스를 실제로 쓰기 시작한 정도
 - 예문 · Adoption came in above target.
 - 번역 · 도입률은 목표를 넘었습니다.
@@ -99,21 +101,21 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 
 ### argue
 
-- 발음 (미국식 IPA) · /ˈɑːr.ɡjuː/
+- 발음 (미국식 IPA) · /ˈɑɹ.ɡju/
 - 뜻 · 서로 다른 주장을 두고 다투다
 - 예문 · We spent too long arguing about acceptance criteria.
 - 번역 · 인수 기준을 두고 논쟁하는 데 너무 오래 걸렸습니다.
 
 ### matrix
 
-- 발음 (미국식 IPA) · /ˈmeɪ.trɪks/
+- 발음 (미국식 IPA) · /ˈmeɪ.tɹɪks/
 - 뜻 · 상황별 담당과 절차를 표로 정리한 것
 - 예문 · An escalation matrix is being drafted.
 - 번역 · 에스컬레이션 매트릭스가 작성되고 있습니다.
 
 ### draft
 
-- 발음 (미국식 IPA) · /dræft/
+- 발음 (미국식 IPA) · /dɹæft/
 - 뜻 · 초안을 작성하다
 - 예문 · The matrix is being drafted by both teams.
 - 번역 · 매트릭스는 양쪽 팀이 함께 초안을 작성하고 있습니다.
@@ -134,7 +136,7 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 
 ### improvement
 
-- 발음 (미국식 IPA) · /ɪmˈpruːv.mənt/
+- 발음 (미국식 IPA) · /ɪmˈpɹuv.mənt/
 - 뜻 · 더 나아지게 만드는 변화
 - 예문 · We have three improvements.
 - 번역 · 개선 항목이 세 가지입니다.
@@ -148,17 +150,31 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 
 ### fair
 
-- 발음 (미국식 IPA) · /fer/
+- 발음 (미국식 IPA) · /feɹ/
 - 뜻 · 타당하고 공정한
 - 예문 · Is that fair?
 - 번역 · 그렇게 보시나요?
 
 ### review
 
-- 발음 (미국식 IPA) · /rɪˈvjuː/
+- 발음 (미국식 IPA) · /ɹɪˈvju/
 - 뜻 · 진행 상황을 다시 살펴보는 것
 - 예문 · We'll review progress in August.
 - 번역 · 8월에 진행 상황을 검토하겠습니다.
+
+### out of date
+
+- 발음 (미국식 IPA) · /ˌaʊt əv ˈdeɪt/
+- 뜻 · 최신이 아니어서 더 이상 맞지 않는
+- 예문 · Two contacts on our alert list were out of date.
+- 번역 · 알림 연락처 두 개가 오래된 정보였습니다.
+
+### joint review
+
+- 발음 (미국식 IPA) · /ˌdʒɔɪnt ɹɪˈvju/
+- 뜻 · 양쪽이 함께 진행하는 검토
+- 예문 · Should we also do a joint review after any future incident?
+- 번역 · 앞으로 장애가 생기면 공동 검토도 해야 할까요?
 
 ## 발음 포인트
 

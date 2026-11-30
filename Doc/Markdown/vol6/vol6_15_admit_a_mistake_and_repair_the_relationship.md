@@ -80,7 +80,7 @@ A는 B의 이사를 돕기로 했던 친구이고, B는 전날 밤에 약속이 
 
 ### apology
 
-- 발음 (미국식 IPA) · /əˈpɑː.lə.dʒi/
+- 발음 (미국식 IPA) · /əˈpɑ.lə.dʒi/
 - 뜻 · 잘못을 인정하며 하는 사과
 - 예문 · I owe you a real apology.
 - 번역 · 진심으로 사과해야 해.
@@ -94,14 +94,14 @@ A는 B의 이사를 돕기로 했던 친구이고, B는 전날 밤에 약속이 
 
 ### bad spot
 
-- 발음 (미국식 IPA) · /ˌbæd ˈspɑːt/
+- 발음 (미국식 IPA) · /ˌbæd ˈspɑt/
 - 뜻 · 곤란하고 불편한 처지
 - 예문 · That left you in a bad spot.
 - 번역 · 너를 곤란하게 만들었어.
 
 ### scramble
 
-- 발음 (미국식 IPA) · /ˈskræm.bəl/
+- 발음 (미국식 IPA) · /ˈskɹæm.bəl/
 - 뜻 · 급하게 서둘러 무언가를 찾다
 - 예문 · I had to scramble to find movers.
 - 번역 · 급하게 이삿짐센터를 알아봐야 했어.
@@ -115,14 +115,14 @@ A는 B의 이사를 돕기로 했던 친구이고, B는 전날 밤에 약속이 
 
 ### wrong call
 
-- 발음 (미국식 IPA) · /ˌrɔːŋ ˈkɔːl/
+- 발음 (미국식 IPA) · /ˌɹɔŋ ˈkɔl/
 - 뜻 · 내린 판단이 틀린 것
 - 예문 · That was the wrong call.
 - 번역 · 그건 잘못된 판단이었어.
 
 ### count on
 
-- 발음 (미국식 IPA) · /ˈkaʊnt ɑːn/
+- 발음 (미국식 IPA) · /ˈkaʊnt ɑn/
 - 뜻 · 상대가 해 줄 것이라고 믿다
 - 예문 · You counted on me.
 - 번역 · 너는 나를 믿고 있었어.
@@ -136,7 +136,7 @@ A는 B의 이사를 돕기로 했던 친구이고, B는 전날 밤에 약속이 
 
 ### make excuses
 
-- 발음 (미국식 IPA) · /ˌmeɪk ɪkˈskjuː.sɪz/
+- 발음 (미국식 IPA) · /ˌmeɪk ɪkˈskju.sɪz/
 - 뜻 · 변명을 늘어놓다
 - 예문 · I appreciate you not making excuses.
 - 번역 · 변명하지 않아서 고마워.
@@ -150,14 +150,14 @@ A는 B의 이사를 돕기로 했던 친구이고, B는 전날 밤에 약속이 
 
 ### straight with
 
-- 발음 (미국식 IPA) · /ˈstreɪt wɪð/
+- 발음 (미국식 IPA) · /ˈstɹeɪt wɪð/
 - 뜻 · 숨기지 않고 솔직하게 대하는
 - 예문 · I need you to be straight with me next time.
 - 번역 · 다음부터는 나에게 솔직하게 말해 줘.
 
 ### make it right
 
-- 발음 (미국식 IPA) · /ˌmeɪk ɪt ˈraɪt/
+- 발음 (미국식 IPA) · /ˌmeɪk ɪt ˈɹaɪt/
 - 뜻 · 잘못을 바로잡고 만회하다
 - 예문 · What would help make this right?
 - 번역 · 어떻게 하면 만회할 수 있을까?

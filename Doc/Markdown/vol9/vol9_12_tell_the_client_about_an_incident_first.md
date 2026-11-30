@@ -57,6 +57,8 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
   - 어느 쪽이든 10시 45분에 전화드리겠습니다.
 - We're sending stores a manual workaround now.
   - 지금 매장에 수동 대체 절차를 보내고 있습니다.
+- The delay is only in the alert that tells staff an order is ready.
+  - 지연은 직원에게 주문 준비를 알리는 알림에만 있습니다.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -99,7 +101,7 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
 
 ### root cause
 
-- 발음 (미국식 IPA) · /ˈruːt kɔːz/
+- 발음 (미국식 IPA) · /ˈɹut kɔz/
 - 뜻 · 문제가 생긴 근본 원인
 - 예문 · We don't know the root cause yet.
 - 번역 · 근본 원인은 아직 모릅니다.
@@ -113,7 +115,7 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
 
 ### workaround
 
-- 발음 (미국식 IPA) · /ˈwɝːk.ə.raʊnd/
+- 발음 (미국식 IPA) · /ˈwɝk.ə.ɹaʊnd/
 - 뜻 · 정식 수정 전에 임시로 쓰는 우회 방법
 - 예문 · We're sending stores a manual workaround.
 - 번역 · 매장에 수동 대체 절차를 보내고 있습니다.
@@ -127,28 +129,28 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
 
 ### alert
 
-- 발음 (미국식 IPA) · /əˈlɝːt/
+- 발음 (미국식 IPA) · /əˈlɝt/
 - 뜻 · 직원에게 알려 주는 알림
 - 예문 · The alert tells staff an order is ready.
 - 번역 · 그 알림은 직원에게 주문이 준비됐다고 알려 줍니다.
 
 ### pilot store
 
-- 발음 (미국식 IPA) · /ˈpaɪ.lət stɔːr/
+- 발음 (미국식 IPA) · /ˈpaɪ.lət stɔɹ/
 - 뜻 · 정식 출시 전에 먼저 시험 운영하는 매장
 - 예문 · Five pilot stores are using the new system.
 - 번역 · 다섯 개 파일럿 매장이 새 시스템을 사용하고 있습니다.
 
 ### scheduled
 
-- 발음 (미국식 IPA) · /ˈskedʒ.uːld/
+- 발음 (미국식 IPA) · /ˈskedʒ.uld/
 - 뜻 · 시각이 정해진
 - 예문 · The next update is scheduled for 10:45.
 - 번역 · 다음 업데이트는 10시 45분으로 예정되어 있습니다.
 
 ### confirm
 
-- 발음 (미국식 IPA) · /kənˈfɝːm/
+- 발음 (미국식 IPA) · /kənˈfɝm/
 - 뜻 · 사실인지 확인하다
 - 예문 · Can you confirm the stores are still getting orders?
 - 번역 · 매장이 계속 주문을 받고 있는지 확인해 주시겠어요?
@@ -159,6 +161,20 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
 - 뜻 · 자동이 아니라 사람이 직접 하는
 - 예문 · We're sending a manual workaround.
 - 번역 · 수동 대체 절차를 보내고 있습니다.
+
+### status note
+
+- 발음 (미국식 IPA) · /ˈsteɪ.t̬əs noʊt/
+- 뜻 · 현재 상황을 알리는 짧은 안내문
+- 예문 · We can publish a short status note now.
+- 번역 · 지금 짧은 상태 안내를 올릴 수 있습니다.
+
+### draft
+
+- 발음 (미국식 IPA) · /dɹæft/
+- 뜻 · 게시하거나 보내기 전의 초안
+- 예문 · I'll send a draft in ten minutes.
+- 번역 · 10분 안에 초안을 보내겠습니다.
 
 ## 발음 포인트
 

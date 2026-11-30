@@ -87,7 +87,7 @@ A는 Priya(시연자), B는 Marcus(잠재 고객)입니다. Priya가 회계 팀�
 
 ### purchase order
 
-- 발음 (미국식 IPA) · /ˈpɝː.tʃəs ˌɔːr.dɚ/
+- 발음 (미국식 IPA) · /ˈpɝ.tʃəs ˌɔɹ.dɚ/
 - 뜻 · 구매 전에 발행하는 주문서
 - 예문 · The system looks for the PO and the receipt.
 - 번역 · 시스템이 발주서와 영수증을 찾습니다.
@@ -108,7 +108,7 @@ A는 Priya(시연자), B는 Marcus(잠재 고객)입니다. Priya가 회계 팀�
 
 ### duplicate
 
-- 발음 (미국식 IPA) · /ˈduː.plɪ.kət/
+- 발음 (미국식 IPA) · /ˈdu.plɪ.kət/
 - 뜻 · 같은 청구나 항목이 중복된 것
 - 예문 · We caught three percent more duplicates.
 - 번역 · 중복 청구를 3퍼센트 더 잡았습니다.
@@ -136,7 +136,7 @@ A는 Priya(시연자), B는 Marcus(잠재 고객)입니다. Priya가 회계 팀�
 
 ### configuration
 
-- 발음 (미국식 IPA) · /kənˌfɪɡ.jəˈreɪ.ʃən/
+- 발음 (미국식 IPA) · /kənˌfɪɡ.jəˈɹeɪ.ʃən/
 - 뜻 · 시스템을 업무에 맞게 설정하는 일
 - 예문 · The rest is configuration, not value.
 - 번역 · 나머지는 설정이지 가치가 아닙니다.
@@ -150,14 +150,35 @@ A는 Priya(시연자), B는 Marcus(잠재 고객)입니다. Priya가 회계 팀�
 
 ### stop there
 
-- 발음 (미국식 IPA) · /ˌstɑːp ˈðer/
+- 발음 (미국식 IPA) · /ˌstɑp ˈðeɹ/
 - 뜻 · 더 설명하지 않고 그 지점에서 멈추다
 - 예문 · I'll stop there.
 - 번역 · 여기서 멈추겠습니다.
 
+### bottleneck
+
+- 발음 (미국식 IPA) · /ˈbɑt.əl.nek/
+- 뜻 · 일의 흐름을 막는 병목
+- 예문 · The upload is the bottleneck.
+- 번역 · 업로드가 병목입니다.
+
+### throughput
+
+- 발음 (미국식 IPA) · /ˈθɹu.pʊt/
+- 뜻 · 일정 시간에 처리하는 업무량
+- 예문 · Throughput doubled after the change.
+- 번역 · 변경 뒤 처리량이 두 배가 되었습니다.
+
+### time saving
+
+- 발음 (미국식 IPA) · /ˈtaɪm ˌseɪ.vɪŋ/
+- 뜻 · 시간을 아껴 주는 효과
+- 예문 · The time saving held at thirty-eight hours.
+- 번역 · 시간 절약은 38시간으로 유지됐습니다.
+
 ## 발음 포인트
 
-`That's about forty hours a month for a three-person team.`은 `That's about`을 `THA-tsuh-bout`, `forty hours`를 `FOR-dee-au-ers`처럼 붙여 말합니다. `forty` /ˈfɔːr.t̬i/와 `fourteen` /ˌfɔːrˈtiːn/을 혼동하지 않도록, `forty`는 앞에 강세를 두고 끝을 짧게 내립니다. `three-person`은 `THREE-per-sun`, `a month`는 `uh-MUNTH`로 이어 말하세요. 강조는 `FORty`, `HOURS`, `THREE-person`에 두면 절약 규모와 팀 크기가 분명해집니다. `about forty seconds`는 `uh-BOUT-FOR-dee-SEC-unds`로, `seconds`를 살짝 내려 끝냅니다. 먼저 `That's about forty hours / a month / for a three-person team`으로 끊어 말한 뒤, 숫자를 또렷하게 살려 다시 말해 봅니다.
+`That's about forty hours a month for a three-person team.`은 `That's about`을 `THA-tsuh-bout`, `forty hours`를 `FOR-dee-au-ers`처럼 붙여 말합니다. `forty` /ˈfɔr.t̬i/와 `fourteen` /ˌfɔrˈtin/을 혼동하지 않도록, `forty`는 앞에 강세를 두고 끝을 짧게 내립니다. `three-person`은 `THREE-per-sun`, `a month`는 `uh-MUNTH`로 이어 말하세요. 강조는 `FORty`, `HOURS`, `THREE-person`에 두면 절약 규모와 팀 크기가 분명해집니다. `about forty seconds`는 `uh-BOUT-FOR-dee-SEC-unds`로, `seconds`를 살짝 내려 끝냅니다. 먼저 `That's about forty hours / a month / for a three-person team`으로 끊어 말한 뒤, 숫자를 또렷하게 살려 다시 말해 봅니다.
 
 ## 응용 대화
 

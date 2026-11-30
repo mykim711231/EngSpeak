@@ -80,21 +80,21 @@ A는 Hana, B는 Daniel입니다. 두 사람은 지역 배송 회사의 운영 �
 
 ### sequence
 
-- 발음 (미국식 IPA) · /ˈsiː.kwəns/
+- 발음 (미국식 IPA) · /ˈsi.kwəns/
 - 뜻 · 질문을 늘어놓는 순서
 - 예문 · The sequence matters because trust comes before pressure.
 - 번역 · 신뢰가 압박보다 먼저 오므로 순서가 중요합니다.
 
 ### consent
 
-- 발음 (미국식 IPA) · /kənˈsent/
+- 발음 (미국식 IPA) · /ˈkɑn.sent/
 - 뜻 · 녹음이나 인용을 해도 된다는 동의
 - 예문 · I'd like to confirm your consent to record.
 - 번역 · 녹음에 동의하시는지 확인하고 싶습니다.
 
 ### warm-up
 
-- 발음 (미국식 IPA) · /ˈwɔːrm.ʌp/
+- 발음 (미국식 IPA) · /ˈwɔɹm.ʌp/
 - 뜻 · 본론 전에 분위기를 푸는 도입 질문
 - 예문 · The warm-up should feel like a conversation, not a test.
 - 번역 · 도입 질문은 시험이 아니라 대화처럼 느껴져야 합니다.
@@ -108,7 +108,7 @@ A는 Hana, B는 Daniel입니다. 두 사람은 지역 배송 회사의 운영 �
 
 ### rollout
 
-- 발음 (미국식 IPA) · /ˈroʊl.aʊt/
+- 발음 (미국식 IPA) · /ˈɹoʊl.aʊt/
 - 뜻 · 새 제도나 시스템을 도입해 펼치는 일
 - 예문 · Then we move to the rollout and how it was explained.
 - 번역 · 그다음 도입 과정과 그것이 어떻게 설명됐는지로 넘어갑니다.
@@ -122,14 +122,14 @@ A는 Hana, B는 Daniel입니다. 두 사람은 지역 배송 회사의 운영 �
 
 ### rapport
 
-- 발음 (미국식 IPA) · /ræˈpɔːr/
+- 발음 (미국식 IPA) · /ɹæˈpɔɹ/
 - 뜻 · 서로 편하게 느끼는 신뢰 관계
 - 예문 · Ten minutes of background builds rapport before the hard part.
 - 번역 · 10분의 배경 질문이 어려운 부분 전에 신뢰를 쌓습니다.
 
 ### framing
 
-- 발음 (미국식 IPA) · /ˈfreɪ.mɪŋ/
+- 발음 (미국식 IPA) · /ˈfɹeɪ.mɪŋ/
 - 뜻 · 질문을 어떤 맥락과 표현으로 던지는지
 - 예문 · Framing is what makes a hard question fair.
 - 번역 · 어려운 질문을 공정하게 만드는 것은 질문 방식입니다.
@@ -154,6 +154,27 @@ A는 Hana, B는 Daniel입니다. 두 사람은 지역 배송 회사의 운영 �
 - 뜻 · 결과에 책임이 있는
 - 예문 · She's accountable for the numbers, so she'll hear it as a judgment.
 - 번역 · 그녀가 수치에 책임이 있어서 그 질문을 평가로 들을 수 있습니다.
+
+### boundary
+
+- 발음 (미국식 IPA) · /ˈbaʊn.dɚ.i/
+- 뜻 · 인터뷰에서 다뤄도 되는 범위의 한계
+- 예문 · She set a clear boundary before the interview.
+- 번역 · 그녀는 인터뷰 전에 분명한 경계를 정했습니다.
+
+### layoff
+
+- 발음 (미국식 IPA) · /ˈleɪ.ɔf/
+- 뜻 · 인원 감축으로 일자리를 잃게 하는 일
+- 예문 · She agreed to discuss the layoffs at the end.
+- 번역 · 그녀는 정리해고 문제를 마지막에 다루기로 했습니다.
+
+### off-limits
+
+- 발음 (미국식 IPA) · /ˌɔf ˈlɪm.ɪts/
+- 뜻 · 서로 다루지 않기로 정한
+- 예문 · Individual names are off-limits.
+- 번역 · 개별 이름은 다루지 않기로 했습니다.
 
 ## 발음 포인트
 

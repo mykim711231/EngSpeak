@@ -73,14 +73,14 @@ A는 매니저 Maya이고 B는 직원 Jisoo입니다. Maya가 발표를 칭찬�
 
 ### praise
 
-- 발음 (미국식 IPA) · /preɪz/
+- 발음 (미국식 IPA) · /pɹeɪz/
 - 뜻 · 잘한 점에 대한 칭찬
 - 예문 · The client had high praise for your presentation.
 - 번역 · 고객이 발표를 아주 좋게 평가했어요.
 
 ### improvement
 
-- 발음 (미국식 IPA) · /ɪmˈpruːv.mənt/
+- 발음 (미국식 IPA) · /ɪmˈpɹuv.mənt/
 - 뜻 · 더 나아지게 고칠 점
 - 예문 · One improvement point is the slide text.
 - 번역 · 개선할 점 하나는 슬라이드 글자예요.
@@ -115,7 +115,7 @@ A는 매니저 Maya이고 B는 직원 Jisoo입니다. Maya가 발표를 칭찬�
 
 ### revised
 
-- 발음 (미국식 IPA) · /rɪˈvaɪzd/
+- 발음 (미국식 IPA) · /ɹɪˈvaɪzd/
 - 뜻 · 고치고 다듬은
 - 예문 · Send me the revised deck.
 - 번역 · 수정한 자료를 보내 주세요.
@@ -136,14 +136,14 @@ A는 매니저 Maya이고 B는 직원 Jisoo입니다. Maya가 발표를 칭찬�
 
 ### directly
 
-- 발음 (미국식 IPA) · /dəˈrekt.li/
+- 발음 (미국식 IPA) · /dəˈɹekt.li/
 - 뜻 · 돌려 말하지 않고 바로
 - 예문 · Thanks for telling me directly.
 - 번역 · 직접 말씀해 주셔서 감사합니다.
 
 ### take into account
 
-- 발음 (미국식 IPA) · /ˌteɪk ˈɪn.tuː əˈkaʊnt/
+- 발음 (미국식 IPA) · /ˌteɪk ˈɪn.tu əˈkaʊnt/
 - 뜻 · 의견을 고려해 다음에 반영하다
 - 예문 · I'll take that into account.
 - 번역 · 그 점을 고려할게요.
@@ -154,6 +154,27 @@ A는 매니저 Maya이고 B는 직원 Jisoo입니다. Maya가 발표를 칭찬�
 - 뜻 · 다음에 같은 일을 할 때
 - 예문 · I'll use fewer words next time.
 - 번역 · 다음에는 글자를 줄일게요.
+
+### constructive
+
+- 발음 (미국식 IPA) · /kənˈstɹʌk.tɪv/
+- 뜻 · 개선에 도움이 되는
+- 예문 · I got some constructive feedback.
+- 번역 · 건설적인 피드백을 받았어요.
+
+### takeaway
+
+- 발음 (미국식 IPA) · /ˈteɪk.ə.weɪ/
+- 뜻 · 기억해야 할 핵심 요점
+- 예문 · The main takeaway is to simplify.
+- 번역 · 핵심 요점은 단순화하라는 거예요.
+
+### follow-up
+
+- 발음 (미국식 IPA) · /ˈfɑ.loʊ.ʌp/
+- 뜻 · 앞선 대화나 일에 이어서 하는 후속 조치
+- 예문 · We'll have a follow-up next week.
+- 번역 · 다음 주에 후속 논의를 할 거예요.
 
 ## 발음 포인트
 

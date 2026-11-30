@@ -57,6 +57,8 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 작년 여름 부산 콘서트에 갔�
   - 우리가 아직 준비 중일 때 그가 일찍 들어왔어.
 - Did he have any idea?
   - 전혀 눈치 못 챘어?
+- So he didn't see anything?
+  - 그럼 아빠는 아무것도 못 봤어?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -71,7 +73,7 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 작년 여름 부산 콘서트에 갔�
 
 ### wallet
 
-- 발음 (미국식 IPA) · /ˈwɑː.lɪt/
+- 발음 (미국식 IPA) · /ˈwɑ.lɪt/
 - 뜻 · 지갑
 - 예문 · I'd left my wallet in the taxi.
 - 번역 · 택시에 지갑을 두고 내렸어.
@@ -92,14 +94,14 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 작년 여름 부산 콘서트에 갔�
 
 ### realize
 
-- 발음 (미국식 IPA) · /ˈriː.ə.laɪz/
+- 발음 (미국식 IPA) · /ˈɹi.ə.laɪz/
 - 뜻 · 깨닫다, 알아차리다
 - 예문 · Then I realized I'd left my wallet.
 - 번역 · 그때 지갑을 두고 왔다는 걸 알았어.
 
 ### driver
 
-- 발음 (미국식 IPA) · /ˈdraɪ.vɚ/
+- 발음 (미국식 IPA) · /ˈdɹaɪ.vɚ/
 - 뜻 · 운전기사
 - 예문 · The driver actually drove back.
 - 번역 · 기사님이 실제로 다시 와 줬어.
@@ -113,7 +115,7 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 작년 여름 부산 콘서트에 갔�
 
 ### worth it
 
-- 발음 (미국식 IPA) · /ˈwɝːθ ɪt/
+- 발음 (미국식 IPA) · /ˈwɝθ ɪt/
 - 뜻 · 그만한 가치가 있는
 - 예문 · Was the concert worth it?
 - 번역 · 콘서트는 볼 만했어?
@@ -127,7 +129,7 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 작년 여름 부산 콘서트에 갔�
 
 ### surprise party
 
-- 발음 (미국식 IPA) · /sɚˈpraɪz ˌpɑːr.ti/
+- 발음 (미국식 IPA) · /sɚˈpɹaɪz ˌpɑɹ.ti/
 - 뜻 · 깜짝 파티
 - 예문 · We planned a surprise party for my dad.
 - 번역 · 아빠를 위한 깜짝 파티를 준비했어.
@@ -141,17 +143,38 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 작년 여름 부산 콘서트에 갔�
 
 ### grab
 
-- 발음 (미국식 IPA) · /ɡræb/
+- 발음 (미국식 IPA) · /ɡɹæb/
 - 뜻 · 붙잡다, 잡아끌다
 - 예문 · My sister grabbed him and took him for a walk.
 - 번역 · 언니가 아빠를 붙잡고 산책하러 갔어.
 
 ### completely
 
-- 발음 (미국식 IPA) · /kəmˈpliːt.li/
+- 발음 (미국식 IPA) · /kəmˈplit.li/
 - 뜻 · 완전히
 - 예문 · He was completely surprised.
 - 번역 · 완전히 놀라셨어.
+
+### at first
+
+- 발음 (미국식 IPA) · /ət ˈfɝst/
+- 뜻 · 처음에는
+- 예문 · At first, everything went fine.
+- 번역 · 처음엔 다 잘됐어.
+
+### concert
+
+- 발음 (미국식 IPA) · /ˈkɑn.sɝt/
+- 뜻 · 콘서트, 공연
+- 예문 · I went to Busan for a concert.
+- 번역 · 콘서트 보러 부산에 갔어.
+
+### just in time
+
+- 발음 (미국식 IPA) · /ˌdʒʌst ɪn ˈtaɪm/
+- 뜻 · 마침 제시간에
+- 예문 · I made it just in time.
+- 번역 · 결국 딱 맞춰 갔어.
 
 ## 발음 포인트
 

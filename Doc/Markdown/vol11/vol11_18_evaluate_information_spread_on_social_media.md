@@ -73,91 +73,91 @@ A는 Rina, B는 Joel입니다. 동네 온라인 모임의 운영진인 두 사�
 
 ### rumor
 
-- 발음 (미국식 IPA) · /ˈruː.mɚ/
+- 발음 (미국식 IPA) · /ˈɹu.mɚ/
 - 뜻 · 확인되지 않은 이야기
 - 예문 · That rumor spread through three groups.
 - 번역 · 그 소문이 세 그룹으로 퍼졌습니다.
 
 ### spread
 
-- 발음 (미국식 IPA) · /spred/
+- 발음 (미국식 IPA) · /spɹed/
 - 뜻 · 사람들 사이로 퍼지다
 - 예문 · The post spread in an hour.
 - 번역 · 그 게시물은 한 시간 만에 퍼졌습니다.
 
 ### platform
 
-- 발음 (미국식 IPA) · /ˈplæt.fɔːrm/
+- 발음 (미국식 IPA) · /ˈplæt.fɔɹm/
 - 뜻 · 소셜미디어 같은 온라인 서비스
 - 예문 · Partly the platform.
 - 번역 · 일부는 플랫폼 탓입니다.
 
 ### recommendation
 
-- 발음 (미국식 IPA) · /ˌrek.ə.menˈdeɪ.ʃən/
+- 발음 (미국식 IPA) · /ˌɹek.ə.menˈdeɪ.ʃən/
 - 뜻 · 다음에 볼 콘텐츠를 골라 주는 추천
 - 예문 · Recommendation systems push whatever gets reactions.
 - 번역 · 추천 시스템은 반응을 얻는 것을 밀어 올립니다.
 
 ### algorithm
 
-- 발음 (미국식 IPA) · /ˈæl.ɡə.rɪ.ðəm/
+- 발음 (미국식 IPA) · /ˈæl.ɡə.ɹɪ.ðəm/
 - 뜻 · 콘텐츠 노출을 정하는 계산 규칙
 - 예문 · We can't change the algorithm.
 - 번역 · 알고리즘은 바꿀 수 없습니다.
 
 ### reaction
 
-- 발음 (미국식 IPA) · /riˈæk.ʃən/
+- 발음 (미국식 IPA) · /ɹiˈæk.ʃən/
 - 뜻 · 좋아요나 댓글 같은 반응
 - 예문 · Systems push whatever gets reactions.
 - 번역 · 시스템은 반응을 얻는 것을 밀어 올립니다.
 
 ### source
 
-- 발음 (미국식 IPA) · /sɔːrs/
+- 발음 (미국식 IPA) · /sɔɹs/
 - 뜻 · 정보가 나온 곳
 - 예문 · People shared it before checking the source.
 - 번역 · 사람들이 출처를 확인하기 전에 공유했습니다.
 
 ### verify
 
-- 발음 (미국식 IPA) · /ˈver.ə.faɪ/
+- 발음 (미국식 IPA) · /ˈveɹ.ə.faɪ/
 - 뜻 · 사실인지 확인하다
 - 예문 · A quick verify step would slow things down.
 - 번역 · 빠른 확인 절차가 확산 속도를 늦출 것입니다.
 
 ### correction
 
-- 발음 (미국식 IPA) · /kəˈrek.ʃən/
+- 발음 (미국식 IPA) · /kəˈɹek.ʃən/
 - 뜻 · 잘못된 내용을 바로잡는 것
 - 예문 · Corrections spread more slowly than the original.
 - 번역 · 정정은 원래 게시물보다 느리게 퍼집니다.
 
 ### moderation
 
-- 발음 (미국식 IPA) · /ˌmɑː.dəˈreɪ.ʃən/
+- 발음 (미국식 IPA) · /ˌmɑ.dəˈɹeɪ.ʃən/
 - 뜻 · 게시물을 검토하고 관리하는 일
 - 예문 · Faster moderation costs volunteer time.
 - 번역 · 더 빠른 관리는 자원봉사자의 시간을 씁니다.
 
 ### safeguard
 
-- 발음 (미국식 IPA) · /ˈseɪf.ɡɑːrd/
+- 발음 (미국식 IPA) · /ˈseɪf.ɡɑɹd/
 - 뜻 · 피해를 막기 위한 보호 장치
 - 예문 · What safeguards can we add?
 - 번역 · 어떤 안전장치를 더할 수 있나요?
 
 ### misleading
 
-- 발음 (미국식 IPA) · /ˌmɪsˈliː.dɪŋ/
+- 발음 (미국식 IPA) · /ˌmɪsˈli.dɪŋ/
 - 뜻 · 사람을 잘못 믿게 만드는
 - 예문 · Misleading posts often look urgent.
 - 번역 · 오해를 부르는 게시물은 자주 긴급해 보입니다.
 
 ### viral
 
-- 발음 (미국식 IPA) · /ˈvaɪ.rəl/
+- 발음 (미국식 IPA) · /ˈvaɪ.ɹəl/
 - 뜻 · 빠르게 널리 퍼지는
 - 예문 · The fake screenshot went viral.
 - 번역 · 가짜 스크린샷이 널리 퍼졌습니다.

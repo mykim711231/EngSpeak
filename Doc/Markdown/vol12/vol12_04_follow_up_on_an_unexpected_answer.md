@@ -57,6 +57,8 @@ A는 Lena, B는 교육구의 IT 코디네이터 Mr. Whitman입니다. Lena는 �
   - 무엇이 있었으면 생각이 바뀌었을까요?
 - How would you describe it to someone who wasn't there?
   - 그 자리에 없던 사람에게는 어떻게 설명하시겠어요?
+- My original question assumed the platform was the problem.
+  - 제 원래 질문은 플랫폼이 문제라고 전제하고 있었습니다.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -78,35 +80,35 @@ A는 Lena, B는 교육구의 IT 코디네이터 Mr. Whitman입니다. Lena는 �
 
 ### contradict
 
-- 발음 (미국식 IPA) · /ˌkɑːn.trəˈdɪkt/
+- 발음 (미국식 IPA) · /ˌkɑn.tɹəˈdɪkt/
 - 뜻 · 앞의 말이나 예상과 어긋나다
 - 예문 · His answer contradicts the survey.
 - 번역 · 그의 답은 조사 결과와 어긋납니다.
 
 ### surprise
 
-- 발음 (미국식 IPA) · /sɚˈpraɪz/
+- 발음 (미국식 IPA) · /sɚˈpɹaɪz/
 - 뜻 · 예상과 달라 놀라게 하다
 - 예문 · That surprises me.
 - 번역 · 놀랍네요.
 
 ### rollout
 
-- 발음 (미국식 IPA) · /ˈroʊl.aʊt/
+- 발음 (미국식 IPA) · /ˈɹoʊl.aʊt/
 - 뜻 · 새 제도나 시스템을 도입해 펼치는 과정
 - 예문 · The problem was the rollout, not the platform.
 - 번역 · 문제는 플랫폼이 아니라 도입 과정이었습니다.
 
 ### platform
 
-- 발음 (미국식 IPA) · /ˈplæt.fɔːrm/
+- 발음 (미국식 IPA) · /ˈplæt.fɔɹm/
 - 뜻 · 학습이나 업무에 쓰는 온라인 시스템
 - 예문 · Teachers preferred the new platform after training.
 - 번역 · 선생님들은 교육을 받은 뒤 새 플랫폼을 더 선호했습니다.
 
 ### substitute teacher
 
-- 발음 (미국식 IPA) · /ˈsʌb.stɪ.tuːt ˈtiː.tʃɚ/
+- 발음 (미국식 IPA) · /ˈsʌb.stɪ.tut ˈti.tʃɚ/
 - 뜻 · 결강한 교사를 대신하는 임시 교사
 - 예문 · Substitute teachers didn't get the training.
 - 번역 · 대체 교사들은 교육을 받지 못했습니다.
@@ -120,14 +122,14 @@ A는 Lena, B는 교육구의 IT 코디네이터 Mr. Whitman입니다. Lena는 �
 
 ### confirmation bias
 
-- 발음 (미국식 IPA) · /ˌkɑːn.fɚˈmeɪ.ʃən ˈbaɪ.əs/
+- 발음 (미국식 IPA) · /ˌkɑn.fɚˈmeɪ.ʃən ˈbaɪ.əs/
 - 뜻 · 보고 싶은 것만 보고 확인하는 편향
 - 예문 · Confirmation bias can make one quote feel like a pattern.
 - 번역 · 확증 편향은 인용 하나를 전체 경향처럼 느끼게 합니다.
 
 ### read into
 
-- 발음 (미국식 IPA) · /ˌriːd ˈɪn.tuː/
+- 발음 (미국식 IPA) · /ˌɹid ˈɪn.tu/
 - 뜻 · 답에 원래 없는 의미를 과하게 부여하다
 - 예문 · I don't want to read too much into one answer.
 - 번역 · 답 하나에 너무 많은 의미를 부여하고 싶지 않습니다.
@@ -141,10 +143,38 @@ A는 Lena, B는 교육구의 IT 코디네이터 Mr. Whitman입니다. Lena는 �
 
 ### premise
 
-- 발음 (미국식 IPA) · /ˈprem.ɪs/
+- 발음 (미국식 IPA) · /ˈpɹem.ɪs/
 - 뜻 · 질문이나 조사의 출발점이 되는 전제
 - 예문 · The interview's premise turned out to be wrong.
 - 번역 · 인터뷰의 전제가 틀렸다는 것이 드러났습니다.
+
+### misread
+
+- 발음 (미국식 IPA) · /ˌmɪsˈɹid/
+- 뜻 · 자료나 상황을 잘못 읽거나 해석하다
+- 예문 · I may have misread the survey.
+- 번역 · 제가 조사를 잘못 읽었을 수 있습니다.
+
+### underlying
+
+- 발음 (미국식 IPA) · /ˌʌn.dɚˈlaɪ.ɪŋ/
+- 뜻 · 겉으로 드러난 것 아래에 있는 근본적인
+- 예문 · The app became the label for an underlying issue.
+- 번역 · 앱이 근본 문제의 이름표가 되었습니다.
+
+### label
+
+- 발음 (미국식 IPA) · /ˈleɪ.bəl/
+- 뜻 · 어떤 문제를 부르는 이름이나 꼬리표
+- 예문 · The app became the label for a deeper issue.
+- 번역 · 앱이 더 깊은 문제의 이름표가 되었습니다.
+
+### clarify
+
+- 발음 (미국식 IPA) · /ˈkleɹ.ə.faɪ/
+- 뜻 · 오해를 풀어 뜻을 분명히 하다
+- 예문 · Let me clarify what I meant.
+- 번역 · 제가 무슨 뜻이었는지 분명히 하겠습니다.
 
 ## 발음 포인트
 

@@ -80,14 +80,14 @@ A는 프로젝트 리드 Maya이고 B는 경영진 Daniel입니다. Maya가 고�
 
 ### platform
 
-- 발음 (미국식 IPA) · /ˈplæt.fɔːrm/
+- 발음 (미국식 IPA) · /ˈplæt.fɔɹm/
 - 뜻 · 여러 기능을 제공하는 기반 시스템
 - 예문 · I'm asking for a decision on the support platform.
 - 번역 · 고객 지원 플랫폼에 대한 결정을 요청드립니다.
 
 ### renew
 
-- 발음 (미국식 IPA) · /rɪˈnuː/
+- 발음 (미국식 IPA) · /ɹɪˈnu/
 - 뜻 · 계약을 다시 연장하다
 - 예문 · We can renew the current vendor.
 - 번역 · 현재 업체를 연장할 수 있습니다.
@@ -108,21 +108,21 @@ A는 프로젝트 리드 Maya이고 B는 경영진 Daniel입니다. Maya가 고�
 
 ### response time
 
-- 발음 (미국식 IPA) · /rɪˈspɑːns taɪm/
+- 발음 (미국식 IPA) · /ɹɪˈspɑns taɪm/
 - 뜻 · 응답에 걸리는 시간
 - 예문 · The new vendor cut response time by forty percent.
 - 번역 · 새 업체가 응답 시간을 40퍼센트 줄였습니다.
 
 ### tradeoff
 
-- 발음 (미국식 IPA) · /ˈtreɪd.ɔːf/
+- 발음 (미국식 IPA) · /ˈtɹeɪd.ɔf/
 - 뜻 · 하나를 얻기 위해 다른 것을 포기하는 것
 - 예문 · What's the tradeoff?
 - 번역 · 절충해야 할 것은 무엇인가요?
 
 ### migration
 
-- 발음 (미국식 IPA) · /maɪˈɡreɪ.ʃən/
+- 발음 (미국식 IPA) · /maɪˈɡɹeɪ.ʃən/
 - 뜻 · 데이터나 시스템을 옮기는 작업
 - 예문 · The switch requires a six-week migration.
 - 번역 · 전환에는 6주 마이그레이션이 필요합니다.
@@ -136,21 +136,21 @@ A는 프로젝트 리드 Maya이고 B는 경영진 Daniel입니다. Maya가 고�
 
 ### phased migration
 
-- 발음 (미국식 IPA) · /feɪzd maɪˈɡreɪ.ʃən/
+- 발음 (미국식 IPA) · /feɪzd maɪˈɡɹeɪ.ʃən/
 - 뜻 · 단계를 나누어 옮기는 방식
 - 예문 · I recommend the new vendor with a phased migration.
 - 번역 · 단계 마이그레이션으로 새 업체를 추천합니다.
 
 ### hiring data
 
-- 발음 (미국식 IPA) · /ˈhaɪr.ɪŋ ˌdeɪ.t̬ə/
+- 발음 (미국식 IPA) · /ˈhaɪɹ.ɪŋ ˌdeɪ.t̬ə/
 - 뜻 · 채용 결과에 대한 자료
 - 예문 · Based on the hiring data, remote candidates accept offers faster.
 - 번역 · 채용 데이터를 보면 원격 근무 후보자가 제안을 더 빨리 받아들입니다.
 
 ### retention
 
-- 발음 (미국식 IPA) · /rɪˈten.ʃən/
+- 발음 (미국식 IPA) · /ɹɪˈten.ʃən/
 - 뜻 · 직원이 회사에 남는 비율
 - 예문 · Retention is higher with remote hiring.
 - 번역 · 원격 채용은 직원 유지율이 더 높습니다.
@@ -164,10 +164,17 @@ A는 프로젝트 리드 Maya이고 B는 경영진 Daniel입니다. Maya가 고�
 
 ### lease
 
-- 발음 (미국식 IPA) · /liːs/
+- 발음 (미국식 IPA) · /lis/
 - 뜻 · 건물이나 사무실을 빌리는 계약
 - 예문 · I recommend a second location with a six-month lease.
 - 번역 · 6개월 임대 계약으로 두 번째 사무실을 추천합니다.
+
+### go/no-go
+
+- 발음 (미국식 IPA) · /ˌɡoʊ ˈnoʊ ɡoʊ/
+- 뜻 · 진행할지 멈출지 결정하는 것
+- 예문 · We need a go/no-go by Thursday.
+- 번역 · 목요일까지 진행 여부를 정해야 해요.
 
 ## 발음 포인트
 

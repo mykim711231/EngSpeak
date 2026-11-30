@@ -57,6 +57,8 @@ A는 친구 제니의 파티에 온 손님이고 B도 같은 파티에 온 손�
   - 번호를 주고받아요.
 - I'll text you the details tonight.
   - 오늘 밤에 자세한 내용을 문자로 보내 드릴게요.
+- Do you two know each other?
+  - 두 분 서로 아세요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -69,21 +71,21 @@ A는 친구 제니의 파티에 온 손님이고 B도 같은 파티에 온 손�
 
 ### meet
 
-- 발음 (미국식 IPA) · /miːt/
+- 발음 (미국식 IPA) · /mit/
 - 뜻 · 처음 만나 인사를 나누다
 - 예문 · I don't think we've met.
 - 번역 · 우리 처음 보는 것 같아요.
 
 ### design team
 
-- 발음 (미국식 IPA) · /dɪˈzaɪn tiːm/
+- 발음 (미국식 IPA) · /dɪˈzaɪn tim/
 - 뜻 · 디자인 업무를 맡은 팀
 - 예문 · She's on my design team.
 - 번역 · 제니는 제 디자인 팀에 있어요.
 
 ### running club
 
-- 발음 (미국식 IPA) · /ˈrʌn.ɪŋ klʌb/
+- 발음 (미국식 IPA) · /ˈɹʌn.ɪŋ klʌb/
 - 뜻 · 함께 달리기를 하는 모임
 - 예문 · I met her through a running club.
 - 번역 · 저는 러닝 클럽에서 제니를 만났어요.
@@ -104,7 +106,7 @@ A는 친구 제니의 파티에 온 손님이고 B도 같은 파티에 온 손�
 
 ### swap
 
-- 발음 (미국식 IPA) · /swɑːp/
+- 발음 (미국식 IPA) · /swɑp/
 - 뜻 · 서로 바꾸다
 - 예문 · Let's swap numbers.
 - 번역 · 번호를 주고받아요.
@@ -125,7 +127,7 @@ A는 친구 제니의 파티에 온 손님이고 B도 같은 파티에 온 손�
 
 ### dessert
 
-- 발음 (미국식 IPA) · /dɪˈzɝːt/
+- 발음 (미국식 IPA) · /dɪˈzɝt/
 - 뜻 · 식사 뒤에 먹는 단 음식
 - 예문 · It's cheaper than buying dessert every week.
 - 번역 · 매주 디저트를 사는 것보다 싸요.
@@ -146,10 +148,31 @@ A는 친구 제니의 파티에 온 손님이고 B도 같은 파티에 온 손�
 
 ### grab coffee
 
-- 발음 (미국식 IPA) · /ɡræb ˈkɑː.fi/
+- 발음 (미국식 IPA) · /ɡɹæb ˈkɑ.fi/
 - 뜻 · 가볍게 커피를 마시러 가다
 - 예문 · Let's grab coffee this week.
 - 번역 · 이번 주에 커피 마시러 가요.
+
+### introduce
+
+- 발음 (미국식 IPA) · /ˌɪn.tɹəˈdus/
+- 뜻 · 처음 만난 사람에게 서로를 알려 주다
+- 예문 · Let me introduce you to Jenny.
+- 번역 · 제니를 소개해 줄게요.
+
+### common ground
+
+- 발음 (미국식 IPA) · /ˈkɑ.mən ɡɹaʊnd/
+- 뜻 · 서로가 비슷하게 생각하거나 좋아하는 부분
+- 예문 · We found some common ground right away.
+- 번역 · 우리는 금세 공통점을 찾았어요.
+
+### hang out
+
+- 발음 (미국식 IPA) · /hæŋ ˈaʊt/
+- 뜻 · 특별한 목적 없이 함께 시간을 보내다
+- 예문 · We should hang out sometime.
+- 번역 · 언제 한번 같이 시간 보내요.
 
 ## 발음 포인트
 

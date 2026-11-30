@@ -73,7 +73,7 @@ A는 온보딩 개선 발표를 맡은 Maya이고 B는 의사결정권자 Daniel
 
 ### bring together
 
-- 발음 (미국식 IPA) · /ˌbrɪŋ təˈɡeð.ɚ/
+- 발음 (미국식 IPA) · /ˌbɹɪŋ təˈɡeð.ɚ/
 - 뜻 · 여러 내용을 하나로 묶다
 - 예문 · I'll bring the three points together.
 - 번역 · 세 가지를 하나로 정리하겠습니다.
@@ -87,7 +87,7 @@ A는 온보딩 개선 발표를 맡은 Maya이고 B는 의사결정권자 Daniel
 
 ### early drop-off
 
-- 발음 (미국식 IPA) · /ˈɝː.li ˈdrɑːp.ɑːf/
+- 발음 (미국식 IPA) · /ˈɝ.li ˈdɹɑp.ɑf/
 - 뜻 · 초기 단계에서 고객이 이탈하는 것
 - 예문 · The pilot cut early drop-off by eighteen percent.
 - 번역 · 파일럿은 초기 이탈을 18퍼센트 줄였습니다.
@@ -101,42 +101,42 @@ A는 온보딩 개선 발표를 맡은 Maya이고 B는 의사결정권자 Daniel
 
 ### roll out
 
-- 발음 (미국식 IPA) · /ˌroʊl ˈaʊt/
+- 발음 (미국식 IPA) · /ˌɹoʊl ˈaʊt/
 - 뜻 · 여러 사용자에게 단계적으로 적용하다
 - 예문 · I recommend rolling out the new onboarding flow.
 - 번역 · 새 온보딩 흐름을 적용하는 걸 추천합니다.
 
 ### onboarding flow
 
-- 발음 (미국식 IPA) · /ˈɑːn.boʊr.dɪŋ floʊ/
+- 발음 (미국식 IPA) · /ˈɑn.boʊɹ.dɪŋ floʊ/
 - 뜻 · 신규 고객이 서비스에 적응하는 절차
 - 예문 · I recommend rolling out the new onboarding flow.
 - 번역 · 새 온보딩 흐름을 적용하는 걸 추천합니다.
 
 ### approval
 
-- 발음 (미국식 IPA) · /əˈpruː.vəl/
+- 발음 (미국식 IPA) · /əˈpɹu.vəl/
 - 뜻 · 공식적으로 허락하는 결정
 - 예문 · I'm asking for approval and two engineers.
 - 번역 · 승인과 엔지니어 2명을 요청합니다.
 
 ### engineer
 
-- 발음 (미국식 IPA) · /ˌen.dʒəˈnɪr/
+- 발음 (미국식 IPA) · /ˌen.dʒəˈnɪɹ/
 - 뜻 · 기술 업무를 맡는 엔지니어
 - 예문 · I'm asking for two engineers for eight weeks.
 - 번역 · 8주간 엔지니어 2명을 요청합니다.
 
 ### leadership meeting
 
-- 발음 (미국식 IPA) · /ˈliː.dɚ.ʃɪp ˈmiː.t̬ɪŋ/
+- 발음 (미국식 IPA) · /ˈli.dɚ.ʃɪp ˈmi.t̬ɪŋ/
 - 뜻 · 경영진이 참석하는 회의
 - 예문 · I'll take it to the leadership meeting.
 - 번역 · 경영진 회의에 가져가겠습니다.
 
 ### audit
 
-- 발음 (미국식 IPA) · /ˈɔː.dɪt/
+- 발음 (미국식 IPA) · /ˈɔ.dɪt/
 - 뜻 · 절차나 기록을 점검하는 일
 - 예문 · Last quarter's audit found two critical gaps.
 - 번역 · 지난 분기 점검에서 중요한 누락 두 가지를 찾았습니다.
@@ -157,17 +157,24 @@ A는 온보딩 개선 발표를 맡은 Maya이고 B는 의사결정권자 Daniel
 
 ### vendor contract
 
-- 발음 (미국식 IPA) · /ˈven.dɚ ˈkɑːn.trækt/
+- 발음 (미국식 IPA) · /ˈven.dɚ ˈkɑn.tɹækt/
 - 뜻 · 공급업체와 맺는 계약
 - 예문 · I'm asking for one vendor contract.
 - 번역 · 공급업체 계약 하나를 요청합니다.
 
 ### budget meeting
 
-- 발음 (미국식 IPA) · /ˈbʌdʒ.ɪt ˈmiː.t̬ɪŋ/
+- 발음 (미국식 IPA) · /ˈbʌdʒ.ɪt ˈmi.t̬ɪŋ/
 - 뜻 · 예산을 논의하는 회의
 - 예문 · I'll raise it at the budget meeting.
 - 번역 · 예산 회의에서 제기하겠습니다.
+
+### next step
+
+- 발음 (미국식 IPA) · /nekst step/
+- 뜻 · 앞으로 이어서 할 일
+- 예문 · The next step is to brief leadership.
+- 번역 · 다음 단계는 경영진에게 보고하는 거예요.
 
 ## 발음 포인트
 

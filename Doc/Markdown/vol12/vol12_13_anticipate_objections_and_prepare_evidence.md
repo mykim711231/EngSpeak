@@ -94,21 +94,21 @@ A는 VP, B는 Jordan(지원 도구 통합 사업 책임자)입니다. Jordan이 
 
 ### migration
 
-- 발음 (미국식 IPA) · /maɪˈɡreɪ.ʃən/
+- 발음 (미국식 IPA) · /maɪˈɡɹeɪ.ʃən/
 - 뜻 · 시스템이나 데이터를 새 환경으로 옮기는 일
 - 예문 · What's the risk if the migration goes wrong?
 - 번역 · 이전이 잘못되면 어떤 위험이 있나요?
 
 ### parallel
 
-- 발음 (미국식 IPA) · /ˈper.ə.lel/
+- 발음 (미국식 IPA) · /ˈpeɹ.ə.lel/
 - 뜻 · 두 시스템을 동시에 운영하는
 - 예문 · We'd run both systems in parallel for two weeks.
 - 번역 · 두 시스템을 2주 동안 병행 운영하겠습니다.
 
 ### duplication
 
-- 발음 (미국식 IPA) · /ˌduː.plɪˈkeɪ.ʃən/
+- 발음 (미국식 IPA) · /ˌdu.plɪˈkeɪ.ʃən/
 - 뜻 · 같은 일이나 비용이 중복되는 것
 - 예문 · The current duplication costs us twice that.
 - 번역 · 현재 중복 운영 비용은 그 두 배입니다.
@@ -129,14 +129,14 @@ A는 VP, B는 Jordan(지원 도구 통합 사업 책임자)입니다. Jordan이 
 
 ### rollout
 
-- 발음 (미국식 IPA) · /ˈroʊl.aʊt/
+- 발음 (미국식 IPA) · /ˈɹoʊl.aʊt/
 - 뜻 · 새 시스템을 전체에 펼치는 일
 - 예문 · We stop before the full rollout.
 - 번역 · 전체 확대 전에 중단합니다.
 
 ### rollback
 
-- 발음 (미국식 IPA) · /ˈroʊl.bæk/
+- 발음 (미국식 IPA) · /ˈɹoʊl.bæk/
 - 뜻 · 문제가 생겼을 때 이전 상태로 되돌리는 일
 - 예문 · I'd want a rollback plan before we commit.
 - 번역 · 진행 전에 되돌림 계획을 갖추고 싶습니다.
@@ -150,10 +150,31 @@ A는 VP, B는 Jordan(지원 도구 통합 사업 책임자)입니다. Jordan이 
 
 ### uncertainty
 
-- 발음 (미국식 IPA) · /ʌnˈsɝː.tən.ti/
+- 발음 (미국식 IPA) · /ʌnˈsɝ.tən.ti/
 - 뜻 · 아직 확실하지 않은 상태
 - 예문 · Admit uncertainty where it exists.
 - 번역 · 불확실한 부분은 인정하세요.
+
+### residency
+
+- 발음 (미국식 IPA) · /ˈɹez.ə.dən.si/
+- 뜻 · 데이터를 어느 국가나 지역에 저장하는지
+- 예문 · Legal asked about data residency.
+- 번역 · 법무가 데이터 보관 지역을 물었습니다.
+
+### sign off
+
+- 발음 (미국식 IPA) · /ˌsaɪn ˈɔf/
+- 뜻 · 공식적으로 검토하고 승인하다
+- 예문 · Legal hasn't signed off yet.
+- 번역 · 법무 승인이 아직 나지 않았습니다.
+
+### blocker
+
+- 발음 (미국식 IPA) · /ˈblɑk.ɚ/
+- 뜻 · 진행을 막는 결정적 요인
+- 예문 · That's a blocker for us.
+- 번역 · 저희에게는 차단 요인입니다.
 
 ## 발음 포인트
 

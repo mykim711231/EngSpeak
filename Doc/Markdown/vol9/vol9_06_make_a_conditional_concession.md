@@ -57,6 +57,8 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
   - 그러면 할인은 8퍼센트가 아니라 4퍼센트입니다.
 - Either way, the price holds for the full term.
   - 어느 쪽이든 가격은 계약 기간 내내 유지됩니다.
+- We could do quarterly, but I'd need to check with finance.
+  - 분기 결제는 가능하지만 재무팀과 확인해야 합니다.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -78,21 +80,21 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 
 ### renewal
 
-- 발음 (미국식 IPA) · /rɪˈnuː.əl/
+- 발음 (미국식 IPA) · /ɹɪˈnu.əl/
 - 뜻 · 계약이나 구독을 다시 이어 가는 것
 - 예문 · I've sent the support renewal for next year.
 - 번역 · 내년 지원 계약 갱신서를 보냈습니다.
 
 ### commit to
 
-- 발음 (미국식 IPA) · /kəˈmɪt tuː/
+- 발음 (미국식 IPA) · /kəˈmɪt tu/
 - 뜻 · 기간이나 조건을 확정해 약속하다
 - 예문 · If you commit to twenty-four months, I can take eight percent off.
 - 번역 · 24개월을 약정하시면 8퍼센트를 빼 드릴 수 있습니다.
 
 ### term
 
-- 발음 (미국식 IPA) · /tɝːm/
+- 발음 (미국식 IPA) · /tɝm/
 - 뜻 · 계약이 유지되는 기간
 - 예문 · The rate would be locked for the full term.
 - 번역 · 단가는 계약 기간 내내 고정됩니다.
@@ -113,21 +115,21 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 
 ### lock
 
-- 발음 (미국식 IPA) · /lɑːk/
+- 발음 (미국식 IPA) · /lɑk/
 - 뜻 · 가격이나 조건을 바꾸지 않기로 고정하다
 - 예문 · The rate would be locked for both years.
 - 번역 · 단가는 2년 동안 고정됩니다.
 
 ### predictable
 
-- 발음 (미국식 IPA) · /prɪˈdɪk.tə.bəl/
+- 발음 (미국식 IPA) · /pɹɪˈdɪk.tə.bəl/
 - 뜻 · 미리 예상할 수 있는
 - 예문 · That gives us a predictable schedule.
 - 번역 · 그러면 저희 일정을 예측할 수 있습니다.
 
 ### quarterly
 
-- 발음 (미국식 IPA) · /ˈkwɔːr.tɚ.li/
+- 발음 (미국식 IPA) · /ˈkwɔɹ.tɚ.li/
 - 뜻 · 분기마다 하는
 - 예문 · We could do quarterly payments.
 - 번역 · 분기 결제는 가능합니다.
@@ -141,14 +143,14 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 
 ### approve
 
-- 발음 (미국식 IPA) · /əˈpruːv/
+- 발음 (미국식 IPA) · /əˈpɹuv/
 - 뜻 · 검토 후 허락하다
 - 예문 · If finance approves the quarterly schedule, we'll sign.
 - 번역 · 재무팀이 분기 일정을 승인하면 서명하겠습니다.
 
 ### either way
 
-- 발음 (미국식 IPA) · /ˈiː.ðɚ weɪ/
+- 발음 (미국식 IPA) · /ˈi.ðɚ weɪ/
 - 뜻 · 어느 쪽이든
 - 예문 · Either way, the price holds for the full term.
 - 번역 · 어느 쪽이든 가격은 계약 기간 내내 유지됩니다.
@@ -159,6 +161,20 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 - 뜻 · 가격이나 제안을 일정 기간 유지하다
 - 예문 · I can hold the eight percent until Friday.
 - 번역 · 금요일까지 8퍼센트를 유지해 드릴 수 있습니다.
+
+### onboarding
+
+- 발음 (미국식 IPA) · /ˈɑn.bɔɹ.dɪŋ/
+- 뜻 · 새 고객이나 직원이 적응하도록 돕는 과정
+- 예문 · If onboarding is included, the discount drops to four percent.
+- 번역 · 온보딩을 포함하면 할인이 4퍼센트로 내려갑니다.
+
+### package
+
+- 발음 (미국식 IPA) · /ˈpæk.ɪdʒ/
+- 뜻 · 여러 항목을 묶어 구성한 상품
+- 예문 · What if we add the onboarding hours to the package?
+- 번역 · 온보딩 시간을 패키지에 포함하면 어떻게 되나요?
 
 ## 발음 포인트
 

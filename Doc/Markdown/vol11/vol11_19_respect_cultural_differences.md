@@ -73,28 +73,28 @@ A는 Jisoo, B는 Clara입니다. 새 동료 Tom이 회의 중 피드백을 받�
 
 ### assume
 
-- 발음 (미국식 IPA) · /əˈsuːm/
+- 발음 (미국식 IPA) · /əˈsum/
 - 뜻 · 확인 없이 사실이라고 여기다
 - 예문 · I wouldn't assume it's cultural.
 - 번역 · 그것을 문화 탓이라고 단정하지는 않겠습니다.
 
 ### embarrass
 
-- 발음 (미국식 IPA) · /ɪmˈber.əs/
+- 발음 (미국식 IPA) · /ɪmˈbeɹ.əs/
 - 뜻 · 누군가를 난처하게 만들다
 - 예문 · I think I embarrassed him.
 - 번역 · 제가 그를 난처하게 한 것 같습니다.
 
 ### feedback
 
-- 발음 (미국식 IPA) · /ˈfiːd.bæk/
+- 발음 (미국식 IPA) · /ˈfid.bæk/
 - 뜻 · 업무나 행동에 대한 의견
 - 예문 · I gave him feedback in the meeting.
 - 번역 · 회의에서 그에게 피드백을 줬습니다.
 
 ### process
 
-- 발음 (미국식 IPA) · /ˈprɑː.ses/
+- 발음 (미국식 IPA) · /ˈpɹɑ.ses/
 - 뜻 · 생각이나 감정을 정리하다
 - 예문 · He might prefer to process things alone.
 - 번역 · 그는 혼자 생각을 정리하는 걸 선호할 수 있습니다.
@@ -108,7 +108,7 @@ A는 Jisoo, B는 Clara입니다. 새 동료 Tom이 회의 중 피드백을 받�
 
 ### preference
 
-- 발음 (미국식 IPA) · /ˈpref.ɚ.əns/
+- 발음 (미국식 IPA) · /ˈpɹef.ɚ.əns/
 - 뜻 · 무엇을 더 좋아하는지
 - 예문 · It might just be his preference.
 - 번역 · 그냥 그의 선호일 수도 있습니다.
@@ -122,14 +122,14 @@ A는 Jisoo, B는 Clara입니다. 새 동료 Tom이 회의 중 피드백을 받�
 
 ### direct
 
-- 발음 (미국식 IPA) · /dɪˈrekt/
+- 발음 (미국식 IPA) · /dɪˈɹekt/
 - 뜻 · 돌려 말하지 않고 바로 말하는
 - 예문 · Direct feedback can feel different to different people.
 - 번역 · 직접적인 피드백은 사람마다 다르게 느껴질 수 있습니다.
 
 ### private
 
-- 발음 (미국식 IPA) · /ˈpraɪ.vət/
+- 발음 (미국식 IPA) · /ˈpɹaɪ.vət/
 - 뜻 · 다른 사람이 듣지 않는 자리의
 - 예문 · He might be used to private feedback.
 - 번역 · 그는 비공개 피드백에 익숙할 수 있습니다.
@@ -143,28 +143,28 @@ A는 Jisoo, B는 Clara입니다. 새 동료 Tom이 회의 중 피드백을 받�
 
 ### stereotype
 
-- 발음 (미국식 IPA) · /ˈster.i.ə.taɪp/
+- 발음 (미국식 IPA) · /ˈsteɹ.i.ə.taɪp/
 - 뜻 · 집단 전체에 붙이는 단순화된 이미지
 - 예문 · A stereotype would explain this too quickly.
 - 번역 · 고정관념은 이 상황을 너무 빨리 설명합니다.
 
 ### norms
 
-- 발음 (미국식 IPA) · /nɔːrmz/
+- 발음 (미국식 IPA) · /nɔɹmz/
 - 뜻 · 한 집단에서 당연하게 여기는 행동 방식
 - 예문 · Feedback norms differ from team to team.
 - 번역 · 피드백 관행은 팀마다 다릅니다.
 
 ### background
 
-- 발음 (미국식 IPA) · /ˈbæk.ɡraʊnd/
+- 발음 (미국식 IPA) · /ˈbæk.ɡɹaʊnd/
 - 뜻 · 자라온 환경과 경험
 - 예문 · Not everyone from his background feels the same.
 - 번역 · 그의 배경을 가진 모든 사람이 같지는 않습니다.
 
 ### one-on-one
 
-- 발음 (미국식 IPA) · /ˌwʌn.ɑːnˈwʌn/
+- 발음 (미국식 IPA) · /ˌwʌn.ɑnˈwʌn/
 - 뜻 · 한 사람 대 한 사람으로 만나는
 - 예문 · He said he'd rather hear it one-on-one.
 - 번역 · 그는 일대일로 듣는 편이 낫다고 말했습니다.

@@ -57,6 +57,8 @@ A는 부동산 관리자이고 B는 집을 보러 갈 사람입니다. B가 매�
   - 주소를 보내 주시겠어요?
 - Is parking available during the viewing?
   - 집을 보는 동안 주차할 수 있나요?
+- Is the unit still on the market?
+  - 그 집 아직 매물로 나와 있나요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -69,7 +71,7 @@ A는 부동산 관리자이고 B는 집을 보러 갈 사람입니다. B가 매�
 
 ### viewing
 
-- 발음 (미국식 IPA) · /ˈvjuː.ɪŋ/
+- 발음 (미국식 IPA) · /ˈvju.ɪŋ/
 - 뜻 · 집을 직접 보러 가서 살펴보는 일
 - 예문 · The viewing takes about twenty minutes.
 - 번역 · 집을 보는 데 이십 분 정도 걸려요.
@@ -83,14 +85,14 @@ A는 부동산 관리자이고 B는 집을 보러 갈 사람입니다. B가 매�
 
 ### one-bedroom
 
-- 발음 (미국식 IPA) · /ˌwʌn ˈbed.ruːm/
+- 발음 (미국식 IPA) · /ˌwʌn ˈbed.ɹum/
 - 뜻 · 침실이 하나인 집
 - 예문 · We looked at a one-bedroom apartment.
 - 번역 · 우리는 침실이 하나인 아파트를 봤어요.
 
 ### move in
 
-- 발음 (미국식 IPA) · /muːv ɪn/
+- 발음 (미국식 IPA) · /muv ɪn/
 - 뜻 · 새집으로 들어가 살기 시작하다
 - 예문 · We plan to move in next month.
 - 번역 · 다음 달에 이사할 예정이에요.
@@ -104,42 +106,42 @@ A는 부동산 관리자이고 B는 집을 보러 갈 사람입니다. B가 매�
 
 ### work for you
 
-- 발음 (미국식 IPA) · /wɝːk fɚ juː/
+- 발음 (미국식 IPA) · /wɝk fɚ ju/
 - 뜻 · 상대의 일정에 괜찮다
 - 예문 · Does tomorrow at four work for you?
 - 번역 · 내일 네 시 괜찮으세요?
 
 ### address
 
-- 발음 (미국식 IPA) · /əˈdres/
+- 발음 (미국식 IPA) · /əˈdɹes/
 - 뜻 · 건물이 있는 곳의 주소
 - 예문 · Could you send me the address?
 - 번역 · 주소를 보내 주시겠어요?
 
 ### parking
 
-- 발음 (미국식 IPA) · /ˈpɑːr.kɪŋ/
+- 발음 (미국식 IPA) · /ˈpɑɹ.kɪŋ/
 - 뜻 · 차를 세울 수 있는 공간이나 허가
 - 예문 · Is parking available during the viewing?
 - 번역 · 집을 보는 동안 주차할 수 있나요?
 
 ### ID
 
-- 발음 (미국식 IPA) · /ˌaɪˈdiː/
+- 발음 (미국식 IPA) · /ˌaɪˈdi/
 - 뜻 · 신분을 확인하는 신분증
 - 예문 · Please bring an ID to the viewing.
 - 번역 · 집을 보러 올 때 신분증을 가져오세요.
 
 ### unit
 
-- 발음 (미국식 IPA) · /ˈjuː.nɪt/
+- 발음 (미국식 IPA) · /ˈju.nɪt/
 - 뜻 · 건물 안의 개별 집
 - 예문 · The unit is on the second floor.
 - 번역 · 그 집은 이층에 있어요.
 
 ### property manager
 
-- 발음 (미국식 IPA) · /ˈprɑː.pɚ.t̬i ˈmæn.ɪ.dʒɚ/
+- 발음 (미국식 IPA) · /ˈpɹɑ.pɚ.t̬i ˈmæn.ɪ.dʒɚ/
 - 뜻 · 건물이나 임대 매물을 관리하는 사람
 - 예문 · The property manager will meet you there.
 - 번역 · 건물 관리자가 그곳에서 만나 줄 거예요.
@@ -150,6 +152,27 @@ A는 부동산 관리자이고 B는 집을 보러 갈 사람입니다. B가 매�
 - 뜻 · 임대 사이트에 올라온 매물 정보
 - 예문 · The listing says the rent is twelve hundred dollars.
 - 번역 · 매물 정보에는 월세가 천이백 달러라고 나와 있어요.
+
+### schedule
+
+- 발음 (미국식 IPA) · /ˈskedʒ.ul/
+- 뜻 · 방문이나 약속 시간을 정하다
+- 예문 · Could we schedule the viewing for Saturday?
+- 번역 · 집을 보는 약속을 토요일로 잡을 수 있을까요?
+
+### confirm
+
+- 발음 (미국식 IPA) · /kənˈfɝm/
+- 뜻 · 시간이나 내용이 맞는지 다시 확인하다
+- 예문 · Could you confirm the time by text?
+- 번역 · 시간을 문자로 확인해 주시겠어요?
+
+### appointment
+
+- 발음 (미국식 IPA) · /əˈpɔɪnt.mənt/
+- 뜻 · 정해진 시간에 만나기로 한 약속
+- 예문 · I have an appointment at four.
+- 번역 · 네 시에 약속이 있어요.
 
 ## 발음 포인트
 

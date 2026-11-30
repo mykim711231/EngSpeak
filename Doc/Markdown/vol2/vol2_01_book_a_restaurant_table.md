@@ -55,6 +55,10 @@ A는 식당 직원이고 B는 토요일 저녁 자리를 예약하려고 전화�
   - 일곱 시에는 예약이 꽉 찼어요.
 - Could you confirm the new time?
   - 새 시각을 확인해 주실 수 있나요?
+- We'd like a table by the window.
+  - 창가 자리로 부탁드려요.
+- Can we add one more person?
+  - 한 명 더 추가할 수 있을까요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -74,14 +78,14 @@ A는 식당 직원이고 B는 토요일 저녁 자리를 예약하려고 전화�
 
 ### for two
 
-- 발음 (미국식 IPA) · /fɚ tuː/
+- 발음 (미국식 IPA) · /fɚ tu/
 - 뜻 · 식당에서 두 명 자리라는 뜻
 - 예문 · I have a reservation for two.
 - 번역 · 두 명으로 예약했어요.
 
 ### on Saturday
 
-- 발음 (미국식 IPA) · /ɑːn ˈsæt̬.ɚ.deɪ/
+- 발음 (미국식 IPA) · /ɑn ˈsæt̬.ɚ.deɪ/
 - 뜻 · 토요일에
 - 예문 · Okay. A table for two at seven on Saturday.
 - 번역 · 알겠습니다. 토요일 일곱 시에 두 분 자리입니다.
@@ -109,14 +113,14 @@ A는 식당 직원이고 B는 토요일 저녁 자리를 예약하려고 전화�
 
 ### reservation
 
-- 발음 (미국식 IPA) · /ˌrez.ɚˈveɪ.ʃən/
+- 발음 (미국식 IPA) · /ˌɹez.ɚˈveɪ.ʃən/
 - 뜻 · 미리 잡아 둔 예약
 - 예문 · I have a reservation for two.
 - 번역 · 두 명으로 예약했어요.
 
 ### party of four
 
-- 발음 (미국식 IPA) · /ˈpɑːr.t̬i əv fɔːr/
+- 발음 (미국식 IPA) · /ˈpɑɹ.t̬i əv fɔɹ/
 - 뜻 · 함께 식사할 네 사람
 - 예문 · Can I change it to a party of four?
 - 번역 · 네 명으로 바꿀 수 있을까요?
@@ -137,10 +141,38 @@ A는 식당 직원이고 B는 토요일 저녁 자리를 예약하려고 전화�
 
 ### confirm
 
-- 발음 (미국식 IPA) · /kənˈfɝːm/
+- 발음 (미국식 IPA) · /kənˈfɝm/
 - 뜻 · 정해진 내용을 다시 확인하다
 - 예문 · Could you confirm the new time?
 - 번역 · 새 시각을 확인해 주실 수 있나요?
+
+### seat
+
+- 발음 (미국식 IPA) · /sit/
+- 뜻 · 자리, 좌석; 자리에 앉히다
+- 예문 · Could we get a seat near the door?
+- 번역 · 문 근처 자리로 앉을 수 있을까요?
+
+### host
+
+- 발음 (미국식 IPA) · /hoʊst/
+- 뜻 · 식당에서 자리를 안내하는 직원
+- 예문 · The host will show you to your table.
+- 번역 · 안내 직원이 자리로 안내해 줄 거예요.
+
+### wait
+
+- 발음 (미국식 IPA) · /weɪt/
+- 뜻 · 기다리다, 대기
+- 예문 · Is there a long wait?
+- 번역 · 오래 기다려야 하나요?
+
+### early
+
+- 발음 (미국식 IPA) · /ˈɝ.li/
+- 뜻 · 이른, 일찍
+- 예문 · Can we come a little early?
+- 번역 · 조금 일찍 가도 될까요?
 
 ## 발음 포인트
 

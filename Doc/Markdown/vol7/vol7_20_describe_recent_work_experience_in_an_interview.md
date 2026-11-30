@@ -73,7 +73,7 @@ A는 면접관 Sarah이고 B는 지원자 Jisoo입니다. Jisoo가 최근에 이
 
 ### rollout
 
-- 발음 (미국식 IPA) · /ˈroʊl.aʊt/
+- 발음 (미국식 IPA) · /ˈɹoʊl.aʊt/
 - 뜻 · 새 제품이나 시스템을 여러 곳에 도입하는 일
 - 예문 · I led the rollout of a new booking system.
 - 번역 · 새 예약 시스템 도입을 이끌었어요.
@@ -87,14 +87,14 @@ A는 면접관 Sarah이고 B는 지원자 Jisoo입니다. Jisoo가 최근에 이
 
 ### train
 
-- 발음 (미국식 IPA) · /treɪn/
+- 발음 (미국식 IPA) · /tɹeɪn/
 - 뜻 · 업무 수행 방법을 가르치고 익히게 하다
 - 예문 · I trained twenty staff members.
 - 번역 · 직원 20명을 교육했어요.
 
 ### branch
 
-- 발음 (미국식 IPA) · /bræntʃ/
+- 발음 (미국식 IPA) · /bɹæntʃ/
 - 뜻 · 회사의 지역별 지점
 - 예문 · We launched it in all five branches.
 - 번역 · 다섯 지점 모두에 출시했어요.
@@ -115,28 +115,28 @@ A는 면접관 Sarah이고 B는 지원자 Jisoo입니다. Jisoo가 최근에 이
 
 ### launch
 
-- 발음 (미국식 IPA) · /lɔːntʃ/
+- 발음 (미국식 IPA) · /lɔntʃ/
 - 뜻 · 제품이나 시스템을 정식으로 시작하다
 - 예문 · We've launched the system.
 - 번역 · 시스템을 출시했어요.
 
 ### result
 
-- 발음 (미국식 IPA) · /rɪˈzʌlt/
+- 발음 (미국식 IPA) · /ɹɪˈzʌlt/
 - 뜻 · 일의 결과나 성과
 - 예문 · The results were better than expected.
 - 번역 · 결과가 예상보다 좋았어요.
 
 ### improve
 
-- 발음 (미국식 IPA) · /ɪmˈpruːv/
+- 발음 (미국식 IPA) · /ɪmˈpɹuv/
 - 뜻 · 더 좋게 만들다
 - 예문 · We're still improving the system.
 - 번역 · 지금도 시스템을 개선하고 있어요.
 
 ### communicate
 
-- 발음 (미국식 IPA) · /kəˈmjuː.nə.keɪt/
+- 발음 (미국식 IPA) · /kəˈmju.nə.keɪt/
 - 뜻 · 정보를 주고받으며 의사를 전달하다
 - 예문 · I learned to communicate early.
 - 번역 · 일찍 소통하는 법을 배웠어요.
@@ -154,6 +154,27 @@ A는 면접관 Sarah이고 B는 지원자 Jisoo입니다. Jisoo가 최근에 이
 - 뜻 · 예정된 예산보다 적게 쓴
 - 예문 · The project came in under budget.
 - 번역 · 프로젝트가 예산보다 적게 들었어요.
+
+### hands-on
+
+- 발음 (미국식 IPA) · /ˌhændz ˈɑn/
+- 뜻 · 직접 해 보며 배우는
+- 예문 · I prefer hands-on training.
+- 번역 · 저는 직접 해 보는 교육을 선호해요.
+
+### cross-functional
+
+- 발음 (미국식 IPA) · /ˌkɹɔs ˈfʌŋk.ʃən.əl/
+- 뜻 · 여러 부서가 함께 참여하는
+- 예문 · I led a cross-functional project.
+- 번역 · 저는 여러 부서가 함께한 프로젝트를 이끌었어요.
+
+### take ownership
+
+- 발음 (미국식 IPA) · /teɪk ˈoʊnɚ.ʃɪp/
+- 뜻 · 일을 주도적으로 맡아 책임지다
+- 예문 · I took ownership of the rollout.
+- 번역 · 제가 출시를 주도적으로 맡았어요.
 
 ## 발음 포인트
 

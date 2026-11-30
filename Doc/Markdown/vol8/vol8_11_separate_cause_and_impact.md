@@ -73,14 +73,14 @@ A는 장애 대응 리드 Maya이고 B는 고객지원 리드 Daniel입니다. �
 
 ### incident review
 
-- 발음 (미국식 IPA) · /ˈɪn.sə.dənt rɪˈvjuː/
+- 발음 (미국식 IPA) · /ˈɪn.sə.dənt ɹɪˈvju/
 - 뜻 · 장애가 왜 일어났는지 검토하는 회의
 - 예문 · Thanks for joining the incident review.
 - 번역 · 장애 리뷰에 참석해 주셔서 감사합니다.
 
 ### root cause
 
-- 발음 (미국식 IPA) · /ˈruːt kɔːz/
+- 발음 (미국식 IPA) · /ˈɹut kɔz/
 - 뜻 · 문제를 일으킨 근본 원인
 - 예문 · The root cause is a database timeout.
 - 번역 · 근본 원인은 데이터베이스 타임아웃입니다.
@@ -122,7 +122,7 @@ A는 장애 대응 리드 Maya이고 B는 고객지원 리드 Daniel입니다. �
 
 ### order data
 
-- 발음 (미국식 IPA) · /ˈɔːr.dɚ ˌdeɪ.t̬ə/
+- 발음 (미국식 IPA) · /ˈɔɹ.dɚ ˌdeɪ.t̬ə/
 - 뜻 · 주문 기록과 관련된 데이터
 - 예문 · The order data is still being checked.
 - 번역 · 주문 데이터는 아직 확인 중입니다.
@@ -136,21 +136,21 @@ A는 장애 대응 리드 Maya이고 B는 고객지원 리드 Daniel입니다. �
 
 ### permissions error
 
-- 발음 (미국식 IPA) · /pɚˈmɪʃ.ənz ˈer.ɚ/
+- 발음 (미국식 IPA) · /pɚˈmɪʃ.ənz ˈeɹ.ɚ/
 - 뜻 · 접근 권한 설정이 잘못된 오류
 - 예문 · The sync was stopped by a permissions error.
 - 번역 · 동기화는 권한 오류로 멈췄습니다.
 
 ### limited to
 
-- 발음 (미국식 IPA) · /ˈlɪm.ə.t̬ɪd tuː/
+- 발음 (미국식 IPA) · /ˈlɪm.ə.t̬ɪd tu/
 - 뜻 · 특정 범위에만 국한된
 - 예문 · The issue was limited to internal reports.
 - 번역 · 문제는 내부 보고서에만 국한됐습니다.
 
 ### regenerate
 
-- 발음 (미국식 IPA) · /ˌriːˈdʒen.ə.reɪt/
+- 발음 (미국식 IPA) · /ˌɹiˈdʒen.ə.ɹeɪt/
 - 뜻 · 데이터나 문서를 다시 생성하다
 - 예문 · The reports are being regenerated.
 - 번역 · 보고서는 다시 생성되고 있습니다.
@@ -164,10 +164,17 @@ A는 장애 대응 리드 Maya이고 B는 고객지원 리드 Daniel입니다. �
 
 ### process
 
-- 발음 (미국식 IPA) · /ˈprɑː.ses/
+- 발음 (미국식 IPA) · /ˈpɹɑ.ses/
 - 뜻 · 일이 처리되는 절차
 - 예문 · We're reviewing the process.
 - 번역 · 절차를 검토하고 있습니다.
+
+### correlation
+
+- 발음 (미국식 IPA) · /ˌkɔɹ.əˈleɪ.ʃən/
+- 뜻 · 두 현상이 함께 움직이는 관계
+- 예문 · There's a correlation, but not proof.
+- 번역 · 상관관계는 있지만 증거는 아니에요.
 
 ## 발음 포인트
 

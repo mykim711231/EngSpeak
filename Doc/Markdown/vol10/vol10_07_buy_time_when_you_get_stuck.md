@@ -55,6 +55,10 @@ A는 Jisoo, B는 Owen입니다. 점심을 먹으며 Jisoo가 어젯밤에 있던
   - 언제 샀는지 적힌 종이.
 - It's like a bill, but from the bank.
   - 은행에서 나오는 청구서 같은 거.
+- I think it's "payment record."
+  - "결제 기록"인 것 같은데.
+- You just upload the file.
+  - 파일만 올리면 돼.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -83,7 +87,7 @@ A는 Jisoo, B는 Owen입니다. 점심을 먹으며 Jisoo가 어젯밤에 있던
 
 ### weird
 
-- 발음 (미국식 IPA) · /wɪrd/
+- 발음 (미국식 IPA) · /wɪɹd/
 - 뜻 · 이상한
 - 예문 · It makes a weird noise.
 - 번역 · 이상한 소리를 내.
@@ -104,28 +108,28 @@ A는 Jisoo, B는 Owen입니다. 점심을 먹으며 Jisoo가 어젯밤에 있던
 
 ### warranty
 
-- 발음 (미국식 IPA) · /ˈwɔːr.ən.ti/
+- 발음 (미국식 IPA) · /ˈwɔɹ.ən.ti/
 - 뜻 · 제품 보증
 - 예문 · Is it still under warranty?
 - 번역 · 아직 보증 기간이야?
 
 ### receipt
 
-- 발음 (미국식 IPA) · /rɪˈsiːt/
+- 발음 (미국식 IPA) · /ɹɪˈsit/
 - 뜻 · 영수증
 - 예문 · I need to find the receipt.
 - 번역 · 영수증을 찾아야 해.
 
 ### proof
 
-- 발음 (미국식 IPA) · /pruːf/
+- 발음 (미국식 IPA) · /pɹuf/
 - 뜻 · 증거, 증빙
 - 예문 · I need the proof that I paid.
 - 번역 · 내가 결제했다는 증거가 필요해.
 
 ### reimbursement
 
-- 발음 (미국식 IPA) · /ˌriː.ɪmˈbɝːs.mənt/
+- 발음 (미국식 IPA) · /ˌɹi.ɪmˈbɝs.mənt/
 - 뜻 · 비용 환급
 - 예문 · So for the reimbursement, I need to upload the proof.
 - 번역 · 그래서 환급받으려면 증빙을 올려야 해.
@@ -139,7 +143,7 @@ A는 Jisoo, B는 Owen입니다. 점심을 먹으며 Jisoo가 어젯밤에 있던
 
 ### payment record
 
-- 발음 (미국식 IPA) · /ˈpeɪ.mənt ˌrek.ɚd/
+- 발음 (미국식 IPA) · /ˈpeɪ.mənt ˌɹek.ɚd/
 - 뜻 · 결제 기록
 - 예문 · I think it's called "payment record."
 - 번역 · "결제 기록"이라고 불리는 것 같아.
@@ -153,17 +157,24 @@ A는 Jisoo, B는 Owen입니다. 점심을 먹으며 Jisoo가 어젯밤에 있던
 
 ### automatically
 
-- 발음 (미국식 IPA) · /ˌɔː.təˈmæt̬.ɪ.kli/
+- 발음 (미국식 IPA) · /ˌɔ.təˈmæt̬.ɪ.kli/
 - 뜻 · 자동으로
 - 예문 · It does that automatically.
 - 번역 · 자동으로 해 줘.
 
 ### what's the word
 
-- 발음 (미국식 IPA) · /ˌwʌts ðə ˈwɝːd/
+- 발음 (미국식 IPA) · /ˌwʌts ðə ˈwɝd/
 - 뜻 · 뭐라고 하지, 그 단어가 뭐더라
 - 예문 · The ... what's the word ... the thing that mixes it?
 - 번역 · 그... 뭐라고 하지... 섞어 주는 거?
+
+### system
+
+- 발음 (미국식 IPA) · /ˈsɪs.təm/
+- 뜻 · 소프트웨어나 업무가 돌아가는 체계
+- 예문 · Could you remind me what it's called in the system?
+- 번역 · 시스템에서 그게 뭐라고 불리는지 다시 알려 줄래?
 
 ## 발음 포인트
 

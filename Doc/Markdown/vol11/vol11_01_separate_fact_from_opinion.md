@@ -80,7 +80,7 @@ A는 Jina, B는 Marcus입니다. 두 사람은 같은 동네에 사는 친구로
 
 ### commute
 
-- 발음 (미국식 IPA) · /kəˈmjuːt/
+- 발음 (미국식 IPA) · /kəˈmjut/
 - 뜻 · 집과 직장 사이를 오가는 통근
 - 예문 · My commute is about forty minutes each way.
 - 번역 · 제 통근 시간은 편도 40분 정도입니다.
@@ -94,7 +94,7 @@ A는 Jina, B는 Marcus입니다. 두 사람은 같은 동네에 사는 친구로
 
 ### transportation
 
-- 발음 (미국식 IPA) · /ˌtræn.spɚˈteɪ.ʃən/
+- 발음 (미국식 IPA) · /ˌtɹæn.spɚˈteɪ.ʃən/
 - 뜻 · 교통, 운송
 - 예문 · The city's transportation office ran the pilot.
 - 번역 · 시 교통국이 시범 사업을 운영했습니다.
@@ -108,14 +108,14 @@ A는 Jina, B는 Marcus입니다. 두 사람은 같은 동네에 사는 친구로
 
 ### route
 
-- 발음 (미국식 IPA) · /ruːt/
+- 발음 (미국식 IPA) · /ɹut/
 - 뜻 · 버스나 기차가 다니는 노선
 - 예문 · They timed the same three routes.
 - 번역 · 같은 세 노선의 시간을 쟀습니다.
 
 ### furious
 
-- 발음 (미국식 IPA) · /ˈfjʊr.i.əs/
+- 발음 (미국식 IPA) · /ˈfjʊɹ.i.əs/
 - 뜻 · 몹시 화가 난
 - 예문 · The article says drivers are furious.
 - 번역 · 기사에서는 운전자들이 몹시 화가 났다고 합니다.
@@ -143,7 +143,7 @@ A는 Jina, B는 Marcus입니다. 두 사람은 같은 동네에 사는 친구로
 
 ### supportive
 
-- 발음 (미국식 IPA) · /səˈpɔːr.t̬ɪv/
+- 발음 (미국식 IPA) · /səˈpɔɹ.t̬ɪv/
 - 뜻 · 지지하는, 호의적인
 - 예문 · She wrote that residents "seem supportive."
 - 번역 · 주민들이 "지지하는 것처럼 보인다"고 썼습니다.
@@ -157,7 +157,7 @@ A는 Jina, B는 Marcus입니다. 두 사람은 같은 동네에 사는 친구로
 
 ### judgment call
 
-- 발음 (미국식 IPA) · /ˈdʒʌdʒ.mənt ˌkɔːl/
+- 발음 (미국식 IPA) · /ˈdʒʌdʒ.mənt ˌkɔl/
 - 뜻 · 옳고 그름보다 판단에 맡기는 문제
 - 예문 · Whether the trade-off is worth it is a judgment call.
 - 번역 · 그 맞바꿈이 가치가 있는지는 판단의 문제입니다.

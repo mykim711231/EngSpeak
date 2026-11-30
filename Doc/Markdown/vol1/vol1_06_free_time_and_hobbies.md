@@ -55,6 +55,10 @@ A와 B는 수업을 마친 뒤 주말에 즐겨 하는 일을 이야기합니다
   - 대신 보드게임을 해도 좋겠어요.
 - I'll give it a try.
   - 한번 해 볼게요.
+- What do you do for fun?
+  - 여가로 뭐 하세요?
+- I'm not into video games.
+  - 저는 비디오 게임에는 별로 관심이 없어요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -67,7 +71,7 @@ A와 B는 수업을 마친 뒤 주말에 즐겨 하는 일을 이야기합니다
 
 ### free time
 
-- 발음 (미국식 IPA) · /friː taɪm/
+- 발음 (미국식 IPA) · /fɹi taɪm/
 - 뜻 · 쉬거나 자유롭게 쓸 수 있는 시간
 - 예문 · What do you like to do in your free time?
 - 번역 · 여가 시간에 뭘 하는 걸 좋아하세요?
@@ -81,7 +85,7 @@ A와 B는 수업을 마친 뒤 주말에 즐겨 하는 일을 이야기합니다
 
 ### usually
 
-- 발음 (미국식 IPA) · /ˈjuː.ʒu.ə.li/
+- 발음 (미국식 IPA) · /ˈju.ʒu.ə.li/
 - 뜻 · 보통, 주로
 - 예문 · I usually go on Saturdays.
 - 번역 · 보통 토요일에 가요.
@@ -109,38 +113,66 @@ A와 B는 수업을 마친 뒤 주말에 즐겨 하는 일을 이야기합니다
 
 ### podcasts
 
-- 발음 (미국식 IPA) · /ˈpɑːd.kæsts/
+- 발음 (미국식 IPA) · /ˈpɑd.kæsts/
 - 뜻 · 인터넷에서 들을 수 있는 팟캐스트 방송
 - 예문 · Any good podcasts?
 - 번역 · 추천할 만한 팟캐스트가 있나요?
 
 ### on weekends
 
-- 발음 (미국식 IPA) · /ɑːn ˈwiːk.endz/
+- 발음 (미국식 IPA) · /ɑn ˈwik.endz/
 - 뜻 · 주말마다, 주말에
 - 예문 · I read on weekends.
 - 번역 · 주말에는 책을 읽어요.
 
 ### indoors
 
-- 발음 (미국식 IPA) · /ˌɪnˈdɔːrz/
+- 발음 (미국식 IPA) · /ˌɪnˈdɔɹz/
 - 뜻 · 실내에서
 - 예문 · Let's stay indoors.
 - 번역 · 실내에 있기로 해요.
 
 ### board game
 
-- 발음 (미국식 IPA) · /ˈbɔːrd ˌɡeɪm/
+- 발음 (미국식 IPA) · /ˈbɔɹd ˌɡeɪm/
 - 뜻 · 보드게임
 - 예문 · We could play a board game instead.
 - 번역 · 대신 보드게임을 해도 좋겠어요.
 
 ### give it a try
 
-- 발음 (미국식 IPA) · /ɡɪv ɪt ə traɪ/
+- 발음 (미국식 IPA) · /ɡɪv ɪt ə tɹaɪ/
 - 뜻 · 한번 해 보다
 - 예문 · I'll give it a try.
 - 번역 · 한번 해 볼게요.
+
+### work out
+
+- 발음 (미국식 IPA) · /wɝk aʊt/
+- 뜻 · 운동하다
+- 예문 · I work out at the gym.
+- 번역 · 헬스장에서 운동해요.
+
+### photography
+
+- 발음 (미국식 IPA) · /fəˈtɑ.ɡɹə.fi/
+- 뜻 · 사진 찍기, 사진술
+- 예문 · She's into photography.
+- 번역 · 그녀는 사진 찍는 걸 좋아해요.
+
+### relax
+
+- 발음 (미국식 IPA) · /ɹɪˈlæks/
+- 뜻 · 쉬다, 긴장을 풀다
+- 예문 · I relax at home on Sundays.
+- 번역 · 일요일에는 집에서 쉬어요.
+
+### outdoors
+
+- 발음 (미국식 IPA) · /ˌaʊtˈdɔɹz/
+- 뜻 · 야외에서
+- 예문 · We like to eat outdoors.
+- 번역 · 우리는 야외에서 먹는 걸 좋아해요.
 
 ## 발음 포인트
 

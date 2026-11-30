@@ -54,6 +54,11 @@ B는 공유 자전거를 처음 이용하며 도움을 주는 직원 A에게 질
 - The dock light turned green.
   - 거치대 표시등이 초록색으로 바뀌었어요.
 - The app says the ride is complete.
+  - 앱에 주행이 끝났다고 나와요.
+- Make sure the bike clicks into the dock.
+  - 자전거가 거치대에 딸깍 소리가 나며 잠기게 하세요.
+- You'll get a receipt by email.
+  - 이메일로 영수증을 받게 돼요.
   - 앱에 이용이 끝났다고 나와요.
 
 ## 문장 구조와 바꿔 말하기
@@ -67,7 +72,7 @@ B는 공유 자전거를 처음 이용하며 도움을 주는 직원 A에게 질
 
 ### rent a bike
 
-- 발음 (미국식 IPA) · /rent ə baɪk/
+- 발음 (미국식 IPA) · /ɹent ə baɪk/
 - 뜻 · 자전거를 빌리다
 - 예문 · How do I rent a bike?
 - 번역 · 자전거를 어떻게 빌리나요?
@@ -81,21 +86,21 @@ B는 공유 자전거를 처음 이용하며 도움을 주는 직원 A에게 질
 
 ### unlocks
 
-- 발음 (미국식 IPA) · /ʌnˈlɑːks/
+- 발음 (미국식 IPA) · /ʌnˈlɑks/
 - 뜻 · 잠금이 풀린다
 - 예문 · When it unlocks. Wait for the confirmation in the app.
 - 번역 · 잠금이 풀리면요. 앱 화면에서 확인 메시지를 기다리세요.
 
 ### confirmation
 
-- 발음 (미국식 IPA) · /ˌkɑːn.fɚˈmeɪ.ʃən/
+- 발음 (미국식 IPA) · /ˌkɑn.fɚˈmeɪ.ʃən/
 - 뜻 · 처리가 끝났음을 알려 주는 확인 메시지
 - 예문 · Wait for the confirmation in the app.
 - 번역 · 앱에서 확인 메시지가 나올 때까지 기다리세요.
 
 ### return
 
-- 발음 (미국식 IPA) · /rɪˈtɝːn/
+- 발음 (미국식 IPA) · /ɹɪˈtɝn/
 - 뜻 · 빌린 자전거를 돌려주다
 - 예문 · I'll check both when I return it.
 - 번역 · 반납할 때 둘 다 확인할게요.
@@ -109,31 +114,66 @@ B는 공유 자전거를 처음 이용하며 도움을 주는 직원 A에게 질
 
 ### open dock
 
-- 발음 (미국식 IPA) · /ˈoʊ.pən dɑːk/
+- 발음 (미국식 IPA) · /ˈoʊ.pən dɑk/
 - 뜻 · 자전거를 반납할 수 있는 빈 거치대
 - 예문 · Yes, if there's an open dock.
 - 번역 · 네, 빈 거치대가 있다면요.
 
 ### nearby
 
-- 발음 (미국식 IPA) · /ˌnɪrˈbaɪ/
+- 발음 (미국식 IPA) · /ˌnɪɹˈbaɪ/
 - 뜻 · 여기에 가까운
 - 예문 · Is there another station nearby?
 - 번역 · 근처에 다른 대여소가 있나요?
 
 ### dock light
 
-- 발음 (미국식 IPA) · /dɑːk laɪt/
+- 발음 (미국식 IPA) · /dɑk laɪt/
 - 뜻 · 거치대의 상태를 알려 주는 표시등
 - 예문 · The dock light turned green.
 - 번역 · 거치대 표시등이 초록색으로 바뀌었어요.
 
 ### ride is complete
 
-- 발음 (미국식 IPA) · /raɪd ɪz kəmˈpliːt/
+- 발음 (미국식 IPA) · /ɹaɪd ɪz kəmˈplit/
 - 뜻 · 자전거를 반납해 이용이 끝났다
 - 예문 · The app says the ride is complete.
 - 번역 · 앱에 이용이 끝났다고 나와요.
+
+### support
+
+- 발음 (미국식 IPA) · /səˈpɔɹt/
+- 뜻 · 앱이나 회사의 고객 지원
+- 예문 · Try another dock and call support in the app.
+- 번역 · 다른 거치대를 시도하고 앱에서 고객센터에 연락하세요.
+
+### click into
+
+- 발음 (미국식 IPA) · /klɪk ˈɪn.tu/
+- 뜻 · 딸깍 소리가 나며 제자리에 잠기다
+- 예문 · Make sure the bike clicks into the dock.
+- 번역 · 자전거가 거치대에 딸깍 소리가 나며 잠기게 하세요.
+
+### receipt
+
+- 발음 (미국식 IPA) · /ɹɪˈsit/
+- 뜻 · 결제 사실을 보여 주는 영수증
+- 예문 · You'll get a receipt by email.
+- 번역 · 이메일로 영수증을 받게 돼요.
+
+### email
+
+- 발음 (미국식 IPA) · /ˈi.meɪl/
+- 뜻 · 전자 우편
+- 예문 · You'll get a receipt by email.
+- 번역 · 이메일로 영수증을 받게 돼요.
+
+### accept
+
+- 발음 (미국식 IPA) · /əkˈsept/
+- 뜻 · 받아들여 처리하다
+- 예문 · What if the dock won't accept the bike?
+- 번역 · 거치대가 자전거를 받지 않으면 어떻게 하나요?
 
 ## 발음 포인트
 
@@ -153,6 +193,10 @@ B가 반납하려는 곳에 자리가 없어 직원 A에게 빈 거치대가 있
   - 감사합니다. 이용이 끝났는지 어떻게 알 수 있나요?
 - **A** Check the dock light and the confirmation in the app.
   - 거치대 표시등과 앱의 확인 메시지를 확인하세요.
+- **B** What if the dock won't accept the bike?
+  - 거치대가 자전거를 받지 않으면 어떻게 하나요?
+- **A** Try another dock and call support in the app.
+  - 다른 거치대를 시도하고 앱에서 고객센터에 연락하세요.
 - **B** I'll check both when I return it.
   - 반납할 때 둘 다 확인할게요.
 

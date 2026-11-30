@@ -73,7 +73,7 @@ A는 프로젝트 리드 Maya이고 B는 팀원 Daniel입니다. 두 사람은 �
 
 ### confirm
 
-- 발음 (미국식 IPA) · /kənˈfɝːm/
+- 발음 (미국식 IPA) · /kənˈfɝm/
 - 뜻 · 결정이나 사실을 다시 확인하다
 - 예문 · Let's confirm what was decided today.
 - 번역 · 오늘 결정된 내용을 확인해 봅시다.
@@ -94,14 +94,14 @@ A는 프로젝트 리드 Maya이고 B는 팀원 Daniel입니다. 두 사람은 �
 
 ### depend on
 
-- 발음 (미국식 IPA) · /dɪˈpend ɑːn/
+- 발음 (미국식 IPA) · /dɪˈpend ɑn/
 - 뜻 · 다른 일이 되어야만 가능하도록 영향을 받다
 - 예문 · It depends on the final pricing page.
 - 번역 · 최종 가격 페이지에 달려 있어요.
 
 ### block
 
-- 발음 (미국식 IPA) · /blɑːk/
+- 발음 (미국식 IPA) · /blɑk/
 - 뜻 · 진행을 막거나 지연시키다
 - 예문 · Is the plan blocked by anything?
 - 번역 · 계획에 막힌 부분이 있나요?
@@ -115,49 +115,49 @@ A는 프로젝트 리드 Maya이고 B는 팀원 Daniel입니다. 두 사람은 �
 
 ### pricing page
 
-- 발음 (미국식 IPA) · /ˈpraɪ.sɪŋ peɪdʒ/
+- 발음 (미국식 IPA) · /ˈpɹaɪ.sɪŋ peɪdʒ/
 - 뜻 · 제품 가격을 안내하는 페이지
 - 예문 · It depends on the final pricing page.
 - 번역 · 최종 가격 페이지에 달려 있어요.
 
 ### risk
 
-- 발음 (미국식 IPA) · /rɪsk/
+- 발음 (미국식 IPA) · /ɹɪsk/
 - 뜻 · 일이 잘못될 가능성이나 위험 요소
 - 예문 · I'll flag any risk.
 - 번역 · 위험 요소가 있으면 알릴게요.
 
 ### rollout
 
-- 발음 (미국식 IPA) · /ˈroʊl.aʊt/
+- 발음 (미국식 IPA) · /ˈɹoʊl.aʊt/
 - 뜻 · 새 제도나 제품을 여러 곳에 전개하는 일
 - 예문 · Who owns the rollout?
 - 번역 · 전개 작업은 누가 맡나요?
 
 ### legal review
 
-- 발음 (미국식 IPA) · /ˈliː.ɡəl rɪˈvjuː/
+- 발음 (미국식 IPA) · /ˈli.ɡəl ɹɪˈvju/
 - 뜻 · 법무 담당자가 내용을 검토하는 절차
 - 예문 · The legal review isn't finished yet.
 - 번역 · 법무 검토가 아직 끝나지 않았어요.
 
 ### sign off
 
-- 발음 (미국식 IPA) · /ˌsaɪn ˈɔːf/
+- 발음 (미국식 IPA) · /ˌsaɪn ˈɔf/
 - 뜻 · 최종 확인 후 공식적으로 승인하다
 - 예문 · The checklist can't be published until it's signed off.
 - 번역 · 체크리스트는 최종 승인 전에는 공개할 수 없어요.
 
 ### tracker
 
-- 발음 (미국식 IPA) · /ˈtræk.ɚ/
+- 발음 (미국식 IPA) · /ˈtɹæk.ɚ/
 - 뜻 · 진행 상황을 기록하는 표나 도구
 - 예문 · I'll update the tracker.
 - 번역 · 진행 표를 업데이트할게요.
 
 ### share
 
-- 발음 (미국식 IPA) · /ʃer/
+- 발음 (미국식 IPA) · /ʃeɹ/
 - 뜻 · 자료나 정보를 다른 사람에게 함께 보다
 - 예문 · The draft needs to be shared with managers.
 - 번역 · 초안은 관리자들과 공유되어야 해요.
@@ -168,6 +168,13 @@ A는 프로젝트 리드 Maya이고 B는 팀원 Daniel입니다. 두 사람은 �
 - 뜻 · 자료를 공개해 다른 사람이 볼 수 있게 하다
 - 예문 · The checklist can't be published yet.
 - 번역 · 체크리스트는 아직 공개할 수 없어요.
+
+### action item
+
+- 발음 (미국식 IPA) · /ˈæk.ʃən ˌaɪ.təm/
+- 뜻 · 회의 뒤에 처리하기로 한 일
+- 예문 · I'll list the action items in the notes.
+- 번역 · 메모에 후속 조치 항목을 정리할게요.
 
 ## 발음 포인트
 

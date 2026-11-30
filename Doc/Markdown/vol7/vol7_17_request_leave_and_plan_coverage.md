@@ -73,14 +73,14 @@ A는 매니저 Daniel이고 B는 직원 Jisoo입니다. Jisoo가 다음 달 연�
 
 ### annual leave
 
-- 발음 (미국식 IPA) · /ˈæn.ju.əl liːv/
+- 발음 (미국식 IPA) · /ˈæn.ju.əl liv/
 - 뜻 · 해마다 주어지는 유급 휴가
 - 예문 · I'd like to request annual leave.
 - 번역 · 연차를 신청하고 싶어요.
 
 ### request
 
-- 발음 (미국식 IPA) · /rɪˈkwest/
+- 발음 (미국식 IPA) · /ɹɪˈkwest/
 - 뜻 · 공식적으로 신청하다
 - 예문 · I'd like to request three days off.
 - 번역 · 사흘 휴가를 신청하고 싶어요.
@@ -108,7 +108,7 @@ A는 매니저 Daniel이고 B는 직원 Jisoo입니다. Jisoo가 다음 달 연�
 
 ### approve
 
-- 발음 (미국식 IPA) · /əˈpruːv/
+- 발음 (미국식 IPA) · /əˈpɹuv/
 - 뜻 · 신청을 공식적으로 허락하다
 - 예문 · I'll approve it today.
 - 번역 · 오늘 승인할게요.
@@ -136,7 +136,7 @@ A는 매니저 Daniel이고 B는 직원 Jisoo입니다. Jisoo가 다음 달 연�
 
 ### arrange
 
-- 발음 (미국식 IPA) · /əˈreɪndʒ/
+- 발음 (미국식 IPA) · /əˈɹeɪndʒ/
 - 뜻 · 일정이나 절차를 준비해 정하다
 - 예문 · I'm meeting Ryan to arrange the handover.
 - 번역 · 라이언을 만나 인수인계를 준비할 거예요.
@@ -150,10 +150,31 @@ A는 매니저 Daniel이고 B는 직원 Jisoo입니다. Jisoo가 다음 달 연�
 
 ### sign off
 
-- 발음 (미국식 IPA) · /ˈsaɪn ɔːf/
+- 발음 (미국식 IPA) · /ˈsaɪn ɔf/
 - 뜻 · 최종 확인 후 공식적으로 승인하다
 - 예문 · I'll sign off on the plan today.
 - 번역 · 오늘 계획을 최종 승인할게요.
+
+### out of office
+
+- 발음 (미국식 IPA) · /ˌaʊt əv ˈɑ.fɪs/
+- 뜻 · 휴가나 출장으로 자리에 없는 상태
+- 예문 · I'll be out of office on Friday.
+- 번역 · 금요일에는 자리에 없어요.
+
+### delegate
+
+- 발음 (미국식 IPA) · /ˈdel.ə.ɡeɪt/
+- 뜻 · 일이나 권한을 다른 사람에게 맡기다
+- 예문 · I'll delegate the daily checks to Min.
+- 번역 · 일일 점검은 민 씨에게 맡길게요.
+
+### return date
+
+- 발음 (미국식 IPA) · /ɹɪˈtɝn deɪt/
+- 뜻 · 휴가나 부재 후 다시 출근하는 날
+- 예문 · My return date is next Monday.
+- 번역 · 복귀일은 다음 주 월요일이에요.
 
 ## 발음 포인트
 

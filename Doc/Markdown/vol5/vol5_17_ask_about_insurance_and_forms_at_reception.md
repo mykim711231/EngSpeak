@@ -57,6 +57,8 @@ A는 병원 접수처 직원이고 B는 처음 방문한 환자입니다. B가 �
   - 이 서류는 어디에 내면 되나요?
 - The nurse will call your name when it's your turn.
   - 순서가 되면 간호사가 이름을 부를 거예요.
+- Can you bill my insurance directly?
+  - 제 보험으로 바로 청구해 주실 수 있나요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -69,7 +71,7 @@ A는 병원 접수처 직원이고 B는 처음 방문한 환자입니다. B가 �
 
 ### insurance
 
-- 발음 (미국식 IPA) · /ɪnˈʃʊr.əns/
+- 발음 (미국식 IPA) · /ɪnˈʃʊɹ.əns/
 - 뜻 · 진료비 일부를 대신 내 주는 보험
 - 예문 · My insurance covers most of the visit.
 - 번역 · 제 보험이 진료비 대부분을 부담해요.
@@ -104,14 +106,14 @@ A는 병원 접수처 직원이고 B는 처음 방문한 환자입니다. B가 �
 
 ### referral
 
-- 발음 (미국식 IPA) · /rɪˈfɝː.əl/
+- 발음 (미국식 IPA) · /ɹɪˈfɝ.əl/
 - 뜻 · 전문의 진료를 위해 주치의가 써 주는 의뢰서
 - 예문 · You need a referral for a specialist.
 - 번역 · 전문의 진료를 받으려면 의뢰서가 필요해요.
 
 ### primary doctor
 
-- 발음 (미국식 IPA) · /ˈpraɪ.mer.i ˈdɑːk.tɚ/
+- 발음 (미국식 IPA) · /ˈpɹaɪ.meɹ.i ˈdɑk.tɚ/
 - 뜻 · 환자의 기본 진료를 맡는 주치의
 - 예문 · My primary doctor is on vacation.
 - 번역 · 제 주치의는 휴가 중이에요.
@@ -125,7 +127,7 @@ A는 병원 접수처 직원이고 B는 처음 방문한 환자입니다. B가 �
 
 ### front desk
 
-- 발음 (미국식 IPA) · /ˌfrʌnt ˈdesk/
+- 발음 (미국식 IPA) · /ˌfɹʌnt ˈdesk/
 - 뜻 · 환자가 처음 접수하고 서류를 내는 창구
 - 예문 · Please return the forms to the front desk.
 - 번역 · 서류는 접수처에 내 주세요.
@@ -139,17 +141,38 @@ A는 병원 접수처 직원이고 B는 처음 방문한 환자입니다. B가 �
 
 ### registration
 
-- 발음 (미국식 IPA) · /ˌredʒ.əˈstreɪ.ʃən/
+- 발음 (미국식 IPA) · /ˌɹedʒ.əˈstɹeɪ.ʃən/
 - 뜻 · 새 환자의 정보를 병원에 등록하는 일
 - 예문 · Registration takes about five minutes.
 - 번역 · 등록에는 오 분 정도 걸려요.
 
 ### in network
 
-- 발음 (미국식 IPA) · /ɪn ˈnet.wɝːk/
+- 발음 (미국식 IPA) · /ɪn ˈnet.wɝk/
 - 뜻 · 특정 보험 상품의 제휴 의료기관에 속하는
 - 예문 · Are you in network for my plan?
 - 번역 · 제 보험 상품의 제휴 의료기관인가요?
+
+### benefits
+
+- 발음 (미국식 IPA) · /ˈben.ə.fɪts/
+- 뜻 · 보험이 보장해 주는 진료와 비용 범위
+- 예문 · I can check your benefits at the desk.
+- 번역 · 접수처에서 보장 내용을 확인해 드릴 수 있어요.
+
+### self-pay
+
+- 발음 (미국식 IPA) · /ˌself ˈpeɪ/
+- 뜻 · 보험을 쓰지 않고 환자가 직접 내는
+- 예문 · The self-pay rate is ninety dollars.
+- 번역 · 보험 없이 내는 진료비는 90달러예요.
+
+### coverage
+
+- 발음 (미국식 IPA) · /ˈkʌv.ɚ.ɪdʒ/
+- 뜻 · 보험이 비용을 대신 부담해 주는 범위
+- 예문 · You'll need to confirm when your coverage starts.
+- 번역 · 보험 적용이 언제 시작되는지는 확인해 보셔야 해요.
 
 ## 발음 포인트
 

@@ -87,21 +87,21 @@ A는 Lena, B는 Owen입니다. 아파트에 도입될 출입 앱이 공용 구�
 
 ### anonymized
 
-- 발음 (미국식 IPA) · /əˈnɑː.nə.maɪzd/
+- 발음 (미국식 IPA) · /əˈnɑ.nə.maɪzd/
 - 뜻 · 이름 같은 식별 정보를 지운
 - 예문 · Anonymized data can still reveal a lot.
 - 번역 · 익명 처리된 자료도 많은 것을 드러낼 수 있습니다.
 
 ### track
 
-- 발음 (미국식 IPA) · /træk/
+- 발음 (미국식 IPA) · /tɹæk/
 - 뜻 · 위치나 움직임을 계속 기록하다
 - 예문 · Does the app track me in my apartment?
 - 번역 · 그 앱이 제 집 안에서도 저를 추적하나요?
 
 ### common area
 
-- 발음 (미국식 IPA) · /ˈkɑː.mən ˌer.i.ə/
+- 발음 (미국식 IPA) · /ˈkɑ.mən ˌeɹ.i.ə/
 - 뜻 · 입주민이 함께 쓰는 공간
 - 예문 · It only tracks common areas.
 - 번역 · 공용 구역만 추적합니다.
@@ -115,21 +115,21 @@ A는 Lena, B는 Owen입니다. 아파트에 도입될 출입 앱이 공용 구�
 
 ### log
 
-- 발음 (미국식 IPA) · /lɔːɡ/
+- 발음 (미국식 IPA) · /lɔɡ/
 - 뜻 · 접속이나 활동을 남긴 기록
 - 예문 · Who can see the log?
 - 번역 · 누가 기록을 볼 수 있나요?
 
 ### consent
 
-- 발음 (미국식 IPA) · /kənˈsent/
+- 발음 (미국식 IPA) · /ˈkɑn.sent/
 - 뜻 · 정보 수집이나 처리에 대한 동의
 - 예문 · I'd want clear consent.
 - 번역 · 명확한 동의를 원합니다.
 
 ### security
 
-- 발음 (미국식 IPA) · /sɪˈkjʊr.ə.t̬i/
+- 발음 (미국식 IPA) · /sɪˈkjʊɹ.ə.t̬i/
 - 뜻 · 위험으로부터 지키는 상태
 - 예문 · Given the security benefit, some logging may be justified.
 - 번역 · 보안상 이점을 고려하면 일부 기록은 정당화될 수 있습니다.
@@ -143,14 +143,14 @@ A는 Lena, B는 Owen입니다. 아파트에 도입될 출입 앱이 공용 구�
 
 ### retention
 
-- 발음 (미국식 IPA) · /rɪˈten.ʃən/
+- 발음 (미국식 IPA) · /ɹɪˈten.ʃən/
 - 뜻 · 자료를 보관하는 기간이나 정책
 - 예문 · A thirty-day retention limit would be reasonable.
 - 번역 · 30일 보관 제한이 합리적일 것입니다.
 
 ### opt out
 
-- 발음 (미국식 IPA) · /ˌɑːpt ˈaʊt/
+- 발음 (미국식 IPA) · /ˌɑpt ˈaʊt/
 - 뜻 · 원하지 않을 때 참여에서 빠지다
 - 예문 · I'd want an easy opt-out.
 - 번역 · 쉬운 거부 방법을 원합니다.
@@ -164,14 +164,14 @@ A는 Lena, B는 Owen입니다. 아파트에 도입될 출입 앱이 공용 구�
 
 ### movement
 
-- 발음 (미국식 IPA) · /ˈmuːv.mənt/
+- 발음 (미국식 IPA) · /ˈmuv.mənt/
 - 뜻 · 사람이나 사물이 움직이는 것
 - 예문 · It flags unusual movement at night.
 - 번역 · 밤에 이상한 움직임을 표시합니다.
 
 ## 발음 포인트
 
-`The benefit is real, but it doesn't justify two years of history.`에서 `benefit is`는 `BEN-ə-fit-iz`, `but it`은 `bə-dit`처럼 붙여 말합니다. `doesn't justify`는 `DUZ-ənt-JUS-tə-fai`로 이어 말하고, 강조는 `BENefit`, `REAL`, `JUS-tify`, `TWO years`에 두세요. `but` 앞에서 짧게 멈추면 편익을 인정한 뒤 한계를 붙이는 구조가 들립니다. `anonymized`는 /əˈnɑː.nə.maɪzd/로 셋째 음절 `NAN`을 살려, 익명 처리라는 말의 무게를 분명히 하세요.
+`The benefit is real, but it doesn't justify two years of history.`에서 `benefit is`는 `BEN-ə-fit-iz`, `but it`은 `bə-dit`처럼 붙여 말합니다. `doesn't justify`는 `DUZ-ənt-JUS-tə-fai`로 이어 말하고, 강조는 `BENefit`, `REAL`, `JUS-tify`, `TWO years`에 두세요. `but` 앞에서 짧게 멈추면 편익을 인정한 뒤 한계를 붙이는 구조가 들립니다. `anonymized`는 /əˈnɑ.nə.maɪzd/로 셋째 음절 `NAN`을 살려, 익명 처리라는 말의 무게를 분명히 하세요.
 
 ## 응용 대화
 

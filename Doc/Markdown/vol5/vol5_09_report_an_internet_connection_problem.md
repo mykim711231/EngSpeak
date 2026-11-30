@@ -57,6 +57,8 @@ A는 인터넷 고객 지원 상담원이고 B는 재택근무 중 인터넷이 
   - 방문 비용이 청구되나요?
 - Can you check the connection from your end?
   - 고객센터에서 연결 상태를 확인해 주실 수 있나요?
+- How soon can someone come out?
+  - 얼마나 빨리 기사님이 오실 수 있나요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -90,7 +92,7 @@ A는 인터넷 고객 지원 상담원이고 B는 재택근무 중 인터넷이 
 
 ### router
 
-- 발음 (미국식 IPA) · /ˈruː.t̬ɚ/
+- 발음 (미국식 IPA) · /ˈɹu.t̬ɚ/
 - 뜻 · 인터넷 신호를 집 안 기기로 보내는 공유기
 - 예문 · Are the lights on your router on?
 - 번역 · 공유기 표시등이 켜져 있나요?
@@ -104,7 +106,7 @@ A는 인터넷 고객 지원 상담원이고 B는 재택근무 중 인터넷이 
 
 ### restart
 
-- 발음 (미국식 IPA) · /ˌriːˈstɑːrt/
+- 발음 (미국식 IPA) · /ˌɹiˈstɑɹt/
 - 뜻 · 기기를 껐다가 다시 켜다
 - 예문 · Have you tried restarting the router?
 - 번역 · 공유기를 다시 시작해 보셨나요?
@@ -132,14 +134,14 @@ A는 인터넷 고객 지원 상담원이고 B는 재택근무 중 인터넷이 
 
 ### schedule
 
-- 발음 (미국식 IPA) · /ˈskedʒ.uːl/
+- 발음 (미국식 IPA) · /ˈskedʒ.ul/
 - 뜻 · 방문이나 수리를 날짜와 시간에 맞춰 잡다
 - 예문 · I can schedule a visit for tomorrow.
 - 번역 · 내일 방문을 잡을 수 있어요.
 
 ### service visit
 
-- 발음 (미국식 IPA) · /ˈsɝː.vɪs ˈvɪz.ɪt/
+- 발음 (미국식 IPA) · /ˈsɝ.vɪs ˈvɪz.ɪt/
 - 뜻 · 장비 점검이나 수리를 위해 기사가 방문하는 일
 - 예문 · Will I be charged for the service visit?
 - 번역 · 기사 방문 비용이 청구되나요?
@@ -150,6 +152,27 @@ A는 인터넷 고객 지원 상담원이고 B는 재택근무 중 인터넷이 
 - 뜻 · 기기와 네트워크가 이어진 상태
 - 예문 · Can you check the connection from your end?
 - 번역 · 고객센터에서 연결 상태를 확인해 주실 수 있나요?
+
+### drop
+
+- 발음 (미국식 IPA) · /dɹɑp/
+- 뜻 · 연결이 갑자기 끊어지다
+- 예문 · My connection keeps dropping.
+- 번역 · 인터넷 연결이 계속 끊겨요.
+
+### hotspot
+
+- 발음 (미국식 IPA) · /ˈhɑt.spɑt/
+- 뜻 · 휴대폰 데이터를 다른 기기와 나누는 기능
+- 예문 · You can use your phone as a hotspot for now.
+- 번역 · 지금은 휴대폰을 핫스팟으로 사용하실 수 있어요.
+
+### equipment
+
+- 발음 (미국식 IPA) · /ɪˈkwɪp.mənt/
+- 뜻 · 인터넷 제공 회사가 빌려주는 장비
+- 예문 · There's no charge if the problem is with our equipment.
+- 번역 · 저희 장비 문제라면 비용이 없어요.
 
 ## 발음 포인트
 

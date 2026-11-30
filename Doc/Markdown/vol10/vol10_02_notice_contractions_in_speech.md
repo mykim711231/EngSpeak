@@ -55,6 +55,10 @@ A는 Hannah, B는 Leo입니다. Hannah가 친구의 송별 모임을 준비하�
   - 미안, 뭐라고 했어?
 - My car's in the shop.
   - 내 차가 정비소에 있어.
+- I said I'm gonna need a ride home.
+  - 집에 갈 때 태워 줄 사람이 필요하다고 했어.
+- My brother's gonna drop me off.
+  - 갈 때는 오빠가 데려다줄 거야.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -83,14 +87,14 @@ A는 Hannah, B는 Leo입니다. Hannah가 친구의 송별 모임을 준비하�
 
 ### get married
 
-- 발음 (미국식 IPA) · /ˌɡet ˈmer.id/
+- 발음 (미국식 IPA) · /ˌɡet ˈmeɹ.id/
 - 뜻 · 결혼하다
 - 예문 · My cousin's getting married in June.
 - 번역 · 사촌이 6월에 결혼해.
 
 ### beforehand
 
-- 발음 (미국식 IPA) · /bɪˈfɔːr.hænd/
+- 발음 (미국식 IPA) · /bɪˈfɔɹ.hænd/
 - 뜻 · 그 전에, 미리
 - 예문 · They're having dinner beforehand.
 - 번역 · 그전에 저녁 식사도 있어.
@@ -104,42 +108,42 @@ A는 Hannah, B는 Leo입니다. Hannah가 친구의 송별 모임을 준비하�
 
 ### drop off
 
-- 발음 (미국식 IPA) · /ˈdrɑːp ɑːf/
+- 발음 (미국식 IPA) · /ˈdɹɑp ɑf/
 - 뜻 · 차로 데려다주다
 - 예문 · My brother's gonna drop me off.
 - 번역 · 오빠가 차로 데려다줄 거야.
 
 ### break up
 
-- 발음 (미국식 IPA) · /ˈbreɪk ʌp/
+- 발음 (미국식 IPA) · /ˈbɹeɪk ʌp/
 - 뜻 · 전화나 통신이 끊기다
 - 예문 · Sorry, you're breaking up.
 - 번역 · 미안, 전화가 끊기고 있어.
 
 ### appreciate
 
-- 발음 (미국식 IPA) · /əˈpriː.ʃi.eɪt/
+- 발음 (미국식 IPA) · /əˈpɹi.ʃi.eɪt/
 - 뜻 · 고마워하다
 - 예문 · I'd really appreciate it.
 - 번역 · 정말 고마울 거야.
 
 ### ride
 
-- 발음 (미국식 IPA) · /raɪd/
+- 발음 (미국식 IPA) · /ɹaɪd/
 - 뜻 · 차로 이동하는 것, 태워 주는 것
 - 예문 · I'm gonna need a ride.
 - 번역 · 나 차 좀 얻어 타야 해.
 
 ### gonna
 
-- 발음 (미국식 IPA) · /ˈɡɑː.nə/
+- 발음 (미국식 IPA) · /ˈɡɑ.nə/
 - 뜻 · 미래나 계획을 말할 때 쓰는 `going to + 동사`의 구어 형태
 - 예문 · You're gonna miss it?
 - 번역 · 그럼 못 오는 거야?
 
 ### wanna
 
-- 발음 (미국식 IPA) · /ˈwɑː.nə/
+- 발음 (미국식 IPA) · /ˈwɑ.nə/
 - 뜻 · `want to`의 구어 축약
 - 예문 · I wanna be there.
 - 번역 · 꼭 가고 싶어.
@@ -158,9 +162,23 @@ A는 Hannah, B는 Leo입니다. Hannah가 친구의 송별 모임을 준비하�
 - 예문 · You're gonna miss it?
 - 번역 · 그럼 못 오는 거야?
 
+### shop
+
+- 발음 (미국식 IPA) · /ʃɑp/
+- 뜻 · 차를 수리하러 맡기는 정비소
+- 예문 · My car's in the shop.
+- 번역 · 내 차가 정비소에 있어.
+
+### text
+
+- 발음 (미국식 IPA) · /tekst/
+- 뜻 · 휴대폰으로 문자를 보내다
+- 예문 · Just text me when you're done.
+- 번역 · 끝나면 문자해.
+
 ## 발음 포인트
 
-`I'd love to, but I'm gonna be out of town.`을 `I'd love to / but I'm gonna be / out of town`으로 나누어 들어 보세요. `love to`의 `to`는 /tə/처럼 약해질 수 있습니다. `gonna`의 대표적인 미국식 발음은 /ˈɡɑː.nə/이며, 강세를 받지 않으면 /ɡə.nə/처럼 더 약하게 들릴 수도 있습니다. `out of`는 빠른 말에서 /ˈaʊ.t̬ə/처럼 이어질 수 있습니다. 응용 대화의 `what'd you say?`도 들어 보세요. `what'd you`가 /ˈwʌdʒə/처럼 붙을 수 있으니, 문장 끝의 `say`까지 한 덩어리로 들어 보세요.
+`I'd love to, but I'm gonna be out of town.`을 `I'd love to / but I'm gonna be / out of town`으로 나누어 들어 보세요. `love to`의 `to`는 /tə/처럼 약해질 수 있습니다. `gonna`의 대표적인 미국식 발음은 /ˈɡɑ.nə/이며, 강세를 받지 않으면 /ɡə.nə/처럼 더 약하게 들릴 수도 있습니다. `out of`는 빠른 말에서 /ˈaʊ.t̬ə/처럼 이어질 수 있습니다. 응용 대화의 `what'd you say?`도 들어 보세요. `what'd you`가 /ˈwʌdʒə/처럼 붙을 수 있으니, 문장 끝의 `say`까지 한 덩어리로 들어 보세요.
 
 ## 응용 대화
 

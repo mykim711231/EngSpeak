@@ -55,6 +55,10 @@ B는 재킷을 사기 전에 탈의실에서 입어 봅니다. 직원 A가 어�
   - 바지통이 조금 넉넉해요.
 - I think I'll go with this pair.
   - 이 바지로 할게요.
+- The sleeves are a bit short.
+  - 소매가 조금 짧아요.
+- It fits perfectly.
+  - 딱 맞아요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -67,14 +71,14 @@ B는 재킷을 사기 전에 탈의실에서 입어 봅니다. 직원 A가 어�
 
 ### try it on
 
-- 발음 (미국식 IPA) · /traɪ ɪt ɑːn/
+- 발음 (미국식 IPA) · /tɹaɪ ɪt ɑn/
 - 뜻 · 사기 전에 직접 입어 보다
 - 예문 · Would you like to try it on?
 - 번역 · 입어 보시겠어요?
 
 ### fitting room
 
-- 발음 (미국식 IPA) · /ˈfɪt̬.ɪŋ ˌruːm/
+- 발음 (미국식 IPA) · /ˈfɪt̬.ɪŋ ˌɹum/
 - 뜻 · 옷을 입어 보는 탈의실
 - 예문 · Where's the fitting room?
 - 번역 · 탈의실은 어디예요?
@@ -95,14 +99,14 @@ B는 재킷을 사기 전에 탈의실에서 입어 봅니다. 직원 A가 어�
 
 ### sleeves
 
-- 발음 (미국식 IPA) · /sliːvz/
+- 발음 (미국식 IPA) · /slivz/
 - 뜻 · 소매
 - 예문 · The sleeves are too long.
 - 번역 · 소매가 너무 길어요.
 
 ### too long
 
-- 발음 (미국식 IPA) · /tuː lɑːŋ/
+- 발음 (미국식 IPA) · /tu lɑŋ/
 - 뜻 · 입기에 너무 긴
 - 예문 · The sleeves are too long.
 - 번역 · 소매가 너무 길어요.
@@ -137,10 +141,38 @@ B는 재킷을 사기 전에 탈의실에서 입어 봅니다. 직원 A가 어�
 
 ### loose
 
-- 발음 (미국식 IPA) · /luːs/
+- 발음 (미국식 IPA) · /lus/
 - 뜻 · 몸에 달라붙지 않고 넉넉한
 - 예문 · The legs are a little loose.
 - 번역 · 바지통이 조금 넉넉해요.
+
+### slim
+
+- 발음 (미국식 IPA) · /slɪm/
+- 뜻 · 날씬한, 슬림한
+- 예문 · Do you have a slimmer fit?
+- 번역 · 더 슬림한 핏이 있나요?
+
+### mirror
+
+- 발음 (미국식 IPA) · /ˈmɪɹ.ɚ/
+- 뜻 · 거울
+- 예문 · There's a mirror inside.
+- 번역 · 안에 거울이 있어요.
+
+### button
+
+- 발음 (미국식 IPA) · /ˈbʌt.ən/
+- 뜻 · 단추, 단추를 채우다
+- 예문 · The buttons feel a little tight.
+- 번역 · 단추가 조금 껴요.
+
+### hem
+
+- 발음 (미국식 IPA) · /hem/
+- 뜻 · 옷단, 밑단
+- 예문 · Could you shorten the hem?
+- 번역 · 밑단을 줄여 주실 수 있나요?
 
 ## 발음 포인트
 
@@ -162,6 +194,10 @@ B는 바지 허리가 끼어서 한 단계 큰 사이즈를 입어 보고 비교
   - 더 슬림한 디자인을 입어 보시겠어요?
 - **B** No, thanks. I think I'll go with this pair.
   - 괜찮아요. 이 바지로 할게요.
+- **A** Great. / I'll take those to the register for you.
+  - 좋아요. 계산대까지 가져다드릴게요.
+- **B** Thanks. / That's very kind.
+  - 고마워요. 정말 친절하시네요.
 
 `How does it fit?`을 들으면 편한 부분이나 불편한 부분을 하나 골라 설명합니다. `too tight`는 불편할 만큼 끼고, `a little loose`는 조금 넉넉하다는 뜻입니다.
 

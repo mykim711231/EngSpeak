@@ -57,6 +57,8 @@ A는 건물 관리자이고 B는 새로 입주한 세입자입니다. A가 열�
   - 택배실은 우편물실 옆에 있어요.
 - Can I get an extra key for my roommate?
   - 룸메이트를 위한 추가 열쇠를 받을 수 있나요?
+- Where is the visitor entrance?
+  - 방문객 출입구는 어디인가요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -69,87 +71,108 @@ A는 건물 관리자이고 B는 새로 입주한 세입자입니다. A가 열�
 
 ### fob
 
-- 발음 (미국식 IPA) · /fɑːb/
+- 발음 (미국식 IPA) · /fɑb/
 - 뜻 · 공동현관이나 주차장 문을 여는 작은 출입 카드
 - 예문 · Here is your building fob.
 - 번역 · 여기 건물 출입 카드가 있어요.
 
 ### key
 
-- 발음 (미국식 IPA) · /kiː/
+- 발음 (미국식 IPA) · /ki/
 - 뜻 · 문을 열고 잠그는 열쇠
 - 예문 · How many keys do I get?
 - 번역 · 열쇠는 몇 개 받나요?
 
 ### mailbox key
 
-- 발음 (미국식 IPA) · /ˈmeɪl.bɑːks kiː/
+- 발음 (미국식 IPA) · /ˈmeɪl.bɑks ki/
 - 뜻 · 건물 우편함을 여는 작은 열쇠
 - 예문 · This is your mailbox key.
 - 번역 · 이건 우편함 열쇠예요.
 
 ### reader
 
-- 발음 (미국식 IPA) · /ˈriː.dɚ/
+- 발음 (미국식 IPA) · /ˈɹi.dɚ/
 - 뜻 · 출입 카드나 코드를 인식하는 장치
 - 예문 · Tap your fob on the reader.
 - 번역 · 출입 카드를 인식기에 대세요.
 
 ### front door
 
-- 발음 (미국식 IPA) · /frʌnt dɔːr/
+- 발음 (미국식 IPA) · /fɹʌnt dɔɹ/
 - 뜻 · 건물의 정문
 - 예문 · The reader is next to the front door.
 - 번역 · 인식기는 정문 옆에 있어요.
 
 ### garage
 
-- 발음 (미국식 IPA) · /ɡəˈrɑːʒ/
+- 발음 (미국식 IPA) · /ɡəˈɹɑʒ/
 - 뜻 · 자동차를 세우는 건물 안 주차 공간
 - 예문 · The fob also opens the garage.
 - 번역 · 출입 카드로 주차장 입구도 열 수 있어요.
 
 ### lock
 
-- 발음 (미국식 IPA) · /lɑːk/
+- 발음 (미국식 IPA) · /lɑk/
 - 뜻 · 문을 잠그는 장치
 - 예문 · We'll change the lock.
 - 번역 · 잠금장치를 바꿀게요.
 
 ### fee
 
-- 발음 (미국식 IPA) · /fiː/
+- 발음 (미국식 IPA) · /fi/
 - 뜻 · 서비스나 처리에 대해 내는 비용
 - 예문 · There's a fee for a new key.
 - 번역 · 새 열쇠에는 비용이 있어요.
 
 ### lockbox
 
-- 발음 (미국식 IPA) · /ˈlɑːk.bɑːks/
+- 발음 (미국식 IPA) · /ˈlɑk.bɑks/
 - 뜻 · 열쇠를 넣어 두고 비밀번호로 여는 상자
 - 예문 · There's a lockbox for guests.
 - 번역 · 손님용 열쇠 보관함이 있어요.
 
 ### package room
 
-- 발음 (미국식 IPA) · /ˈpæk.ɪdʒ ruːm/
+- 발음 (미국식 IPA) · /ˈpæk.ɪdʒ ɹum/
 - 뜻 · 택배를 보관하는 공용 공간
 - 예문 · The package room is next to the mailroom.
 - 번역 · 택배실은 우편물실 옆에 있어요.
 
 ### mailroom
 
-- 발음 (미국식 IPA) · /ˈmeɪl.ruːm/
+- 발음 (미국식 IPA) · /ˈmeɪl.ɹum/
 - 뜻 · 입주민의 우편물을 모아 두는 공간
 - 예문 · Your mailbox is in the mailroom.
 - 번역 · 우편함은 우편물실에 있어요.
 
 ### spare key
 
-- 발음 (미국식 IPA) · /sper kiː/
+- 발음 (미국식 IPA) · /speɹ ki/
 - 뜻 · 비상시를 위해 따로 보관하는 여분의 열쇠
 - 예문 · Can I get a spare key?
 - 번역 · 여분의 열쇠를 받을 수 있나요?
+
+### entry code
+
+- 발음 (미국식 IPA) · /ˈen.tɹi koʊd/
+- 뜻 · 공동현관 문을 열 때 입력하는 번호
+- 예문 · I'll send you a one-time entry code.
+- 번역 · 일회용 출입 코드를 보내 드릴게요.
+
+### resident app
+
+- 발음 (미국식 IPA) · /ˈɹez.ə.dənt æp/
+- 뜻 · 입주민이 건물 정보를 확인하는 앱
+- 예문 · The code is in the resident app.
+- 번역 · 그 코드는 입주민 앱에 있어요.
+
+### delivery
+
+- 발음 (미국식 IPA) · /dɪˈlɪv.ɚ.i/
+- 뜻 · 집으로 가져다주는 택배나 배송
+- 예문 · I'm expecting a delivery this afternoon.
+- 번역 · 오늘 오후에 택배가 하나 올 예정이에요.
 
 ## 발음 포인트
 

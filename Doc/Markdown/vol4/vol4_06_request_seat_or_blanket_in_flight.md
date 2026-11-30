@@ -54,6 +54,11 @@ B가 비행기 안에서 추워 A 승무원에게 담요를 부탁합니다.
 - We don't have any empty seats right now.
   - 지금은 빈자리가 없어요.
 - Okay, I'll stay here.
+  - 네, 여기 있을게요.
+- Could I get a pair of headphones?
+  - 헤드폰 한 쌍 받을 수 있을까요?
+- I'll let you know when we land.
+  - 착륙하면 알려 드릴게요.
   - 알겠습니다. 여기 앉아 있을게요.
 
 ## 문장 구조와 바꿔 말하기
@@ -75,7 +80,7 @@ B가 비행기 안에서 추워 A 승무원에게 담요를 부탁합니다.
 
 ### water
 
-- 발음 (미국식 IPA) · /ˈwɑː.t̬ɚ/
+- 발음 (미국식 IPA) · /ˈwɑ.t̬ɚ/
 - 뜻 · 마실 물
 - 예문 · Could I have some water as well?
 - 번역 · 물도 좀 받을 수 있나요?
@@ -89,7 +94,7 @@ B가 비행기 안에서 추워 A 승무원에게 담요를 부탁합니다.
 
 ### bring
 
-- 발음 (미국식 IPA) · /brɪŋ/
+- 발음 (미국식 IPA) · /bɹɪŋ/
 - 뜻 · 필요한 곳으로 물건을 가져오다
 - 예문 · I'll bring you one.
 - 번역 · 하나 가져다드릴게요.
@@ -103,21 +108,21 @@ B가 비행기 안에서 추워 A 승무원에게 담요를 부탁합니다.
 
 ### bottle
 
-- 발음 (미국식 IPA) · /ˈbɑː.t̬əl/
+- 발음 (미국식 IPA) · /ˈbɑ.t̬əl/
 - 뜻 · 음료를 담는 병
 - 예문 · Sure. Would you prefer a cup or a bottle?
 - 번역 · 네. 컵으로 드릴까요, 병으로 드릴까요?
 
 ### aisle seat
 
-- 발음 (미국식 IPA) · /aɪl siːt/
+- 발음 (미국식 IPA) · /aɪl sit/
 - 뜻 · 통로 옆 좌석
 - 예문 · Is it possible to move to an aisle seat?
 - 번역 · 통로 자리로 옮길 수 있을까요?
 
 ### assigned seat
 
-- 발음 (미국식 IPA) · /əˈsaɪnd siːt/
+- 발음 (미국식 IPA) · /əˈsaɪnd sit/
 - 뜻 · 탑승권 등에 지정된 좌석
 - 예문 · Please stay in your assigned seat for now.
 - 번역 · 지금은 지정된 좌석에 앉아 계세요.
@@ -131,17 +136,45 @@ B가 비행기 안에서 추워 A 승무원에게 담요를 부탁합니다.
 
 ### after boarding
 
-- 발음 (미국식 IPA) · /ˈæf.tɚ ˈbɔːr.dɪŋ/
+- 발음 (미국식 IPA) · /ˈæf.tɚ ˈbɔɹ.dɪŋ/
 - 뜻 · 승객이 다 탄 뒤에
 - 예문 · I'll check after boarding.
 - 번역 · 탑승이 끝나면 확인할게요.
 
 ### empty seats
 
-- 발음 (미국식 IPA) · /ˈemp.ti siːts/
+- 발음 (미국식 IPA) · /ˈemp.ti sits/
 - 뜻 · 비어 있는 좌석
 - 예문 · We don't have any empty seats right now.
 - 번역 · 지금은 빈자리가 없어요.
+
+### pillow
+
+- 발음 (미국식 IPA) · /ˈpɪl.oʊ/
+- 뜻 · 잠잘 때 머리에 베는 베개
+- 예문 · Could I get an extra pillow?
+- 번역 · 베개 하나 더 받을 수 있을까요?
+
+### headphones
+
+- 발음 (미국식 IPA) · /ˈhed.foʊnz/
+- 뜻 · 기내에서 쓰는 헤드폰
+- 예문 · Could I get a pair of headphones?
+- 번역 · 헤드폰 한 쌍 받을 수 있을까요?
+
+### land
+
+- 발음 (미국식 IPA) · /lænd/
+- 뜻 · 비행기가 착륙하다
+- 예문 · I'll let you know when we land.
+- 번역 · 착륙하면 알려 드릴게요.
+
+### right away
+
+- 발음 (미국식 IPA) · /ɹaɪt əˈweɪ/
+- 뜻 · 바로, 즉시
+- 예문 · Of course. I'll bring it right away.
+- 번역 · 그럼요. 바로 가져다드릴게요.
 
 ## 발음 포인트
 
@@ -161,6 +194,10 @@ B가 빈 것처럼 보이는 통로 자리로 옮기고 싶어 승무원 A에게
   - 알겠습니다. 저 자리에 앉는 분이 있나요?
 - **A** Yes, that seat is taken. We don't have any empty seats right now.
   - 네, 이미 정해진 사람이 있는 자리예요. 지금은 빈자리가 없어요.
+- **B** All right. Could I get an extra blanket instead?
+  - 알겠습니다. 대신 담요를 하나 더 받을 수 있을까요?
+- **A** Of course. I'll bring it right away.
+  - 그럼요. 바로 가져다드릴게요.
 - **B** I understand. I'll stay here.
   - 이해했습니다. 여기 앉아 있을게요.
 

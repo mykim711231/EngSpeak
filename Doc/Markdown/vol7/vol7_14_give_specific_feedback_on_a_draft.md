@@ -37,7 +37,7 @@ A는 제안서를 쓴 Ryan이고 B는 검토자 Jisoo입니다. Jisoo가 좋은 
 - Because the client will ask about price early.
   - 고객이 초반에 가격을 물을 거라서요.
 - You could revise it.
-  - 수정할 수 있어요.
+  - 수정하시는 게 좋겠어요.
 - Keep the key numbers and cut the rest.
   - 핵심 숫자만 남기고 나머지는 빼세요.
 
@@ -73,14 +73,14 @@ A는 제안서를 쓴 Ryan이고 B는 검토자 Jisoo입니다. Jisoo가 좋은 
 
 ### proposal
 
-- 발음 (미국식 IPA) · /prəˈpoʊ.zəl/
+- 발음 (미국식 IPA) · /pɹəˈpoʊ.zəl/
 - 뜻 · 제안이나 계획을 담은 문서
 - 예문 · Thanks for your feedback on my proposal.
 - 번역 · 제 제안서에 대한 피드백 감사해요.
 
 ### structure
 
-- 발음 (미국식 IPA) · /ˈstrʌk.tʃɚ/
+- 발음 (미국식 IPA) · /ˈstɹʌk.tʃɚ/
 - 뜻 · 글의 전체 짜임새와 순서
 - 예문 · The structure works well.
 - 번역 · 구조는 좋아요.
@@ -94,14 +94,14 @@ A는 제안서를 쓴 Ryan이고 B는 검토자 Jisoo입니다. Jisoo가 좋은 
 
 ### direct
 
-- 발음 (미국식 IPA) · /dəˈrekt/
+- 발음 (미국식 IPA) · /dəˈɹekt/
 - 뜻 · 돌려 말하지 않고 분명한
 - 예문 · The opening is clear and direct.
 - 번역 · 도입부가 명확하고 직접적이에요.
 
 ### cost table
 
-- 발음 (미국식 IPA) · /kɔːst ˈteɪ.bəl/
+- 발음 (미국식 IPA) · /kɔst ˈteɪ.bəl/
 - 뜻 · 비용 항목을 정리한 표
 - 예문 · Add a short cost table on page two.
 - 번역 · 2페이지에 짧은 비용 표를 추가하세요.
@@ -115,45 +115,66 @@ A는 제안서를 쓴 Ryan이고 B는 검토자 Jisoo입니다. Jisoo가 좋은 
 
 ### paragraph
 
-- 발음 (미국식 IPA) · /ˈper.ə.ɡræf/
+- 발음 (미국식 IPA) · /ˈpeɹ.ə.ɡɹæf/
 - 뜻 · 하나의 생각을 담은 글의 한 단락
 - 예문 · The long paragraph is hard to follow.
 - 번역 · 긴 문단은 따라가기 어려워요.
 
 ### shorten
 
-- 발음 (미국식 IPA) · /ˈʃɔːr.tən/
+- 발음 (미국식 IPA) · /ˈʃɔɹ.tən/
 - 뜻 · 길이를 줄이다
 - 예문 · Could you shorten the paragraph?
 - 번역 · 문단을 줄여 주시겠어요?
 
 ### key numbers
 
-- 발음 (미국식 IPA) · /kiː ˈnʌm.bɚz/
+- 발음 (미국식 IPA) · /ki ˈnʌm.bɚz/
 - 뜻 · 독자가 꼭 알아야 하는 핵심 수치
 - 예문 · Keep the key numbers.
 - 번역 · 핵심 숫자는 남기세요.
 
 ### recommendation
 
-- 발음 (미국식 IPA) · /ˌrek.ə.menˈdeɪ.ʃən/
+- 발음 (미국식 IPA) · /ˌɹek.ə.menˈdeɪ.ʃən/
 - 뜻 · 검토 후 내리는 권고나 제안
 - 예문 · Keep the recommendation at the top.
 - 번역 · 추천 사항은 맨 위에 두세요.
 
 ### revise
 
-- 발음 (미국식 IPA) · /rɪˈvaɪz/
+- 발음 (미국식 IPA) · /ɹɪˈvaɪz/
 - 뜻 · 내용을 고치고 다듬다
 - 예문 · You could revise it.
 - 번역 · 수정하시는 게 좋겠어요.
 
 ### feedback
 
-- 발음 (미국식 IPA) · /ˈfiːd.bæk/
+- 발음 (미국식 IPA) · /ˈfid.bæk/
 - 뜻 · 상대의 자료나 행동에 대한 의견
 - 예문 · Thanks for your feedback.
 - 번역 · 피드백 감사해요.
+
+### concise
+
+- 발음 (미국식 IPA) · /kənˈsaɪs/
+- 뜻 · 짧고 핵심만 담은
+- 예문 · Keep the summary concise.
+- 번역 · 요약은 간결하게 유지하세요.
+
+### trim
+
+- 발음 (미국식 IPA) · /tɹɪm/
+- 뜻 · 불필요한 부분을 잘라 줄이다
+- 예문 · We can trim the last paragraph.
+- 번역 · 마지막 문단은 줄일 수 있어요.
+
+### actionable
+
+- 발음 (미국식 IPA) · /ˈæk.ʃən.ə.bəl/
+- 뜻 · 바로 실행에 옮길 수 있는
+- 예문 · Give them actionable feedback.
+- 번역 · 실행 가능한 피드백을 주세요.
 
 ## 발음 포인트
 

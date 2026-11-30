@@ -55,6 +55,10 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 친한 친구이고, Jisoo가 지
   - 너한테 물어보고 싶은 게 있어.
 - If I'm reading it wrong, please tell me.
   - 내가 잘못 이해한 거면 말해 줘.
+- I'm sorry I didn't bring it up sooner.
+  - 먼저 말 안 해서 미안해.
+- I'll be more careful about that.
+  - 신경 쓸게.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -69,21 +73,21 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 친한 친구이고, Jisoo가 지
 
 ### bring up
 
-- 발음 (미국식 IPA) · /ˌbrɪŋ ˈʌp/
+- 발음 (미국식 IPA) · /ˌbɹɪŋ ˈʌp/
 - 뜻 · 화제를 꺼내다
 - 예문 · There's something I've been meaning to bring up.
 - 번역 · 전부터 말해야 했던 게 있어.
 
 ### awkward
 
-- 발음 (미국식 IPA) · /ˈɔː.kwɚd/
+- 발음 (미국식 IPA) · /ˈɔ.kwɚd/
 - 뜻 · 어색한, 거북한
 - 예문 · It's a little awkward, so bear with me.
 - 번역 · 좀 어색한 얘기라서 양해해 줘.
 
 ### bear with me
 
-- 발음 (미국식 IPA) · /ˌber wɪð ˈmiː/
+- 발음 (미국식 IPA) · /ˌbeɹ wɪð ˈmi/
 - 뜻 · 잠깐만 참고 들어 주다
 - 예문 · It's a little awkward, so bear with me.
 - 번역 · 좀 어색한 얘기라서 양해해 줘.
@@ -97,21 +101,21 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 친한 친구이고, Jisoo가 지
 
 ### where things stand
 
-- 발음 (미국식 IPA) · /ˌwer θɪŋz ˈstænd/
+- 발음 (미국식 IPA) · /ˌweɹ θɪŋz ˈstænd/
 - 뜻 · 일이 현재 어떤 상태인지
 - 예문 · I just need to know where things stand.
 - 번역 · 지금 상황이 어떤지만 알고 싶어.
 
 ### hear out
 
-- 발음 (미국식 IPA) · /ˌhɪr ˈaʊt/
+- 발음 (미국식 IPA) · /ˌhɪɹ ˈaʊt/
 - 뜻 · 끝까지 들어 주다
 - 예문 · Thanks for hearing me out.
 - 번역 · 들어줘서 고마워.
 
 ### run by
 
-- 발음 (미국식 IPA) · /ˌrʌn ˈbaɪ/
+- 발음 (미국식 IPA) · /ˌɹʌn ˈbaɪ/
 - 뜻 · 의견을 얻으려고 말해 보다
 - 예문 · There's something I wanted to run by you.
 - 번역 · 너한테 물어보고 싶은 게 있어.
@@ -139,14 +143,14 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 친한 친구이고, Jisoo가 지
 
 ### read it wrong
 
-- 발음 (미국식 IPA) · /ˌriːd ɪt ˈrɔːŋ/
+- 발음 (미국식 IPA) · /ˌɹid ɪt ˈɹɔŋ/
 - 뜻 · 상황을 잘못 이해하다
 - 예문 · If I'm reading it wrong, please tell me.
 - 번역 · 내가 잘못 이해한 거면 말해 줘.
 
 ### pressure
 
-- 발음 (미국식 IPA) · /ˈpreʃ.ɚ/
+- 발음 (미국식 IPA) · /ˈpɹeʃ.ɚ/
 - 뜻 · 부담, 압박
 - 예문 · No pressure—I just need to know where things stand.
 - 번역 · 부담 주려는 건 아니고, 지금 상황이 어떤지만 알고 싶어.
@@ -157,6 +161,20 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 친한 친구이고, Jisoo가 지
 - 뜻 · 두어 분, 잠깐
 - 예문 · Do you have a couple of minutes?
 - 번역 · 잠깐 몇 분 시간 돼?
+
+### get paid
+
+- 발음 (미국식 IPA) · /ˌɡet ˈpeɪd/
+- 뜻 · 월급이나 대금을 받다
+- 예문 · I get paid Friday.
+- 번역 · 금요일에 월급 들어와.
+
+### point
+
+- 발음 (미국식 IPA) · /pɔɪnt/
+- 뜻 · 말하려는 요지, 주장
+- 예문 · I don't get to finish my point before you jump in.
+- 번역 · 내가 말을 끝내기 전에 네가 끼어드는 것 같아.
 
 ## 발음 포인트
 

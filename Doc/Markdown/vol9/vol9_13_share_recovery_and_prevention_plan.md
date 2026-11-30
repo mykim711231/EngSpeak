@@ -57,6 +57,8 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
   - 장애 전환 훈련이 6월 5일로 예정되어 있습니다.
 - We need your store contacts confirmed by Friday.
   - 금요일까지 매장 연락처를 확인해 주셔야 합니다.
+- A rotation checklist is being created by May 8.
+  - 자격 증명 교체 체크리스트가 5월 8일까지 만들어지고 있습니다.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -71,35 +73,35 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 
 ### recovery
 
-- 발음 (미국식 IPA) · /rɪˈkʌv.ɚ.i/
+- 발음 (미국식 IPA) · /ɹɪˈkʌv.ɚ.i/
 - 뜻 · 장애에서 정상 상태로 돌아오는 과정
 - 예문 · I want to share the recovery status.
 - 번역 · 복구 현황을 공유하겠습니다.
 
 ### restore
 
-- 발음 (미국식 IPA) · /rɪˈstɔːr/
+- 발음 (미국식 IPA) · /ɹɪˈstɔɹ/
 - 뜻 · 서비스를 다시 정상으로 되돌리다
 - 예문 · Alerts were restored at 10:38.
 - 번역 · 알림은 10시 38분에 복구되었습니다.
 
 ### backlog
 
-- 발음 (미국식 IPA) · /ˈbæk.lɑːɡ/
+- 발음 (미국식 IPA) · /ˈbæk.lɑɡ/
 - 뜻 · 밀려서 쌓인 처리 대기 건
 - 예문 · The backlog of 212 notifications was delivered by 11:15.
 - 번역 · 밀린 알림 212건은 11시 15분까지 전달되었습니다.
 
 ### authentication
 
-- 발음 (미국식 IPA) · /ɔːˌθen.t̬ɪˈkeɪ.ʃən/
+- 발음 (미국식 IPA) · /ɔˌθen.t̬ɪˈkeɪ.ʃən/
 - 뜻 · 시스템이 사용자나 서비스를 확인하는 절차
 - 예문 · A credential rotation broke authentication.
 - 번역 · 자격 증명 교체가 인증을 깨뜨렸습니다.
 
 ### monitoring
 
-- 발음 (미국식 IPA) · /ˈmɑː.nə.t̬ɚ.ɪŋ/
+- 발음 (미국식 IPA) · /ˈmɑ.nə.t̬ɚ.ɪŋ/
 - 뜻 · 시스템 상태를 계속 지켜보는 일
 - 예문 · Our monitoring only checked whether the app was up.
 - 번역 · 저희 모니터링은 앱이 살아 있는지만 확인했습니다.
@@ -113,7 +115,7 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 
 ### rotation
 
-- 발음 (미국식 IPA) · /roʊˈteɪ.ʃən/
+- 발음 (미국식 IPA) · /ɹoʊˈteɪ.ʃən/
 - 뜻 · 인증 정보를 정기적으로 새것으로 바꾸는 일
 - 예문 · A credential rotation on the push service broke authentication.
 - 번역 · 푸시 서비스의 자격 증명 교체가 인증을 깨뜨렸습니다.
@@ -127,38 +129,52 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 
 ### drill
 
-- 발음 (미국식 IPA) · /drɪl/
+- 발음 (미국식 IPA) · /dɹɪl/
 - 뜻 · 실제 상황을 가정해 미리 해 보는 훈련
 - 예문 · A failover drill is scheduled for June 5.
 - 번역 · 장애 전환 훈련이 6월 5일로 예정되어 있습니다.
 
 ### prevention
 
-- 발음 (미국식 IPA) · /prɪˈven.ʃən/
+- 발음 (미국식 IPA) · /pɹɪˈven.ʃən/
 - 뜻 · 같은 문제가 다시 생기지 않게 막는 일
 - 예문 · Prevention is the main topic of today's review.
 - 번역 · 재발 방지가 오늘 검토의 핵심 주제입니다.
 
 ### incident report
 
-- 발음 (미국식 IPA) · /ˈɪn.sə.dənt rɪˌpɔːrt/
+- 발음 (미국식 IPA) · /ˈɪn.sə.dənt ɹɪˌpɔɹt/
 - 뜻 · 장애의 원인과 조치를 정리한 문서
 - 예문 · Send me the incident report.
 - 번역 · 장애 보고서를 보내 주세요.
 
 ### progress
 
-- 발음 (미국식 IPA) · /ˈprɑː.ɡres/
+- 발음 (미국식 IPA) · /ˈpɹɑ.ɡɹes/
 - 뜻 · 일이 나아가고 있는 정도
 - 예문 · We'll review progress at the May 15 checkpoint.
 - 번역 · 5월 15일 점검 회의에서 진행 상황을 검토하겠습니다.
 
 ### trigger
 
-- 발음 (미국식 IPA) · /ˈtrɪɡ.ɚ/
+- 발음 (미국식 IPA) · /ˈtɹɪɡ.ɚ/
 - 뜻 · 정해진 조건에서 작동하게 하다
 - 예문 · If delivery drops again, the failover will trigger automatically.
 - 번역 · 다시 전달이 끊기면 장애 전환이 자동으로 작동합니다.
+
+### risk
+
+- 발음 (미국식 IPA) · /ɹɪsk/
+- 뜻 · 문제가 생길 가능성
+- 예문 · Before launch, I want to be clear about the remaining risk.
+- 번역 · 출시 전에 남은 위험을 분명히 말씀드리고 싶습니다.
+
+### status page
+
+- 발음 (미국식 IPA) · /ˈsteɪ.t̬əs peɪdʒ/
+- 뜻 · 서비스 상태를 공개해 알리는 페이지
+- 예문 · Do we need a public status page?
+- 번역 · 공개 상태 페이지가 필요할까요?
 
 ## 발음 포인트
 

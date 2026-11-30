@@ -55,6 +55,10 @@ A는 식당 입구 직원이고 B는 예약 없이 두 명이 함께 온 손님�
   - 카운터 자리 괜찮으세요?
 - The counter is fine.
   - 카운터도 괜찮아요.
+- Do you take walk-ins?
+  - 예약 없이 바로 온 손님도 받나요?
+- We can wait about twenty minutes.
+  - 이십 분 정도는 기다릴 수 있어요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -67,35 +71,35 @@ A는 식당 입구 직원이고 B는 예약 없이 두 명이 함께 온 손님�
 
 ### reservation
 
-- 발음 (미국식 IPA) · /ˌrez.ɚˈveɪ.ʃən/
+- 발음 (미국식 IPA) · /ˌɹez.ɚˈveɪ.ʃən/
 - 뜻 · 미리 잡은 예약
 - 예문 · We don't have a reservation.
 - 번역 · 예약을 하지 않았어요.
 
 ### table for two
 
-- 발음 (미국식 IPA) · /ˈteɪ.bəl fɚ tuː/
+- 발음 (미국식 IPA) · /ˈteɪ.bəl fɚ tu/
 - 뜻 · 두 명이 앉을 자리
 - 예문 · Do you have a table for two?
 - 번역 · 두 명 자리가 있나요?
 
 ### short wait
 
-- 발음 (미국식 IPA) · /ʃɔːrt weɪt/
+- 발음 (미국식 IPA) · /ʃɔɹt weɪt/
 - 뜻 · 잠깐 기다려야 하는 상황
 - 예문 · There'll be a short wait.
 - 번역 · 잠깐 기다리셔야 해요.
 
 ### how long
 
-- 발음 (미국식 IPA) · /haʊ lɑːŋ/
+- 발음 (미국식 IPA) · /haʊ lɑŋ/
 - 뜻 · 얼마나 오랫동안
 - 예문 · How long is the wait?
 - 번역 · 얼마나 기다려야 해요?
 
 ### fifteen minutes
 
-- 발음 (미국식 IPA) · /ˌfɪfˈtiːn ˈmɪn.ɪts/
+- 발음 (미국식 IPA) · /ˌfɪfˈtin ˈmɪn.ɪts/
 - 뜻 · 십오 분
 - 예문 · It's about fifteen minutes.
 - 번역 · 십오 분 정도예요.
@@ -116,7 +120,7 @@ A는 식당 입구 직원이고 B는 예약 없이 두 명이 함께 온 손님�
 
 ### table is ready
 
-- 발음 (미국식 IPA) · /ˈteɪ.bəl ɪz ˈred.i/
+- 발음 (미국식 IPA) · /ˈteɪ.bəl ɪz ˈɹed.i/
 - 뜻 · 자리가 준비됐다
 - 예문 · Sure. We'll text you when your table is ready.
 - 번역 · 그럼요. 자리가 준비되면 문자를 보내 드릴게요.
@@ -130,7 +134,7 @@ A는 식당 입구 직원이고 B는 예약 없이 두 명이 함께 온 손님�
 
 ### seat you
 
-- 발음 (미국식 IPA) · /siːt juː/
+- 발음 (미국식 IPA) · /sit ju/
 - 뜻 · 자리에 안내하다
 - 예문 · We can seat you at the counter now.
 - 번역 · 지금 카운터에 앉으실 수 있어요.
@@ -141,6 +145,34 @@ A는 식당 입구 직원이고 B는 예약 없이 두 명이 함께 온 손님�
 - 뜻 · 여기서는 조리대나 바 앞에 나란히 앉는 자리
 - 예문 · The counter is fine.
 - 번역 · 카운터도 괜찮아요.
+
+### walk-in
+
+- 발음 (미국식 IPA) · /ˈwɔk.ɪn/
+- 뜻 · 예약 없이 바로 온 손님
+- 예문 · They accept walk-ins after five.
+- 번역 · 다섯 시 이후에는 예약 없이 온 손님도 받아요.
+
+### bar seat
+
+- 발음 (미국식 IPA) · /bɑɹ sit/
+- 뜻 · 바에 있는 좌석
+- 예문 · I'd rather wait than take a bar seat.
+- 번역 · 바 자리보다는 기다리는 게 나아요.
+
+### estimate
+
+- 발음 (미국식 IPA) · /ˈes.tə.meɪt/
+- 뜻 · 예상, 추정하다
+- 예문 · What's your estimate for the wait?
+- 번역 · 대기 시간이 얼마나 될 것으로 보세요?
+
+### crowded
+
+- 발음 (미국식 IPA) · /ˈkɹaʊ.dɪd/
+- 뜻 · 붐비는
+- 예문 · The restaurant is crowded tonight.
+- 번역 · 오늘 밤 식당이 붐비네요.
 
 ## 발음 포인트
 

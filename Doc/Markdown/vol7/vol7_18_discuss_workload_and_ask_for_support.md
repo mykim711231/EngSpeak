@@ -87,49 +87,49 @@ A는 매니저 Daniel이고 B는 직원 Jisoo입니다. Jisoo가 과도한 업�
 
 ### teammate
 
-- 발음 (미국식 IPA) · /ˈtiːm.meɪt/
+- 발음 (미국식 IPA) · /ˈtim.meɪt/
 - 뜻 · 같은 팀에서 함께 일하는 사람
 - 예문 · Two teammates are out this week.
 - 번역 · 이번 주에 팀원 두 명이 자리를 비워요.
 
 ### workload
 
-- 발음 (미국식 IPA) · /ˈwɝːk.loʊd/
+- 발음 (미국식 IPA) · /ˈwɝk.loʊd/
 - 뜻 · 맡고 있는 업무의 양
 - 예문 · Can we talk about my workload?
 - 번역 · 제 업무량에 대해 이야기해도 될까요?
 
 ### pause
 
-- 발음 (미국식 IPA) · /pɔːz/
+- 발음 (미국식 IPA) · /pɔz/
 - 뜻 · 하던 일을 잠시 멈추다
 - 예문 · Let's pause the new project.
 - 번역 · 새 프로젝트를 잠시 멈춰요.
 
 ### contractor
 
-- 발음 (미국식 IPA) · /ˈkɑːn.træk.tɚ/
+- 발음 (미국식 IPA) · /ˈkɑn.tɹæk.tɚ/
 - 뜻 · 정해진 기간 동안 일하는 외부 인력
 - 예문 · I'll ask for a contractor.
 - 번역 · 외부 인력을 요청할게요.
 
 ### temporary support
 
-- 발음 (미국식 IPA) · /ˈtem.pə.rer.i səˈpɔːrt/
+- 발음 (미국식 IPA) · /ˈtem.pə.ɹeɹ.i səˈpɔɹt/
 - 뜻 · 일정 기간 동안 받는 임시 도움
 - 예문 · We need temporary support.
 - 번역 · 임시 지원이 필요해요.
 
 ### prioritize
 
-- 발음 (미국식 IPA) · /praɪˈɔːr.ə.taɪz/
+- 발음 (미국식 IPA) · /pɹaɪˈɔɹ.ə.taɪz/
 - 뜻 · 여러 일 가운데 먼저 할 것을 정하다
 - 예문 · Could we prioritize the accounts?
 - 번역 · 계정 우선순위를 정할 수 있을까요?
 
 ### turnaround
 
-- 발음 (미국식 IPA) · /ˈtɝːn.ə.raʊnd/
+- 발음 (미국식 IPA) · /ˈtɝn.ə.ɹaʊnd/
 - 뜻 · 요청을 받고 결과를 내기까지 걸리는 시간
 - 예문 · The turnaround is too short.
 - 번역 · 처리 시간이 너무 짧아요.
@@ -143,7 +143,7 @@ A는 매니저 Daniel이고 B는 직원 Jisoo입니다. Jisoo가 과도한 업�
 
 ### bring in
 
-- 발음 (미국식 IPA) · /ˌbrɪŋ ˈɪn/
+- 발음 (미국식 IPA) · /ˌbɹɪŋ ˈɪn/
 - 뜻 · 외부 사람이나 자원을 투입하다
 - 예문 · We can bring in temporary support.
 - 번역 · 임시 지원을 투입할 수 있어요.
@@ -154,6 +154,27 @@ A는 매니저 Daniel이고 B는 직원 Jisoo입니다. Jisoo가 과도한 업�
 - 뜻 · 진행 상황을 서로 확인하다
 - 예문 · I'll check in with you next Friday.
 - 번역 · 다음 주 금요일에 다시 확인할게요.
+
+### burnout
+
+- 발음 (미국식 IPA) · /ˈbɝn.aʊt/
+- 뜻 · 과로로 지쳐 의욕을 잃는 상태
+- 예문 · The team is showing signs of burnout.
+- 번역 · 팀에 번아웃 기미가 보여요.
+
+### bandwidth
+
+- 발음 (미국식 IPA) · /ˈbænd.wɪdθ/
+- 뜻 · 업무를 더 맡을 수 있는 여력
+- 예문 · I don't have the bandwidth this week.
+- 번역 · 이번 주는 일을 더 맡을 여력이 없어요.
+
+### push back
+
+- 발음 (미국식 IPA) · /pʊʃ bæk/
+- 뜻 · 요구나 일정에 반대 의견을 내다
+- 예문 · It's okay to push back on the deadline.
+- 번역 · 마감일에 대해 의견을 내도 괜찮아요.
 
 ## 발음 포인트
 

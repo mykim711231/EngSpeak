@@ -55,6 +55,11 @@
   - 출발 안내 전광판을 확인하세요.
 - This is the final boarding call.
   - 마지막 탑승 안내입니다.
+- Did they change the boarding time, too?
+  - 탑승 시각도 바뀌었나요?
+- Listen for the final call at the gate.
+  - 탑승구에서 마지막 안내 방송을 들으세요.
+  - 마지막 탑승 안내입니다.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -82,7 +87,7 @@
 
 ### first part
 
-- 발음 (미국식 IPA) · /fɝːst pɑːrt/
+- 발음 (미국식 IPA) · /fɝst pɑɹt/
 - 뜻 · 방송의 처음 부분
 - 예문 · I missed the first part.
 - 번역 · 앞부분을 놓쳤어요.
@@ -103,14 +108,14 @@
 
 ### boarding
 
-- 발음 (미국식 IPA) · /ˈbɔːr.dɪŋ/
+- 발음 (미국식 IPA) · /ˈbɔɹ.dɪŋ/
 - 뜻 · 승객이 비행기에 타는 과정
 - 예문 · What time does boarding start?
 - 번역 · 탑승이 몇 시에 시작하나요?
 
 ### proceed to
 
-- 발음 (미국식 IPA) · /prəˈsiːd tə/
+- 발음 (미국식 IPA) · /pɹəˈsid tə/
 - 뜻 · 안내받은 장소로 이동하다
 - 예문 · Please proceed to Gate C seven.
 - 번역 · C7 탑승구로 이동해 주세요.
@@ -124,17 +129,52 @@
 
 ### departure board
 
-- 발음 (미국식 IPA) · /dɪˈpɑːr.tʃɚ bɔːrd/
+- 발음 (미국식 IPA) · /dɪˈpɑɹ.tʃɚ bɔɹd/
 - 뜻 · 출발 시각과 탑승구를 표시하는 전광판
 - 예문 · Check the departure board.
 - 번역 · 출발 안내 전광판을 확인하세요.
 
 ### final boarding call
 
-- 발음 (미국식 IPA) · /ˈfaɪ.nəl ˈbɔːr.dɪŋ kɑːl/
+- 발음 (미국식 IPA) · /ˈfaɪ.nəl ˈbɔɹ.dɪŋ kɑl/
 - 뜻 · 아직 타지 못한 승객에게 하는 마지막 탑승 안내
 - 예문 · This is the final boarding call.
 - 번역 · 마지막 탑승 안내입니다.
+
+### boarding time
+
+- 발음 (미국식 IPA) · /ˈbɔɹ.dɪŋ taɪm/
+- 뜻 · 탑승이 시작되는 시각
+- 예문 · Did they change the boarding time, too?
+- 번역 · 탑승 시각도 바뀌었나요?
+
+### boarding closes
+
+- 발음 (미국식 IPA) · /ˈbɔɹ.dɪŋ kloʊzɪz/
+- 뜻 · 탑승이 마감되는 때
+- 예문 · When does boarding close?
+- 번역 · 탑승 마감은 언제예요?
+
+### departure
+
+- 발음 (미국식 IPA) · /dɪˈpɑɹ.tʃɚ/
+- 뜻 · 비행기의 출발
+- 예문 · Ten minutes before departure.
+- 번역 · 출발 십 분 전이에요.
+
+### listen for
+
+- 발음 (미국식 IPA) · /ˈlɪs.ən fɔɹ/
+- 뜻 · 귀 기울여 듣다
+- 예문 · Listen for the final call at the gate.
+- 번역 · 탑승구에서 마지막 안내 방송을 들으세요.
+
+### hear
+
+- 발음 (미국식 IPA) · /hɪɹ/
+- 뜻 · 소리를 듣다
+- 예문 · Did you hear that announcement?
+- 번역 · 방금 방송 들으셨어요?
 
 ## 발음 포인트
 
@@ -154,6 +194,10 @@ A와 B가 같은 항공편의 새 탑승구 표기를 놓고 확인합니다. �
   - 정말 246편을 보여 주고 있나요?
 - **A** Yes. Check the departure board, too.
   - 네. 출발 전광판도 확인해 보세요.
+- **B** When does boarding close?
+  - 탑승 마감은 언제예요?
+- **A** Ten minutes before departure.
+  - 출발 십 분 전이에요.
 - **B** It says B twelve there, too. Let's go.
   - 거기에도 B12라고 나와요. 가요.
 

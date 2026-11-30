@@ -55,6 +55,10 @@ A와 B는 주말에 커피를 마시기로 일정을 잡는 친구입니다.
   - 토요일 두 시에 봐요.
 - See you then!
   - 그때 봐요!
+- Are you free on Sunday instead?
+  - 대신 일요일에 시간 있어요?
+- Let's do lunch next week.
+  - 다음 주에 점심 먹어요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -67,7 +71,7 @@ A와 B는 주말에 커피를 마시기로 일정을 잡는 친구입니다.
 
 ### free
 
-- 발음 (미국식 IPA) · /friː/
+- 발음 (미국식 IPA) · /fɹi/
 - 뜻 · 약속이 없어서 시간이 되는
 - 예문 · Are you free on Saturday?
 - 번역 · 토요일에 시간 있어요?
@@ -81,21 +85,21 @@ A와 B는 주말에 커피를 마시기로 일정을 잡는 친구입니다.
 
 ### what's up
 
-- 발음 (미국식 IPA) · /wɑːts ʌp/
+- 발음 (미국식 IPA) · /wɑts ʌp/
 - 뜻 · 여기서는 시간을 묻는 이유를 되묻는 ‘무슨 일이에요?’
 - 예문 · Yes, I am. What's up?
 - 번역 · 네, 있어요. 무슨 일이에요?
 
 ### grab coffee
 
-- 발음 (미국식 IPA) · /ɡræb ˈkɑː.fi/
+- 발음 (미국식 IPA) · /ɡɹæb ˈkɑ.fi/
 - 뜻 · 만나서 가볍게 커피 한잔하다
 - 예문 · Do you want to grab coffee?
 - 번역 · 커피 한잔할래요?
 
 ### works for you
 
-- 발음 (미국식 IPA) · /wɝːks fɚ juː/
+- 발음 (미국식 IPA) · /wɝks fɚ ju/
 - 뜻 · 그 시간이 상대에게 괜찮다
 - 예문 · What time works for you?
 - 번역 · 몇 시가 편하세요?
@@ -109,7 +113,7 @@ A와 B는 주말에 커피를 마시기로 일정을 잡는 친구입니다.
 
 ### works for me
 
-- 발음 (미국식 IPA) · /wɝːks fɚ miː/
+- 발음 (미국식 IPA) · /wɝks fɚ mi/
 - 뜻 · 나는 그 시간이 괜찮다
 - 예문 · Two works for me.
 - 번역 · 저는 두 시 괜찮아요.
@@ -123,7 +127,7 @@ A와 B는 주말에 커피를 마시기로 일정을 잡는 친구입니다.
 
 ### afternoon
 
-- 발음 (미국식 IPA) · /ˌæf.tɚˈnuːn/
+- 발음 (미국식 IPA) · /ˌæf.tɚˈnun/
 - 뜻 · 오후
 - 예문 · I have plans in the afternoon.
 - 번역 · 오후에는 일정이 있어요.
@@ -137,10 +141,38 @@ A와 B는 주말에 커피를 마시기로 일정을 잡는 친구입니다.
 
 ### see you then
 
-- 발음 (미국식 IPA) · /siː juː ðen/
+- 발음 (미국식 IPA) · /si ju ðen/
 - 뜻 · 정한 시간에 만나자는 ‘그때 봐요’
 - 예문 · See you then!
 - 번역 · 그때 봐요!
+
+### available
+
+- 발음 (미국식 IPA) · /əˈveɪ.lə.bəl/
+- 뜻 · 시간이 되는, 가능한
+- 예문 · I'm available after five.
+- 번역 · 저는 다섯 시 이후에 시간이 돼요.
+
+### meet up
+
+- 발음 (미국식 IPA) · /mit ʌp/
+- 뜻 · 만나다, 모이다
+- 예문 · Let's meet up on Friday.
+- 번역 · 금요일에 만나요.
+
+### brunch
+
+- 발음 (미국식 IPA) · /bɹʌntʃ/
+- 뜻 · 늦은 아침 겸 점심
+- 예문 · Do you want to get brunch?
+- 번역 · 브런치 먹을래요?
+
+### schedule
+
+- 발음 (미국식 IPA) · /ˈskedʒ.ul/
+- 뜻 · 일정, 스케줄
+- 예문 · My schedule is full this week.
+- 번역 · 이번 주는 일정이 꽉 찼어요.
 
 ## 발음 포인트
 

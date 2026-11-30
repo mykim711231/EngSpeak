@@ -47,8 +47,8 @@ A는 Priya(면접관), B는 Jonah(지원자)입니다. Priya가 강점과 개선
   - 전 직장에서 주간 보고서에 지표가 40개 있었습니다.
 - I cut it to six and added a one-line recommendation.
   - 6개로 줄이고 한 줄짜리 권고를 붙였습니다.
-- Meeting time dropped by half, and decisions started getting made in the room.
-  - 회의 시간이 절반으로 줄고 회의 자리에서 결정이 나기 시작했습니다.
+- Meeting time was cut in half, and decisions began to happen live.
+  - 회의 시간이 절반으로 줄고, 결정이 회의 중에 이뤄지기 시작했습니다.
 - I wanted a strength that shows up in how I work, not just what I know.
   - 아는 것뿐 아니라 일하는 방식에서 드러나는 강점을 말하고 싶었습니다.
 - The improvement area is real, and I can tell you what I'm doing about it.
@@ -73,14 +73,14 @@ A는 Priya(면접관), B는 Jonah(지원자)입니다. Priya가 강점과 개선
 
 ### strength
 
-- 발음 (미국식 IPA) · /streŋθ/
+- 발음 (미국식 IPA) · /stɹeŋθ/
 - 뜻 · 업무에서 발휘되는 강점
 - 예문 · What's a strength you'd bring to this role?
 - 번역 · 이 역할에 가져올 강점은 무엇인가요?
 
 ### improvement
 
-- 발음 (미국식 IPA) · /ɪmˈpruːv.mənt/
+- 발음 (미국식 IPA) · /ɪmˈpɹuv.mənt/
 - 뜻 · 더 나아지기 위해 바꾸는 일
 - 예문 · The improvement area is real.
 - 번역 · 개선 영역은 실제입니다.
@@ -101,7 +101,7 @@ A는 Priya(면접관), B는 Jonah(지원자)입니다. Priya가 강점과 개선
 
 ### metric
 
-- 발음 (미국식 IPA) · /ˈme.trɪk/
+- 발음 (미국식 IPA) · /ˈmet.ɹɪk/
 - 뜻 · 성과를 측정하는 지표
 - 예문 · The report had forty metrics.
 - 번역 · 보고서에 지표가 40개 있었습니다.
@@ -115,21 +115,21 @@ A는 Priya(면접관), B는 Jonah(지원자)입니다. Priya가 강점과 개선
 
 ### conclusion-first
 
-- 발음 (미국식 IPA) · /kənˈkluː.ʒən fɝːst/
+- 발음 (미국식 IPA) · /kənˈklu.ʒən fɝst/
 - 뜻 · 결론을 먼저 말하는 방식
 - 예문 · I've been practicing a conclusion-first format.
 - 번역 · 결론부터 말하는 형식을 연습해 왔습니다.
 
 ### feedback
 
-- 발음 (미국식 IPA) · /ˈfiːd.bæk/
+- 발음 (미국식 IPA) · /ˈfid.bæk/
 - 뜻 · 업무나 발표에 대한 의견
 - 예문 · I ask for feedback after presentations.
 - 번역 · 발표 뒤에 피드백을 요청합니다.
 
 ### review
 
-- 발음 (미국식 IPA) · /rɪˈvjuː/
+- 발음 (미국식 IPA) · /ɹɪˈvju/
 - 뜻 · 업무 성과를 정기적으로 평가하는 자리
 - 예문 · My last review said my updates were clearer.
 - 번역 · 지난 평가에서 제 업데이트가 더 명확해졌다고 했습니다.
@@ -150,10 +150,31 @@ A는 Priya(면접관), B는 Jonah(지원자)입니다. Priya가 강점과 개선
 
 ### progress
 
-- 발음 (미국식 IPA) · /ˈprɑː.ɡres/
+- 발음 (미국식 IPA) · /ˈpɹɑ.ɡɹes/
 - 뜻 · 나아지고 있는 정도
 - 예문 · I'd rather show progress than claim success.
 - 번역 · 성공을 주장하기보다 발전을 보여 드리고 싶습니다.
+
+### weakness
+
+- 발음 (미국식 IPA) · /ˈwik.nəs/
+- 뜻 · 업무에서 아직 부족한 점
+- 예문 · Pick a real weakness, not a disguised strength.
+- 번역 · 강점을 포장한 답이 아니라 실제 약점을 고르세요.
+
+### self-aware
+
+- 발음 (미국식 IPA) · /ˌself əˈweɹ/
+- 뜻 · 자기 습관과 한계를 객관적으로 아는
+- 예문 · Being self-aware matters more than sounding perfect.
+- 번역 · 완벽해 보이는 것보다 자신을 아는 게 중요합니다.
+
+### room to grow
+
+- 발음 (미국식 IPA) · /ˌɹum tə ˈɡɹoʊ/
+- 뜻 · 더 나아질 여지
+- 예문 · Every strength has room to grow.
+- 번역 · 모든 강점에는 더 발전할 여지가 있습니다.
 
 ## 발음 포인트
 

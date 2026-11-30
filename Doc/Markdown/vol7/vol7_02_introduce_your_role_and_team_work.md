@@ -73,7 +73,7 @@ A는 팀 매니저 Daniel이고 B는 새로 합류한 Jisoo입니다. Daniel이 
 
 ### onboarding
 
-- 발음 (미국식 IPA) · /ˈɑːn.bɔːr.dɪŋ/
+- 발음 (미국식 IPA) · /ˈɑn.bɔɹ.dɪŋ/
 - 뜻 · 새 고객이나 직원이 업무에 적응하도록 안내하는 절차
 - 예문 · We manage the customer onboarding process.
 - 번역 · 저희는 고객 온보딩 절차를 맡고 있어요.
@@ -87,42 +87,42 @@ A는 팀 매니저 Daniel이고 B는 새로 합류한 Jisoo입니다. Daniel이 
 
 ### process
 
-- 발음 (미국식 IPA) · /ˈprɑː.ses/
+- 발음 (미국식 IPA) · /ˈpɹɑ.ses/
 - 뜻 · 일을 처리하는 일정한 절차
 - 예문 · The onboarding process takes two weeks.
 - 번역 · 온보딩 절차는 2주가 걸려요.
 
 ### prepare
 
-- 발음 (미국식 IPA) · /prɪˈper/
+- 발음 (미국식 IPA) · /pɹɪˈpeɹ/
 - 뜻 · 자료나 일을 미리 준비하다
 - 예문 · I prepare the welcome materials.
 - 번역 · 저는 환영 자료를 준비해요.
 
 ### welcome materials
 
-- 발음 (미국식 IPA) · /ˈwel.kəm məˈtɪr.i.əlz/
+- 발음 (미국식 IPA) · /ˈwel.kəm məˈtɪɹ.i.əlz/
 - 뜻 · 새 고객이나 팀원에게 처음 건네는 안내 자료
 - 예문 · The welcome materials are in the shared folder.
 - 번역 · 환영 자료는 공유 폴더에 있어요.
 
 ### training session
 
-- 발음 (미국식 IPA) · /ˈtreɪ.nɪŋ ˈseʃ.ən/
+- 발음 (미국식 IPA) · /ˈtɹeɪ.nɪŋ ˈseʃ.ən/
 - 뜻 · 교육을 진행하는 한 번의 시간
 - 예문 · I run the first training session.
 - 번역 · 저는 첫 교육을 진행해요.
 
 ### quarter
 
-- 발음 (미국식 IPA) · /ˈkwɔːr.t̬ɚ/
+- 발음 (미국식 IPA) · /ˈkwɔɹ.t̬ɚ/
 - 뜻 · 1년을 넷으로 나눈 분기
 - 예문 · We're moving the training online this quarter.
 - 번역 · 이번 분기에 교육을 온라인으로 옮기고 있어요.
 
 ### hand off
 
-- 발음 (미국식 IPA) · /ˈhænd ɔːf/
+- 발음 (미국식 IPA) · /ˈhænd ɔf/
 - 뜻 · 맡은 일이나 고객을 다음 담당자에게 넘기다
 - 예문 · We hand off each new client to sales.
 - 번역 · 새 고객은 영업팀에 넘겨요.
@@ -143,14 +143,14 @@ A는 팀 매니저 Daniel이고 B는 새로 합류한 Jisoo입니다. Daniel이 
 
 ### coordinate
 
-- 발음 (미국식 IPA) · /koʊˈɔːr.dən.eɪt/
+- 발음 (미국식 IPA) · /koʊˈɔɹ.dən.eɪt/
 - 뜻 · 여러 사람이나 팀의 일정을 맞춰 조율하다
 - 예문 · I coordinate with support on new tickets.
 - 번역 · 새 문의 건은 고객 지원 팀과 조율해요.
 
 ### report to
 
-- 발음 (미국식 IPA) · /rɪˈpɔːrt tə/
+- 발음 (미국식 IPA) · /ɹɪˈpɔɹt tə/
 - 뜻 · 특정 상사에게 업무를 보고하고 지시를 받다
 - 예문 · I report to the onboarding manager.
 - 번역 · 저는 온보딩 매니저에게 보고해요.
@@ -161,6 +161,20 @@ A는 팀 매니저 Daniel이고 B는 새로 합류한 Jisoo입니다. Daniel이 
 - 뜻 · 영업이 진행되는 단계별 고객 흐름
 - 예문 · Our work feeds into the sales pipeline.
 - 번역 · 저희 업무는 영업 파이프라인으로 이어져요.
+
+### kickoff
+
+- 발음 (미국식 IPA) · /ˈkɪk.ɔf/
+- 뜻 · 프로젝트를 공식적으로 시작하는 자리
+- 예문 · The kickoff is on Monday morning.
+- 번역 · 착수 회의는 월요일 아침이에요.
+
+### deliverable
+
+- 발음 (미국식 IPA) · /dɪˈlɪv.ɚ.ə.bəl/
+- 뜻 · 프로젝트에서 최종적으로 내놓아야 하는 결과물
+- 예문 · The first deliverable is a training guide.
+- 번역 · 첫 번째 결과물은 교육 안내서예요.
 
 ## 발음 포인트
 

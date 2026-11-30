@@ -57,6 +57,8 @@ A는 건물 정비 사무실 직원이고 B는 부엌 싱크대 아래에서 물
   - 도착하기 전에 전화해 주시겠어요?
 - Should I shut off the water to the whole unit?
   - 집 전체 수도도 잠가야 하나요?
+- Should I take photos of the damage?
+  - 피해 사진을 찍어 둬야 하나요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -69,7 +71,7 @@ A는 건물 정비 사무실 직원이고 B는 부엌 싱크대 아래에서 물
 
 ### leak
 
-- 발음 (미국식 IPA) · /liːk/
+- 발음 (미국식 IPA) · /lik/
 - 뜻 · 물이 틈으로 새는 것
 - 예문 · Water is leaking under the sink.
 - 번역 · 싱크대 아래에서 물이 새고 있어요.
@@ -83,7 +85,7 @@ A는 건물 정비 사무실 직원이고 B는 부엌 싱크대 아래에서 물
 
 ### water valve
 
-- 발음 (미국식 IPA) · /ˈwɑː.t̬ɚ vælv/
+- 발음 (미국식 IPA) · /ˈwɑ.t̬ɚ vælv/
 - 뜻 · 수도관의 물 흐름을 잠그는 밸브
 - 예문 · Turn off the water valve under the sink.
 - 번역 · 싱크대 아래 물 밸브를 잠그세요.
@@ -118,38 +120,59 @@ A는 건물 정비 사무실 직원이고 B는 부엌 싱크대 아래에서 물
 
 ### repair
 
-- 발음 (미국식 IPA) · /rɪˈper/
+- 발음 (미국식 IPA) · /ɹɪˈpeɹ/
 - 뜻 · 고장 난 곳을 고치는 일
 - 예문 · Will the repair be covered by the landlord?
 - 번역 · 수리비를 집주인이 부담하나요?
 
 ### landlord
 
-- 발음 (미국식 IPA) · /ˈlænd.lɔːrd/
+- 발음 (미국식 IPA) · /ˈlænd.lɔɹd/
 - 뜻 · 집을 빌려주는 집주인
 - 예문 · The landlord pays for the repair.
 - 번역 · 집주인이 수리비를 냅니다.
 
 ### arrive
 
-- 발음 (미국식 IPA) · /əˈraɪv/
+- 발음 (미국식 IPA) · /əˈɹaɪv/
 - 뜻 · 기사나 사람이 약속한 곳에 도착하다
 - 예문 · Could you call me before you arrive?
 - 번역 · 도착하기 전에 전화해 주시겠어요?
 
 ### worse
 
-- 발음 (미국식 IPA) · /wɝːs/
+- 발음 (미국식 IPA) · /wɝs/
 - 뜻 · 상태가 더 나빠진
 - 예문 · The leak is getting worse.
 - 번역 · 누수가 더 심해지고 있어요.
 
 ### shut off
 
-- 발음 (미국식 IPA) · /ʃʌt ɔːf/
+- 발음 (미국식 IPA) · /ʃʌt ɔf/
 - 뜻 · 물이나 전원의 흐름을 완전히 멈추다
 - 예문 · Should I shut off the water to the whole unit?
 - 번역 · 집 전체 수도도 잠가야 하나요?
+
+### ceiling
+
+- 발음 (미국식 IPA) · /ˈsi.lɪŋ/
+- 뜻 · 방의 위쪽을 덮는 천장
+- 예문 · There's a water stain on my ceiling.
+- 번역 · 천장에 물자국이 있어요.
+
+### drip
+
+- 발음 (미국식 IPA) · /dɹɪp/
+- 뜻 · 물방울이 뚝뚝 떨어지다
+- 예문 · Water is dripping onto the floor.
+- 번역 · 물이 바닥으로 떨어지고 있어요.
+
+### plumber
+
+- 발음 (미국식 IPA) · /ˈplʌm.ɚ/
+- 뜻 · 수도관과 배수를 고치는 배관공
+- 예문 · The plumber will check the pipe tomorrow.
+- 번역 · 배관공이 내일 관을 점검할 거예요.
 
 ## 발음 포인트
 

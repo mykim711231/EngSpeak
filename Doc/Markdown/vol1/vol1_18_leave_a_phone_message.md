@@ -57,6 +57,8 @@ A는 수업 시간 때문에 담당자 Maya에게 전화했습니다. 전화를 
   - 그분에게 메시지를 전할게요.
 - Please leave a message after the tone.
   - 신호음 뒤에 메시지를 남겨 주세요.
+- I'll try again later.
+  - 나중에 다시 걸어 볼게요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -69,7 +71,7 @@ A는 수업 시간 때문에 담당자 Maya에게 전화했습니다. 전화를 
 
 ### speak to
 
-- 발음 (미국식 IPA) · /spiːk tə/
+- 발음 (미국식 IPA) · /spik tə/
 - 뜻 · 누구와 이야기하거나 통화하다
 - 예문 · May I speak to Maya?
 - 번역 · 마야와 통화할 수 있을까요?
@@ -83,14 +85,14 @@ A는 수업 시간 때문에 담당자 Maya에게 전화했습니다. 전화를 
 
 ### right now
 
-- 발음 (미국식 IPA) · /raɪt naʊ/
+- 발음 (미국식 IPA) · /ɹaɪt naʊ/
 - 뜻 · 바로 지금
 - 예문 · She's not available right now.
 - 번역 · 지금은 전화를 받기 어려워요.
 
 ### leave a message
 
-- 발음 (미국식 IPA) · /liːv ə ˈmes.ɪdʒ/
+- 발음 (미국식 IPA) · /liv ə ˈmes.ɪdʒ/
 - 뜻 · 메시지를 남기다
 - 예문 · Can I leave a message?
 - 번역 · 메시지를 남겨도 될까요?
@@ -111,21 +113,21 @@ A는 수업 시간 때문에 담당자 Maya에게 전화했습니다. 전화를 
 
 ### calling about
 
-- 발음 (미국식 IPA) · /ˈkɑː.lɪŋ əˈbaʊt/
+- 발음 (미국식 IPA) · /ˈkɑ.lɪŋ əˈbaʊt/
 - 뜻 · 어떤 일 때문에 전화하다
 - 예문 · I'm calling about Thursday's class.
 - 번역 · 목요일 수업 때문에 전화했어요.
 
 ### call me back
 
-- 발음 (미국식 IPA) · /kɑːl miː bæk/
+- 발음 (미국식 IPA) · /kɑl mi bæk/
 - 뜻 · 나에게 다시 전화하다
 - 예문 · Could she call me back?
 - 번역 · 제게 다시 전화해 주실 수 있을까요?
 
 ### callback number
 
-- 발음 (미국식 IPA) · /ˈkɑːl.bæk ˈnʌm.bɚ/
+- 발음 (미국식 IPA) · /ˈkɑl.bæk ˈnʌm.bɚ/
 - 뜻 · 다시 전화할 번호
 - 예문 · What's your callback number?
 - 번역 · 다시 연락드릴 번호가 어떻게 되나요?
@@ -136,6 +138,41 @@ A는 수업 시간 때문에 담당자 Maya에게 전화했습니다. 전화를 
 - 뜻 · 녹음 시작을 알리는 신호음
 - 예문 · Please leave a message after the tone.
 - 번역 · 신호음 뒤에 메시지를 남겨 주세요.
+
+### hold on
+
+- 발음 (미국식 IPA) · /hoʊld ɑn/
+- 뜻 · (전화를) 끊지 않고 기다리다
+- 예문 · Could you hold on for a minute?
+- 번역 · 잠시만 기다려 주시겠어요?
+
+### extension
+
+- 발음 (미국식 IPA) · /ɪkˈsten.ʃən/
+- 뜻 · 내선 번호
+- 예문 · What's her extension?
+- 번역 · 그분의 내선 번호가 뭐예요?
+
+### operator
+
+- 발음 (미국식 IPA) · /ˈɑp.ə.ɹeɪ.tɚ/
+- 뜻 · 교환원, 안내원
+- 예문 · The operator will connect you.
+- 번역 · 교환원이 연결해 줄 거예요.
+
+### hang up
+
+- 발음 (미국식 IPA) · /hæŋ ʌp/
+- 뜻 · 전화를 끊다
+- 예문 · Please don't hang up.
+- 번역 · 전화를 끊지 말아 주세요.
+
+### dial
+
+- 발음 (미국식 IPA) · /ˈdaɪ.əl/
+- 뜻 · 전화를 걸다, 번호를 누르다
+- 예문 · Dial nine first.
+- 번역 · 먼저 9번을 누르세요.
 
 ## 발음 포인트
 

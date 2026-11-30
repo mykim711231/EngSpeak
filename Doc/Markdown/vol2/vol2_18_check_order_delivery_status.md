@@ -55,6 +55,10 @@ B는 온라인에서 주문한 물건이 언제 오는지 고객 지원에 문�
   - 배송 업체에 확인해 주실래요?
 - Could I get a case number?
   - 문의 접수 번호를 받을 수 있을까요?
+- Can you track it for me?
+  - 배송 조회를 해 주실 수 있나요?
+- Has it shipped yet?
+  - 벌써 발송됐나요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -74,7 +78,7 @@ B는 온라인에서 주문한 물건이 언제 오는지 고객 지원에 문�
 
 ### order
 
-- 발음 (미국식 IPA) · /ˈɔːr.dɚ/
+- 발음 (미국식 IPA) · /ˈɔɹ.dɚ/
 - 뜻 · 구매 주문이나 주문 내역
 - 예문 · How can I help you with your order?
 - 번역 · 주문과 관련해 무엇을 도와드릴까요?
@@ -95,14 +99,14 @@ B는 온라인에서 주문한 물건이 언제 오는지 고객 지원에 문�
 
 ### tracking number
 
-- 발음 (미국식 IPA) · /ˈtræk.ɪŋ ˈnʌm.bɚ/
+- 발음 (미국식 IPA) · /ˈtɹæk.ɪŋ ˈnʌm.bɚ/
 - 뜻 · 배송 상황을 확인하는 추적 번호
 - 예문 · Do you have a tracking number?
 - 번역 · 배송 추적 번호가 있나요?
 
 ### expected to arrive
 
-- 발음 (미국식 IPA) · /ɪkˈspek.tɪd tə əˈraɪv/
+- 발음 (미국식 IPA) · /ɪkˈspek.tɪd tə əˈɹaɪv/
 - 뜻 · 도착할 것으로 예상되는
 - 예문 · When is it expected to arrive?
 - 번역 · 언제 도착할 예정인가요?
@@ -116,21 +120,21 @@ B는 온라인에서 주문한 물건이 언제 오는지 고객 지원에 문�
 
 ### haven't received
 
-- 발음 (미국식 IPA) · /ˈhæv.ənt rɪˈsiːvd/
+- 발음 (미국식 IPA) · /ˈhæv.ənt ɹɪˈsivd/
 - 뜻 · 지금까지 받지 못했다
 - 예문 · It says delivered, but I haven't received it.
 - 번역 · 배송 완료라고 나오는데 받지 못했어요.
 
 ### front desk
 
-- 발음 (미국식 IPA) · /frʌnt desk/
+- 발음 (미국식 IPA) · /fɹʌnt desk/
 - 뜻 · 건물에 들어갈 때 보이는 안내 데스크
 - 예문 · I checked with the front desk.
 - 번역 · 안내 데스크에 확인했어요.
 
 ### carrier
 
-- 발음 (미국식 IPA) · /ˈker.i.ɚ/
+- 발음 (미국식 IPA) · /ˈkeɹ.i.ɚ/
 - 뜻 · 물건을 전달하는 배송 업체
 - 예문 · Can you ask the carrier to check?
 - 번역 · 배송 업체에 확인해 주실래요?
@@ -141,6 +145,34 @@ B는 온라인에서 주문한 물건이 언제 오는지 고객 지원에 문�
 - 뜻 · 고객 문의를 다시 찾는 접수 번호
 - 예문 · Could I get a case number?
 - 번역 · 문의 접수 번호를 받을 수 있을까요?
+
+### package
+
+- 발음 (미국식 IPA) · /ˈpæk.ɪdʒ/
+- 뜻 · 소포, 택배 상자
+- 예문 · The package is at the front door.
+- 번역 · 소포가 현관문 앞에 있어요.
+
+### dispatch
+
+- 발음 (미국식 IPA) · /dɪˈspætʃ/
+- 뜻 · 발송하다, 발송
+- 예문 · The order was dispatched today.
+- 번역 · 주문이 오늘 발송됐어요.
+
+### delay
+
+- 발음 (미국식 IPA) · /dɪˈleɪ/
+- 뜻 · 지연
+- 예문 · There's a delay with the delivery.
+- 번역 · 배송이 지연되고 있어요.
+
+### signature
+
+- 발음 (미국식 IPA) · /ˈsɪɡ.nə.tʃɚ/
+- 뜻 · 서명
+- 예문 · They need a signature at delivery.
+- 번역 · 배송 시 서명이 필요해요.
 
 ## 발음 포인트
 

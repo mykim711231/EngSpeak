@@ -55,6 +55,10 @@ A와 B는 회사 점심시간에 아침 일과와 퇴근 시간을 비교합니�
   - 일이 끝나면 저녁을 만들어요.
 - I go to bed at eleven on weekdays.
   - 평일에는 열한 시에 자러 가요.
+- I check my email before work.
+  - 일하기 전에 이메일을 확인해요.
+- I sometimes skip breakfast.
+  - 아침을 거를 때도 있어요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -75,21 +79,21 @@ A와 B는 회사 점심시간에 아침 일과와 퇴근 시간을 비교합니�
 
 ### have breakfast
 
-- 발음 (미국식 IPA) · /hæv ˈbrek.fəst/
+- 발음 (미국식 IPA) · /hæv ˈbɹek.fəst/
 - 뜻 · 아침을 먹다
 - 예문 · I have breakfast at home.
 - 번역 · 집에서 아침을 먹어요.
 
 ### get dressed
 
-- 발음 (미국식 IPA) · /ɡet drest/
+- 발음 (미국식 IPA) · /ɡet dɹest/
 - 뜻 · 옷을 입다
 - 예문 · I get dressed after breakfast.
 - 번역 · 아침을 먹고 옷을 입어요.
 
 ### leave home
 
-- 발음 (미국식 IPA) · /liːv hoʊm/
+- 발음 (미국식 IPA) · /liv hoʊm/
 - 뜻 · 집에서 나오다
 - 예문 · I leave home at eight.
 - 번역 · 여덟 시에 집에서 나와요.
@@ -103,21 +107,21 @@ A와 B는 회사 점심시간에 아침 일과와 퇴근 시간을 비교합니�
 
 ### start work
 
-- 발음 (미국식 IPA) · /stɑːrt wɝːk/
+- 발음 (미국식 IPA) · /stɑɹt wɝk/
 - 뜻 · 일을 시작하다
 - 예문 · I start work at nine.
 - 번역 · 아홉 시에 일을 시작해요.
 
 ### lunch break
 
-- 발음 (미국식 IPA) · /ˈlʌntʃ ˌbreɪk/
+- 발음 (미국식 IPA) · /ˈlʌntʃ ˌbɹeɪk/
 - 뜻 · 점심을 먹거나 쉬는 시간
 - 예문 · I go for a walk on my lunch break.
 - 번역 · 점심시간에 산책해요.
 
 ### after work
 
-- 발음 (미국식 IPA) · /ˈæf.tɚ wɝːk/
+- 발음 (미국식 IPA) · /ˈæf.tɚ wɝk/
 - 뜻 · 일이 끝난 뒤에
 - 예문 · And after work?
 - 번역 · 일이 끝난 뒤에는요?
@@ -131,21 +135,21 @@ A와 B는 회사 점심시간에 아침 일과와 퇴근 시간을 비교합니�
 
 ### usually
 
-- 발음 (미국식 IPA) · /ˈjuː.ʒu.ə.li/
+- 발음 (미국식 IPA) · /ˈju.ʒu.ə.li/
 - 뜻 · 보통, 주로
 - 예문 · I usually get home around six.
 - 번역 · 보통 여섯 시쯤 집에 와요.
 
 ### around six
 
-- 발음 (미국식 IPA) · /əˈraʊnd sɪks/
+- 발음 (미국식 IPA) · /əˈɹaʊnd sɪks/
 - 뜻 · 여섯 시쯤
 - 예문 · I make dinner around six.
 - 번역 · 여섯 시쯤 저녁을 만들어요.
 
 ### on weekdays
 
-- 발음 (미국식 IPA) · /ɑːn ˈwiːk.deɪz/
+- 발음 (미국식 IPA) · /ɑn ˈwik.deɪz/
 - 뜻 · 평일에
 - 예문 · I go to bed at eleven on weekdays.
 - 번역 · 평일에는 열한 시에 자러 가요.
@@ -156,6 +160,20 @@ A와 B는 회사 점심시간에 아침 일과와 퇴근 시간을 비교합니�
 - 뜻 · 자러 가다
 - 예문 · I go to bed at eleven on weekdays.
 - 번역 · 평일에는 열한 시에 자러 가요.
+
+### commute
+
+- 발음 (미국식 IPA) · /kəˈmjut/
+- 뜻 · 통근하다, 통근
+- 예문 · I commute by subway.
+- 번역 · 지하철로 통근해요.
+
+### run errands
+
+- 발음 (미국식 IPA) · /ɹʌn ˈeɹ.əndz/
+- 뜻 · 볼일을 보다, 심부름을 하다
+- 예문 · I run errands on Saturdays.
+- 번역 · 토요일에 볼일을 봐요.
 
 ## 발음 포인트
 

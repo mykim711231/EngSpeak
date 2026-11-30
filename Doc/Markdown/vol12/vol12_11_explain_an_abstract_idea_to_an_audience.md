@@ -73,7 +73,7 @@ A는 Maya(전략 책임자)이고, B는 Daniel(제품 관리자)입니다. Maya�
 
 ### abstract
 
-- 발음 (미국식 IPA) · /ˈæb.strækt/
+- 발음 (미국식 IPA) · /ˈæb.stɹækt/
 - 뜻 · 눈에 보이지 않고 개념적인
 - 예문 · An abstract idea needs a concrete example.
 - 번역 · 추상적인 아이디어에는 구체적인 사례가 필요합니다.
@@ -87,7 +87,7 @@ A는 Maya(전략 책임자)이고, B는 Daniel(제품 관리자)입니다. Maya�
 
 ### concrete
 
-- 발음 (미국식 IPA) · /ˈkɑːn.kriːt/
+- 발음 (미국식 IPA) · /ˈkɑn.kɹit/
 - 뜻 · 막연하지 않고 구체적인
 - 예문 · Give the audience a concrete example.
 - 번역 · 청중에게 구체적인 사례를 주세요.
@@ -101,35 +101,35 @@ A는 Maya(전략 책임자)이고, B는 Daniel(제품 관리자)입니다. Maya�
 
 ### platform
 
-- 발음 (미국식 IPA) · /ˈplæt.fɔːrm/
+- 발음 (미국식 IPA) · /ˈplæt.fɔɹm/
 - 뜻 · 여러 참여자가 만나 거래하는 기반
 - 예문 · A platform creates the rules, not just the product.
 - 번역 · 플랫폼은 제품만이 아니라 규칙을 만듭니다.
 
 ### marketplace
 
-- 발음 (미국식 IPA) · /ˈmɑːr.kɪt.pleɪs/
+- 발음 (미국식 IPA) · /ˈmɑɹ.kɪt.pleɪs/
 - 뜻 · 여러 판매자가 참여하는 거래 장터
 - 예문 · Our partner marketplace already works this way.
 - 번역 · 우리 파트너 마켓플레이스는 이미 이렇게 운영됩니다.
 
 ### inventory
 
-- 발음 (미국식 IPA) · /ˈɪn.vən.tɔːr.i/
+- 발음 (미국식 IPA) · /ˈɪn.vən.tɔɹ.i/
 - 뜻 · 판매를 위해 보유한 재고
 - 예문 · We don't stock the inventory.
 - 번역 · 우리는 재고를 보유하지 않습니다.
 
 ### transaction
 
-- 발음 (미국식 IPA) · /trænˈzæk.ʃən/
+- 발음 (미국식 IPA) · /tɹænˈzæk.ʃən/
 - 뜻 · 사고파는 거래 한 건
 - 예문 · We track how many partner transactions succeed.
 - 번역 · 파트너 거래가 얼마나 성공하는지 추적합니다.
 
 ### metric
 
-- 발음 (미국식 IPA) · /ˈme.trɪk/
+- 발음 (미국식 IPA) · /ˈmet.ɹɪk/
 - 뜻 · 성과를 측정하는 지표
 - 예문 · The metric has to change, not just the product.
 - 번역 · 제품만이 아니라 지표도 바뀌어야 합니다.
@@ -143,17 +143,38 @@ A는 Maya(전략 책임자)이고, B는 Daniel(제품 관리자)입니다. Maya�
 
 ### break down
 
-- 발음 (미국식 IPA) · /ˌbreɪk ˈdaʊn/
+- 발음 (미국식 IPA) · /ˌbɹeɪk ˈdaʊn/
 - 뜻 · 설명이나 비유가 더는 성립하지 않다
 - 예문 · The analogy breaks down if you push it too far.
 - 번역 · 비유를 너무 밀어붙이면 성립하지 않습니다.
 
 ### in short
 
-- 발음 (미국식 IPA) · /ɪn ˈʃɔːrt/
+- 발음 (미국식 IPA) · /ɪn ˈʃɔɹt/
 - 뜻 · 짧게 요약하면
 - 예문 · In short, we win when our partners win.
 - 번역 · 요약하면, 파트너가 이길 때 우리도 이깁니다.
+
+### governance
+
+- 발음 (미국식 IPA) · /ˈɡʌv.ɚ.nəns/
+- 뜻 · 규칙과 의사결정 구조를 정하고 운영하는 방식
+- 예문 · The risk is governance, not demand.
+- 번역 · 위험은 수요가 아니라 거버넌스입니다.
+
+### anchor tenant
+
+- 발음 (미국식 IPA) · /ˈæŋ.kɚ ˌten.ənt/
+- 뜻 · 쇼핑몰이나 건물의 핵심 입점사
+- 예문 · The mall loses its anchor tenants.
+- 번역 · 쇼핑몰이 핵심 입점사를 잃습니다.
+
+### scalable
+
+- 발음 (미국식 IPA) · /ˈskeɪ.lə.bəl/
+- 뜻 · 규모를 키워도 운영이 가능한
+- 예문 · A platform has to be scalable from day one.
+- 번역 · 플랫폼은 첫날부터 확장 가능해야 합니다.
 
 ## 발음 포인트
 

@@ -54,6 +54,11 @@ B는 버스를 타고 도서관에 가려고 정류장에서 A에게 묻습니�
 - The sign says the next bus is canceled.
   - 전광판에 다음 버스가 취소됐다고 나와요.
 - The number eight stops one block away.
+  - 8번 버스는 한 블록 떨어진 곳에 서요.
+- Does this bus go downtown?
+  - 이 버스는 시내로 가나요?
+- The bus is running late today.
+  - 오늘 버스가 연착하고 있어요.
   - 팔 번 버스는 한 블록 떨어진 곳에 정차해요.
 
 ## 문장 구조와 바꿔 말하기
@@ -74,7 +79,7 @@ B는 버스를 타고 도서관에 가려고 정류장에서 A에게 묻습니�
 
 ### library
 
-- 발음 (미국식 IPA) · /ˈlaɪ.brer.i/
+- 발음 (미국식 IPA) · /ˈlaɪ.bɹeɹ.i/
 - 뜻 · 도서관
 - 예문 · Does it stop near the library?
 - 번역 · 도서관 근처에 정차하나요?
@@ -88,21 +93,21 @@ B는 버스를 타고 도서관에 가려고 정류장에서 A에게 묻습니�
 
 ### how often
 
-- 발음 (미국식 IPA) · /haʊ ˈɑː.fən/
+- 발음 (미국식 IPA) · /haʊ ˈɑ.fən/
 - 뜻 · 얼마나 자주
 - 예문 · How often does it run?
 - 번역 · 얼마나 자주 와요?
 
 ### run
 
-- 발음 (미국식 IPA) · /rʌn/
+- 발음 (미국식 IPA) · /ɹʌn/
 - 뜻 · 버스나 열차가 운행하다
 - 예문 · How often does it run?
 - 번역 · 얼마나 자주 와요?
 
 ### every twenty minutes
 
-- 발음 (미국식 IPA) · /ˈev.ri ˈtwen.t̬i ˈmɪn.ɪts/
+- 발음 (미국식 IPA) · /ˈev.ɹi ˈtwen.t̬i ˈmɪn.ɪts/
 - 뜻 · 이십 분에 한 번씩
 - 예문 · It runs every twenty minutes.
 - 번역 · 이십 분마다 와요.
@@ -116,14 +121,14 @@ B는 버스를 타고 도서관에 가려고 정류장에서 A에게 묻습니�
 
 ### due
 
-- 발음 (미국식 IPA) · /duː/
+- 발음 (미국식 IPA) · /du/
 - 뜻 · 예정한 시각에 도착할 것으로 보이는
 - 예문 · It's due in about five minutes.
 - 번역 · 약 오 분 뒤에 올 예정이에요.
 
 ### route
 
-- 발음 (미국식 IPA) · /ruːt/
+- 발음 (미국식 IPA) · /ɹut/
 - 뜻 · 버스가 다니는 노선
 - 예문 · Is there another route?
 - 번역 · 다른 노선이 있나요?
@@ -137,10 +142,38 @@ B는 버스를 타고 도서관에 가려고 정류장에서 A에게 묻습니�
 
 ### one block away
 
-- 발음 (미국식 IPA) · /wʌn blɑːk əˈweɪ/
+- 발음 (미국식 IPA) · /wʌn blɑk əˈweɪ/
 - 뜻 · 한 블록 떨어진
 - 예문 · The number eight stops one block away.
 - 번역 · 팔 번 버스는 한 블록 떨어진 곳에 정차해요.
+
+### stop
+
+- 발음 (미국식 IPA) · /stɑp/
+- 뜻 · 버스가 서는 정류장
+- 예문 · Does it stop near the library?
+- 번역 · 도서관 근처에 정차하나요?
+
+### downtown
+
+- 발음 (미국식 IPA) · /ˈdaʊn.taʊn/
+- 뜻 · 도시의 중심가
+- 예문 · Does this bus go downtown?
+- 번역 · 이 버스는 시내로 가나요?
+
+### running late
+
+- 발음 (미국식 IPA) · /ˈɹʌn.ɪŋ leɪt/
+- 뜻 · 예정보다 늦게 오고 있는
+- 예문 · The bus is running late today.
+- 번역 · 오늘 버스가 연착하고 있어요.
+
+### across the street
+
+- 발음 (미국식 IPA) · /əˈkɹɔs ðə stɹit/
+- 뜻 · 길 건너편에
+- 예문 · It's just across the street, by the bank.
+- 번역 · 길 건너편 은행 옆이에요.
 
 ## 발음 포인트
 
@@ -160,6 +193,10 @@ B가 서 있는 정류장의 전광판에 다음 차가 취소됐다고 나옵�
   - 도서관이요. 다른 노선이 있나요?
 - **A** The number eight stops one block away.
   - 팔 번 버스는 한 블록 떨어진 곳에 정차해요.
+- **B** How far is that stop?
+  - 그 정류장은 얼마나 멀어요?
+- **A** It's just across the street, by the bank.
+  - 길 건너편 은행 옆이에요.
 - **B** Great. I'll try the number eight.
   - 좋네요. 팔 번 버스를 타 볼게요.
 

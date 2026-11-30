@@ -55,6 +55,11 @@ B는 가까운 지하철역에서 처음 교통카드를 삽니다.
   - 개찰구 옆에 다른 기계가 있어요.
 - It shows your new balance.
   - 새 잔액이 표시돼요.
+- Press the green button to confirm.
+  - 확인하려면 초록색 버튼을 누르세요.
+- You can also reload it online.
+  - 온라인으로도 충전할 수 있어요.
+  - 새 잔액이 표시돼요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -67,14 +72,14 @@ B는 가까운 지하철역에서 처음 교통카드를 삽니다.
 
 ### transit card
 
-- 발음 (미국식 IPA) · /ˈtræn.zɪt kɑːrd/
+- 발음 (미국식 IPA) · /ˈtɹæn.zɪt kɑɹd/
 - 뜻 · 대중교통 이용에 쓰는 카드
 - 예문 · Where can I buy a transit card?
 - 번역 · 교통카드는 어디에서 살 수 있나요?
 
 ### machine
 
-- 발음 (미국식 IPA) · /məˈʃiːn/
+- 발음 (미국식 IPA) · /məˈʃin/
 - 뜻 · 표나 카드를 사거나 충전하는 기계
 - 예문 · This machine doesn't take cash.
 - 번역 · 이 기계는 현금을 받지 않아요.
@@ -88,7 +93,7 @@ B는 가까운 지하철역에서 처음 교통카드를 삽니다.
 
 ### dollars
 
-- 발음 (미국식 IPA) · /ˈdɑː.lɚz/
+- 발음 (미국식 IPA) · /ˈdɑ.lɚz/
 - 뜻 · 금액을 나타내는 달러
 - 예문 · Can I add ten dollars to the card?
 - 번역 · 카드에 십 달러를 충전할 수 있나요?
@@ -102,7 +107,7 @@ B는 가까운 지하철역에서 처음 교통카드를 삽니다.
 
 ### screen
 
-- 발음 (미국식 IPA) · /skriːn/
+- 발음 (미국식 IPA) · /skɹin/
 - 뜻 · 정보를 보여 주는 화면
 - 예문 · Choose the amount on the screen.
 - 번역 · 화면에서 금액을 고르세요.
@@ -116,14 +121,14 @@ B는 가까운 지하철역에서 처음 교통카드를 삽니다.
 
 ### reader
 
-- 발음 (미국식 IPA) · /ˈriː.dɚ/
+- 발음 (미국식 IPA) · /ˈɹi.dɚ/
 - 뜻 · 카드 정보를 읽는 단말기
 - 예문 · Tap your card on the reader.
 - 번역 · 카드를 단말기에 대세요.
 
 ### reload
 
-- 발음 (미국식 IPA) · /ˌriːˈloʊd/
+- 발음 (미국식 IPA) · /ˌɹiˈloʊd/
 - 뜻 · 가지고 있는 카드를 다시 충전하다
 - 예문 · I'd like to reload this card.
 - 번역 · 이 카드를 충전하고 싶어요.
@@ -141,6 +146,34 @@ B는 가까운 지하철역에서 처음 교통카드를 삽니다.
 - 뜻 · 카드에 남은 잔액
 - 예문 · It shows your new balance.
 - 번역 · 새 잔액이 표시돼요.
+
+### change
+
+- 발음 (미국식 IPA) · /tʃeɪndʒ/
+- 뜻 · 거스름돈
+- 예문 · Does the machine give change?
+- 번역 · 그 기계는 거스름돈을 주나요?
+
+### pay with a card
+
+- 발음 (미국식 IPA) · /peɪ wɪð ə kɑɹd/
+- 뜻 · 카드로 결제하다
+- 예문 · No, so pay with a card if you can.
+- 번역 · 아니요, 가능하면 카드로 결제하세요.
+
+### button
+
+- 발음 (미국식 IPA) · /ˈbʌt.ən/
+- 뜻 · 기계를 작동시키는 버튼
+- 예문 · Press the green button to confirm.
+- 번역 · 확인하려면 초록색 버튼을 누르세요.
+
+### online
+
+- 발음 (미국식 IPA) · /ˌɑnˈlaɪn/
+- 뜻 · 인터넷으로
+- 예문 · You can also reload it online.
+- 번역 · 온라인으로도 충전할 수 있어요.
 
 ## 발음 포인트
 
@@ -160,6 +193,10 @@ B는 가까운 지하철역에서 처음 교통카드를 삽니다.
   - 감사합니다. 잔액은 어떻게 확인하나요?
 - **A** Put your card by the reader. It shows your new balance.
   - 카드를 단말기 가까이에 대세요. 새 잔액이 표시돼요.
+- **B** Does the machine give change?
+  - 그 기계는 거스름돈을 주나요?
+- **A** No, so pay with a card if you can.
+  - 아니요, 가능하면 카드로 결제하세요.
 - **B** Okay, I'll check it after I reload.
   - 알겠습니다. 충전한 뒤 확인할게요.
 

@@ -55,6 +55,10 @@ B는 매장의 할인 표시를 보고 고른 상품에도 적용되는지 계�
   - 결제됐나요?
 - I'll pay the regular price.
   - 정상가로 결제할게요.
+- Is this item on sale?
+  - 이 상품 할인 중인가요?
+- Can I get a discount?
+  - 할인받을 수 있나요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -81,56 +85,56 @@ B는 매장의 할인 표시를 보고 고른 상품에도 적용되는지 계�
 
 ### twenty percent off
 
-- 발음 (미국식 IPA) · /ˈtwen.t̬i pɚˈsent ɔːf/
+- 발음 (미국식 IPA) · /ˈtwen.t̬i pɚˈsent ɔf/
 - 뜻 · 원래 가격에서 이십 퍼센트 할인
 - 예문 · It's twenty percent off.
 - 번역 · 이십 퍼센트 할인됩니다.
 
 ### pay by card
 
-- 발음 (미국식 IPA) · /peɪ baɪ kɑːrd/
+- 발음 (미국식 IPA) · /peɪ baɪ kɑɹd/
 - 뜻 · 카드로 결제하다
 - 예문 · Can I pay by card?
 - 번역 · 카드로 결제할 수 있나요?
 
 ### tap your card
 
-- 발음 (미국식 IPA) · /tæp jʊr kɑːrd/
+- 발음 (미국식 IPA) · /tæp jʊɹ kɑɹd/
 - 뜻 · 결제 단말기에 카드를 대다
 - 예문 · You can tap your card here.
 - 번역 · 여기에 카드를 대시면 돼요.
 
 ### gone through
 
-- 발음 (미국식 IPA) · /ɡɑːn θruː/
+- 발음 (미국식 IPA) · /ɡɑn θɹu/
 - 뜻 · 결제가 정상적으로 처리된
 - 예문 · Has it gone through?
 - 번역 · 결제됐나요?
 
 ### coupon
 
-- 발음 (미국식 IPA) · /ˈkuː.pɑːn/
+- 발음 (미국식 IPA) · /ˈku.pɑn/
 - 뜻 · 할인을 받는 데 쓰는 쿠폰
 - 예문 · Can I use this coupon in the store?
 - 번역 · 이 쿠폰을 매장에서 쓸 수 있나요?
 
 ### online only
 
-- 발음 (미국식 IPA) · /ˈɑːn.laɪn ˈoʊn.li/
+- 발음 (미국식 IPA) · /ˈɑn.laɪn ˈoʊn.li/
 - 뜻 · 온라인에서만 적용되는
 - 예문 · That offer is online only.
 - 번역 · 그 혜택은 온라인에서만 받을 수 있어요.
 
 ### minimum purchase
 
-- 발음 (미국식 IPA) · /ˈmɪn.ə.məm ˈpɝː.tʃəs/
+- 발음 (미국식 IPA) · /ˈmɪn.ə.məm ˈpɝ.tʃəs/
 - 뜻 · 혜택을 받으려면 필요한 최소 구매 금액
 - 예문 · Is there a minimum purchase?
 - 번역 · 최소 구매 금액이 있나요?
 
 ### regular price
 
-- 발음 (미국식 IPA) · /ˈreɡ.jə.lɚ praɪs/
+- 발음 (미국식 IPA) · /ˈɹeɡ.jə.lɚ pɹaɪs/
 - 뜻 · 할인 전 정상가
 - 예문 · I'll pay the regular price.
 - 번역 · 정상가로 결제할게요.
@@ -141,6 +145,34 @@ B는 매장의 할인 표시를 보고 고른 상품에도 적용되는지 계�
 - 뜻 · 휴대전화로 결제하다
 - 예문 · Can I pay with my phone?
 - 번역 · 휴대전화로 결제할 수 있나요?
+
+### sale
+
+- 발음 (미국식 IPA) · /seɪl/
+- 뜻 · 할인 판매, 세일
+- 예문 · These shoes are on sale.
+- 번역 · 이 신발은 할인 중이에요.
+
+### deal
+
+- 발음 (미국식 IPA) · /dil/
+- 뜻 · 특가, 좋은 거래
+- 예문 · That's a great deal.
+- 번역 · 정말 좋은 가격이네요.
+
+### cashier
+
+- 발음 (미국식 IPA) · /kæˈʃɪɹ/
+- 뜻 · 계산원
+- 예문 · Please pay at the cashier.
+- 번역 · 계산원에게 결제해 주세요.
+
+### receipt
+
+- 발음 (미국식 IPA) · /ɹɪˈsit/
+- 뜻 · 영수증
+- 예문 · Keep the receipt for returns.
+- 번역 · 반품하려면 영수증을 보관하세요.
 
 ## 발음 포인트
 
@@ -162,6 +194,10 @@ B가 휴대전화에서 찾은 쿠폰을 보여 줍니다. A는 매장에서 쓸
   - 네. 단말기에 가까이 대시면 됩니다.
 - **B** Great. Thank you.
   - 좋아요. 고맙습니다.
+- **A** You're welcome. / Do you want a bag?
+  - 천만에요. 봉투 필요하세요?
+- **B** No, thanks. / I'll carry it.
+  - 아니요, 괜찮아요. 들고 갈게요.
 
 할인율을 들은 뒤 상품이 할인 대상인지 확인합니다. 결제 수단을 묻는 `by card`와 `with my phone`을 구분해 말해 보세요.
 

@@ -54,7 +54,12 @@ A는 차량 호출 기사이고 B는 호텔 입구에서 기다리는 승객입�
 - You can meet me at the west entrance.
   - 서쪽 입구에서 만나면 돼요.
 - I'll be there in two minutes.
-  - 이 분 뒤에 도착할게요.
+  - 2분 뒤에 도착할게요.
+- I'll wait by the curb.
+  - 길가에 서 있을게요.
+- Send me a message when you arrive.
+  - 도착하면 메시지를 보내 주세요.
+  - 2분 뒤에 도착할게요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -68,14 +73,14 @@ A는 차량 호출 기사이고 B는 호텔 입구에서 기다리는 승객입�
 
 ### pickup spot
 
-- 발음 (미국식 IPA) · /ˈpɪk.ʌp spɑːt/
+- 발음 (미국식 IPA) · /ˈpɪk.ʌp spɑt/
 - 뜻 · 차를 타기로 한 지점
 - 예문 · I'm at the pickup spot.
 - 번역 · 픽업 지점에 있어요.
 
 ### main entrance
 
-- 발음 (미국식 IPA) · /meɪn ˈen.trəns/
+- 발음 (미국식 IPA) · /meɪn ˈen.tɹəns/
 - 뜻 · 건물의 정문
 - 예문 · I'm by the main entrance of the hotel.
 - 번역 · 호텔 정문 옆에 있어요.
@@ -89,7 +94,7 @@ A는 차량 호출 기사이고 B는 호텔 입구에서 기다리는 승객입�
 
 ### meet me
 
-- 발음 (미국식 IPA) · /miːt miː/
+- 발음 (미국식 IPA) · /mit mi/
 - 뜻 · 나와 만나 주다
 - 예문 · You can meet me at the west entrance.
 - 번역 · 서쪽 입구에서 만나면 돼요.
@@ -103,14 +108,14 @@ A는 차량 호출 기사이고 B는 호텔 입구에서 기다리는 승객입�
 
 ### in front of
 
-- 발음 (미국식 IPA) · /ɪn frʌnt əv/
+- 발음 (미국식 IPA) · /ɪn fɹʌnt əv/
 - 뜻 · ~의 앞에
 - 예문 · I'll pull up in front of the hotel.
 - 번역 · 호텔 앞으로 차를 댈게요.
 
 ### gray
 
-- 발음 (미국식 IPA) · /ɡreɪ/
+- 발음 (미국식 IPA) · /ɡɹeɪ/
 - 뜻 · 회색
 - 예문 · It's gray. The license plate ends in four-two.
 - 번역 · 회색이에요. 차량 번호판 끝 두 자리가 42예요.
@@ -131,10 +136,45 @@ A는 차량 호출 기사이고 B는 호텔 입구에서 기다리는 승객입�
 
 ### west entrance
 
-- 발음 (미국식 IPA) · /west ˈen.trəns/
+- 발음 (미국식 IPA) · /west ˈen.tɹəns/
 - 뜻 · 건물 서쪽에 있는 입구
 - 예문 · You can meet me at the west entrance.
 - 번역 · 서쪽 입구에서 만나면 돼요.
+
+### curb
+
+- 발음 (미국식 IPA) · /kɝb/
+- 뜻 · 도로 가장자리의 길가
+- 예문 · I'll wait by the curb.
+- 번역 · 길가에 서 있을게요.
+
+### hazards
+
+- 발음 (미국식 IPA) · /ˈhæz.ɚdz/
+- 뜻 · 차량의 비상등
+- 예문 · Yes, I'll keep my hazards on.
+- 번역 · 네, 비상등을 켜 두고 있을게요.
+
+### message
+
+- 발음 (미국식 IPA) · /ˈmes.ɪdʒ/
+- 뜻 · 휴대전화로 보내는 메시지
+- 예문 · Send me a message when you arrive.
+- 번역 · 도착하면 메시지를 보내 주세요.
+
+### wait
+
+- 발음 (미국식 IPA) · /weɪt/
+- 뜻 · 기다리다
+- 예문 · Should I wait by the west entrance sign?
+- 번역 · 서쪽 입구 표지판 옆에서 기다릴까요?
+
+### sign
+
+- 발음 (미국식 IPA) · /saɪn/
+- 뜻 · 장소를 알려 주는 표지판
+- 예문 · Should I wait by the west entrance sign?
+- 번역 · 서쪽 입구 표지판 옆에서 기다릴까요?
 
 ## 발음 포인트
 
@@ -154,8 +194,12 @@ A는 차량 호출 기사이고 B는 호텔 입구에서 기다리는 승객입�
   - 서쪽 입구요. 주차장 옆에 있는 곳인가요?
 - **A** Yes, that's right.
   - 네, 맞아요.
+- **B** Should I wait by the west entrance sign?
+  - 서쪽 입구 표지판 옆에서 기다릴까요?
+- **A** Yes, I'll keep my hazards on.
+  - 네, 비상등을 켜 두고 있을게요.
 - **B** Okay, I'll be there in two minutes.
-  - 알겠습니다. 이 분 뒤에 도착할게요.
+  - 알겠습니다. 2분 뒤에 도착할게요.
 
 앱 위치와 실제 서 있는 곳이 다르면 표지나 입구 이름을 함께 말하세요. 탈 차량의 색만으로 판단하기보다 번호판도 앱과 대조해 확인합니다.
 
@@ -168,7 +212,7 @@ A는 차량 호출 기사이고 B는 호텔 입구에서 기다리는 승객입�
    - D. 차량 색을 바꿉니다.
 2. 호텔 정문 옆에 서 있다고 말하세요.
 3. 응용 대화에서 두 사람은 어디에서 만나기로 하나요?
-4. 만남 장소에 이 분 뒤 도착한다고 말하세요.
+4. 만남 장소에 2분 뒤 도착한다고 말하세요.
 
 ### 정답과 예시 답변
 

@@ -73,14 +73,14 @@ A는 매니저 Maya이고 B는 직원 Jisoo입니다. 연말 평가 면담에서
 
 ### review
 
-- 발음 (미국식 IPA) · /rɪˈvjuː/
+- 발음 (미국식 IPA) · /ɹɪˈvju/
 - 뜻 · 성과와 목표를 점검하는 평가 면담
 - 예문 · I'll write these goals on my review form.
 - 번역 · 이 목표들을 평가서에 적을게요.
 
 ### growth
 
-- 발음 (미국식 IPA) · /ɡroʊθ/
+- 발음 (미국식 IPA) · /ɡɹoʊθ/
 - 뜻 · 능력이나 경력이 자라는 발전
 - 예문 · What growth goal do you want to set?
 - 번역 · 어떤 성장 목표를 세우고 싶나요?
@@ -94,21 +94,21 @@ A는 매니저 Maya이고 B는 직원 Jisoo입니다. 연말 평가 면담에서
 
 ### strength
 
-- 발음 (미국식 IPA) · /streŋθ/
+- 발음 (미국식 IPA) · /stɹeŋθ/
 - 뜻 · 잘하는 점이나 강점
 - 예문 · Your main strength is client work.
 - 번역 · 주된 강점은 고객 업무예요.
 
 ### responsibility
 
-- 발음 (미국식 IPA) · /rɪˌspɑːn.səˈbɪl.ə.t̬i/
+- 발음 (미국식 IPA) · /ɹɪˌspɑn.səˈbɪl.ə.t̬i/
 - 뜻 · 맡아서 책임지는 일
 - 예문 · I've enjoyed more responsibility.
 - 번역 · 더 많은 책임을 맡는 게 즐거웠어요.
 
 ### lead
 
-- 발음 (미국식 IPA) · /liːd/
+- 발음 (미국식 IPA) · /lid/
 - 뜻 · 팀이나 프로젝트를 이끌다
 - 예문 · I'd like to lead a project.
 - 번역 · 프로젝트를 이끌어 보고 싶어요.
@@ -122,14 +122,14 @@ A는 매니저 Maya이고 B는 직원 Jisoo입니다. 연말 평가 면담에서
 
 ### mentor
 
-- 발음 (미국식 IPA) · /ˈmen.tɔːr/
+- 발음 (미국식 IPA) · /ˈmen.tɔɹ/
 - 뜻 · 경험을 바탕으로 조언해 주는 선배
 - 예문 · Let me know if you need a mentor.
 - 번역 · 멘토가 필요하면 알려 주세요.
 
 ### progress
 
-- 발음 (미국식 IPA) · /ˈprɑː.ɡres/
+- 발음 (미국식 IPA) · /ˈpɹɑ.ɡɹes/
 - 뜻 · 목표를 향해 나아간 정도
 - 예문 · We'll review progress in June.
 - 번역 · 6월에 진행 상황을 검토할게요.
@@ -143,17 +143,38 @@ A는 매니저 Maya이고 B는 직원 Jisoo입니다. 연말 평가 면담에서
 
 ### course
 
-- 발음 (미국식 IPA) · /kɔːrs/
+- 발음 (미국식 IPA) · /kɔɹs/
 - 뜻 · 특정 기술을 배우는 교육 과정
 - 예문 · I'm going to take a planning course.
 - 번역 · 기획 과정을 들을 거예요.
 
 ### form
 
-- 발음 (미국식 IPA) · /fɔːrm/
+- 발음 (미국식 IPA) · /fɔɹm/
 - 뜻 · 내용을 적어 제출하는 양식
 - 예문 · I'll fill out the review form.
 - 번역 · 평가서를 작성할게요.
+
+### feedback
+
+- 발음 (미국식 IPA) · /ˈfid.bæk/
+- 뜻 · 업무나 행동에 대한 의견
+- 예문 · I'd like more feedback on my work.
+- 번역 · 제 업무에 대한 피드백을 더 받고 싶어요.
+
+### stretch goal
+
+- 발음 (미국식 IPA) · /stɹetʃ ɡoʊl/
+- 뜻 · 기본 목표보다 높게 잡은 도전 목표
+- 예문 · Leading a workshop is my stretch goal.
+- 번역 · 워크숍을 진행하는 게 제 도전 목표예요.
+
+### skill set
+
+- 발음 (미국식 IPA) · /skɪl set/
+- 뜻 · 업무를 수행하는 데 필요한 기술 조합
+- 예문 · A broad skill set helps in this role.
+- 번역 · 폭넓은 기술 역량은 이 역할에 도움이 돼요.
 
 ## 발음 포인트
 

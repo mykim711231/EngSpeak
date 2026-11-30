@@ -55,6 +55,10 @@ A와 B는 이미 잡은 모임의 시작 날짜와 시간을 확인합니다.
   - 정오에 만나요.
 - I'll send you a calendar invite.
   - 캘린더 초대장을 보낼게요.
+- Can we move it to three?
+  - 3시로 옮길 수 있을까요?
+- Let's confirm the date.
+  - 날짜를 확인해요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -67,21 +71,21 @@ A와 B는 이미 잡은 모임의 시작 날짜와 시간을 확인합니다.
 
 ### what day
 
-- 발음 (미국식 IPA) · /wɑːt deɪ/
+- 발음 (미국식 IPA) · /wɑt deɪ/
 - 뜻 · 여기서는 무슨 요일인지 묻는 말
 - 예문 · What day is the meeting?
 - 번역 · 모임은 무슨 요일이에요?
 
 ### meeting
 
-- 발음 (미국식 IPA) · /ˈmiː.tɪŋ/
+- 발음 (미국식 IPA) · /ˈmi.tɪŋ/
 - 뜻 · 모임이나 회의
 - 예문 · What day is the meeting?
 - 번역 · 모임은 무슨 요일이에요?
 
 ### on Friday
 
-- 발음 (미국식 IPA) · /ɑːn ˈfraɪ.deɪ/
+- 발음 (미국식 IPA) · /ɑn ˈfɹaɪ.deɪ/
 - 뜻 · 금요일에
 - 예문 · It's on Friday.
 - 번역 · 금요일이에요.
@@ -95,21 +99,21 @@ A와 B는 이미 잡은 모임의 시작 날짜와 시간을 확인합니다.
 
 ### what time
 
-- 발음 (미국식 IPA) · /wɑːt taɪm/
+- 발음 (미국식 IPA) · /wɑt taɪm/
 - 뜻 · 몇 시
 - 예문 · What time does it start?
 - 번역 · 몇 시에 시작해요?
 
 ### start
 
-- 발음 (미국식 IPA) · /stɑːrt/
+- 발음 (미국식 IPA) · /stɑɹt/
 - 뜻 · 모임이나 일정이 시작하다
 - 예문 · What time does it start?
 - 번역 · 몇 시에 시작해요?
 
 ### fifteen
 
-- 발음 (미국식 IPA) · /ˌfɪfˈtiːn/
+- 발음 (미국식 IPA) · /ˌfɪfˈtin/
 - 뜻 · 숫자 15
 - 예문 · Six fifteen, right?
 - 번역 · 6시 15분 맞죠?
@@ -123,7 +127,7 @@ A와 B는 이미 잡은 모임의 시작 날짜와 시간을 확인합니다.
 
 ### right
 
-- 발음 (미국식 IPA) · /raɪt/
+- 발음 (미국식 IPA) · /ɹaɪt/
 - 뜻 · 확인을 요청할 때 ‘맞죠?’
 - 예문 · Yes, that's right.
 - 번역 · 네, 맞아요.
@@ -137,7 +141,7 @@ A와 B는 이미 잡은 모임의 시작 날짜와 시간을 확인합니다.
 
 ### noon
 
-- 발음 (미국식 IPA) · /nuːn/
+- 발음 (미국식 IPA) · /nun/
 - 뜻 · 정오, 낮 12시
 - 예문 · Noon works for me.
 - 번역 · 정오면 괜찮아요.
@@ -148,6 +152,27 @@ A와 B는 이미 잡은 모임의 시작 날짜와 시간을 확인합니다.
 - 뜻 · 일정에 참가하도록 보내는 캘린더 초대장
 - 예문 · I'll send you a calendar invite.
 - 번역 · 캘린더 초대장을 보낼게요.
+
+### end
+
+- 발음 (미국식 IPA) · /end/
+- 뜻 · 끝나다, 마치다
+- 예문 · The meeting ends at seven.
+- 번역 · 모임은 일곱 시에 끝나요.
+
+### Monday
+
+- 발음 (미국식 IPA) · /ˈmʌn.deɪ/
+- 뜻 · 월요일
+- 예문 · Let's meet on Monday.
+- 번역 · 월요일에 만나요.
+
+### reschedule
+
+- 발음 (미국식 IPA) · /ɹiˈskedʒ.ul/
+- 뜻 · 일정을 다시 잡다
+- 예문 · Can we reschedule the meeting?
+- 번역 · 모임 일정을 다시 잡을 수 있을까요?
 
 ## 발음 포인트
 

@@ -57,6 +57,8 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
   - 예산에는 맞지만 출시가 4월에서 6월로 밀립니다.
 - I'll decide by Friday.
   - 금요일까지 결정하겠습니다.
+- The third is the full scope on a longer timeline.
+  - 셋째는 전체 범위를 더 긴 일정으로 진행하는 것입니다.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -78,21 +80,21 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 
 ### ceiling
 
-- 발음 (미국식 IPA) · /ˈsiː.lɪŋ/
+- 발음 (미국식 IPA) · /ˈsi.lɪŋ/
 - 뜻 · 넘을 수 없는 최대 한도
 - 예문 · Seventy-five thousand is the ceiling for this year.
 - 번역 · 올해 상한이 7만 5천 달러입니다.
 
 ### workable
 
-- 발음 (미국식 IPA) · /ˈwɝː.kə.bəl/
+- 발음 (미국식 IPA) · /ˈwɝ.kə.bəl/
 - 뜻 · 실제로 실행할 수 있는
 - 예문 · I'd rather find a workable option than lose the project.
 - 번역 · 프로젝트를 놓치기보다 실행 가능한 안을 찾고 싶습니다.
 
 ### reduce scope
 
-- 발음 (미국식 IPA) · /rɪˈduːs skoʊp/
+- 발음 (미국식 IPA) · /ɹɪˈdus skoʊp/
 - 뜻 · 하기로 한 일의 범위를 줄이다
 - 예문 · The first option is to reduce scope.
 - 번역 · 첫째 안은 범위를 줄이는 것입니다.
@@ -106,7 +108,7 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 
 ### release
 
-- 발음 (미국식 IPA) · /rɪˈliːs/
+- 발음 (미국식 IPA) · /ɹɪˈlis/
 - 뜻 · 사용자에게 새 기능을 내놓는 출시 단위
 - 예문 · We build the full scope in two releases.
 - 번역 · 전체 범위를 두 번의 출시로 나눕니다.
@@ -120,7 +122,7 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 
 ### desktop
 
-- 발음 (미국식 IPA) · /ˈdesk.tɑːp/
+- 발음 (미국식 IPA) · /ˈdesk.tɑp/
 - 뜻 · 책상 위에 두고 쓰는 컴퓨터
 - 예문 · Store staff would still check orders on a desktop.
 - 번역 · 매장 직원은 계속 데스크톱으로 주문을 확인해야 합니다.
@@ -141,14 +143,14 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 
 ### senior hours
 
-- 발음 (미국식 IPA) · /ˌsiː.njɚ ˈaʊ.ɚz/
+- 발음 (미국식 IPA) · /ˌsi.njɚ ˈaʊ.ɚz/
 - 뜻 · 시니어가 투입되는 작업 시간
 - 예문 · We need twelve weeks with fewer senior hours.
 - 번역 · 시니어 시간을 줄여 12주가 필요합니다.
 
 ### come to
 
-- 발음 (미국식 IPA) · /ˈkʌm tuː/
+- 발음 (미국식 IPA) · /ˈkʌm tu/
 - 뜻 · 계산 결과가 ~이 되다
 - 예문 · That comes to about seventy-one thousand.
 - 번역 · 약 7만 1천 달러가 됩니다.
@@ -159,6 +161,20 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 - 뜻 · 여러 안 중 하나를 고르다
 - 예문 · I'll decide by Friday.
 - 번역 · 금요일까지 결정하겠습니다.
+
+### defer
+
+- 발음 (미국식 IPA) · /dɪˈfɝ/
+- 뜻 · 하기로 한 일을 뒤로 미루다
+- 예문 · If we keep the tablet view and defer notifications, we can hit eighty-one thousand.
+- 번역 · 태블릿 화면을 유지하고 알림을 미루면 8만 1천 달러로 맞출 수 있습니다.
+
+### follow-on
+
+- 발음 (미국식 IPA) · /ˈfɑ.loʊ.ɑn/
+- 뜻 · 본 출시 뒤에 이어지는 후속의
+- 예문 · They'd ship in June as a small follow-on release.
+- 번역 · 6월에 작은 후속 출시로 내보내게 됩니다.
 
 ## 발음 포인트
 

@@ -55,6 +55,10 @@ A는 직원이고 B는 친구와 식사한 손님입니다. 두 사람은 자기
   - 각 카드에 반씩 결제해 주실래요?
 - That works for us.
   - 저희는 그렇게 하면 돼요.
+- Can we pay together?
+  - 같이 계산할 수 있나요?
+- Let's just split it evenly.
+  - 그냥 똑같이 나눠요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -95,14 +99,14 @@ A는 직원이고 B는 친구와 식사한 손님입니다. 두 사람은 자기
 
 ### shared
 
-- 발음 (미국식 IPA) · /ʃerd/
+- 발음 (미국식 IPA) · /ʃeɹd/
 - 뜻 · 함께 먹었다
 - 예문 · We shared the fries.
 - 번역 · 감자튀김은 같이 먹었어요.
 
 ### fries
 
-- 발음 (미국식 IPA) · /fraɪz/
+- 발음 (미국식 IPA) · /fɹaɪz/
 - 뜻 · 감자튀김
 - 예문 · And the fries?
 - 번역 · 감자튀김은요?
@@ -116,14 +120,14 @@ A는 직원이고 B는 친구와 식사한 손님입니다. 두 사람은 자기
 
 ### between us
 
-- 발음 (미국식 IPA) · /bɪˈtwiːn ʌs/
+- 발음 (미국식 IPA) · /bɪˈtwin ʌs/
 - 뜻 · 우리끼리
 - 예문 · Could you split those between us?
 - 번역 · 그건 둘이 나눠 계산해 주실래요?
 
 ### evenly
 
-- 발음 (미국식 IPA) · /ˈiː.vən.li/
+- 발음 (미국식 IPA) · /ˈi.vən.li/
 - 뜻 · 같은 금액으로 똑같이
 - 예문 · Could we split the check evenly?
 - 번역 · 전체 금액을 똑같이 나눠 낼 수 있을까요?
@@ -137,10 +141,38 @@ A는 직원이고 B는 친구와 식사한 손님입니다. 두 사람은 자기
 
 ### each card
 
-- 발음 (미국식 IPA) · /iːtʃ kɑːrd/
+- 발음 (미국식 IPA) · /itʃ kɑɹd/
 - 뜻 · 카드마다, 각 카드에
 - 예문 · Could you charge half to each card?
 - 번역 · 각 카드에 반씩 결제해 주실래요?
+
+### bill
+
+- 발음 (미국식 IPA) · /bɪl/
+- 뜻 · 계산서, 청구서
+- 예문 · Could we have the bill, please?
+- 번역 · 계산서 주시겠어요?
+
+### tip
+
+- 발음 (미국식 IPA) · /tɪp/
+- 뜻 · 팁
+- 예문 · Is the tip included?
+- 번역 · 팁이 포함돼 있나요?
+
+### cash
+
+- 발음 (미국식 IPA) · /kæʃ/
+- 뜻 · 현금
+- 예문 · Can we pay in cash?
+- 번역 · 현금으로 계산할 수 있나요?
+
+### charge
+
+- 발음 (미국식 IPA) · /tʃɑɹdʒ/
+- 뜻 · 계산서에 청구하다
+- 예문 · Please charge it to my card.
+- 번역 · 제 카드로 결제해 주세요.
 
 ## 발음 포인트
 
@@ -162,6 +194,10 @@ A는 직원이고 B는 친구와 식사한 손님입니다. 두 사람은 자기
   - 네, 전체 금액을 똑같이 나눠 결제할 수 있어요.
 - **B** Great. That works for us.
   - 좋아요. 저희는 그렇게 하면 돼요.
+- **A** Perfect. / I'll bring the machine over.
+  - 좋아요. 결제기를 가져올게요.
+- **B** Thanks. / We appreciate it.
+  - 고마워요. 감사합니다.
 
 `split the check`만으로는 품목별인지 같은 금액인지 모호할 수 있습니다. `evenly`나 `half to each card`를 붙여 정확히 어떤 방식인지 말하세요.
 

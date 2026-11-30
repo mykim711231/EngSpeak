@@ -57,6 +57,8 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
   - 일정을 지키려면 목요일까지 자격 증명이 필요합니다.
 - I'd recommend freezing the scope today.
   - 오늘 범위를 확정해 두는 것을 권합니다.
+- They can't be tested until access is granted.
+  - 접근 권한이 나오기 전에는 테스트할 수 없습니다.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -71,7 +73,7 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
 
 ### workstream
 
-- 발음 (미국식 IPA) · /ˈwɝːk.striːm/
+- 발음 (미국식 IPA) · /ˈwɝk.stɹim/
 - 뜻 · 프로젝트 안에서 따로 관리하는 작업 묶음
 - 예문 · I'll go through status by workstream.
 - 번역 · 작업별로 상태를 짚겠습니다.
@@ -85,35 +87,35 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
 
 ### complete
 
-- 발음 (미국식 IPA) · /kəmˈpliːt/
+- 발음 (미국식 IPA) · /kəmˈplit/
 - 뜻 · 끝나서 더 할 일이 없는
 - 예문 · Let's start with what's complete.
 - 번역 · 완료된 항목부터 시작하죠.
 
 ### in progress
 
-- 발음 (미국식 IPA) · /ɪn ˈprɑː.ɡres/
+- 발음 (미국식 IPA) · /ɪn ˈpɹɑ.ɡɹes/
 - 뜻 · 아직 진행 중인
 - 예문 · The store tablet view is in progress.
 - 번역 · 매장 태블릿 화면은 진행 중입니다.
 
 ### blocked
 
-- 발음 (미국식 IPA) · /blɑːkt/
+- 발음 (미국식 IPA) · /blɑkt/
 - 뜻 · 다른 조건이 해결되지 않아 멈춘
 - 예문 · The payment integration is blocked.
 - 번역 · 결제 연동은 차단된 상태입니다.
 
 ### sandbox
 
-- 발음 (미국식 IPA) · /ˈsænd.bɑːks/
+- 발음 (미국식 IPA) · /ˈsænd.bɑks/
 - 뜻 · 실제 운영 전에 시험하는 테스트 환경
 - 예문 · We're waiting on sandbox credentials.
 - 번역 · 샌드박스 자격 증명을 기다리고 있습니다.
 
 ### credentials
 
-- 발음 (미국식 IPA) · /krəˈden.ʃəlz/
+- 발음 (미국식 IPA) · /kɹəˈden.ʃəlz/
 - 뜻 · 시스템에 접속할 때 쓰는 인증 정보
 - 예문 · We're waiting on credentials from your provider.
 - 번역 · 고객사 결제 대행사의 인증 정보를 기다리고 있습니다.
@@ -127,21 +129,21 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
 
 ### on track
 
-- 발음 (미국식 IPA) · /ɑːn ˈtræk/
+- 발음 (미국식 IPA) · /ɑn ˈtɹæk/
 - 뜻 · 계획대로 진행되는
 - 예문 · We're on track everywhere else.
 - 번역 · 나머지는 계획대로 진행되고 있습니다.
 
 ### freeze
 
-- 발음 (미국식 IPA) · /friːz/
+- 발음 (미국식 IPA) · /fɹiz/
 - 뜻 · 범위나 계획을 더 바꾸지 않기로 확정하다
 - 예문 · I'd recommend freezing the scope today.
 - 번역 · 오늘 범위를 확정해 두는 것을 권합니다.
 
 ### recommend
 
-- 발음 (미국식 IPA) · /ˌrek.əˈmend/
+- 발음 (미국식 IPA) · /ˌɹek.əˈmend/
 - 뜻 · 검토 후 어떤 선택을 권하다
 - 예문 · I'd recommend freezing the scope today.
 - 번역 · 오늘 범위를 확정해 두는 것을 권합니다.
@@ -155,10 +157,24 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
 
 ### screen
 
-- 발음 (미국식 IPA) · /skriːn/
+- 발음 (미국식 IPA) · /skɹin/
 - 뜻 · 앱에서 한 화면을 이루는 단위
 - 예문 · Two screens are still being built.
 - 번역 · 화면 두 개는 아직 개발 중입니다.
+
+### contractor
+
+- 발음 (미국식 IPA) · /ˈkɑn.tɹæk.tɚ/
+- 뜻 · 기간을 정해 계약으로 일하는 사람이나 업체
+- 예문 · We can keep April 30 and add a contractor for integration testing.
+- 번역 · 4월 30일을 유지하고 통합 테스트에 계약 인력을 추가할 수 있습니다.
+
+### verify
+
+- 발음 (미국식 IPA) · /ˈveɹ.aɪ/
+- 뜻 · 사실이나 상태를 확인하다
+- 예문 · The payment flow can't be verified until Monday.
+- 번역 · 결제 흐름은 월요일까지 확인할 수 없습니다.
 
 ## 발음 포인트
 

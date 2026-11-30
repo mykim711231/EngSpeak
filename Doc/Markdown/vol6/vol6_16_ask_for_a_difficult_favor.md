@@ -87,14 +87,14 @@ A는 목요일 이른 비행기를 타야 하는 사람이고, B는 차를 가�
 
 ### drive
 
-- 발음 (미국식 IPA) · /draɪv/
+- 발음 (미국식 IPA) · /dɹaɪv/
 - 뜻 · 차를 운전해 상대를 데려다주다
 - 예문 · Would you be able to drive me to the airport?
 - 번역 · 공항까지 태워 줄 수 있을까?
 
 ### airport
 
-- 발음 (미국식 IPA) · /ˈer.pɔːrt/
+- 발음 (미국식 IPA) · /ˈeɹ.pɔɹt/
 - 뜻 · 비행기가 뜨고 내리는 장소
 - 예문 · I need to be at the airport by five thirty.
 - 번역 · 다섯 시 삼십 분까지 공항에 가야 해.
@@ -108,7 +108,7 @@ A는 목요일 이른 비행기를 타야 하는 사람이고, B는 차를 가�
 
 ### ride
 
-- 발음 (미국식 IPA) · /raɪd/
+- 발음 (미국식 IPA) · /ɹaɪd/
 - 뜻 · 차를 타고 이동하는 것, 또는 태워 주는 일
 - 예문 · I can't get a ride that early.
 - 번역 · 그렇게 일찍 차를 구할 수가 없어.
@@ -122,7 +122,7 @@ A는 목요일 이른 비행기를 타야 하는 사람이고, B는 차를 가�
 
 ### cover for
 
-- 발음 (미국식 IPA) · /ˈkʌv.ɚ fɔːr/
+- 발음 (미국식 IPA) · /ˈkʌv.ɚ fɔɹ/
 - 뜻 · 상대의 일이나 근무를 대신 맡다
 - 예문 · I'd be happy to cover for you anytime.
 - 번역 · 언제든 네 일을 대신해 줄 수 있어.
@@ -136,7 +136,7 @@ A는 목요일 이른 비행기를 타야 하는 사람이고, B는 차를 가�
 
 ### take your time
 
-- 발음 (미국식 IPA) · /ˌteɪk jɔːr ˈtaɪm/
+- 발음 (미국식 IPA) · /ˌteɪk jɔɹ ˈtaɪm/
 - 뜻 · 서두르지 않고 충분히 시간을 쓰다
 - 예문 · Take your time.
 - 번역 · 천천히 해.
@@ -164,14 +164,14 @@ A는 목요일 이른 비행기를 타야 하는 사람이고, B는 차를 가�
 
 ### trade
 
-- 발음 (미국식 IPA) · /treɪd/
+- 발음 (미국식 IPA) · /tɹeɪd/
 - 뜻 · 서로 일정이나 물건을 맞바꾸다
 - 예문 · I'll trade shifts with you next week.
 - 번역 · 다음 주에 너와 근무를 맞바꿀게.
 
 ### on me
 
-- 발음 (미국식 IPA) · /ˌɑːn ˈmiː/
+- 발음 (미국식 IPA) · /ˌɑn ˈmi/
 - 뜻 · 내가 비용을 내다
 - 예문 · Lunch is on me.
 - 번역 · 점심은 내가 살게.

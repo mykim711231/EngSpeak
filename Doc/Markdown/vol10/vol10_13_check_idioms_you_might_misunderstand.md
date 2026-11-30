@@ -55,6 +55,10 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 같은 팀에서 일합니다. Et
   - 사람들이 말을 시작하게 한다는 뜻이야.
 - Just to be clear, we're on the same page about the schedule?
   - 확실히 하자면, 일정에 대해서도 우리 같은 생각이지?
+- Exactly. Same understanding.
+  - 정확해. 같은 이해를 하고 있는 거야.
+- What do you mean by "icebreaker"?
+  - "icebreaker"가 뭐야?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -76,7 +80,7 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 같은 팀에서 일합니다. Et
 
 ### tease
 
-- 발음 (미국식 IPA) · /tiːz/
+- 발음 (미국식 IPA) · /tiz/
 - 뜻 · 놀리다
 - 예문 · It means teasing you or joking.
 - 번역 · 놀리거나 장난치는 거라는 뜻이야.
@@ -97,7 +101,7 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 같은 팀에서 일합니다. Et
 
 ### on the same page
 
-- 발음 (미국식 IPA) · /ɑːn ðə seɪm ˈpeɪdʒ/
+- 발음 (미국식 IPA) · /ɑn ðə seɪm ˈpeɪdʒ/
 - 뜻 · 같은 생각을 하고 있는, 서로 이해가 일치하는
 - 예문 · Let's make sure we're on the same page.
 - 번역 · 우리가 같은 생각인지 확인하자.
@@ -111,35 +115,35 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 같은 팀에서 일합니다. Et
 
 ### break the ice
 
-- 발음 (미국식 IPA) · /ˌbreɪk ði ˈaɪs/
+- 발음 (미국식 IPA) · /ˌbɹeɪk ði ˈaɪs/
 - 뜻 · 어색한 분위기를 풀다
 - 예문 · A quick round of introductions can help break the ice.
 - 번역 · 짧게 돌아가며 자기소개를 하면 어색한 분위기를 푸는 데 도움이 돼요.
 
 ### icebreaker
 
-- 발음 (미국식 IPA) · /ˈaɪsˌbreɪ.kɚ/
+- 발음 (미국식 IPA) · /ˈaɪsˌbɹeɪ.kɚ/
 - 뜻 · 분위기를 풀기 위한 짧은 활동이나 질문
 - 예문 · Let's do a quick icebreaker.
 - 번역 · 짧게 아이스브레이커를 하자.
 
 ### awkward
 
-- 발음 (미국식 IPA) · /ˈɔː.kwɚd/
+- 발음 (미국식 IPA) · /ˈɔ.kwɚd/
 - 뜻 · 어색한
 - 예문 · It makes the room less awkward.
 - 번역 · 방 안을 덜 어색하게 만든다는 뜻이야.
 
 ### loosen up
 
-- 발음 (미국식 IPA) · /ˈluː.sən ʌp/
+- 발음 (미국식 IPA) · /ˈlu.sən ʌp/
 - 뜻 · 긴장을 풀다, 분위기를 부드럽게 하다
 - 예문 · That should loosen things up.
 - 번역 · 그러면 좀 풀릴 거야.
 
 ### schedule
 
-- 발음 (미국식 IPA) · /ˈskedʒ.uːl/
+- 발음 (미국식 IPA) · /ˈskedʒ.ul/
 - 뜻 · 일정
 - 예문 · We're on the same page about the schedule?
 - 번역 · 일정에 대해서도 우리 같은 생각이지?
@@ -150,6 +154,27 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 같은 팀에서 일합니다. Et
 - 뜻 · 정확히, 바로 그거야
 - 예문 · Exactly. Same understanding.
 - 번역 · 정확해. 같은 이해를 하고 있는 거야.
+
+### understanding
+
+- 발음 (미국식 IPA) · /ˌʌn.dɚˈstæn.dɪŋ/
+- 뜻 · 서로 통하는 이해
+- 예문 · Same understanding.
+- 번역 · 정확해. 같은 이해를 하고 있는 거야.
+
+### report
+
+- 발음 (미국식 IPA) · /ɹɪˈpɔɹt/
+- 뜻 · 업무 결과를 정리한 보고서
+- 예문 · So the client wants the report by Friday?
+- 번역 · 그래서 고객사가 금요일까지 보고서를 원하는 거야?
+
+### get people talking
+
+- 발음 (미국식 IPA) · /ˌɡet ˈpi.pəl ˈtɔ.kɪŋ/
+- 뜻 · 사람들이 대화를 시작하게 하다
+- 예문 · It means to get people talking.
+- 번역 · 사람들이 말을 시작하게 한다는 뜻이야.
 
 ## 발음 포인트
 

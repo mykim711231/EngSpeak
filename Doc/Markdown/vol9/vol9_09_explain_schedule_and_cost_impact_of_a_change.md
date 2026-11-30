@@ -80,35 +80,35 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
 
 ### change request
 
-- 발음 (미국식 IPA) · /ˈtʃeɪndʒ rɪˌkwest/
+- 발음 (미국식 IPA) · /ˈtʃeɪndʒ ɹɪˌkwest/
 - 뜻 · 범위나 조건을 바꿔 달라는 요청
 - 예문 · Thanks for sending the change request.
 - 번역 · 변경 요청을 보내 주셔서 감사합니다.
 
 ### account creation
 
-- 발음 (미국식 IPA) · /əˈkaʊnt kriˈeɪ.ʃən/
+- 발음 (미국식 IPA) · /əˈkaʊnt kɹiˈeɪ.ʃən/
 - 뜻 · 사용자가 로그인할 계정을 만드는 기능
 - 예문 · Account creation adds about three weeks.
 - 번역 · 계정 생성 기능이 약 3주를 더합니다.
 
 ### points tracking
 
-- 발음 (미국식 IPA) · /ˈpɔɪnts ˌtræk.ɪŋ/
+- 발음 (미국식 IPA) · /ˈpɔɪnts ˌtɹæk.ɪŋ/
 - 뜻 · 적립 포인트를 기록하고 관리하는 일
 - 예문 · Points tracking is part of the loyalty change.
 - 번역 · 포인트 적립은 로열티 변경에 포함됩니다.
 
 ### redemption
 
-- 발음 (미국식 IPA) · /rɪˈdemp.ʃən/
+- 발음 (미국식 IPA) · /ɹɪˈdemp.ʃən/
 - 뜻 · 쌓은 포인트를 실제로 사용하는 것
 - 예문 · Redemption adds another screen and more testing.
 - 번역 · 포인트 사용 기능은 화면과 테스트를 더 늘립니다.
 
 ### second team
 
-- 발음 (미국식 IPA) · /ˌsek.ənd ˈtiːm/
+- 발음 (미국식 IPA) · /ˌsek.ənd ˈtim/
 - 뜻 · 기존 팀과 별도로 투입하는 추가 팀
 - 예문 · We'd need a second team to hold the date.
 - 번역 · 날짜를 지키려면 두 번째 팀이 필요합니다.
@@ -129,21 +129,21 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
 
 ### built into
 
-- 발음 (미국식 IPA) · /ˌbɪlt ˈɪn.tuː/
+- 발음 (미국식 IPA) · /ˌbɪlt ˈɪn.tu/
 - 뜻 · 계획이나 가격에 이미 포함된
 - 예문 · They're already built into the plan.
 - 번역 · 이미 계획에 반영되어 있습니다.
 
 ### defer
 
-- 발음 (미국식 IPA) · /dɪˈfɝː/
+- 발음 (미국식 IPA) · /dɪˈfɝ/
 - 뜻 · 다음 단계나 시점으로 미루다
 - 예문 · Let's defer loyalty to the third quarter.
 - 번역 · 로열티는 3분기로 미룹시다.
 
 ### third quarter
 
-- 발음 (미국식 IPA) · /ˌθɝːd ˈkwɔːr.tɚ/
+- 발음 (미국식 IPA) · /ˌθɝd ˈkwɔɹ.tɚ/
 - 뜻 · 한 해의 세 번째 분기
 - 예문 · Loyalty moves to the third quarter.
 - 번역 · 로열티는 3분기로 넘어갑니다.
@@ -161,6 +161,20 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
 - 뜻 · 원래 정한 날짜와 같은 날
 - 예문 · The same date at a higher cost is the other choice.
 - 번역 · 같은 날짜에 더 많은 비용을 쓰는 것이 다른 선택입니다.
+
+### frustrate
+
+- 발음 (미국식 IPA) · /ˈfɹʌs.tɹeɪt/
+- 뜻 · 기대가 어긋나 짜증과 실망을 느끼게 하다
+- 예문 · Points without redemption can frustrate customers.
+- 번역 · 사용 기능 없는 포인트는 고객을 불편하게 할 수 있습니다.
+
+### deferral
+
+- 발음 (미국식 IPA) · /dɪˈfɝ.əl/
+- 뜻 · 일정이나 결정을 뒤로 미루는 것
+- 예문 · A short note confirming the deferral.
+- 번역 · 연기를 확인하는 짧은 메모입니다.
 
 ## 발음 포인트
 

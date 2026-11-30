@@ -55,6 +55,10 @@ A는 카페로 가는 중에 늦을 것 같아 먼저 도착한 B에게 전화�
   - 가까이 가면 문자할게요.
 - I'll keep you posted.
   - 상황이 달라지면 계속 알려 드릴게요.
+- I'm on my way now.
+  - 지금 가는 중이에요.
+- Sorry to keep you waiting.
+  - 기다리게 해서 미안해요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -68,7 +72,7 @@ A는 카페로 가는 중에 늦을 것 같아 먼저 도착한 B에게 전화�
 
 ### running late
 
-- 발음 (미국식 IPA) · /ˈrʌn.ɪŋ leɪt/
+- 발음 (미국식 IPA) · /ˈɹʌn.ɪŋ leɪt/
 - 뜻 · 예정한 시간보다 늦어지고 있다
 - 예문 · Sorry, I'm running late.
 - 번역 · 미안해요, 조금 늦고 있어요.
@@ -82,14 +86,14 @@ A는 카페로 가는 중에 늦을 것 같아 먼저 도착한 B에게 전화�
 
 ### bus stop
 
-- 발음 (미국식 IPA) · /ˈbʌs ˌstɑːp/
+- 발음 (미국식 IPA) · /ˈbʌs ˌstɑp/
 - 뜻 · 버스 정류장
 - 예문 · I'm at the bus stop now.
 - 번역 · 지금 정류장에 있어요.
 
 ### around
 
-- 발음 (미국식 IPA) · /əˈraʊnd/
+- 발음 (미국식 IPA) · /əˈɹaʊnd/
 - 뜻 · 시각 앞에서 ‘~쯤’
 - 예문 · I'll be there around three ten.
 - 번역 · 세 시 십 분쯤 도착할게요.
@@ -117,14 +121,14 @@ A는 카페로 가는 중에 늦을 것 같아 먼저 도착한 B에게 전화�
 
 ### without me
 
-- 발음 (미국식 IPA) · /wɪˈðaʊt miː/
+- 발음 (미국식 IPA) · /wɪˈðaʊt mi/
 - 뜻 · 나 없이, 나를 기다리지 않고
 - 예문 · Go ahead without me.
 - 번역 · 저를 기다리지 말고 먼저 시작하세요.
 
 ### not sure yet
 
-- 발음 (미국식 IPA) · /nɑːt ʃʊr jet/
+- 발음 (미국식 IPA) · /nɑt ʃʊɹ jet/
 - 뜻 · 아직 확실하지 않은
 - 예문 · I'm not sure yet.
 - 번역 · 아직 확실하지 않아요.
@@ -138,10 +142,38 @@ A는 카페로 가는 중에 늦을 것 같아 먼저 도착한 B에게 전화�
 
 ### keep you posted
 
-- 발음 (미국식 IPA) · /kiːp juː ˈpoʊ.stɪd/
+- 발음 (미국식 IPA) · /kip ju ˈpoʊ.stɪd/
 - 뜻 · 진행 상황을 계속 알려 주다
 - 예문 · I'll keep you posted.
 - 번역 · 상황이 달라지면 계속 알려 드릴게요.
+
+### traffic
+
+- 발음 (미국식 IPA) · /ˈtɹæf.ɪk/
+- 뜻 · 교통, 차량 흐름
+- 예문 · There's a lot of traffic today.
+- 번역 · 오늘 차가 많이 막혀요.
+
+### delay
+
+- 발음 (미국식 IPA) · /dɪˈleɪ/
+- 뜻 · 지연, 지연시키다
+- 예문 · The train has a short delay.
+- 번역 · 열차가 조금 지연돼요.
+
+### on time
+
+- 발음 (미국식 IPA) · /ɑn taɪm/
+- 뜻 · 제시간에
+- 예문 · I'll be there on time.
+- 번역 · 제시간에 도착할게요.
+
+### arrive
+
+- 발음 (미국식 IPA) · /əˈɹaɪv/
+- 뜻 · 도착하다
+- 예문 · We'll arrive around noon.
+- 번역 · 정오쯤 도착할 거예요.
 
 ## 발음 포인트
 

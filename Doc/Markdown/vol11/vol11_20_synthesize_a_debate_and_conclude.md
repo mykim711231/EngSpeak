@@ -49,8 +49,8 @@ A는 Tessa, B는 Marco입니다. 시 공청회에서 일회용 플라스틱 규�
   - 양측 모두 빨대가 필요한 사람을 위한 예외를 원합니다.
 - The disagreement is about mandates and cost.
   - 쟁점은 의무화와 비용입니다.
-- Opponents say small restaurants can't absorb the switch.
-  - 반대 측은 영세 식당이 전환 비용을 감당할 수 없다고 합니다.
+- Small restaurants, opponents argue, can't absorb the added cost.
+  - 반대 측은 영세 식당이 추가 비용을 감당할 수 없다고 주장합니다.
 - A phased rule with a hardship fund could bridge the gap.
   - 단계적 규칙과 경영난 지원 기금이 간극을 메울 수 있습니다.
 - Common ground is narrow but real.
@@ -80,7 +80,7 @@ A는 Tessa, B는 Marco입니다. 시 공청회에서 일회용 플라스틱 규�
 
 ### voluntary
 
-- 발음 (미국식 IPA) · /ˈvɑː.lən.ter.i/
+- 발음 (미국식 IPA) · /ˈvɑ.lən.teɹ.i/
 - 뜻 · 의무가 아니라 자율로 하는
 - 예문 · The current voluntary approach isn't working.
 - 번역 · 현재의 자발적 방식은 효과가 없습니다.
@@ -101,7 +101,7 @@ A는 Tessa, B는 Marco입니다. 시 공청회에서 일회용 플라스틱 규�
 
 ### absorb
 
-- 발음 (미국식 IPA) · /əbˈzɔːrb/
+- 발음 (미국식 IPA) · /əbˈzɔɹb/
 - 뜻 · 비용이나 충격을 감당하다
 - 예문 · Small restaurants can't absorb the switch.
 - 번역 · 영세 식당은 전환 비용을 감당할 수 없습니다.
@@ -115,7 +115,7 @@ A는 Tessa, B는 Marco입니다. 시 공청회에서 일회용 플라스틱 규�
 
 ### hardship
 
-- 발음 (미국식 IPA) · /ˈhɑːrd.ʃɪp/
+- 발음 (미국식 IPA) · /ˈhɑɹd.ʃɪp/
 - 뜻 · 견디기 어려운 경제적 어려움
 - 예문 · A hardship fund could help small restaurants.
 - 번역 · 경영난 지원 기금이 영세 식당을 도울 수 있습니다.
@@ -129,7 +129,7 @@ A는 Tessa, B는 Marco입니다. 시 공청회에서 일회용 플라스틱 규�
 
 ### common ground
 
-- 발음 (미국식 IPA) · /ˈkɑː.mən ɡraʊnd/
+- 발음 (미국식 IPA) · /ˈkɑ.mən ɡɹaʊnd/
 - 뜻 · 양측이 함께 인정하는 부분
 - 예문 · Common ground is narrow but real.
 - 번역 · 공통점은 좁지만 실제로 존재합니다.
@@ -150,7 +150,7 @@ A는 Tessa, B는 Marco입니다. 시 공청회에서 일회용 플라스틱 규�
 
 ### compromise
 
-- 발음 (미국식 IPA) · /ˈkɑːm.prə.maɪz/
+- 발음 (미국식 IPA) · /ˈkɑm.pɹə.maɪz/
 - 뜻 · 양쪽이 일부를 양보해 만든 절충안
 - 예문 · The compromise is a phased rule with carve-outs.
 - 번역 · 절충안은 예외 조항이 있는 단계적 규칙입니다.

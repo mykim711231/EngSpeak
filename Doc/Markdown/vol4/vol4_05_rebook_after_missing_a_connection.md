@@ -54,6 +54,11 @@ B가 지연된 첫 항공편 때문에 연결편을 놓쳤습니다. A는 항공
 - There's a standby list for tonight.
   - 오늘 저녁에는 대기 명단이 있어요.
 - I'd rather take the confirmed flight tomorrow.
+  - 확정된 내일 항공편을 타는 게 좋겠어요.
+- Is there an earlier flight with a connection?
+  - 연결편이 있는 더 이른 항공편이 있나요?
+- I'll take whatever gets me there tonight.
+  - 오늘 밤에 도착할 수 있는 편이면 무엇이든 탈게요.
   - 내일 확정된 항공편을 타는 게 좋겠어요.
 
 ## 문장 구조와 바꿔 말하기
@@ -89,7 +94,7 @@ B가 지연된 첫 항공편 때문에 연결편을 놓쳤습니다. A는 항공
 
 ### boarding pass
 
-- 발음 (미국식 IPA) · /ˈbɔːr.dɪŋ pæs/
+- 발음 (미국식 IPA) · /ˈbɔɹ.dɪŋ pæs/
 - 뜻 · 비행기에 탈 때 쓰는 탑승권
 - 예문 · May I see your boarding pass?
 - 번역 · 탑승권을 볼 수 있을까요?
@@ -103,7 +108,7 @@ B가 지연된 첫 항공편 때문에 연결편을 놓쳤습니다. A는 항공
 
 ### rebook
 
-- 발음 (미국식 IPA) · /ˌriːˈbʊk/
+- 발음 (미국식 IPA) · /ˌɹiˈbʊk/
 - 뜻 · 다른 항공편에 다시 예약하다
 - 예문 · Could you rebook me on that flight?
 - 번역 · 그 항공편으로 다시 예약해 주실래요?
@@ -117,7 +122,7 @@ B가 지연된 첫 항공편 때문에 연결편을 놓쳤습니다. A는 항공
 
 ### confirmed
 
-- 발음 (미국식 IPA) · /kənˈfɝːmd/
+- 발음 (미국식 IPA) · /kənˈfɝmd/
 - 뜻 · 좌석이나 예약이 확정된
 - 예문 · Is that seat confirmed?
 - 번역 · 그 좌석은 확정됐나요?
@@ -135,6 +140,41 @@ B가 지연된 첫 항공편 때문에 연결편을 놓쳤습니다. A는 항공
 - 뜻 · 오늘 저녁이나 오늘 밤
 - 예문 · There's a standby list for tonight.
 - 번역 · 오늘 저녁에는 대기 명단이 있어요.
+
+### meal voucher
+
+- 발음 (미국식 IPA) · /mil ˈvaʊ.tʃɚ/
+- 뜻 · 공항에서 식사로 쓸 수 있는 쿠폰
+- 예문 · Will I get a meal voucher?
+- 번역 · 식사 쿠폰을 받을 수 있나요?
+
+### food court
+
+- 발음 (미국식 IPA) · /ˈfud kɔɹt/
+- 뜻 · 여러 음식점이 모인 구역
+- 예문 · Here's a voucher for the food court.
+- 번역 · 푸드코트에서 쓸 쿠폰이 여기 있어요.
+
+### earlier flight
+
+- 발음 (미국식 IPA) · /ˈɝ.li.ɚ flaɪt/
+- 뜻 · 더 이른 시각의 항공편
+- 예문 · Is there an earlier flight with a connection?
+- 번역 · 연결편이 있는 더 이른 항공편이 있나요?
+
+### whatever
+
+- 발음 (미국식 IPA) · /wətˈev.ɚ/
+- 뜻 · 무엇이든
+- 예문 · I'll take whatever gets me there tonight.
+- 번역 · 오늘 밤에 도착할 수 있는 편이면 무엇이든 탈게요.
+
+### available
+
+- 발음 (미국식 IPA) · /əˈveɪ.lə.bəl/
+- 뜻 · 지금 이용할 수 있는
+- 예문 · What's the next available flight?
+- 번역 · 다음에 탈 수 있는 항공편이 언제인가요?
 
 ## 발음 포인트
 
@@ -154,6 +194,10 @@ B가 지연된 첫 항공편 때문에 연결편을 놓쳤습니다. A는 항공
   - 내일 확정된 항공편을 타는 게 좋겠어요.
 - **A** Okay. I'll rebook you and check on your bag.
   - 알겠습니다. 다시 예약하고 짐도 확인해 볼게요.
+- **B** Will I get a meal voucher?
+  - 식사 쿠폰을 받을 수 있나요?
+- **A** Yes, here's a voucher for the food court.
+  - 네, 푸드코트에서 쓸 쿠폰이 여기 있어요.
 - **B** Thank you. Could you send me the new itinerary?
   - 감사합니다. 새 여정을 보내 주실래요?
 

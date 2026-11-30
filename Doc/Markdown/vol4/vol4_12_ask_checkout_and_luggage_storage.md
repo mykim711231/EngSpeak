@@ -54,6 +54,11 @@ B는 오후에 공항에 갈 예정이라 체크아웃 뒤 여행 가방을 호�
 - I'll check out at the regular time.
   - 정해진 시간에 체크아웃할게요.
 - Where should I leave my bags?
+  - 짐을 어디에 맡겨야 하나요?
+- Can I store a stroller, too?
+  - 유모차도 맡길 수 있나요?
+- Please tag each bag with your name.
+  - 각 가방에 이름표를 붙여 주세요.
   - 가방은 어디에 두면 되나요?
 
 ## 문장 구조와 바꿔 말하기
@@ -82,7 +87,7 @@ B는 오후에 공항에 갈 예정이라 체크아웃 뒤 여행 가방을 호�
 
 ### store my bags
 
-- 발음 (미국식 IPA) · /stɔːr maɪ bæɡz/
+- 발음 (미국식 IPA) · /stɔɹ maɪ bæɡz/
 - 뜻 · 가방을 맡아 보관하다
 - 예문 · Could you store my bags after checkout?
 - 번역 · 체크아웃 뒤에 제 가방을 맡아 주실래요?
@@ -117,24 +122,59 @@ B는 오후에 공항에 갈 예정이라 체크아웃 뒤 여행 가방을 호�
 
 ### fee
 
-- 발음 (미국식 IPA) · /fiː/
+- 발음 (미국식 IPA) · /fi/
 - 뜻 · 서비스에 드는 요금
 - 예문 · Is there a fee for late checkout?
 - 번역 · 늦은 체크아웃에 요금이 있나요?
 
 ### regular time
 
-- 발음 (미국식 IPA) · /ˈreɡ.jə.lɚ taɪm/
+- 발음 (미국식 IPA) · /ˈɹeɡ.jə.lɚ taɪm/
 - 뜻 · 평소에 정한 시각
 - 예문 · I'll check out at the regular time.
 - 번역 · 정해진 시간에 체크아웃할게요.
 
 ### leave my bags
 
-- 발음 (미국식 IPA) · /liːv maɪ bæɡz/
+- 발음 (미국식 IPA) · /liv maɪ bæɡz/
 - 뜻 · 가방을 한 곳에 두거나 맡기다
 - 예문 · Where should I leave my bags?
 - 번역 · 가방은 어디에 두면 되나요?
+
+### luggage room
+
+- 발음 (미국식 IPA) · /ˈlʌɡ.ɪdʒ ɹum/
+- 뜻 · 호텔에서 짐을 맡아 두는 곳
+- 예문 · Is the luggage room open all day?
+- 번역 · 짐 보관실은 하루 종일 열려 있나요?
+
+### midnight
+
+- 발음 (미국식 IPA) · /ˈmɪd.naɪt/
+- 뜻 · 밤 열두 시, 자정
+- 예문 · Yes, it's open until midnight.
+- 번역 · 네, 자정까지 열려 있어요.
+
+### stroller
+
+- 발음 (미국식 IPA) · /ˈstɹoʊ.lɚ/
+- 뜻 · 아기를 태우는 유모차
+- 예문 · Can I store a stroller, too?
+- 번역 · 유모차도 맡길 수 있나요?
+
+### tag
+
+- 발음 (미국식 IPA) · /tæɡ/
+- 뜻 · 이름표를 붙이다
+- 예문 · Please tag each bag with your name.
+- 번역 · 각 가방에 이름표를 붙여 주세요.
+
+### all day
+
+- 발음 (미국식 IPA) · /ɔl deɪ/
+- 뜻 · 하루 종일
+- 예문 · Is the luggage room open all day?
+- 번역 · 짐 보관실은 하루 종일 열려 있나요?
 
 ## 발음 포인트
 
@@ -154,6 +194,10 @@ B가 방을 더 오래 쓰려다가 추가 요금을 듣고 정시에 나온 뒤
   - 그럼 정해진 시간에 체크아웃할게요. 가방은 어디에 두면 되나요?
 - **A** Bring them to the front desk when you check out.
   - 체크아웃할 때 프런트로 가져오세요.
+- **B** Is the luggage room open all day?
+  - 짐 보관실은 하루 종일 열려 있나요?
+- **A** Yes, it's open until midnight.
+  - 네, 자정까지 열려 있어요.
 - **B** Okay. Thank you.
   - 알겠습니다. 감사합니다.
 

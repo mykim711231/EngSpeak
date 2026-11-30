@@ -73,7 +73,7 @@ A는 Nadia, B는 Paul입니다. 시가 주말마다 메인 스트리트 차량 �
 
 ### in principle
 
-- 발음 (미국식 IPA) · /ɪn ˈprɪn.sə.pəl/
+- 발음 (미국식 IPA) · /ɪn ˈpɹɪn.sə.pəl/
 - 뜻 · 세부 조건과 별개로 기본 방향에는 동의하는
 - 예문 · I'm for it in principle.
 - 번역 · 원칙적으로는 찬성입니다.
@@ -94,49 +94,49 @@ A는 Nadia, B는 Paul입니다. 시가 주말마다 메인 스트리트 차량 �
 
 ### offset
 
-- 발음 (미국식 IPA) · /ˌɔːfˈset/
+- 발음 (미국식 IPA) · /ˌɔfˈset/
 - 뜻 · 손실이나 단점을 다른 이익으로 상쇄하다
 - 예문 · The extra foot traffic could offset the lost parking.
 - 번역 · 늘어난 유동 인구가 줄어든 주차를 상쇄할 수 있습니다.
 
 ### foot traffic
 
-- 발음 (미국식 IPA) · /ˈfʊt ˌtræf.ɪk/
+- 발음 (미국식 IPA) · /ˈfʊt ˌtɹæf.ɪk/
 - 뜻 · 거리를 오가는 보행자 수
 - 예문 · The extra foot traffic could help the shops.
 - 번역 · 늘어난 유동 인구가 가게에 도움이 될 수 있습니다.
 
 ### trade-off
 
-- 발음 (미국식 IPA) · /ˈtreɪd.ɑːf/
+- 발음 (미국식 IPA) · /ˈtɹeɪd.ɑf/
 - 뜻 · 하나를 얻는 대신 다른 하나를 포기하는 맞바꿈
 - 예문 · That's a trade-off I can live with.
 - 번역 · 그 정도 맞바꿈은 받아들일 수 있습니다.
 
 ### workable
 
-- 발음 (미국식 IPA) · /ˈwɝː.kə.bəl/
+- 발음 (미국식 IPA) · /ˈwɝ.kə.bəl/
 - 뜻 · 실제로 실행할 수 있는
 - 예문 · That seems workable.
 - 번역 · 그건 실행 가능해 보입니다.
 
 ### provided
 
-- 발음 (미국식 IPA) · /prəˈvaɪ.dɪd/
+- 발음 (미국식 IPA) · /pɹəˈvaɪ.dɪd/
 - 뜻 · ~라는 조건이 충족된다면
 - 예문 · Yes, provided the city reviews it after six months.
 - 번역 · 시가 6개월 뒤 검토한다는 조건이면 찬성입니다.
 
 ### reverse
 
-- 발음 (미국식 IPA) · /rɪˈvɝːs/
+- 발음 (미국식 IPA) · /ɹɪˈvɝs/
 - 뜻 · 정책이나 결정을 되돌리다
 - 예문 · They should be able to reverse it.
 - 번역 · 그것을 되돌릴 수 있어야 합니다.
 
 ### review
 
-- 발음 (미국식 IPA) · /rɪˈvjuː/
+- 발음 (미국식 IPA) · /ɹɪˈvju/
 - 뜻 · 일정 기간 뒤 결과를 평가하다
 - 예문 · The city should review it after six months.
 - 번역 · 시가 6개월 뒤 검토해야 합니다.
@@ -157,10 +157,24 @@ A는 Nadia, B는 Paul입니다. 시가 주말마다 메인 스트리트 차량 �
 
 ### parking space
 
-- 발음 (미국식 IPA) · /ˈpɑːr.kɪŋ ˌspeɪs/
+- 발음 (미국식 IPA) · /ˈpɑɹ.kɪŋ ˌspeɪs/
 - 뜻 · 차 한 대를 세울 수 있는 자리
 - 예문 · Losing the parking spaces would hurt a few shops.
 - 번역 · 주차 공간이 줄면 몇몇 가게가 타격을 받습니다.
+
+### conditional
+
+- 발음 (미국식 IPA) · /kənˈdɪʃ.ən.əl/
+- 뜻 · 특정 조건이 충족될 때만 유효한
+- 예문 · Yes, but I want to be clear that it's conditional.
+- 번역 · 네, 하지만 조건부라는 점을 분명히 하고 싶습니다.
+
+### as long as
+
+- 발음 (미국식 IPA) · /əz ˈlɑŋ æz/
+- 뜻 · ~라는 조건이 지켜지는 한
+- 예문 · I'm fine with it as long as deliveries can get through.
+- 번역 · 배송만 제대로 들어올 수 있다면 저는 괜찮습니다.
 
 ## 발음 포인트
 

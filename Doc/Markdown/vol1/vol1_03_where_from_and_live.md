@@ -55,6 +55,10 @@ A와 B는 동네 모임에서 처음 만났습니다. A는 현재 어디에 사�
   - 이 근처에 사세요?
 - We're neighbors.
   - 우리 이웃이네요.
+- My family still lives in Busan.
+  - 우리 가족은 아직 부산에 살아요.
+- It's a quiet neighborhood.
+  - 조용한 동네예요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -67,14 +71,14 @@ A와 B는 동네 모임에서 처음 만났습니다. A는 현재 어디에 사�
 
 ### where
 
-- 발음 (미국식 IPA) · /wer/
+- 발음 (미국식 IPA) · /weɹ/
 - 뜻 · 어디에, 어디에서
 - 예문 · Where are you from?
 - 번역 · 어디 출신이세요?
 
 ### from
 
-- 발음 (미국식 IPA) · /frʌm/
+- 발음 (미국식 IPA) · /fɹʌm/
 - 뜻 · 출신지나 출발점을 나타내는 ‘~에서’
 - 예문 · I'm from Busan.
 - 번역 · 부산 출신이에요.
@@ -95,7 +99,7 @@ A와 B는 동네 모임에서 처음 만났습니다. A는 현재 어디에 사�
 
 ### near
 
-- 발음 (미국식 IPA) · /nɪr/
+- 발음 (미국식 IPA) · /nɪɹ/
 - 뜻 · ~ 가까이에
 - 예문 · Do you live near here?
 - 번역 · 이 근처에 사세요?
@@ -109,14 +113,14 @@ A와 B는 동네 모임에서 처음 만났습니다. A는 현재 어디에 사�
 
 ### grew up
 
-- 발음 (미국식 IPA) · /ɡruː ʌp/
+- 발음 (미국식 IPA) · /ɡɹu ʌp/
 - 뜻 · 자랐다. `grow up`의 과거형
 - 예문 · I grew up in Jeju.
 - 번역 · 제주에서 자랐어요.
 
 ### last year
 
-- 발음 (미국식 IPA) · /læst jɪr/
+- 발음 (미국식 IPA) · /læst jɪɹ/
 - 뜻 · 작년에
 - 예문 · I moved here last year.
 - 번역 · 작년에 이사 왔어요.
@@ -130,17 +134,45 @@ A와 B는 동네 모임에서 처음 만났습니다. A는 현재 어디에 사�
 
 ### how about you
 
-- 발음 (미국식 IPA) · /haʊ əˈbaʊt juː/
+- 발음 (미국식 IPA) · /haʊ əˈbaʊt ju/
 - 뜻 · 대답한 뒤 상대에게 ‘그쪽은요?’라고 되묻는 말
 - 예문 · How about you?
 - 번역 · 그쪽은요?
 
 ### around here
 
-- 발음 (미국식 IPA) · /əˈraʊnd hɪr/
+- 발음 (미국식 IPA) · /əˈɹaʊnd hɪɹ/
 - 뜻 · 이 근처에
 - 예문 · Do you live around here?
 - 번역 · 이 근처에 사세요?
+
+### move
+
+- 발음 (미국식 IPA) · /muv/
+- 뜻 · 이사하다, 옮기다
+- 예문 · We moved to a bigger place.
+- 번역 · 더 큰 집으로 이사했어요.
+
+### downtown
+
+- 발음 (미국식 IPA) · /ˌdaʊnˈtaʊn/
+- 뜻 · 도심, 시내
+- 예문 · I work downtown.
+- 번역 · 시내에서 일해요.
+
+### airport
+
+- 발음 (미국식 IPA) · /ˈeɹ.pɔɹt/
+- 뜻 · 공항
+- 예문 · The airport is far from here.
+- 번역 · 공항은 여기서 멀어요.
+
+### neighborhood
+
+- 발음 (미국식 IPA) · /ˈneɪ.bɚ.hʊd/
+- 뜻 · 동네, 이웃
+- 예문 · It's a friendly neighborhood.
+- 번역 · 정겨운 동네예요.
 
 ## 발음 포인트
 
@@ -162,6 +194,10 @@ A는 B가 제주에서 자랐다는 말과 지금 제주에 산다는 말을 혼
   - 공항 근처에 사세요?
 - **B** No, I live closer to downtown.
   - 아니요, 시내에 더 가까운 곳에 살아요.
+- **A** Nice. / Is it easy to get around?
+  - 좋네요. 돌아다니기 편한가요?
+- **B** Pretty easy. / The subway is close.
+  - 꽤 편해요. 지하철이 가까워요.
 
 처음 만난 사람이 사는 곳을 물으면 도시나 동네 정도만 말해도 충분합니다. 출신지와 현재 거주지가 다르면 `but`으로 둘을 연결할 수 있습니다.
 

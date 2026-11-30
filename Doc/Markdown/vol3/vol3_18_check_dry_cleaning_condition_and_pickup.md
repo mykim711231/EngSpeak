@@ -54,6 +54,11 @@ B는 소매에 얼룩이 생긴 재킷을 가져와 A에게 보여 줍니다.
 - Please bring your claim ticket.
   - 접수증을 가지고 오세요.
 - I'll come by after work.
+  - 퇴근 후에 들를게요.
+- Can you remove this stain?
+  - 이 얼룩을 없앨 수 있나요?
+- It might not come out completely.
+  - 완전히 빠지지 않을 수도 있어요.
   - 일이 끝나고 들를게요.
 
 ## 문장 구조와 바꿔 말하기
@@ -74,7 +79,7 @@ B는 소매에 얼룩이 생긴 재킷을 가져와 A에게 보여 줍니다.
 
 ### cleaned
 
-- 발음 (미국식 IPA) · /kliːnd/
+- 발음 (미국식 IPA) · /klind/
 - 뜻 · 맡긴 물건에 세탁이나 청소가 이루어진
 - 예문 · I'd like to have this jacket cleaned.
 - 번역 · 이 재킷을 세탁하고 싶어요.
@@ -88,14 +93,14 @@ B는 소매에 얼룩이 생긴 재킷을 가져와 A에게 보여 줍니다.
 
 ### left sleeve
 
-- 발음 (미국식 IPA) · /left sliːv/
+- 발음 (미국식 IPA) · /left sliv/
 - 뜻 · 옷의 왼쪽 소매
 - 예문 · There's a stain on the left sleeve.
 - 번역 · 왼쪽 소매에 얼룩이 있어요.
 
 ### care label
 
-- 발음 (미국식 IPA) · /ker ˈleɪ.bəl/
+- 발음 (미국식 IPA) · /keɹ ˈleɪ.bəl/
 - 뜻 · 세탁 방법이 표시된 옷의 라벨
 - 예문 · We'll check the care label.
 - 번역 · 세탁 표시를 확인할게요.
@@ -109,14 +114,14 @@ B는 소매에 얼룩이 생긴 재킷을 가져와 A에게 보여 줍니다.
 
 ### ready
 
-- 발음 (미국식 IPA) · /ˈred.i/
+- 발음 (미국식 IPA) · /ˈɹed.i/
 - 뜻 · 물건을 찾아갈 수 있게 준비된
 - 예문 · Will it be ready by Thursday?
 - 번역 · 목요일까지 준비될까요?
 
 ### after three
 
-- 발음 (미국식 IPA) · /ˈæf.tɚ θriː/
+- 발음 (미국식 IPA) · /ˈæf.tɚ θɹi/
 - 뜻 · 세 시가 지난 뒤에
 - 예문 · Thursday after three. Thank you.
 - 번역 · 목요일 세 시 이후군요. 감사합니다.
@@ -142,6 +147,34 @@ B는 소매에 얼룩이 생긴 재킷을 가져와 A에게 보여 줍니다.
 - 예문 · I'll come by after work.
 - 번역 · 일이 끝나고 들를게요.
 
+### charge extra
+
+- 발음 (미국식 IPA) · /tʃɑɹdʒ ˈek.stɹə/
+- 뜻 · 추가 요금을 받다
+- 예문 · Do you charge extra for the stain?
+- 번역 · 얼룩 제거에 추가 요금이 있나요?
+
+### included
+
+- 발음 (미국식 IPA) · /ɪnˈklu.dɪd/
+- 뜻 · 요금에 포함된
+- 예문 · No, it's included in the regular price.
+- 번역 · 아니요, 기본 요금에 포함되어 있어요.
+
+### regular price
+
+- 발음 (미국식 IPA) · /ˈɹeɡ.jə.lɚ pɹaɪs/
+- 뜻 · 할인 없는 기본 요금
+- 예문 · No, it's included in the regular price.
+- 번역 · 아니요, 기본 요금에 포함되어 있어요.
+
+### come out
+
+- 발음 (미국식 IPA) · /kʌm aʊt/
+- 뜻 · 얼룩이 빠지다
+- 예문 · It might not come out completely.
+- 번역 · 완전히 빠지지 않을 수도 있어요.
+
 ## 발음 포인트
 
 `on THURSDAY after THREE`를 듣고 요일과 시간을 모두 말해 보세요. `by Thursday`를 말할 때는 `by`가 기한을 나타낸다는 점을 떠올립니다.
@@ -160,6 +193,10 @@ B는 금요일에 재킷이 필요해 목요일까지 가능한지 확인합니�
   - 목요일까지 준비될까요? 준비되면 문자해 주실래요?
 - **A** We expect Thursday. Please bring your claim ticket.
   - 목요일로 보고 있어요. 접수증을 가지고 오세요.
+- **B** Do you charge extra for the stain?
+  - 얼룩 제거에 추가 요금이 있나요?
+- **A** No, it's included in the regular price.
+  - 아니요, 기본 요금에 포함되어 있어요.
 - **B** Okay. I'll come by after work.
   - 알겠습니다. 일이 끝나고 들를게요.
 

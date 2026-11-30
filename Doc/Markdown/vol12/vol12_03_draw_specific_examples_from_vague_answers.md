@@ -108,14 +108,14 @@ A는 Nadia, B는 시설 관리 회사의 운영 관리자 Mr. Reyes입니다. Na
 
 ### open issue
 
-- 발음 (미국식 IPA) · /ˌoʊ.pən ˈɪʃ.uː/
+- 발음 (미국식 IPA) · /ˌoʊ.pən ˈɪʃ.u/
 - 뜻 · 아직 해결되지 않은 안건
 - 예문 · The outgoing lead lists the open issues.
 - 번역 · 나가는 팀장이 미해결 안건을 나열합니다.
 
 ### repeat call
 
-- 발음 (미국식 IPA) · /rɪˈpiːt kɔːl/
+- 발음 (미국식 IPA) · /ɹɪˈpit kɔl/
 - 뜻 · 같은 문제로 다시 받는 요청
 - 예문 · Last month we had zero repeat calls.
 - 번역 · 지난달에는 재방문 요청이 하나도 없었습니다.
@@ -129,7 +129,7 @@ A는 Nadia, B는 시설 관리 회사의 운영 관리자 Mr. Reyes입니다. Na
 
 ### in practice
 
-- 발음 (미국식 IPA) · /ɪn ˈpræk.tɪs/
+- 발음 (미국식 IPA) · /ɪn ˈpɹæk.tɪs/
 - 뜻 · 실제로 해 보면
 - 예문 · I'd like to understand what that looked like in practice.
 - 번역 · 그것이 실제로 어땠는지 알고 싶습니다.
@@ -150,7 +150,7 @@ A는 Nadia, B는 시설 관리 회사의 운영 관리자 Mr. Reyes입니다. Na
 
 ### interrogate
 
-- 발음 (미국식 IPA) · /ɪnˈter.ə.ɡeɪt/
+- 발음 (미국식 IPA) · /ɪnˈteɹ.ə.ɡeɪt/
 - 뜻 · 심문하듯 캐묻다
 - 예문 · We want detail without making him feel interrogated.
 - 번역 · 심문받는다고 느끼게 하지 않으면서 세부를 알고 싶습니다.
@@ -161,6 +161,20 @@ A는 Nadia, B는 시설 관리 회사의 운영 관리자 Mr. Reyes입니다. Na
 - 뜻 · 모호한 것을 정확히 짚어 확인하다
 - 예문 · One more question should pin down the timing.
 - 번역 · 질문 하나만 더 하면 시점을 정확히 확인할 수 있습니다.
+
+### concrete
+
+- 발음 (미국식 IPA) · /ˈkɑn.kɹit/
+- 뜻 · 추상적이지 않고 실제로 확인할 수 있는
+- 예문 · What changed after that, in concrete terms?
+- 번역 · 그 뒤에 구체적으로 무엇이 달라졌나요?
+
+### check-in
+
+- 발음 (미국식 IPA) · /ˈtʃek.ɪn/
+- 뜻 · 짧게 상태를 확인하는 대화
+- 예문 · Two check-ins replaced one weekly meeting.
+- 번역 · 주 1회 회의 대신 두 번의 점검이 생겼습니다.
 
 ## 발음 포인트
 

@@ -57,6 +57,8 @@ A는 초등학교 사무실 직원이고 B는 담임 선생님과 면담을 원�
   - 통역사가 있으면 도움이 될 것 같아요.
 - Could you confirm the time by email?
   - 시간을 이메일로 확인해 주시겠어요?
+- Can we meet after school hours?
+  - 방과 후에 만날 수 있나요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -69,14 +71,14 @@ A는 초등학교 사무실 직원이고 B는 담임 선생님과 면담을 원�
 
 ### parent-teacher meeting
 
-- 발음 (미국식 IPA) · /ˈper.ənt ˈtiː.tʃɚ ˈmiː.t̬ɪŋ/
+- 발음 (미국식 IPA) · /ˈpeɹ.ənt ˈti.tʃɚ ˈmi.t̬ɪŋ/
 - 뜻 · 학부모와 담임 교사가 만나는 면담
 - 예문 · The parent-teacher meeting lasted twenty minutes.
 - 번역 · 학부모 면담은 이십 분 걸렸어요.
 
 ### conference
 
-- 발음 (미국식 IPA) · /ˈkɑːn.fɚ.əns/
+- 발음 (미국식 IPA) · /ˈkɑn.fɚ.əns/
 - 뜻 · 학교에서 학부모 면담을 진행하는 기간이나 행사
 - 예문 · Fall conferences are next week.
 - 번역 · 가을 학부모 면담 주간은 다음 주예요.
@@ -90,28 +92,28 @@ A는 초등학교 사무실 직원이고 B는 담임 선생님과 면담을 원�
 
 ### schedule
 
-- 발음 (미국식 IPA) · /ˈskedʒ.uːl/
+- 발음 (미국식 IPA) · /ˈskedʒ.ul/
 - 뜻 · 면담이나 방문을 날짜와 시간에 맞춰 잡다
 - 예문 · I'd like to schedule a meeting for Friday.
 - 번역 · 금요일로 면담을 잡고 싶어요.
 
 ### interpreter
 
-- 발음 (미국식 IPA) · /ɪnˈtɝː.prə.t̬ɚ/
+- 발음 (미국식 IPA) · /ɪnˈtɝ.pɹə.t̬ɚ/
 - 뜻 · 대화를 다른 언어로 옮겨 주는 사람
 - 예문 · The school can provide an interpreter.
 - 번역 · 학교에서 통역사를 제공할 수 있어요.
 
 ### phone meeting
 
-- 발음 (미국식 IPA) · /foʊn ˈmiː.t̬ɪŋ/
+- 발음 (미국식 IPA) · /foʊn ˈmi.t̬ɪŋ/
 - 뜻 · 직접 만나지 않고 전화로 하는 면담
 - 예문 · A phone meeting works for me.
 - 번역 · 저는 전화 면담도 괜찮아요.
 
 ### in person
 
-- 발음 (미국식 IPA) · /ɪn ˈpɝː.sən/
+- 발음 (미국식 IPA) · /ɪn ˈpɝ.sən/
 - 뜻 · 전화나 화상이 아니라 직접 만나서
 - 예문 · I'd rather meet in person.
 - 번역 · 저는 직접 만나는 편이 좋아요.
@@ -125,24 +127,52 @@ A는 초등학교 사무실 직원이고 B는 담임 선생님과 면담을 원�
 
 ### confirm
 
-- 발음 (미국식 IPA) · /kənˈfɝːm/
+- 발음 (미국식 IPA) · /kənˈfɝm/
 - 뜻 · 약속한 내용이 맞는지 다시 알려 주다
 - 예문 · I'll confirm the time by email.
 - 번역 · 시간을 이메일로 확인해 드릴게요.
 
 ### classroom teacher
 
-- 발음 (미국식 IPA) · /ˈklæs.ruːm ˈtiː.tʃɚ/
+- 발음 (미국식 IPA) · /ˈklæs.ɹum ˈti.tʃɚ/
 - 뜻 · 한 반 학생을 맡아 가르치는 담임 교사
 - 예문 · His classroom teacher is Ms. Lee.
 - 번역 · 아이 담임 선생님은 리 선생님이에요.
 
 ### progress
 
-- 발음 (미국식 IPA) · /ˈprɑː.ɡres/
+- 발음 (미국식 IPA) · /ˈpɹɑ.ɡɹes/
 - 뜻 · 학습이나 발달이 나아간 정도
 - 예문 · We'll discuss his progress in math.
 - 번역 · 아이의 수학 진도를 이야기할 거예요.
+
+### arrange
+
+- 발음 (미국식 IPA) · /əˈɹeɪndʒ/
+- 뜻 · 필요한 사람이나 일정을 미리 준비하다
+- 예문 · We can arrange an interpreter for the meeting.
+- 번역 · 면담에 통역사를 준비해 드릴 수 있어요.
+
+### video call
+
+- 발음 (미국식 IPA) · /ˈvɪd.i.oʊ kɔl/
+- 뜻 · 화면으로 얼굴을 보며 하는 통화
+- 예문 · Could we do a video call instead?
+- 번역 · 대신 화상 통화로 할 수 있을까요?
+
+### reschedule
+
+- 발음 (미국식 IPA) · /ˌɹiˈskedʒ.ul/
+- 뜻 · 잡아 둔 일정을 다른 때로 바꾸다
+- 예문 · Could we reschedule the meeting?
+- 번역 · 면담 일정을 다시 잡을 수 있을까요?
+
+### discuss
+
+- 발음 (미국식 IPA) · /dɪˈskʌs/
+- 뜻 · 여러 가지를 함께 이야기하다
+- 예문 · We'll discuss his progress and any questions.
+- 번역 · 아이의 진도와 궁금한 점을 이야기할 거예요.
 
 ## 발음 포인트
 

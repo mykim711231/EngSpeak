@@ -73,14 +73,14 @@ A는 회의 진행자 Maya이고 B는 참석자 Ryan입니다. 출시일 안건�
 
 ### raise
 
-- 발음 (미국식 IPA) · /reɪz/
+- 발음 (미국식 IPA) · /ɹeɪz/
 - 뜻 · 회의에서 이야깃거리를 꺼내다
 - 예문 · Can I raise something about the office move?
 - 번역 · 사무실 이전에 대해 하나 꺼내도 될까요?
 
 ### relate to
 
-- 발음 (미국식 IPA) · /rɪˈleɪt tə/
+- 발음 (미국식 IPA) · /ɹɪˈleɪt tə/
 - 뜻 · 어떤 주제와 관련되다
 - 예문 · Could you tell me how it relates to the launch?
 - 번역 · 그게 출시와 어떻게 관련되는지 알려 주시겠어요?
@@ -101,7 +101,7 @@ A는 회의 진행자 Maya이고 B는 참석자 Ryan입니다. 출시일 안건�
 
 ### parking lot
 
-- 발음 (미국식 IPA) · /ˈpɑːr.kɪŋ ˌlɑːt/
+- 발음 (미국식 IPA) · /ˈpɑɹ.kɪŋ ˌlɑt/
 - 뜻 · 나중에 다루기로 하고 잠시 보류해 둔 주제 목록
 - 예문 · I'll note it in the parking lot.
 - 번역 · 보류 목록에 적어 둘게요.
@@ -115,7 +115,7 @@ A는 회의 진행자 Maya이고 B는 참석자 Ryan입니다. 출시일 안건�
 
 ### go on
 
-- 발음 (미국식 IPA) · /ˌɡoʊ ˈɑːn/
+- 발음 (미국식 IPA) · /ˌɡoʊ ˈɑn/
 - 뜻 · 하던 말이나 발표를 계속하다
 - 예문 · Sorry—please go on with the launch date.
 - 번역 · 죄송합니다. 출시일 이야기를 계속해 주세요.
@@ -129,21 +129,21 @@ A는 회의 진행자 Maya이고 B는 참석자 Ryan입니다. 출시일 안건�
 
 ### charge
 
-- 발음 (미국식 IPA) · /tʃɑːrdʒ/
+- 발음 (미국식 IPA) · /tʃɑɹdʒ/
 - 뜻 · 제품이나 서비스의 값을 받다
 - 예문 · Could you tell me what Corely charges now?
 - 번역 · 코얼리가 지금 얼마를 받는지 알려 주시겠어요?
 
 ### quarter
 
-- 발음 (미국식 IPA) · /ˈkwɔːr.tɚ/
+- 발음 (미국식 IPA) · /ˈkwɔɹ.tɚ/
 - 뜻 · 1년을 넷으로 나눈 분기
 - 예문 · They changed it last quarter.
 - 번역 · 지난 분기에 바꿨어요.
 
 ### park
 
-- 발음 (미국식 IPA) · /pɑːrk/
+- 발음 (미국식 IPA) · /pɑɹk/
 - 뜻 · 지금은 다루지 않고 나중으로 미뤄 두다
 - 예문 · Should we park the competitor review for now?
 - 번역 · 경쟁사 검토는 일단 보류할까요?
@@ -168,6 +168,13 @@ A는 회의 진행자 Maya이고 B는 참석자 Ryan입니다. 출시일 안건�
 - 뜻 · 판단에 쓰는 자료나 수치
 - 예문 · Do we have enough data to decide?
 - 번역 · 결정할 데이터가 충분한가요?
+
+### off-topic
+
+- 발음 (미국식 IPA) · /ˌɔf ˈtɑp.ɪk/
+- 뜻 · 논의 주제에서 벗어난
+- 예문 · That's a bit off-topic for now.
+- 번역 · 그건 지금 주제에서 조금 벗어나요.
 
 ## 발음 포인트
 

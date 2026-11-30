@@ -55,6 +55,10 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 토요일 등산 약속을 조정
   - 2시로 미룰 수 있을까?
 - Could you confirm the room?
   - 회의실 예약 확인해 줄 수 있어?
+- Nine at the trailhead.
+  - 9시에 등산로 입구에서.
+- Are we still on for ten?
+  - 우리 아직 10시 맞지?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -69,49 +73,49 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 토요일 등산 약속을 조정
 
 ### up for
 
-- 발음 (미국식 IPA) · /ˈʌp fɔːr/
+- 발음 (미국식 IPA) · /ˈʌp fɔɹ/
 - 뜻 · ~할 생각이 있는, ~하고 싶은
 - 예문 · Are you still up for hiking on Saturday?
 - 번역 · 토요일에 등산 갈 생각 아직 있어?
 
 ### move up
 
-- 발음 (미국식 IPA) · /ˈmuːv ʌp/
+- 발음 (미국식 IPA) · /ˈmuv ʌp/
 - 뜻 · 일정을 앞당기다
 - 예문 · Can we move it up to nine?
 - 번역 · 9시로 당길 수 있어?
 
 ### put off
 
-- 발음 (미국식 IPA) · /ˌpʊt ˈɔːf/
+- 발음 (미국식 IPA) · /ˌpʊt ˈɔf/
 - 뜻 · 일정을 미루다
 - 예문 · Should we put off lunch until after the hike?
 - 번역 · 점심은 등산 끝나고로 미룰까?
 
 ### call off
 
-- 발음 (미국식 IPA) · /ˌkɔːl ˈɔːf/
+- 발음 (미국식 IPA) · /ˌkɔl ˈɔf/
 - 뜻 · 약속이나 행사를 취소하다
 - 예문 · Let's call off lunch.
 - 번역 · 점심은 그냥 취소하자.
 
 ### trailhead
 
-- 발음 (미국식 IPA) · /ˈtreɪl.hed/
+- 발음 (미국식 IPA) · /ˈtɹeɪl.hed/
 - 뜻 · 등산로 입구
 - 예문 · Nine at the trailhead.
 - 번역 · 9시에 등산로 입구에서.
 
 ### grab something
 
-- 발음 (미국식 IPA) · /ˌɡræb ˈsʌm.θɪŋ/
+- 발음 (미국식 IPA) · /ˌɡɹæb ˈsʌm.θɪŋ/
 - 뜻 · 간단히 뭔가를 사 먹다
 - 예문 · I'll just grab something on the way.
 - 번역 · 가는 길에 뭐 좀 사 먹을게.
 
 ### hard stop
 
-- 발음 (미국식 IPA) · /ˌhɑːrd ˈstɑːp/
+- 발음 (미국식 IPA) · /ˌhɑɹd ˈstɑp/
 - 뜻 · 반드시 끝내야 하는 시간
 - 예문 · I have a hard stop at three.
 - 번역 · 3시에는 꼭 끝내야 해.
@@ -125,7 +129,7 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 토요일 등산 약속을 조정
 
 ### confirm
 
-- 발음 (미국식 IPA) · /kənˈfɝːm/
+- 발음 (미국식 IPA) · /kənˈfɝm/
 - 뜻 · 확인하다
 - 예문 · Could you confirm the room?
 - 번역 · 회의실 예약 확인해 줄 수 있어?
@@ -146,24 +150,31 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 토요일 등산 약속을 조정
 
 ### on for
 
-- 발음 (미국식 IPA) · /ˈɑːn fɔːr/
+- 발음 (미국식 IPA) · /ˈɑn fɔɹ/
 - 뜻 · (약속이) 예정대로 있는
 - 예문 · Are we still on for ten?
 - 번역 · 우리 아직 10시 맞지?
 
 ### keep it to
 
-- 발음 (미국식 IPA) · /ˈkiːp ɪt tə/
+- 발음 (미국식 IPA) · /ˈkip ɪt tə/
 - 뜻 · (시간을) ~ 안으로 맞추다
 - 예문 · We'll keep it to forty-five minutes.
 - 번역 · 45분으로 맞출게.
 
 ### phrasal verb
 
-- 발음 (미국식 IPA) · /ˈfreɪ.zəl vɝːb/
+- 발음 (미국식 IPA) · /ˈfɹeɪ.zəl vɝb/
 - 뜻 · 동사와 전치사·부사가 결합한 구동사
 - 예문 · "Put off" is a common phrasal verb.
 - 번역 · "put off"는 흔한 구동사야.
+
+### planning meeting
+
+- 발음 (미국식 IPA) · /ˈplæn.ɪŋ ˌmi.tɪŋ/
+- 뜻 · 계획을 맞추는 회의
+- 예문 · Quick update on Thursday's planning meeting.
+- 번역 · 목요일 기획 회의 관련해서 짧게 알려줄게.
 
 ## 발음 포인트
 

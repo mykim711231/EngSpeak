@@ -55,6 +55,10 @@ A와 B는 같은 수업을 듣는 사람들입니다. 다음 모임 장소를 �
   - 제 전화번호 끝 두 자리는 43이에요.
 - Let me double-check.
   - 다시 한번 확인해 볼게요.
+- Can you text me the address?
+  - 주소를 문자로 보내 주시겠어요?
+- I'll save your email.
+  - 이메일 주소를 저장할게요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -67,14 +71,14 @@ A와 B는 같은 수업을 듣는 사람들입니다. 다음 모임 장소를 �
 
 ### reach
 
-- 발음 (미국식 IPA) · /riːtʃ/
+- 발음 (미국식 IPA) · /ɹitʃ/
 - 뜻 · 전화나 메시지로 연락이 닿다
 - 예문 · What's the best way to reach you?
 - 번역 · 어떤 방법으로 연락하면 가장 편하세요?
 
 ### text me
 
-- 발음 (미국식 IPA) · /tekst miː/
+- 발음 (미국식 IPA) · /tekst mi/
 - 뜻 · 나에게 문자를 보내다
 - 예문 · You can text me.
 - 번역 · 문자로 연락하시면 돼요.
@@ -95,7 +99,7 @@ A와 B는 같은 수업을 듣는 사람들입니다. 다음 모임 장소를 �
 
 ### send me
 
-- 발음 (미국식 IPA) · /send miː/
+- 발음 (미국식 IPA) · /send mi/
 - 뜻 · 나에게 보내다
 - 예문 · Can you send me a quick text?
 - 번역 · 문자 한 통 보내 주시겠어요?
@@ -109,7 +113,7 @@ A와 B는 같은 수업을 듣는 사람들입니다. 다음 모임 장소를 �
 
 ### email address
 
-- 발음 (미국식 IPA) · /ˈiː.meɪl ˌæd.res/
+- 발음 (미국식 IPA) · /ˈi.meɪl ˌæd.ɹes/
 - 뜻 · 이메일 주소
 - 예문 · What's your email address?
 - 번역 · 이메일 주소가 어떻게 되세요?
@@ -123,7 +127,7 @@ A와 B는 같은 수업을 듣는 사람들입니다. 다음 모임 장소를 �
 
 ### dot
 
-- 발음 (미국식 IPA) · /dɑːt/
+- 발음 (미국식 IPA) · /dɑt/
 - 뜻 · 이메일 주소에서 점을 읽는 말
 - 예문 · It's Mina at example dot com.
 - 번역 · mina@example.com이에요.
@@ -141,6 +145,34 @@ A와 B는 같은 수업을 듣는 사람들입니다. 다음 모임 장소를 �
 - 뜻 · 한 번 더 확인하다
 - 예문 · Let me double-check.
 - 번역 · 다시 한번 확인해 볼게요.
+
+### call
+
+- 발음 (미국식 IPA) · /kɔl/
+- 뜻 · 전화하다
+- 예문 · Call me when you get home.
+- 번역 · 집에 도착하면 전화해요.
+
+### contact
+
+- 발음 (미국식 IPA) · /ˈkɑn.tækt/
+- 뜻 · 연락처, 연락하다
+- 예문 · Do you have her contact info?
+- 번역 · 그녀 연락처 있나요?
+
+### message
+
+- 발음 (미국식 IPA) · /ˈmes.ɪdʒ/
+- 뜻 · 메시지, 문자
+- 예문 · I left you a message.
+- 번역 · 너에게 메시지를 남겼어.
+
+### voicemail
+
+- 발음 (미국식 IPA) · /ˈvɔɪs.meɪl/
+- 뜻 · 음성 메시지
+- 예문 · I left a voicemail.
+- 번역 · 음성 메시지를 남겼어요.
 
 ## 발음 포인트
 

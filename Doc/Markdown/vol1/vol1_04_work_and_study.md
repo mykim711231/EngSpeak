@@ -57,6 +57,8 @@ A와 B는 친구가 연 저녁 모임에서 만났습니다. A는 디자이너�
   - 뭐 공부하고 있어요?
 - I take classes online.
   - 온라인으로 수업을 들어요.
+- I'm a full-time student.
+  - 저는 풀타임 학생이에요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -70,7 +72,7 @@ A와 B는 친구가 연 저녁 모임에서 만났습니다. A는 디자이너�
 
 ### student
 
-- 발음 (미국식 IPA) · /ˈstuː.dənt/
+- 발음 (미국식 IPA) · /ˈstu.dənt/
 - 뜻 · 학생
 - 예문 · I'm a student.
 - 번역 · 학생이에요.
@@ -84,14 +86,14 @@ A와 B는 친구가 연 저녁 모임에서 만났습니다. A는 디자이너�
 
 ### computer science
 
-- 발음 (미국식 IPA) · /kəmˈpjuː.tɚ ˌsaɪ.əns/
+- 발음 (미국식 IPA) · /kəmˈpju.tɚ ˌsaɪ.əns/
 - 뜻 · 컴퓨터과학
 - 예문 · I study computer science.
 - 번역 · 컴퓨터과학을 공부해요.
 
 ### work as
 
-- 발음 (미국식 IPA) · /wɝːk æz/
+- 발음 (미국식 IPA) · /wɝk æz/
 - 뜻 · 특정 직업이나 역할로 일하다
 - 예문 · I work as a designer.
 - 번역 · 디자이너로 일해요.
@@ -105,14 +107,14 @@ A와 B는 친구가 연 저녁 모임에서 만났습니다. A는 디자이너�
 
 ### work from home
 
-- 발음 (미국식 IPA) · /wɝːk frəm hoʊm/
+- 발음 (미국식 IPA) · /wɝk fɹəm hoʊm/
 - 뜻 · 집에서 일하다, 재택근무 하다
 - 예문 · Do you work from home?
 - 번역 · 재택근무 하세요?
 
 ### office
 
-- 발음 (미국식 IPA) · /ˈɑː.fɪs/
+- 발음 (미국식 IPA) · /ˈɑ.fɪs/
 - 뜻 · 사무실
 - 예문 · I go to the office on Thursdays.
 - 번역 · 목요일에는 사무실에 가요.
@@ -126,24 +128,52 @@ A와 B는 친구가 연 저녁 모임에서 만났습니다. A는 디자이너�
 
 ### part-time
 
-- 발음 (미국식 IPA) · /ˌpɑːrtˈtaɪm/
+- 발음 (미국식 IPA) · /ˌpɑɹtˈtaɪm/
 - 뜻 · 시간제로, 풀타임보다 짧은 시간으로
 - 예문 · I work part-time.
 - 번역 · 시간제로 일해요.
 
 ### bookstore
 
-- 발음 (미국식 IPA) · /ˈbʊk.stɔːr/
+- 발음 (미국식 IPA) · /ˈbʊk.stɔɹ/
 - 뜻 · 서점
 - 예문 · I work at a bookstore.
 - 번역 · 서점에서 일해요.
 
 ### online
 
-- 발음 (미국식 IPA) · /ˈɑːn.laɪn/
+- 발음 (미국식 IPA) · /ˈɑn.laɪn/
 - 뜻 · 온라인으로, 인터넷으로
 - 예문 · I take classes online.
 - 번역 · 온라인으로 수업을 들어요.
+
+### full-time
+
+- 발음 (미국식 IPA) · /ˌfʊlˈtaɪm/
+- 뜻 · 정규직으로, 전일제로
+- 예문 · She works full-time at a bank.
+- 번역 · 그녀는 은행에서 정규직으로 일해요.
+
+### colleague
+
+- 발음 (미국식 IPA) · /ˈkɑ.liɡ/
+- 뜻 · 직장 동료
+- 예문 · My colleagues are very kind.
+- 번역 · 제 직장 동료들은 아주 친절해요.
+
+### major
+
+- 발음 (미국식 IPA) · /ˈmeɪ.dʒɚ/
+- 뜻 · 대학에서의 전공
+- 예문 · My major is biology.
+- 번역 · 제 전공은 생물학이에요.
+
+### engineer
+
+- 발음 (미국식 IPA) · /ˌen.dʒəˈnɪɹ/
+- 뜻 · 엔지니어, 기술자
+- 예문 · He works as a software engineer.
+- 번역 · 그는 소프트웨어 엔지니어로 일해요.
 
 ## 발음 포인트
 

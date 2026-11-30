@@ -54,6 +54,11 @@ B는 처음으로 동네 도서관에서 책을 빌리려고 합니다.
 - Where's the book drop?
   - 책 반납함은 어디에 있어요?
 - The book drop is by the front door.
+  - 반납함은 정문 옆에 있어요.
+- You can return books at any branch.
+  - 어느 분관에서든 책을 반납할 수 있어요.
+- Your card is ready to use.
+  - 회원증을 바로 사용할 수 있어요.
   - 책 반납함은 정문 옆에 있어요.
 
 ## 문장 구조와 바꿔 말하기
@@ -68,7 +73,7 @@ B는 처음으로 동네 도서관에서 책을 빌리려고 합니다.
 
 ### library card
 
-- 발음 (미국식 IPA) · /ˈlaɪ.brer.i kɑːrd/
+- 발음 (미국식 IPA) · /ˈlaɪ.bɹeɹ.i kɑɹd/
 - 뜻 · 도서관에서 대출할 때 쓰는 회원증
 - 예문 · How do I get a library card?
 - 번역 · 도서관 회원증을 어떻게 만들 수 있나요?
@@ -96,35 +101,35 @@ B는 처음으로 동네 도서관에서 책을 빌리려고 합니다.
 
 ### form
 
-- 발음 (미국식 IPA) · /fɔːrm/
+- 발음 (미국식 IPA) · /fɔɹm/
 - 뜻 · 신청에 필요한 서류 양식
 - 예문 · Yes. Here's the form.
 - 번역 · 네. 여기 신청서가 있어요.
 
 ### keep
 
-- 발음 (미국식 IPA) · /kiːp/
+- 발음 (미국식 IPA) · /kip/
 - 뜻 · 빌린 것을 정해진 기간 동안 가지고 있다
 - 예문 · How long can I keep a book?
 - 번역 · 책은 얼마나 오래 빌릴 수 있나요?
 
 ### borrow
 
-- 발음 (미국식 IPA) · /ˈbɑːr.oʊ/
+- 발음 (미국식 IPA) · /ˈbɑɹ.oʊ/
 - 뜻 · 책을 빌리다
 - 예문 · I'd like to borrow this book.
 - 번역 · 이 책을 빌리고 싶어요.
 
 ### due
 
-- 발음 (미국식 IPA) · /duː/
+- 발음 (미국식 IPA) · /du/
 - 뜻 · 정해진 날까지 반납해야 하는
 - 예문 · It's due on Monday.
 - 번역 · 월요일까지 반납해야 해요.
 
 ### renew
 
-- 발음 (미국식 IPA) · /rɪˈnuː/
+- 발음 (미국식 IPA) · /ɹɪˈnu/
 - 뜻 · 대출 기간을 연장하다
 - 예문 · Can I renew it online?
 - 번역 · 온라인으로 대출 연장할 수 있나요?
@@ -138,10 +143,38 @@ B는 처음으로 동네 도서관에서 책을 빌리려고 합니다.
 
 ### book drop
 
-- 발음 (미국식 IPA) · /bʊk drɑːp/
+- 발음 (미국식 IPA) · /bʊk dɹɑp/
 - 뜻 · 책을 넣어 반납할 수 있는 반납함
 - 예문 · Where's the book drop?
 - 번역 · 책 반납함은 어디에 있어요?
+
+### branch
+
+- 발음 (미국식 IPA) · /bɹæntʃ/
+- 뜻 · 도서관의 분관
+- 예문 · You can return books at any branch.
+- 번역 · 어느 분관에서든 책을 반납할 수 있어요.
+
+### return
+
+- 발음 (미국식 IPA) · /ɹɪˈtɝn/
+- 뜻 · 빌린 책을 돌려주다
+- 예문 · You can return books at any branch.
+- 번역 · 어느 분관에서든 책을 반납할 수 있어요.
+
+### ready to use
+
+- 발음 (미국식 IPA) · /ˈɹed.i tə juz/
+- 뜻 · 바로 쓸 수 있게 준비된
+- 예문 · Your card is ready to use.
+- 번역 · 회원증을 바로 사용할 수 있어요.
+
+### library
+
+- 발음 (미국식 IPA) · /ˈlaɪ.bɹeɹ.i/
+- 뜻 · 책을 빌리고 읽는 도서관
+- 예문 · How do I get a library card?
+- 번역 · 도서관 회원증을 어떻게 만들 수 있나요?
 
 ## 발음 포인트
 

@@ -57,6 +57,8 @@ A는 회계팀의 이든이고 B는 재무팀의 프리야입니다. 두 사람�
   - 주말에 계획 있어요?
 - A few of us are hiking Sunday morning. Want to come along?
   - 일요일 아침에 몇 명이 등산 가는데 같이 갈래요?
+- How long have you worked here?
+  - 여기서 일하신 지 얼마나 되셨어요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -69,14 +71,14 @@ A는 회계팀의 이든이고 B는 재무팀의 프리야입니다. 두 사람�
 
 ### commute
 
-- 발음 (미국식 IPA) · /kəˈmjuːt/
+- 발음 (미국식 IPA) · /kəˈmjut/
 - 뜻 · 집과 직장 사이를 오가는 일
 - 예문 · How was your commute?
 - 번역 · 출근길은 어땠어요?
 
 ### express bus
 
-- 발음 (미국식 IPA) · /ɪkˈspres bʌs/
+- 발음 (미국식 IPA) · /ɪkˈspɹes bʌs/
 - 뜻 · 정류장이 적고 빠르게 가는 버스
 - 예문 · I take the express bus now.
 - 번역 · 요즘 급행 버스를 타요.
@@ -97,14 +99,14 @@ A는 회계팀의 이든이고 B는 재무팀의 프리야입니다. 두 사람�
 
 ### option
 
-- 발음 (미국식 IPA) · /ˈɑːp.ʃən/
+- 발음 (미국식 IPA) · /ˈɑp.ʃən/
 - 뜻 · 선택할 수 있는 방법
 - 예문 · Biking isn't really an option for me.
 - 번역 · 저는 자전거 타기가 사실 어려워요.
 
 ### cheesecake
 
-- 발음 (미국식 IPA) · /ˈtʃiːz.keɪk/
+- 발음 (미국식 IPA) · /ˈtʃiz.keɪk/
 - 뜻 · 치즈로 만든 케이크
 - 예문 · The cheesecake here is good.
 - 번역 · 여기 치즈케이크가 맛있어요.
@@ -132,7 +134,7 @@ A는 회계팀의 이든이고 B는 재무팀의 프리야입니다. 두 사람�
 
 ### bother
 
-- 발음 (미국식 IPA) · /ˈbɑː.ðɚ/
+- 발음 (미국식 IPA) · /ˈbɑ.ðɚ/
 - 뜻 · 신체 부위가 계속 불편하게 느껴지다
 - 예문 · My knees have been bothering me.
 - 번역 · 무릎이 계속 아파요.
@@ -146,17 +148,31 @@ A는 회계팀의 이든이고 B는 재무팀의 프리야입니다. 두 사람�
 
 ### come along
 
-- 발음 (미국식 IPA) · /kʌm əˈlɔːŋ/
+- 발음 (미국식 IPA) · /kʌm əˈlɔŋ/
 - 뜻 · 함께 가다
 - 예문 · Want to come along?
 - 번역 · 같이 갈래요?
 
 ### fair enough
 
-- 발음 (미국식 IPA) · /ˌfer ɪˈnʌf/
+- 발음 (미국식 IPA) · /ˌfeɹ ɪˈnʌf/
 - 뜻 · 상대의 이유를 이해하고 받아들일 때 하는 말
 - 예문 · Fair enough. That makes sense.
 - 번역 · 그렇겠네요. 이해돼요.
+
+### seat
+
+- 발음 (미국식 IPA) · /sit/
+- 뜻 · 앉을 수 있는 자리
+- 예문 · Is this seat taken?
+- 번역 · 여기 자리 주인 있나요?
+
+### market
+
+- 발음 (미국식 IPA) · /ˈmɑɹ.kɪt/
+- 뜻 · 물건을 사고파는 야외 시장
+- 예문 · How about the market instead?
+- 번역 · 대신 시장은 어때요?
 
 ## 발음 포인트
 

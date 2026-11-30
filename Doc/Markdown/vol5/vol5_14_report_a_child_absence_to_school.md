@@ -57,6 +57,8 @@ A는 학교 출석 사무실 직원이고 B는 아이가 하루 결석한 학부
   - 금요일에 다시 볼 수 있어요.
 - Could you send me the work she missed?
   - 아이가 놓친 과제를 보내 주시겠어요?
+- Can I report the absence online?
+  - 결석을 온라인으로 신고할 수 있나요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -83,21 +85,21 @@ A는 학교 출석 사무실 직원이고 B는 아이가 하루 결석한 학부
 
 ### attendance office
 
-- 발음 (미국식 IPA) · /əˈten.dəns ˈɑː.fɪs/
+- 발음 (미국식 IPA) · /əˈten.dəns ˈɑ.fɪs/
 - 뜻 · 학생의 출석과 결석을 관리하는 학교 사무실
 - 예문 · Call the attendance office before nine.
 - 번역 · 아홉 시 전에 출석 사무실로 전화하세요.
 
 ### fever
 
-- 발음 (미국식 IPA) · /ˈfiː.vɚ/
+- 발음 (미국식 IPA) · /ˈfi.vɚ/
 - 뜻 · 몸의 체온이 정상보다 높은 상태
 - 예문 · Her fever went down this morning.
 - 번역 · 아이 열이 오늘 아침에 내렸어요.
 
 ### excused
 
-- 발음 (미국식 IPA) · /ɪkˈskjuːzd/
+- 발음 (미국식 IPA) · /ɪkˈskjuzd/
 - 뜻 · 사유가 인정되어 결석으로 불이익을 받지 않는
 - 예문 · The absence will be marked as excused.
 - 번역 · 결석은 인정 결석으로 처리될 거예요.
@@ -125,7 +127,7 @@ A는 학교 출석 사무실 직원이고 B는 아이가 하루 결석한 학부
 
 ### report
 
-- 발음 (미국식 IPA) · /rɪˈpɔːrt/
+- 발음 (미국식 IPA) · /ɹɪˈpɔɹt/
 - 뜻 · 결석 같은 사실을 학교에 알리다
 - 예문 · I need to report my daughter's absence.
 - 번역 · 딸의 결석을 신고해야 해요.
@@ -139,7 +141,7 @@ A는 학교 출석 사무실 직원이고 B는 아이가 하루 결석한 학부
 
 ### cough
 
-- 발음 (미국식 IPA) · /kɔːf/
+- 발음 (미국식 IPA) · /kɔf/
 - 뜻 · 목이나 폐에서 나는 기침
 - 예문 · The cough kept her up at night.
 - 번역 · 기침 때문에 아이가 밤에 잠을 못 잤어요.
@@ -151,9 +153,30 @@ A는 학교 출석 사무실 직원이고 B는 아이가 하루 결석한 학부
 - 예문 · Please bring a doctor's note.
 - 번역 · 의사 소견서를 가져오세요.
 
+### assignment
+
+- 발음 (미국식 IPA) · /əˈsaɪn.mənt/
+- 뜻 · 수업에서 내준 과제나 숙제
+- 예문 · Could I pick up the assignments after school?
+- 번역 · 방과 후에 과제를 받아 갈 수 있을까요?
+
+### folder
+
+- 발음 (미국식 IPA) · /ˈfoʊl.dɚ/
+- 뜻 · 서류나 과제를 모아 두는 종이 파일
+- 예문 · We'll have a folder ready for you.
+- 번역 · 폴더를 준비해 둘게요.
+
+### mark
+
+- 발음 (미국식 IPA) · /mɑɹk/
+- 뜻 · 출석이나 상태를 특정하게 기록하다
+- 예문 · I'll mark it as excused.
+- 번역 · 인정 결석으로 처리하겠습니다.
+
 ## 발음 포인트
 
-과거형 `-ed`는 `/ɪd/`, `/t/`, `/d/` 세 가지로 읽힙니다. `reported`는 `/rɪˈpɔːr.t̬ɪd/`, `missed`는 `/mɪst/`, `played`는 `/pleɪd/`처럼 끝냅니다. `kept`는 `-ed`가 붙지 않는 불규칙 과거형입니다. `Did she`는 `did-she`처럼 붙여 말하고, `KEPT her home`에서 `kept`를 강조하세요.
+과거형 `-ed`는 `/ɪd/`, `/t/`, `/d/` 세 가지로 읽힙니다. `reported`는 `/rɪˈpɔr.t̬ɪd/`, `missed`는 `/mɪst/`, `played`는 `/pleɪd/`처럼 끝냅니다. `kept`는 `-ed`가 붙지 않는 불규칙 과거형입니다. `Did she`는 `did-she`처럼 붙여 말하고, `KEPT her home`에서 `kept`를 강조하세요.
 
 ## 응용 대화
 

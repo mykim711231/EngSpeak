@@ -80,7 +80,7 @@ A는 Maya, B는 Alex입니다. 학교의 수업 중 휴대폰 사용을 전면 �
 
 ### structure
 
-- 발음 (미국식 IPA) · /ˈstrʌk.tʃɚ/
+- 발음 (미국식 IPA) · /ˈstɹʌk.tʃɚ/
 - 뜻 · 규칙과 절차로 만들어진 질서
 - 예문 · I'm not against structure.
 - 번역 · 규칙 자체에 반대하는 건 아닙니다.
@@ -94,7 +94,7 @@ A는 Maya, B는 Alex입니다. 학교의 수업 중 휴대폰 사용을 전면 �
 
 ### translation
 
-- 발음 (미국식 IPA) · /trænzˈleɪ.ʃən/
+- 발음 (미국식 IPA) · /tɹænzˈleɪ.ʃən/
 - 뜻 · 한 언어를 다른 언어로 옮기는 일
 - 예문 · Some students use phones for translation.
 - 번역 · 어떤 학생들은 번역에 휴대폰을 씁니다.
@@ -108,7 +108,7 @@ A는 Maya, B는 Alex입니다. 학교의 수업 중 휴대폰 사용을 전면 �
 
 ### enforcement
 
-- 발음 (미국식 IPA) · /ɪnˈfɔːrs.mənt/
+- 발음 (미국식 IPA) · /ɪnˈfɔɹs.mənt/
 - 뜻 · 규칙을 실제로 지키게 하는 일
 - 예문 · The issue is enforcement, not phones.
 - 번역 · 문제는 휴대폰이 아니라 시행 방식입니다.
@@ -122,7 +122,7 @@ A는 Maya, B는 Alex입니다. 학교의 수업 중 휴대폰 사용을 전면 �
 
 ### in practice
 
-- 발음 (미국식 IPA) · /ɪn ˈpræk.tɪs/
+- 발음 (미국식 IPA) · /ɪn ˈpɹæk.tɪs/
 - 뜻 · 실제로 적용할 때
 - 예문 · The rule should be flexible in practice.
 - 번역 · 규칙은 실제 적용에서 유연해야 합니다.
@@ -136,28 +136,28 @@ A는 Maya, B는 Alex입니다. 학교의 수업 중 휴대폰 사용을 전면 �
 
 ### majority
 
-- 발음 (미국식 IPA) · /məˈdʒɔːr.ə.t̬i/
+- 발음 (미국식 IPA) · /məˈdʒɔɹ.ə.t̬i/
 - 뜻 · 전체의 절반을 넘는 다수
 - 예문 · A blanket ban may help the majority.
 - 번역 · 전면 금지는 다수에게 도움이 될 수 있습니다.
 
 ### rely on
 
-- 발음 (미국식 IPA) · /rɪˈlaɪ ɑːn/
+- 발음 (미국식 IPA) · /ɹɪˈlaɪ ɑn/
 - 뜻 · 필요해서 의지하다
 - 예문 · Some students rely on phones every day.
 - 번역 · 어떤 학생들은 매일 휴대폰에 의지합니다.
 
 ### distraction
 
-- 발음 (미국식 IPA) · /dɪˈstræk.ʃən/
+- 발음 (미국식 IPA) · /dɪˈstɹæk.ʃən/
 - 뜻 · 집중을 흐리는 것
 - 예문 · Teachers already handle distraction in class.
 - 번역 · 교사들이 이미 수업 중 산만함을 다룹니다.
 
 ### strict
 
-- 발음 (미국식 IPA) · /strɪkt/
+- 발음 (미국식 IPA) · /stɹɪkt/
 - 뜻 · 예외를 거의 두지 않는, 엄격한
 - 예문 · The rule should be strict by default.
 - 번역 · 규칙은 기본적으로 엄격해야 합니다.

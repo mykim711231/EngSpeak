@@ -54,6 +54,11 @@ A가 돌아온 여행자 B에게 여행은 어땠는지 묻습니다.
 - It turned out to be my favorite part.
   - 알고 보니 그게 제일 좋았어요.
 - I'd make a backup plan.
+  - 대비책을 세울 거예요.
+- The food was better than I expected.
+  - 음식이 기대보다 좋았어요.
+- I'd go again in a heartbeat.
+  - 망설임 없이 다시 갈 거예요.
   - 저는 대체 계획도 세워 둘 것 같아요.
 
 ## 문장 구조와 바꿔 말하기
@@ -67,7 +72,7 @@ A가 돌아온 여행자 B에게 여행은 어땠는지 묻습니다.
 
 ### trip
 
-- 발음 (미국식 IPA) · /trɪp/
+- 발음 (미국식 IPA) · /tɹɪp/
 - 뜻 · 일정 기간 다녀온 여행
 - 예문 · How was your trip?
 - 번역 · 여행은 어땠어요?
@@ -81,14 +86,14 @@ A가 돌아온 여행자 B에게 여행은 어땠는지 묻습니다.
 
 ### four days
 
-- 발음 (미국식 IPA) · /fɔːr deɪz/
+- 발음 (미국식 IPA) · /fɔɹ deɪz/
 - 뜻 · 나흘
 - 예문 · It was great. We spent four days in Seattle.
 - 번역 · 좋았어요. 시애틀에서 나흘을 보냈어요.
 
 ### first
 
-- 발음 (미국식 IPA) · /fɝːst/
+- 발음 (미국식 IPA) · /fɝst/
 - 뜻 · 이야기에서 먼저
 - 예문 · What did you do first?
 - 번역 · 처음에 뭐 했어요?
@@ -109,14 +114,14 @@ A가 돌아온 여행자 B에게 여행은 어땠는지 묻습니다.
 
 ### waterfront
 
-- 발음 (미국식 IPA) · /ˈwɑː.t̬ɚ.frʌnt/
+- 발음 (미국식 IPA) · /ˈwɑ.t̬ɚ.fɹʌnt/
 - 뜻 · 물가나 해안에 접한 지역
 - 예문 · Then we walked along the waterfront.
 - 번역 · 그다음 물가를 따라 걸었어요.
 
 ### favorite part
 
-- 발음 (미국식 IPA) · /ˈfeɪ.vɚ.ət pɑːrt/
+- 발음 (미국식 IPA) · /ˈfeɪ.vɚ.ət pɑɹt/
 - 뜻 · 경험 가운데 제일 좋았던 부분
 - 예문 · What was your favorite part?
 - 번역 · 어떤 게 제일 좋았어요?
@@ -130,7 +135,7 @@ A가 돌아온 여행자 B에게 여행은 어땠는지 묻습니다.
 
 ### turned out
 
-- 발음 (미국식 IPA) · /tɝːnd aʊt/
+- 발음 (미국식 IPA) · /tɝnd aʊt/
 - 뜻 · 결과적으로 그렇게 됐다
 - 예문 · It turned out to be my favorite part.
 - 번역 · 알고 보니 그게 제일 좋았어요.
@@ -141,6 +146,34 @@ A가 돌아온 여행자 B에게 여행은 어땠는지 묻습니다.
 - 뜻 · 원래 계획이 틀어질 때 사용할 대안
 - 예문 · I'd make a backup plan.
 - 번역 · 저는 대체 계획도 세워 둘 것 같아요.
+
+### in advance
+
+- 발음 (미국식 IPA) · /ɪn ədˈvæns/
+- 뜻 · 미리, 앞서서
+- 예문 · Should I book things in advance?
+- 번역 · 미리 예약하는 게 좋을까요?
+
+### fill up
+
+- 발음 (미국식 IPA) · /fɪl ʌp/
+- 뜻 · 자리가 다 차다
+- 예문 · The popular tours fill up fast.
+- 번역 · 인기 투어는 금방 마감돼요.
+
+### in a heartbeat
+
+- 발음 (미국식 IPA) · /ɪn ə ˈhɑɹt.bit/
+- 뜻 · 망설임 없이 곧바로
+- 예문 · I'd go again in a heartbeat.
+- 번역 · 망설임 없이 다시 갈 거예요.
+
+### expected
+
+- 발음 (미국식 IPA) · /ɪkˈspek.tɪd/
+- 뜻 · 예상한
+- 예문 · The food was better than I expected.
+- 번역 · 음식이 기대보다 좋았어요.
 
 ## 발음 포인트
 
@@ -162,6 +195,10 @@ B는 비 때문에 바꾼 일정이 오히려 기억에 남았다고 이야기�
   - 제 여행에는 뭘 추천해요?
 - **B** I'd make a backup plan, especially if you're going in the rainy season.
   - 특히 비가 많이 오는 계절이라면 대체 계획도 세워 둘 것 같아요.
+- **A** Should I book things in advance?
+  - 미리 예약하는 게 좋을까요?
+- **B** Yes, the popular tours fill up fast.
+  - 네, 인기 투어는 금방 마감돼요.
 
 후기를 말할 때는 좋았다는 말에 실제로 한 일을 붙입니다. 계획이 바뀐 이야기는 `instead` 뒤의 대안까지 전해 보세요.
 

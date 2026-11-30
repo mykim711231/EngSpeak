@@ -55,6 +55,10 @@ B는 땅콩 알레르기가 있다고 말한 뒤 주문 전에 수프 재료를 
   - 그 요리는 주문하지 않을게요.
 - Is there a risk of cross-contact?
   - 조리 중에 알레르기 유발 성분이 옮겨갈 가능성이 있나요?
+- I'm allergic to nuts.
+  - 저는 견과류 알레르기가 있어요.
+- Could you tell me what's in it?
+  - 어떤 재료가 들어 있는지 알려 주실래요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -67,14 +71,14 @@ B는 땅콩 알레르기가 있다고 말한 뒤 주문 전에 수프 재료를 
 
 ### peanut allergy
 
-- 발음 (미국식 IPA) · /ˈpiː.nʌt ˈæl.ɚ.dʒi/
+- 발음 (미국식 IPA) · /ˈpi.nʌt ˈæl.ɚ.dʒi/
 - 뜻 · 땅콩 알레르기
 - 예문 · I have a peanut allergy.
 - 번역 · 땅콩 알레르기가 있어요.
 
 ### soup
 
-- 발음 (미국식 IPA) · /suːp/
+- 발음 (미국식 IPA) · /sup/
 - 뜻 · 수프
 - 예문 · Does the soup contain peanuts?
 - 번역 · 수프에 땅콩이 들어가나요?
@@ -88,7 +92,7 @@ B는 땅콩 알레르기가 있다고 말한 뒤 주문 전에 수프 재료를 
 
 ### peanuts
 
-- 발음 (미국식 IPA) · /ˈpiː.nʌts/
+- 발음 (미국식 IPA) · /ˈpi.nʌts/
 - 뜻 · 땅콩
 - 예문 · Does the soup contain peanuts?
 - 번역 · 수프에 땅콩이 들어가나요?
@@ -109,14 +113,14 @@ B는 땅콩 알레르기가 있다고 말한 뒤 주문 전에 수프 재료를 
 
 ### ingredients
 
-- 발음 (미국식 IPA) · /ɪnˈɡriː.di.ənts/
+- 발음 (미국식 IPA) · /ɪnˈɡɹi.di.ənts/
 - 뜻 · 음식을 만드는 재료들
 - 예문 · Could you check the ingredients in the topping?
 - 번역 · 위에 얹는 재료를 확인해 주실래요?
 
 ### topping
 
-- 발음 (미국식 IPA) · /ˈtɑː.pɪŋ/
+- 발음 (미국식 IPA) · /ˈtɑ.pɪŋ/
 - 뜻 · 음식 위에 얹는 재료
 - 예문 · The kitchen says the topping contains peanuts.
 - 번역 · 주방에서 위에 얹는 재료에 땅콩이 들어간다고 하네요.
@@ -130,7 +134,7 @@ B는 땅콩 알레르기가 있다고 말한 뒤 주문 전에 수프 재료를 
 
 ### confirm
 
-- 발음 (미국식 IPA) · /kənˈfɝːm/
+- 발음 (미국식 IPA) · /kənˈfɝm/
 - 뜻 · 확인하다, 확답하다
 - 예문 · I can't confirm that.
 - 번역 · 그 점은 확인해 드리기 어려워요.
@@ -144,10 +148,31 @@ B는 땅콩 알레르기가 있다고 말한 뒤 주문 전에 수프 재료를 
 
 ### cross-contact
 
-- 발음 (미국식 IPA) · /krɑːs ˈkɑːn.tækt/
+- 발음 (미국식 IPA) · /kɹɑs ˈkɑn.tækt/
 - 뜻 · 조리 도구 등을 통해 알레르기 유발 성분이 다른 음식에 옮겨 닿는 일
 - 예문 · Is there a risk of cross-contact?
 - 번역 · 조리 중에 알레르기 유발 성분이 옮겨갈 가능성이 있나요?
+
+### allergic
+
+- 발음 (미국식 IPA) · /əˈlɝ.dʒɪk/
+- 뜻 · 알레르기가 있는
+- 예문 · I'm allergic to shellfish.
+- 번역 · 저는 조개류 알레르기가 있어요.
+
+### sesame
+
+- 발음 (미국식 IPA) · /ˈses.ə.mi/
+- 뜻 · 참깨
+- 예문 · Does the bread contain sesame?
+- 번역 · 빵에 참깨가 들어가나요?
+
+### dairy
+
+- 발음 (미국식 IPA) · /ˈdeɹ.i/
+- 뜻 · 유제품
+- 예문 · I try to avoid dairy.
+- 번역 · 저는 유제품을 피하려고 해요.
 
 ## 발음 포인트
 
@@ -169,6 +194,10 @@ B는 땅콩 알레르기가 있다고 말한 뒤 주문 전에 수프 재료를 
   - 같은 조리 도구를 써요.
 - **B** Thanks for checking. I'll skip that dish.
   - 확인해 주셔서 고마워요. 그 요리는 주문하지 않을게요.
+- **A** I understand. / Would you like to choose something else?
+  - 이해합니다. 다른 메뉴를 고르시겠어요?
+- **B** Yes, / I'll take the salad.
+  - 네, 샐러드로 할게요.
 
 `Does it contain peanuts?`는 요리에 넣는 재료를, `Is it made with the same equipment?`는 조리 과정에서 닿을 가능성을 묻습니다. 직원이 `I can't confirm that.`이라고 하면 아직 확실한 답을 얻지 못했다는 뜻입니다.
 

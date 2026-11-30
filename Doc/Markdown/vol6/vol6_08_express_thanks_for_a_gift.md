@@ -73,21 +73,21 @@ A는 사정상 B의 집들이에 가지 못하고 선물만 보낸 친한 직장
 
 ### come along
 
-- 발음 (미국식 IPA) · /ˌkʌm əˈlɔːŋ/
+- 발음 (미국식 IPA) · /ˌkʌm əˈlɔŋ/
 - 뜻 · 일이나 상황이 진행되어 가다
 - 예문 · How's the new place coming along?
 - 번역 · 새집은 좀 꾸며지고 있어?
 
 ### slowly but surely
 
-- 발음 (미국식 IPA) · /ˌsloʊ.li bʌt ˈʃʊr.li/
+- 발음 (미국식 IPA) · /ˌsloʊ.li bʌt ˈʃʊɹ.li/
 - 뜻 · 느리지만 확실하게
 - 예문 · Slowly but surely.
 - 번역 · 천천히지만 잘 되어 가.
 
 ### olive tree
 
-- 발음 (미국식 IPA) · /ˈɑː.lɪv triː/
+- 발음 (미국식 IPA) · /ˈɑ.lɪv tɹi/
 - 뜻 · 올리브 열매가 열리는 나무
 - 예문 · I'm calling to thank you for the olive tree.
 - 번역 · 올리브 나무 때문에 고맙다고 말하려고 전화했어.
@@ -115,59 +115,66 @@ A는 사정상 B의 집들이에 가지 못하고 선물만 보낸 친한 직장
 
 ### keep alive
 
-- 발음 (미국식 IPA) · /ˌkiːp əˈlaɪv/
+- 발음 (미국식 IPA) · /ˌkip əˈlaɪv/
 - 뜻 · 식물이나 생물이 죽지 않게 돌보다
 - 예문 · It's supposed to be easy to keep alive.
 - 번역 · 키우기 쉬운 편이라고 하더라.
 
 ### green thumb
 
-- 발음 (미국식 IPA) · /ˌɡriːn ˈθʌm/
+- 발음 (미국식 IPA) · /ˌɡɹin ˈθʌm/
 - 뜻 · 식물을 잘 키우는 재능
 - 예문 · I don't have much of a green thumb.
 - 번역 · 난 식물을 잘 못 키워.
 
 ### water
 
-- 발음 (미국식 IPA) · /ˈwɔː.t̬ɚ/
+- 발음 (미국식 IPA) · /ˈwɔ.t̬ɚ/
 - 뜻 · 식물에 물을 주다
 - 예문 · Just water it once a week.
 - 번역 · 일주일에 한 번만 물을 주면 돼.
 
 ### once a week
 
-- 발음 (미국식 IPA) · /ˌwʌns ə ˈwiːk/
+- 발음 (미국식 IPA) · /ˌwʌns ə ˈwik/
 - 뜻 · 일주일에 한 번
 - 예문 · Water it once a week.
 - 번역 · 일주일에 한 번 물을 주세요.
 
 ### proper
 
-- 발음 (미국식 IPA) · /ˈprɑː.pɚ/
+- 발음 (미국식 IPA) · /ˈpɹɑ.pɚ/
 - 뜻 · 제대로 된, 알맞은
 - 예문 · I'm going to send you a photo once I get a proper pot for it.
 - 번역 · 제대로 된 화분을 구하면 사진을 보내 줄게.
 
 ### pot
 
-- 발음 (미국식 IPA) · /pɑːt/
+- 발음 (미국식 IPA) · /pɑt/
 - 뜻 · 식물을 심는 화분
 - 예문 · The plant needs a bigger pot.
 - 번역 · 그 식물은 더 큰 화분이 필요해.
 
 ### thoughtful
 
-- 발음 (미국식 IPA) · /ˈθɔːt.fəl/
+- 발음 (미국식 IPA) · /ˈθɔt.fəl/
 - 뜻 · 상대를 배려하는 마음이 담긴
 - 예문 · It was such a thoughtful gift.
 - 번역 · 정말 배려 깊은 선물이었어.
 
 ### housewarming
 
-- 발음 (미국식 IPA) · /ˈhaʊsˌwɔːr.mɪŋ/
+- 발음 (미국식 IPA) · /ˈhaʊsˌwɔɹ.mɪŋ/
 - 뜻 · 새집에 사람들을 초대해 여는 집들이
 - 예문 · I'm sorry I missed the housewarming.
 - 번역 · 집들이에 못 가서 미안해.
+
+### serving bowl
+
+- 발음 (미국식 IPA) · /ˈsɝ.vɪŋ boʊl/
+- 뜻 · 음식을 담아 내는 큰 그릇
+- 예문 · Did the serving bowl arrive?
+- 번역 · 서빙 볼은 도착했어?
 
 ## 발음 포인트
 

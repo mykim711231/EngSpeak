@@ -55,6 +55,10 @@ B는 집에서 신어 본 신발이 작아 영수증과 함께 매장에 가져�
   - 매장에서 다시 쓸 수 있는 금액으로 돌려드릴 수 있어요.
 - Can I use the store credit online?
   - 매장 크레딧을 온라인에서도 쓸 수 있나요?
+- Can I exchange it for a different color?
+  - 다른 색으로 교환할 수 있나요?
+- I'd prefer a refund.
+  - 환불을 받고 싶어요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -74,21 +78,21 @@ B는 집에서 신어 본 신발이 작아 영수증과 함께 매장에 가져�
 
 ### shoes
 
-- 발음 (미국식 IPA) · /ʃuːz/
+- 발음 (미국식 IPA) · /ʃuz/
 - 뜻 · 신발
 - 예문 · I'd like to exchange these shoes.
 - 번역 · 이 신발을 교환하고 싶어요.
 
 ### too small
 
-- 발음 (미국식 IPA) · /tuː smɑːl/
+- 발음 (미국식 IPA) · /tu smɑl/
 - 뜻 · 신거나 쓰기에 너무 작은
 - 예문 · They're too small.
 - 번역 · 너무 작아요.
 
 ### receipt
 
-- 발음 (미국식 IPA) · /rɪˈsiːt/
+- 발음 (미국식 IPA) · /ɹɪˈsit/
 - 뜻 · 구매와 결제를 확인하는 영수증
 - 예문 · Do you have the receipt?
 - 번역 · 영수증이 있나요?
@@ -102,45 +106,73 @@ B는 집에서 신어 본 신발이 작아 영수증과 함께 매장에 가져�
 
 ### in stock
 
-- 발음 (미국식 IPA) · /ɪn stɑːk/
+- 발음 (미국식 IPA) · /ɪn stɑk/
 - 뜻 · 판매할 재고가 있는
 - 예문 · We don't have it in stock.
 - 번역 · 재고가 없어요.
 
 ### refund
 
-- 발음 (미국식 IPA) · /ˈriː.fʌnd/
+- 발음 (미국식 IPA) · /ˈɹi.fʌnd/
 - 뜻 · 구매 대금을 돌려받는 환불
 - 예문 · I'd like a refund, please.
 - 번역 · 환불을 받고 싶어요.
 
 ### go back on my card
 
-- 발음 (미국식 IPA) · /ɡoʊ bæk ɑːn maɪ kɑːrd/
+- 발음 (미국식 IPA) · /ɡoʊ bæk ɑn maɪ kɑɹd/
 - 뜻 · 결제했던 카드에 환불되다
 - 예문 · Can it go back on my card?
 - 번역 · 제 카드로 환불될까요?
 
 ### original payment method
 
-- 발음 (미국식 IPA) · /əˈrɪdʒ.ə.nəl ˈpeɪ.mənt ˈmeθ.əd/
+- 발음 (미국식 IPA) · /əˈɹɪdʒ.ə.nəl ˈpeɪ.mənt ˈmeθ.əd/
 - 뜻 · 처음 결제에 쓴 수단
 - 예문 · I'll refund it to the original payment method.
 - 번역 · 원래 결제 수단으로 환불해 드릴게요.
 
 ### store credit
 
-- 발음 (미국식 IPA) · /stɔːr ˈkred.ɪt/
+- 발음 (미국식 IPA) · /stɔɹ ˈkɹed.ɪt/
 - 뜻 · 매장에서 다음 구매 때 쓸 수 있게 돌려주는 금액
 - 예문 · I can offer store credit.
 - 번역 · 매장에서 다시 쓸 수 있는 금액으로 돌려드릴 수 있어요.
 
 ### online
 
-- 발음 (미국식 IPA) · /ˈɑːn.laɪn/
+- 발음 (미국식 IPA) · /ˈɑn.laɪn/
 - 뜻 · 인터넷을 통해
 - 예문 · Can I use the store credit online?
 - 번역 · 매장 크레딧을 온라인에서도 쓸 수 있나요?
+
+### return
+
+- 발음 (미국식 IPA) · /ɹɪˈtɝn/
+- 뜻 · 반품하다
+- 예문 · I'd like to return this jacket.
+- 번역 · 이 재킷을 반품하고 싶어요.
+
+### replacement
+
+- 발음 (미국식 IPA) · /ɹɪˈpleɪs.mənt/
+- 뜻 · 교체품
+- 예문 · Can I get a replacement instead?
+- 번역 · 대신 교체품을 받을 수 있나요?
+
+### purchase
+
+- 발음 (미국식 IPA) · /ˈpɝ.tʃəs/
+- 뜻 · 구매, 구매하다
+- 예문 · Keep your receipt as proof of purchase.
+- 번역 · 구매 증빙으로 영수증을 보관하세요.
+
+### defective
+
+- 발음 (미국식 IPA) · /dɪˈfek.tɪv/
+- 뜻 · 결함이 있는
+- 예문 · The item is defective.
+- 번역 · 상품에 결함이 있어요.
 
 ## 발음 포인트
 
@@ -162,6 +194,10 @@ B가 받은 선물은 선물용 영수증만 있습니다. 직원 A가 이 상�
   - 네, 저희 웹사이트에서도 사용할 수 있어요.
 - **B** Okay, I'll take the store credit.
   - 알겠습니다. 매장 크레딧으로 받을게요.
+- **A** Great. / I'll set that up for you.
+  - 좋아요. 바로 처리해 드릴게요.
+- **B** Thank you. / You've been very helpful.
+  - 감사합니다. 정말 친절하셨어요.
 
 `refund`는 결제한 돈을 돌려받는 것이고 `store credit`은 매장에서 다시 사용할 수 있는 금액입니다. 어느 방식이 가능한지는 직원에게 확인하세요.
 

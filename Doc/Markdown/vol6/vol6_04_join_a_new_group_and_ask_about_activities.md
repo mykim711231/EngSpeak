@@ -57,6 +57,8 @@ A는 도예 모임을 운영하는 사람이고 B는 도서관에서 전단을 �
   - 앞치마와 수건만 가져오세요.
 - Could I get a reminder before the first class?
   - 첫 수업 전에 알림을 받을 수 있을까요?
+- How many people are in a class?
+  - 한 반에 몇 명이 있나요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -69,7 +71,7 @@ A는 도예 모임을 운영하는 사람이고 B는 도서관에서 전단을 �
 
 ### pottery
 
-- 발음 (미국식 IPA) · /ˈpɑː.t̬ɚ.i/
+- 발음 (미국식 IPA) · /ˈpɑ.t̬ɚ.i/
 - 뜻 · 흙을 빚어 그릇을 만드는 공예
 - 예문 · Are you here for the pottery open house?
 - 번역 · 도예 오픈 하우스에 오셨어요?
@@ -90,21 +92,21 @@ A는 도예 모임을 운영하는 사람이고 B는 도서관에서 전단을 �
 
 ### experience
 
-- 발음 (미국식 IPA) · /ɪkˈspɪr.i.əns/
+- 발음 (미국식 IPA) · /ɪkˈspɪɹ.i.əns/
 - 뜻 · 어떤 일을 해 본 경험
 - 예문 · Do I need any experience?
 - 번역 · 경험이 필요한가요?
 
 ### walk someone through
 
-- 발음 (미국식 IPA) · /ˌwɔːk ˈsʌm.wʌn ˈθruː/
+- 발음 (미국식 IPA) · /ˌwɔk ˈsʌm.wʌn ˈθɹu/
 - 뜻 · 누군가에게 일을 하나씩 설명하며 알려 주다
 - 예문 · A teacher walks you through everything.
 - 번역 · 선생님이 모든 걸 하나씩 알려 주세요.
 
 ### membership fee
 
-- 발음 (미국식 IPA) · /ˈmem.bɚ.ʃɪp ˌfiː/
+- 발음 (미국식 IPA) · /ˈmem.bɚ.ʃɪp ˌfi/
 - 뜻 · 모임에 가입하고 내는 회비
 - 예문 · How much is the membership fee?
 - 번역 · 회비는 얼마인가요?
@@ -118,7 +120,7 @@ A는 도예 모임을 운영하는 사람이고 B는 도서관에서 전단을 �
 
 ### reasonable
 
-- 발음 (미국식 IPA) · /ˈriː.zən.ə.bəl/
+- 발음 (미국식 IPA) · /ˈɹi.zən.ə.bəl/
 - 뜻 · 가격이나 조건이 납득할 만한
 - 예문 · That's reasonable.
 - 번역 · 합리적이네요.
@@ -132,7 +134,7 @@ A는 도예 모임을 운영하는 사람이고 B는 도서관에서 전단을 �
 
 ### apron
 
-- 발음 (미국식 IPA) · /ˈeɪ.prən/
+- 발음 (미국식 IPA) · /ˈeɪ.pɹən/
 - 뜻 · 옷이 더러워지지 않게 앞에 두르는 앞치마
 - 예문 · Just an apron and a towel.
 - 번역 · 앞치마와 수건만 가져오세요.
@@ -160,10 +162,17 @@ A는 도예 모임을 운영하는 사람이고 B는 도서관에서 전단을 �
 
 ### reminder
 
-- 발음 (미국식 IPA) · /rɪˈmaɪn.dɚ/
+- 발음 (미국식 IPA) · /ɹɪˈmaɪn.dɚ/
 - 뜻 · 잊지 않도록 알려 주는 알림
 - 예문 · Could I get a reminder before the first class?
 - 번역 · 첫 수업 전에 알림을 받을 수 있을까요?
+
+### provide
+
+- 발음 (미국식 IPA) · /pɹəˈvaɪd/
+- 뜻 · 필요한 것을 마련해 주다
+- 예문 · We provide everything else.
+- 번역 · 나머지는 저희가 준비해요.
 
 ## 발음 포인트
 

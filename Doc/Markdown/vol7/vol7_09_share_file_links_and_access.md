@@ -94,7 +94,7 @@ A는 링크를 받은 동료 Ryan이고 B는 파일을 공유하는 Jisoo입니�
 
 ### view
 
-- 발음 (미국식 IPA) · /vjuː/
+- 발음 (미국식 IPA) · /vju/
 - 뜻 · 내용을 보기만 할 수 있는 권한
 - 예문 · View is fine for now.
 - 번역 · 지금은 보기만으로 충분해요.
@@ -108,14 +108,14 @@ A는 링크를 받은 동료 Ryan이고 B는 파일을 공유하는 Jisoo입니�
 
 ### address
 
-- 발음 (미국식 IPA) · /əˈdres/
+- 발음 (미국식 IPA) · /əˈdɹes/
 - 뜻 · 이메일을 받는 전자 우편 주소
 - 예문 · I'll add that address.
 - 번역 · 그 주소를 추가할게요.
 
 ### employee ID
 
-- 발음 (미국식 IPA) · /ɪmˈplɔɪ.iː ˌaɪˈdiː/
+- 발음 (미국식 IPA) · /ɪmˈplɔɪ.i ˌaɪˈdi/
 - 뜻 · 회사가 직원에게 부여한 식별 번호
 - 예문 · Let me know if you need my employee ID.
 - 번역 · 직원 번호가 필요하면 알려 주세요.
@@ -136,7 +136,7 @@ A는 링크를 받은 동료 Ryan이고 B는 파일을 공유하는 Jisoo입니�
 
 ### request access
 
-- 발음 (미국식 IPA) · /rɪˈkwest ˈæk.ses/
+- 발음 (미국식 IPA) · /ɹɪˈkwest ˈæk.ses/
 - 뜻 · 자료를 쓸 수 있도록 권한을 신청하다
 - 예문 · You can request access from the folder owner.
 - 번역 · 폴더 소유자에게 접근 권한을 요청할 수 있어요.
@@ -154,6 +154,27 @@ A는 링크를 받은 동료 Ryan이고 B는 파일을 공유하는 Jisoo입니�
 - 뜻 · 준비되거나 바뀐 사실을 알리다
 - 예문 · I'll notify you when the new link is ready.
 - 번역 · 새 링크가 준비되면 알려 드릴게요.
+
+### share link
+
+- 발음 (미국식 IPA) · /ʃeɹ lɪŋk/
+- 뜻 · 파일이나 폴더를 공유할 때 쓰는 링크
+- 예문 · I'll send you a share link.
+- 번역 · 공유 링크를 보내 드릴게요.
+
+### view-only
+
+- 발음 (미국식 IPA) · /ˈvju ˌoʊn.li/
+- 뜻 · 보기만 하고 수정은 할 수 없는
+- 예문 · The folder is view-only for now.
+- 번역 · 지금은 폴더가 보기 전용이에요.
+
+### external
+
+- 발음 (미국식 IPA) · /ɪkˈstɝ.nəl/
+- 뜻 · 회사 밖의 사람이나 조직에 속한
+- 예문 · External users need separate approval.
+- 번역 · 외부 사용자는 별도 승인이 필요해요.
 
 ## 발음 포인트
 

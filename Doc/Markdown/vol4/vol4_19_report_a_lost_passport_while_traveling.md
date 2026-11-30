@@ -54,6 +54,11 @@
 - Could you send me the instructions?
   - 절차를 보내 주실래요?
 - What's the next step?
+  - 다음 절차는 무엇인가요?
+- Do I need new passport photos?
+  - 여권용 사진을 새로 준비해야 하나요?
+- How long does a replacement take?
+  - 재발급은 얼마나 걸리나요?
   - 다음에는 뭘 해야 하나요?
 
 ## 문장 구조와 바꿔 말하기
@@ -67,49 +72,49 @@
 
 ### lost
 
-- 발음 (미국식 IPA) · /lɑːst/
+- 발음 (미국식 IPA) · /lɑst/
 - 뜻 · 잃어버렸다
 - 예문 · I've lost my passport.
 - 번역 · 여권을 잃어버렸어요.
 
 ### passport
 
-- 발음 (미국식 IPA) · /ˈpæs.pɔːrt/
+- 발음 (미국식 IPA) · /ˈpæs.pɔɹt/
 - 뜻 · 해외여행에서 신원을 확인하는 여권
 - 예문 · I've lost my passport.
 - 번역 · 여권을 잃어버렸어요.
 
 ### last saw
 
-- 발음 (미국식 IPA) · /læst sɔː/
+- 발음 (미국식 IPA) · /læst sɔ/
 - 뜻 · 마지막으로 봤다
 - 예문 · I last saw it this morning.
 - 번역 · 오늘 아침에 마지막으로 봤어요.
 
 ### this morning
 
-- 발음 (미국식 IPA) · /ðɪs ˈmɔːr.nɪŋ/
+- 발음 (미국식 IPA) · /ðɪs ˈmɔɹ.nɪŋ/
 - 뜻 · 오늘 아침에
 - 예문 · I last saw it this morning.
 - 번역 · 오늘 아침에 마지막으로 봤어요.
 
 ### lobby
 
-- 발음 (미국식 IPA) · /ˈlɑː.bi/
+- 발음 (미국식 IPA) · /ˈlɑ.bi/
 - 뜻 · 호텔 입구에 있는 로비
 - 예문 · I think I had it in the lobby.
 - 번역 · 로비에서 가지고 있었던 것 같아요.
 
 ### lost and found
 
-- 발음 (미국식 IPA) · /lɑːst ən faʊnd/
+- 발음 (미국식 IPA) · /lɑst ən faʊnd/
 - 뜻 · 잃어버린 물건을 보관하는 곳
 - 예문 · I'll check with lost and found.
 - 번역 · 분실물 센터에 확인해 볼게요.
 
 ### consulate
 
-- 발음 (미국식 IPA) · /ˈkɑːn.sə.lət/
+- 발음 (미국식 IPA) · /ˈkɑn.sə.lət/
 - 뜻 · 해외에서 자국민 관련 업무 등을 하는 영사관
 - 예문 · Could you help me contact the Korean consulate?
 - 번역 · 한국 영사관에 연락하는 걸 도와주실래요?
@@ -130,7 +135,7 @@
 
 ### documents
 
-- 발음 (미국식 IPA) · /ˈdɑː.kjə.mənts/
+- 발음 (미국식 IPA) · /ˈdɑ.kjə.mənts/
 - 뜻 · 신청 등에 필요한 서류들
 - 예문 · What documents should I bring?
 - 번역 · 어떤 서류를 가져가야 하나요?
@@ -141,6 +146,34 @@
 - 뜻 · 앞으로 해야 하는 다음 절차
 - 예문 · What's the next step?
 - 번역 · 다음에는 뭘 해야 하나요?
+
+### police report
+
+- 발음 (미국식 IPA) · /pəˈlis ɹɪˈpɔɹt/
+- 뜻 · 분실 사실을 경찰에 신고한 기록
+- 예문 · Should I file a police report?
+- 번역 · 경찰 신고를 해야 하나요?
+
+### passport photos
+
+- 발음 (미국식 IPA) · /ˈpæs.pɔɹt ˈfoʊ.toʊz/
+- 뜻 · 여권 발급에 쓰는 규격 사진
+- 예문 · Do I need new passport photos?
+- 번역 · 여권용 사진을 새로 준비해야 하나요?
+
+### replacement
+
+- 발음 (미국식 IPA) · /ɹɪˈpleɪs.mənt/
+- 뜻 · 잃어버린 것을 대신 발급받는 것
+- 예문 · How long does a replacement take?
+- 번역 · 재발급은 얼마나 걸리나요?
+
+### file
+
+- 발음 (미국식 IPA) · /faɪl/
+- 뜻 · 신고서를 공식적으로 접수하다
+- 예문 · Should I file a police report?
+- 번역 · 경찰 신고를 해야 하나요?
 
 ## 발음 포인트
 
@@ -160,6 +193,10 @@ B가 영사관에 연락하고, A가 상황을 확인합니다. B는 귀국편 �
   - 방문 예약이 필요한가요? 어떤 서류를 가져가야 하나요?
 - **A** I'll send you the current instructions for this office.
   - 이 공관의 현재 안내를 보내 드릴게요.
+- **B** Should I file a police report?
+  - 경찰 신고를 해야 하나요?
+- **A** Yes, the consulate may ask for a copy.
+  - 네, 영사관에서 사본을 요구할 수 있어요.
 - **B** Thank you. What's the next step after I read them?
   - 감사합니다. 안내를 읽은 뒤에는 뭘 해야 하나요?
 

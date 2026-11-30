@@ -80,14 +80,14 @@ A는 Maya, B는 Mr. Okafor입니다. Maya는 동네 빵집의 오랜 직원인 O
 
 ### leading question
 
-- 발음 (미국식 IPA) · /ˌliː.dɪŋ ˈkwes.tʃən/
+- 발음 (미국식 IPA) · /ˌli.dɪŋ ˈkwes.tʃən/
 - 뜻 · 원하는 답을 암시하는 유도 질문
 - 예문 · "Wasn't that frustrating?" is a leading question.
 - 번역 · "화나지 않았어요?"는 유도 질문입니다.
 
 ### follow-up
 
-- 발음 (미국식 IPA) · /ˈfɑː.loʊ.ʌp/
+- 발음 (미국식 IPA) · /ˈfɑ.loʊ.ʌp/
 - 뜻 · 앞의 답을 더 듣기 위해 이어 묻는 질문
 - 예문 · A good follow-up stays with the story.
 - 번역 · 좋은 후속 질문은 그 이야기에 머뭅니다.
@@ -108,21 +108,21 @@ A는 Maya, B는 Mr. Okafor입니다. Maya는 동네 빵집의 오랜 직원인 O
 
 ### walk someone through
 
-- 발음 (미국식 IPA) · /ˌwɔːk ˈθruː/
+- 발음 (미국식 IPA) · /ˌwɔk ˈsʌm.wʌn ˈθɹu/
 - 뜻 · 처음부터 끝까지 차근차근 설명해 주다
 - 예문 · Walk me through what you did next.
 - 번역 · 그다음에 무엇을 하셨는지 차근차근 말씀해 주세요.
 
 ### put words in someone's mouth
 
-- 발음 (미국식 IPA) · /ˌpʊt ˈwɝːdz ɪn ˌsʌm.wʌnz ˈmaʊθ/
+- 발음 (미국식 IPA) · /ˌpʊt ˈwɝdz ɪn ˌsʌm.wʌnz ˈmaʊθ/
 - 뜻 · 상대가 하지 않은 말을 대신 넣다
 - 예문 · I don't want to put words in your mouth.
 - 번역 · 말을 대신 넣어 드리고 싶지는 않습니다.
 
 ### take someone back
 
-- 발음 (미국식 IPA) · /ˌteɪk ˈbæk/
+- 발음 (미국식 IPA) · /ˌteɪk ˈsʌm.wʌn ˈbæk/
 - 뜻 · 과거의 한 장면으로 돌아가게 하다
 - 예문 · Take me back to the first time you noticed the problem.
 - 번역 · 문제를 처음 발견하셨을 때로 돌아가 주세요.
@@ -150,10 +150,31 @@ A는 Maya, B는 Mr. Okafor입니다. Maya는 동네 빵집의 오랜 직원인 O
 
 ### steer
 
-- 발음 (미국식 IPA) · /stɪr/
+- 발음 (미국식 IPA) · /stɪɹ/
 - 뜻 · 대화나 답을 특정 방향으로 이끌다
 - 예문 · A follow-up shouldn't steer the answer.
 - 번역 · 후속 질문이 답을 특정 방향으로 이끌어서는 안 됩니다.
+
+### dig deeper
+
+- 발음 (미국식 IPA) · /ˌdɪɡ ˈdi.pɚ/
+- 뜻 · 겉핥기에서 그치지 않고 더 깊이 파고들다
+- 예문 · A good follow-up digs deeper without pressure.
+- 번역 · 좋은 후속 질문은 압박 없이 더 깊이 들어갑니다.
+
+### elaborate
+
+- 발음 (미국식 IPA) · /ɪˈlæb.ə.ɹeɪt/
+- 뜻 · 하던 말을 더 자세히 설명하다
+- 예문 · Could you elaborate on that?
+- 번역 · 그것에 대해 더 자세히 설명해 주시겠어요?
+
+### in their own words
+
+- 발음 (미국식 IPA) · /ɪn ðeɹ oʊn ˈwɝdz/
+- 뜻 · 남이 정리한 말이 아니라 그 사람 자신의 표현으로
+- 예문 · I want to hear it in their own words.
+- 번역 · 그분들 자신의 말로 듣고 싶습니다.
 
 ## 발음 포인트
 

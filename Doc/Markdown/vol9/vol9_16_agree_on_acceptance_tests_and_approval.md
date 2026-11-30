@@ -57,6 +57,8 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
   - 모두 통과하면 4월 28일까지 서면 승인을 요청드리겠습니다.
 - Send the test plan today, and we'll confirm the store testers by Monday.
   - 오늘 테스트 계획을 보내 주세요, 월요일까지 매장 테스트 담당자를 확정하겠습니다.
+- Screenshots of the dashboard and the order IDs you used.
+  - 대시보드 화면 캡처와 사용한 주문 번호입니다.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -78,63 +80,63 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 
 ### pass criteria
 
-- 발음 (미국식 IPA) · /ˈpæs kraɪˈtɪr.i.ə/
+- 발음 (미국식 IPA) · /ˈpæs kɹaɪˈtɪɹ.i.ə/
 - 뜻 · 합격으로 인정하는 조건
 - 예문 · I'd like to agree on the pass criteria.
 - 번역 · 합격 기준을 합의하고 싶습니다.
 
 ### test order
 
-- 발음 (미국식 IPA) · /ˈtest ˌɔːr.dɚ/
+- 발음 (미국식 IPA) · /ˈtest ˌɔɹ.dɚ/
 - 뜻 · 시험을 위해 실제로 넣어 보는 주문
 - 예문 · Two hundred test orders across five stores.
 - 번역 · 다섯 매장에서 테스트 주문 200건입니다.
 
 ### critical defect
 
-- 발음 (미국식 IPA) · /ˈkrɪt̬.ɪ.kəl ˈdiː.fekt/
+- 발음 (미국식 IPA) · /ˈkɹɪt̬.ɪ.kəl ˈdi.fekt/
 - 뜻 · 서비스 사용을 막는 심각한 결함
 - 예문 · If a critical defect appears, we fix it within two business days.
 - 번역 · 치명적 결함이 나오면 영업일 기준 이틀 안에 고칩니다.
 
 ### success rate
 
-- 발음 (미국식 IPA) · /səkˈses reɪt/
+- 발음 (미국식 IPA) · /səkˈses ɹeɪt/
 - 뜻 · 시도 중 성공한 비율
 - 예문 · A ninety-eight percent payment success rate is required.
 - 번역 · 결제 성공률 98퍼센트가 필요합니다.
 
 ### sign-off
 
-- 발음 (미국식 IPA) · /ˈsaɪn.ɑːf/
+- 발음 (미국식 IPA) · /ˈsaɪn.ɑf/
 - 뜻 · 검토를 마치고 주는 최종 승인
 - 예문 · We'd ask for written sign-off by April 28.
 - 번역 · 4월 28일까지 서면 승인을 요청드리겠습니다.
 
 ### test sheet
 
-- 발음 (미국식 IPA) · /ˈtest ʃiːt/
+- 발음 (미국식 IPA) · /ˈtest ʃit/
 - 뜻 · 테스트 항목과 결과를 적는 확인서
 - 예문 · We need a signed test sheet from each store.
 - 번역 · 매장별 서명된 테스트 시트가 필요합니다.
 
 ### dashboard
 
-- 발음 (미국식 IPA) · /ˈdæʃ.bɔːrd/
+- 발음 (미국식 IPA) · /ˈdæʃ.bɔɹd/
 - 뜻 · 주요 지표를 한눈에 보여 주는 화면
 - 예문 · Please send screenshots of the dashboard.
 - 번역 · 대시보드 화면 캡처를 보내 주세요.
 
 ### order ID
 
-- 발음 (미국식 IPA) · /ˈɔːr.dɚ ˌaɪˈdiː/
+- 발음 (미국식 IPA) · /ˈɔɹ.dɚ ˌaɪˈdi/
 - 뜻 · 주문마다 붙는 고유 번호
 - 예문 · Include the order IDs you used.
 - 번역 · 사용한 주문 번호를 포함해 주세요.
 
 ### retest
 
-- 발음 (미국식 IPA) · /ˌriːˈtest/
+- 발음 (미국식 IPA) · /ˌɹiˈtest/
 - 뜻 · 수정 뒤 같은 항목을 다시 시험하다
 - 예문 · We fix it and retest.
 - 번역 · 고친 뒤 다시 테스트합니다.
@@ -159,6 +161,20 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 - 뜻 · 주말과 휴일을 뺀 근무일
 - 예문 · We fix it within two business days.
 - 번역 · 영업일 기준 이틀 안에 고칩니다.
+
+### simulated
+
+- 발음 (미국식 IPA) · /ˈsɪm.jə.leɪ.t̬ɪd/
+- 뜻 · 실제 환경이 아니라 흉내 낸 환경에서 진행한
+- 예문 · The results would be marked as simulated.
+- 번역 · 결과에는 시뮬레이션이라고 표시됩니다.
+
+### minor
+
+- 발음 (미국식 IPA) · /ˈmaɪ.nɚ/
+- 뜻 · 심각하지 않고 경미한
+- 예문 · If it's minor, we log it and fix it in the first support window.
+- 번역 · 경미하면 기록해 두고 첫 지원 기간에 고칩니다.
 
 ## 발음 포인트
 

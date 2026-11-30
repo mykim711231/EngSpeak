@@ -55,6 +55,10 @@ A는 토요일 저녁에 B를 집으로 초대하고, B는 무엇을 가져갈�
   - 샐러드를 가져가면 좋을까요?
 - You don't need to bring anything.
   - 아무것도 가져오지 않아도 돼요.
+- I'll be there around six.
+  - 여섯 시쯤 도착할게요.
+- Can I bring a friend?
+  - 친구 한 명 데려가도 될까요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -81,21 +85,21 @@ A는 토요일 저녁에 B를 집으로 초대하고, B는 무엇을 가져갈�
 
 ### I'd love to
 
-- 발음 (미국식 IPA) · /aɪd lʌv tuː/
+- 발음 (미국식 IPA) · /aɪd lʌv tu/
 - 뜻 · 초대를 기쁘게 받아들이는 ‘좋아요’
 - 예문 · I'd love to.
 - 번역 · 좋아요.
 
 ### bring
 
-- 발음 (미국식 IPA) · /brɪŋ/
+- 발음 (미국식 IPA) · /bɹɪŋ/
 - 뜻 · 집이나 모임으로 가져오거나 가져가다
 - 예문 · What can I bring?
 - 번역 · 뭘 가져가면 될까요?
 
 ### dessert
 
-- 발음 (미국식 IPA) · /dɪˈzɝːt/
+- 발음 (미국식 IPA) · /dɪˈzɝt/
 - 뜻 · 식사 뒤에 먹는 디저트
 - 예문 · Could you bring some dessert?
 - 번역 · 디저트 좀 가져와 주실래요?
@@ -109,14 +113,14 @@ A는 토요일 저녁에 B를 집으로 초대하고, B는 무엇을 가져갈�
 
 ### address
 
-- 발음 (미국식 IPA) · /ˈæd.res/
+- 발음 (미국식 IPA) · /ˈæd.ɹes/
 - 뜻 · 집이나 장소의 주소
 - 예문 · I'll text you my address.
 - 번역 · 주소를 문자로 보낼게요.
 
 ### meat
 
-- 발음 (미국식 IPA) · /miːt/
+- 발음 (미국식 IPA) · /mit/
 - 뜻 · 음식으로 먹는 고기
 - 예문 · I don't eat meat.
 - 번역 · 저는 고기를 먹지 않아요.
@@ -130,17 +134,45 @@ A는 토요일 저녁에 B를 집으로 초대하고, B는 무엇을 가져갈�
 
 ### don't need to
 
-- 발음 (미국식 IPA) · /doʊnt niːd tə/
+- 발음 (미국식 IPA) · /doʊnt nid tə/
 - 뜻 · ~할 필요가 없다
 - 예문 · You don't need to bring anything.
 - 번역 · 아무것도 가져오지 않아도 돼요.
 
 ### vegetable pasta
 
-- 발음 (미국식 IPA) · /ˈvedʒ.tə.bəl ˈpɑː.stə/
+- 발음 (미국식 IPA) · /ˈvedʒ.tə.bəl ˈpɑ.stə/
 - 뜻 · 채소를 넣어 만든 파스타
 - 예문 · That's fine. I'm making vegetable pasta.
 - 번역 · 괜찮아요. 채소 파스타를 만들 거예요.
+
+### invite
+
+- 발음 (미국식 IPA) · /ɪnˈvaɪt/
+- 뜻 · 초대하다
+- 예문 · I'd like to invite you to dinner.
+- 번역 · 저녁 식사에 초대하고 싶어요.
+
+### guest
+
+- 발음 (미국식 IPA) · /ɡest/
+- 뜻 · 손님
+- 예문 · We're expecting ten guests.
+- 번역 · 손님 열 분을 기다리고 있어요.
+
+### potluck
+
+- 발음 (미국식 IPA) · /ˈpɑt.lʌk/
+- 뜻 · 각자 음식을 가져와 나눠 먹는 모임
+- 예문 · Let's have a potluck on Friday.
+- 번역 · 금요일에 각자 음식 가져오는 모임을 해요.
+
+### appetizer
+
+- 발음 (미국식 IPA) · /ˈæp.ə.taɪ.zɚ/
+- 뜻 · 식사 전에 먹는 애피타이저
+- 예문 · We'll start with an appetizer.
+- 번역 · 애피타이저부터 먹을게요.
 
 ## 발음 포인트
 
@@ -162,6 +194,10 @@ A는 초대를 받아들이면서 고기를 먹지 않는다고 알립니다. B�
   - 네, 다 같이 먹을 샐러드를 가져갈게요.
 - **B** Thanks! See you at six.
   - 고마워요! 여섯 시에 봐요.
+- **A** Perfect. / I'll see you then.
+  - 좋아요. 그때 봐요.
+- **B** Looking forward to it!
+  - 기대할게요!
 
 손님은 `What can I bring?`으로 먼저 물을 수 있습니다. 주인이 가져올 것이 없다고 하면 `Thanks. See you at six.`처럼 인사와 시간을 확인하며 마무리합니다.
 

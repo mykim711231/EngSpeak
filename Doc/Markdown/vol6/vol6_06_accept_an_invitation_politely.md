@@ -87,7 +87,7 @@ A는 친구 몇 명을 집으로 초대해 저녁을 준비하는 사람이고, 
 
 ### relaxed
 
-- 발음 (미국식 IPA) · /rɪˈlækst/
+- 발음 (미국식 IPA) · /ɹɪˈlækst/
 - 뜻 · 긴장하지 않고 편안한
 - 예문 · Everyone was relaxed at dinner.
 - 번역 · 저녁 자리에서 다들 편안했어.
@@ -108,14 +108,14 @@ A는 친구 몇 명을 집으로 초대해 저녁을 준비하는 사람이고, 
 
 ### bottle
 
-- 발음 (미국식 IPA) · /ˈbɑː.t̬əl/
+- 발음 (미국식 IPA) · /ˈbɑ.t̬əl/
 - 뜻 · 음료를 담는 병
 - 예문 · Maybe a bottle of wine, if you'd like.
 - 번역 · 와인 한 병이면 좋겠어, 원한다면.
 
 ### red
 
-- 발음 (미국식 IPA) · /red/
+- 발음 (미국식 IPA) · /ɹed/
 - 뜻 · 레드 와인을 짧게 부르는 말
 - 예문 · I'll bring a red.
 - 번역 · 레드 와인을 가져갈게.
@@ -143,17 +143,38 @@ A는 친구 몇 명을 집으로 초대해 저녁을 준비하는 사람이고, 
 
 ### get there
 
-- 발음 (미국식 IPA) · /ˌɡet ˈðer/
+- 발음 (미국식 IPA) · /ˌɡet ˈðeɹ/
 - 뜻 · 목적한 장소에 도착하다
 - 예문 · I'll get there at six thirty.
 - 번역 · 여섯 시 삼십 분에 도착할게.
 
 ### pretty
 
-- 발음 (미국식 IPA) · /ˈprɪt̬.i/
+- 발음 (미국식 IPA) · /ˈpɹɪt̬.i/
 - 뜻 · 생각보다 꽤, 제법
 - 예문 · It'll be pretty relaxed.
 - 번역 · 꽤 편안할 거야.
+
+### potluck
+
+- 발음 (미국식 IPA) · /ˈpɑt.lʌk/
+- 뜻 · 각자 음식을 하나씩 가져오는 모임
+- 예문 · We're doing it potluck-style now.
+- 번역 · 이제 각자 음식을 가져오는 방식으로 하기로 했어.
+
+### allergy
+
+- 발음 (미국식 IPA) · /ˈæl.ɚ.dʒi/
+- 뜻 · 특정 음식이나 물질에 몸이 과민 반응하는 것
+- 예문 · One of our friends has a nut allergy.
+- 번역 · 우리 친구 한 명이 견과류 알레르기가 있어.
+
+### jacket
+
+- 발음 (미국식 IPA) · /ˈdʒæk.ɪt/
+- 뜻 · 가볍게 걸치는 겉옷
+- 예문 · Bring a light jacket for outside.
+- 번역 · 밖에서 입을 가벼운 겉옷을 가져와.
 
 ## 발음 포인트
 

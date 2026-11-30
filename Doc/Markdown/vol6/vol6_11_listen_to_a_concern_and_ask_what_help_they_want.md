@@ -87,42 +87,42 @@ A는 최근 연락이 뜸했던 친구 B에게 전화를 건 사람이고, B는 
 
 ### caregiving
 
-- 발음 (미국식 IPA) · /ˈkerˌɡɪv.ɪŋ/
+- 발음 (미국식 IPA) · /ˈkeɹˌɡɪv.ɪŋ/
 - 뜻 · 가족이나 환자를 돌보는 일
 - 예문 · Caregiving on top of work must be exhausting.
 - 번역 · 돌봄에 일까지 하면 정말 지칠 거야.
 
 ### exhausting
 
-- 발음 (미국식 IPA) · /ɪɡˈzɔː.stɪŋ/
+- 발음 (미국식 IPA) · /ɪɡˈzɔ.stɪŋ/
 - 뜻 · 기운이 빠질 만큼 힘든
 - 예문 · It must be exhausting because you never get a break.
 - 번역 · 쉴 틈이 없으니까 정말 지칠 거야.
 
 ### barely
 
-- 발음 (미국식 IPA) · /ˈber.li/
+- 발음 (미국식 IPA) · /ˈbeɹ.li/
 - 뜻 · 겨우, 간신히
 - 예문 · I'm barely keeping up.
 - 번역 · 겨우겨우 버티고 있어.
 
 ### keep up
 
-- 발음 (미국식 IPA) · /ˌkiːp ˈʌp/
+- 발음 (미국식 IPA) · /ˌkip ˈʌp/
 - 뜻 · 해야 할 일의 속도를 따라가다
 - 예문 · I can't keep up with everything.
 - 번역 · 모든 일을 따라가기가 힘들어.
 
 ### hire
 
-- 발음 (미국식 IPA) · /haɪr/
+- 발음 (미국식 IPA) · /haɪɹ/
 - 뜻 · 사람을 고용하다
 - 예문 · Everyone keeps telling me to hire a caregiver.
 - 번역 · 다들 간병인을 구하라고만 해.
 
 ### caregiver
 
-- 발음 (미국식 IPA) · /ˈkerˌɡɪv.ɚ/
+- 발음 (미국식 IPA) · /ˈkeɹˌɡɪv.ɚ/
 - 뜻 · 돌봄이 필요한 사람을 돌보는 사람
 - 예문 · We found a caregiver who can come in the mornings.
 - 번역 · 아침에 올 수 있는 간병인을 구했어.
@@ -136,21 +136,21 @@ A는 최근 연락이 뜸했던 친구 B에게 전화를 건 사람이고, B는 
 
 ### drop off
 
-- 발음 (미국식 IPA) · /ˌdrɑːp ˈɔːf/
+- 발음 (미국식 IPA) · /ˌdɹɑp ˈɔf/
 - 뜻 · 물건을 상대에게 가져다주다
 - 예문 · I'll drop off a few containers on Sunday.
 - 번역 · 일요일에 몇 통 갖다 줄게.
 
 ### off your plate
 
-- 발음 (미국식 IPA) · /ˌɔːf jɔːr ˈpleɪt/
+- 발음 (미국식 IPA) · /ˌɔf jɔɹ ˈpleɪt/
 - 뜻 · 감당해야 할 일에서 덜어 낸
 - 예문 · That would take so much off my plate.
 - 번역 · 그러면 정말 짐이 많이 덜릴 거야.
 
 ### assume
 
-- 발음 (미국식 IPA) · /əˈsuːm/
+- 발음 (미국식 IPA) · /əˈsum/
 - 뜻 · 확인하지 않고 짐작하다
 - 예문 · Thanks for asking instead of assuming.
 - 번역 · 짐작하지 않고 물어봐 줘서 고마워.

@@ -73,35 +73,35 @@ A는 디지털 제품 스튜디오 Pinecrest의 담당 리드 Maya이고, B는 �
 
 ### discovery call
 
-- 발음 (미국식 IPA) · /dɪˈskʌv.ɚ.i kɔːl/
+- 발음 (미국식 IPA) · /dɪˈskʌv.ɚ.i kɔl/
 - 뜻 · 신규 고객의 상황과 요구를 처음 파악하는 통화
 - 예문 · We have a discovery call with Harbor Market on Monday.
 - 번역 · 월요일에 Harbor Market과 요구 파악 통화가 있습니다.
 
 ### solve
 
-- 발음 (미국식 IPA) · /sɑːlv/
+- 발음 (미국식 IPA) · /sɑlv/
 - 뜻 · 문제를 해결하다
 - 예문 · I'd like to understand what you're trying to solve.
 - 번역 · 무엇을 해결하려는지 먼저 이해하고 싶습니다.
 
 ### constraint
 
-- 발음 (미국식 IPA) · /kənˈstreɪnt/
+- 발음 (미국식 IPA) · /kənˈstɹeɪnt/
 - 뜻 · 일을 제한하는 조건
 - 예문 · One constraint—we can't change our payment provider this year.
 - 번역 · 제약이 하나 있는데, 올해는 결제 대행사를 바꿀 수 없습니다.
 
 ### grocery run
 
-- 발음 (미국식 IPA) · /ˈɡroʊ.sɚ.i rʌn/
+- 발음 (미국식 IPA) · /ˈɡɹoʊ.sɚ.i ɹʌn/
 - 뜻 · 장을 보러 가는 일
 - 예문 · Families do their weekly grocery run on the way home.
 - 번역 · 가족 고객은 집에 가는 길에 주간 장을 봅니다.
 
 ### place an order
 
-- 발음 (미국식 IPA) · /ˌpleɪs ən ˈɔːr.dɚ/
+- 발음 (미국식 IPA) · /ˌpleɪs ən ˈɔɹ.dɚ/
 - 뜻 · 주문을 넣다
 - 예문 · Could you tell me who places most of those orders?
 - 번역 · 그 주문을 주로 누가 넣는지 알려 주시겠어요?
@@ -115,14 +115,14 @@ A는 디지털 제품 스튜디오 Pinecrest의 담당 리드 Maya이고, B는 �
 
 ### handoff
 
-- 발음 (미국식 IPA) · /ˈhænd.ɑːf/
+- 발음 (미국식 IPA) · /ˈhænd.ɑf/
 - 뜻 · 다음 단계나 담당자에게 일을 넘기는 것
 - 예문 · You want a cleaner handoff to stores.
 - 번역 · 매장으로의 더 원활한 전달을 원하시는군요.
 
 ### provider
 
-- 발음 (미국식 IPA) · /prəˈvaɪ.dɚ/
+- 발음 (미국식 IPA) · /pɹəˈvaɪ.dɚ/
 - 뜻 · 결제 같은 서비스를 제공하는 업체
 - 예문 · We can't change our payment provider this year.
 - 번역 · 올해는 결제 대행사를 바꿀 수 없습니다.
@@ -143,7 +143,7 @@ A는 디지털 제품 스튜디오 Pinecrest의 담당 리드 Maya이고, B는 �
 
 ### store manager
 
-- 발음 (미국식 IPA) · /ˈstɔːr ˌmæn.ɪ.dʒɚ/
+- 발음 (미국식 IPA) · /ˈstɔɹ ˌmæn.ɪ.dʒɚ/
 - 뜻 · 매장 책임자
 - 예문 · Store managers need to see orders on a tablet.
 - 번역 · 매장 관리자는 태블릿으로 주문을 볼 수 있어야 합니다.
@@ -157,10 +157,24 @@ A는 디지털 제품 스튜디오 Pinecrest의 담당 리드 Maya이고, B는 �
 
 ### walk through
 
-- 발음 (미국식 IPA) · /ˈwɔːk θruː/
+- 발음 (미국식 IPA) · /ˈwɔk θɹu/
 - 뜻 · 과정을 하나씩 짚어 설명하다
 - 예문 · Could you walk me through how the kiosks would fit the first release?
 - 번역 · 키오스크가 첫 출시에 어떻게 들어갈지 설명해 주시겠어요?
+
+### kiosk
+
+- 발음 (미국식 IPA) · /ˈki.ɑsk/
+- 뜻 · 매장에 두는 셀프 주문·결제 기기
+- 예문 · We also want in-store kiosks for self-checkout.
+- 번역 · 매장에 셀프 계산용 키오스크도 필요합니다.
+
+### launch
+
+- 발음 (미국식 IPA) · /lɔntʃ/
+- 뜻 · 제품이나 서비스를 처음 선보이는 일
+- 예문 · Phone ordering needs to be live for the April 30 launch.
+- 번역 · 휴대폰 주문은 4월 30일 출시에 맞춰야 합니다.
 
 ## 발음 포인트
 

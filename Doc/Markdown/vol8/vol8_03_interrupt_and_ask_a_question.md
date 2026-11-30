@@ -94,21 +94,21 @@ A는 파일럿 결과를 발표하는 매니저 Daniel이고 B는 참석자 Jiso
 
 ### reach
 
-- 발음 (미국식 IPA) · /riːtʃ/
+- 발음 (미국식 IPA) · /ɹitʃ/
 - 뜻 · 특정 수나 목표에 도달하다
 - 예문 · The pilot reached about two hundred users.
 - 번역 · 파일럿은 사용자 약 200명을 확보했습니다.
 
 ### internal
 
-- 발음 (미국식 IPA) · /ɪnˈtɝː.nəl/
+- 발음 (미국식 IPA) · /ɪnˈtɝ.nəl/
 - 뜻 · 조직 안쪽의
 - 예문 · Does that number include internal testers?
 - 번역 · 그 숫자에 내부 테스터가 포함되나요?
 
 ### external
 
-- 발음 (미국식 IPA) · /ɪkˈstɝː.nəl/
+- 발음 (미국식 IPA) · /ɪkˈstɝ.nəl/
 - 뜻 · 조직 밖의
 - 예문 · No, it's external users only.
 - 번역 · 아니요, 외부 사용자만 포함됩니다.
@@ -129,7 +129,7 @@ A는 파일럿 결과를 발표하는 매니저 Daniel이고 B는 참석자 Jiso
 
 ### interruption
 
-- 발음 (미국식 IPA) · /ˌɪn.t̬əˈrʌp.ʃən/
+- 발음 (미국식 IPA) · /ˌɪn.t̬əˈɹʌp.ʃən/
 - 뜻 · 하던 말이나 발표를 중간에 끊는 것
 - 예문 · Sorry for the interruption. Could I ask a quick question?
 - 번역 · 끼어들어 죄송합니다. 짧게 하나만 여쭤봐도 될까요?
@@ -164,10 +164,17 @@ A는 파일럿 결과를 발표하는 매니저 Daniel이고 B는 참석자 Jiso
 
 ### server
 
-- 발음 (미국식 IPA) · /ˈsɝː.vɚ/
+- 발음 (미국식 IPA) · /ˈsɝ.vɚ/
 - 뜻 · 서비스와 데이터를 처리하는 컴퓨터 시스템
 - 예문 · Payments run on a separate server.
 - 번역 · 결제는 별도 서버에서 돌아갑니다.
+
+### clarify
+
+- 발음 (미국식 IPA) · /ˈkleɹ.ə.faɪ/
+- 뜻 · 불분명한 점을 분명하게 하다
+- 예문 · Could you clarify what you mean?
+- 번역 · 무슨 뜻인지 명확히 해 주시겠어요?
 
 ## 발음 포인트
 

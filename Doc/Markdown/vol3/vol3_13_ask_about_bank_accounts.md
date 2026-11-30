@@ -55,6 +55,11 @@ B가 은행에 와서 일상 결제에 쓸 계좌에 대해 A에게 문의합니
   - 선택지를 비교해 보고 싶어요.
 - I'll read this before I decide.
   - 결정하기 전에 이걸 읽어 볼게요.
+- Can I open the account online?
+  - 계좌를 온라인으로 개설할 수 있나요?
+- The account comes with a debit card.
+  - 이 계좌에는 체크카드가 함께 와요.
+  - 결정하기 전에 이걸 읽어 볼게요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -88,7 +93,7 @@ B가 은행에 와서 일상 결제에 쓸 계좌에 대해 A에게 문의합니
 
 ### documents
 
-- 발음 (미국식 IPA) · /ˈdɑː.kjə.mənts/
+- 발음 (미국식 IPA) · /ˈdɑ.kjə.mənts/
 - 뜻 · 증빙 등에 필요한 서류
 - 예문 · What documents do I need to bring?
 - 번역 · 어떤 서류를 가져와야 하나요?
@@ -102,14 +107,14 @@ B가 은행에 와서 일상 결제에 쓸 계좌에 대해 A에게 문의합니
 
 ### print
 
-- 발음 (미국식 IPA) · /prɪnt/
+- 발음 (미국식 IPA) · /pɹɪnt/
 - 뜻 · 종이에 인쇄하다
 - 예문 · Could you print it for me?
 - 번역 · 인쇄해 주실래요?
 
 ### monthly fee
 
-- 발음 (미국식 IPA) · /ˈmʌn.θli fiː/
+- 발음 (미국식 IPA) · /ˈmʌn.θli fi/
 - 뜻 · 매달 내는 수수료
 - 예문 · Is there a monthly fee?
 - 번역 · 매달 내는 수수료가 있나요?
@@ -130,17 +135,45 @@ B가 은행에 와서 일상 결제에 쓸 계좌에 대해 A에게 문의합니
 
 ### fee schedule
 
-- 발음 (미국식 IPA) · /fiː ˈskedʒ.uːl/
+- 발음 (미국식 IPA) · /fi ˈskedʒ.ul/
 - 뜻 · 수수료 항목과 조건을 정리한 표
 - 예문 · Could I see the fee schedule?
 - 번역 · 수수료 안내표를 볼 수 있을까요?
 
 ### compare
 
-- 발음 (미국식 IPA) · /kəmˈper/
+- 발음 (미국식 IPA) · /kəmˈpeɹ/
 - 뜻 · 두 가지 이상의 선택지를 비교하다
 - 예문 · I'd like to compare my options.
 - 번역 · 선택지를 비교해 보고 싶어요.
+
+### ATM
+
+- 발음 (미국식 IPA) · /ˌeɪ.tiˈem/
+- 뜻 · 현금 자동 입출금기
+- 예문 · Where can I find an ATM?
+- 번역 · 현금 자동 입출금기는 어디에 있나요?
+
+### debit card
+
+- 발음 (미국식 IPA) · /ˈdeb.ɪt kɑɹd/
+- 뜻 · 계좌에서 바로 돈이 빠져나가는 체크카드
+- 예문 · The account comes with a debit card.
+- 번역 · 이 계좌에는 체크카드가 함께 와요.
+
+### online
+
+- 발음 (미국식 IPA) · /ˌɑnˈlaɪn/
+- 뜻 · 인터넷으로
+- 예문 · Can I open the account online?
+- 번역 · 계좌를 온라인으로 개설할 수 있나요?
+
+### main door
+
+- 발음 (미국식 IPA) · /meɪn dɔɹ/
+- 뜻 · 건물의 정문
+- 예문 · There's one just outside the main door.
+- 번역 · 정문 바로 밖에 하나 있어요.
 
 ## 발음 포인트
 
@@ -160,6 +193,10 @@ A가 여러 계좌 상품을 설명하고, B는 매달 내는 비용의 조건�
   - 최소 잔액은 얼마인가요? 어떻게 하면 수수료를 내지 않을 수 있나요?
 - **A** The terms for each account are in this fee schedule.
   - 각 계좌의 조건이 이 수수료 안내표에 있습니다.
+- **B** Where can I find an ATM?
+  - 현금 자동 입출금기는 어디에 있나요?
+- **A** There's one just outside the main door.
+  - 정문 바로 밖에 하나 있어요.
 - **B** Thank you. I'll read this before I decide.
   - 감사합니다. 결정하기 전에 이걸 읽어 볼게요.
 

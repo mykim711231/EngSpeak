@@ -73,49 +73,49 @@ A는 업무를 이어받는 동료 Ryan이고 B는 곧 휴가를 떠나는 Jisoo
 
 ### leave
 
-- 발음 (미국식 IPA) · /liːv/
+- 발음 (미국식 IPA) · /liv/
 - 뜻 · 직장을 잠시 비우는 휴가나 결근
 - 예문 · I'm out on leave starting Monday.
 - 번역 · 월요일부터 휴가예요.
 
 ### cover for
 
-- 발음 (미국식 IPA) · /ˈkʌv.ɚ fɔːr/
+- 발음 (미국식 IPA) · /ˈkʌv.ɚ fɔɹ/
 - 뜻 · 다른 사람이 없는 동안 그 업무를 대신 맡다
 - 예문 · Can you cover for me?
 - 번역 · 제 업무를 대신 맡아 줄 수 있나요?
 
 ### walk through
 
-- 발음 (미국식 IPA) · /ˈwɔːk θruː/
+- 발음 (미국식 IPA) · /ˈwɔk θɹu/
 - 뜻 · 절차나 내용을 하나씩 설명해 주다
 - 예문 · Walk me through what's completed.
 - 번역 · 뭐가 끝났는지 설명해 주세요.
 
 ### completed
 
-- 발음 (미국식 IPA) · /kəmˈpliː.t̬ɪd/
+- 발음 (미국식 IPA) · /kəmˈpli.t̬ɪd/
 - 뜻 · 끝까지 마무리된
 - 예문 · What's already completed?
 - 번역 · 뭐가 이미 끝났나요?
 
 ### contract
 
-- 발음 (미국식 IPA) · /ˈkɑːn.trækt/
+- 발음 (미국식 IPA) · /ˈkɑn.tɹækt/
 - 뜻 · 업체나 고객과 맺는 계약서
 - 예문 · I've finished the vendor contract.
 - 번역 · 업체 계약서를 끝냈어요.
 
 ### legal
 
-- 발음 (미국식 IPA) · /ˈliː.ɡəl/
+- 발음 (미국식 IPA) · /ˈli.ɡəl/
 - 뜻 · 계약과 규정을 검토하는 법무 부서
 - 예문 · I sent the contract to legal.
 - 번역 · 계약서를 법무팀에 보냈어요.
 
 ### in progress
 
-- 발음 (미국식 IPA) · /ɪn ˈprɑː.ɡres/
+- 발음 (미국식 IPA) · /ɪn ˈpɹɑ.ɡɹes/
 - 뜻 · 아직 진행 중인 상태
 - 예문 · What's still in progress?
 - 번역 · 아직 진행 중인 건 뭔가요?
@@ -136,7 +136,7 @@ A는 업무를 이어받는 동료 Ryan이고 B는 곧 휴가를 떠나는 Jisoo
 
 ### handoff
 
-- 발음 (미국식 IPA) · /ˈhænd.ɔːf/
+- 발음 (미국식 IPA) · /ˈhænd.ɔf/
 - 뜻 · 업무와 자료를 다음 담당자에게 넘기는 일
 - 예문 · Everything is in the handoff folder.
 - 번역 · 모든 자료는 인수인계 폴더에 있어요.
@@ -150,7 +150,7 @@ A는 업무를 이어받는 동료 Ryan이고 B는 곧 휴가를 떠나는 Jisoo
 
 ### risk
 
-- 발음 (미국식 IPA) · /rɪsk/
+- 발음 (미국식 IPA) · /ɹɪsk/
 - 뜻 · 일이 잘못될 가능성이 있는 부분
 - 예문 · The risk is the Friday deadline.
 - 번역 · 위험 요소는 금요일 마감이에요.
@@ -161,6 +161,20 @@ A는 업무를 이어받는 동료 Ryan이고 B는 곧 휴가를 떠나는 Jisoo
 - 뜻 · 상태나 내용을 확인하다
 - 예문 · I'll check the folder today.
 - 번역 · 오늘 폴더를 확인할게요.
+
+### context
+
+- 발음 (미국식 IPA) · /ˈkɑn.tekst/
+- 뜻 · 일을 이해하는 데 필요한 배경 정보
+- 예문 · Please add some context to the notes.
+- 번역 · 메모에 배경 설명을 좀 더해 주세요.
+
+### pending
+
+- 발음 (미국식 IPA) · /ˈpen.dɪŋ/
+- 뜻 · 아직 결정되거나 처리되지 않은
+- 예문 · The contract is still pending review.
+- 번역 · 계약은 아직 검토 중이에요.
 
 ## 발음 포인트
 

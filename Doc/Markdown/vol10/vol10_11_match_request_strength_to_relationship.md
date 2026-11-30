@@ -55,6 +55,10 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 친한 친구이고, Jisoo가 Eth
   - 제 테이블에서도 들려서요.
 - Have a good one.
   - 좋은 하루 보내세요.
+- Yeah, a bit.
+  - 응, 좀.
+- You're the best.
+  - 네가 최고야.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -69,7 +73,7 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 친한 친구이고, Jisoo가 Eth
 
 ### turn down
 
-- 발음 (미국식 IPA) · /ˌtɝːn ˈdaʊn/
+- 발음 (미국식 IPA) · /ˌtɝn ˈdaʊn/
 - 뜻 · 소리나 온도를 낮추다
 - 예문 · Can you turn the music down a little?
 - 번역 · 음악 좀 작게 틀어 줄 수 있어?
@@ -104,7 +108,7 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 친한 친구이고, Jisoo가 Eth
 
 ### bother
 
-- 발음 (미국식 IPA) · /ˈbɑː.ðɚ/
+- 발음 (미국식 IPA) · /ˈbɑ.ðɚ/
 - 뜻 · 귀찮게 하다, 방해하다
 - 예문 · Sorry to bother you.
 - 번역 · 죄송한데요.
@@ -118,14 +122,14 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 친한 친구이고, Jisoo가 Eth
 
 ### realize
 
-- 발음 (미국식 IPA) · /ˈriː.ə.laɪz/
+- 발음 (미국식 IPA) · /ˈɹi.ə.laɪz/
 - 뜻 · 깨닫다, 알아차리다
 - 예문 · I didn't realize it was that loud.
 - 번역 · 그렇게 큰 줄 몰랐어요.
 
 ### appreciate
 
-- 발음 (미국식 IPA) · /əˈpriː.ʃi.eɪt/
+- 발음 (미국식 IPA) · /əˈpɹi.ʃi.eɪt/
 - 뜻 · 고마워하다
 - 예문 · No problem at all. I appreciate it.
 - 번역 · 전혀 괜찮아요. 감사합니다.
@@ -139,7 +143,7 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 친한 친구이고, Jisoo가 Eth
 
 ### excuse me
 
-- 발음 (미국식 IPA) · /ɪkˈskjuːz mi/
+- 발음 (미국식 IPA) · /ɪkˈskjuz mi/
 - 뜻 · 실례합니다
 - 예문 · Excuse me—sorry to bother you.
 - 번역 · 실례합니다—죄송한데요.
@@ -150,6 +154,27 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 친한 친구이고, Jisoo가 Eth
 - 뜻 · 소리가 큰
 - 예문 · Is it too loud?
 - 번역 · 너무 커?
+
+### a bit
+
+- 발음 (미국식 IPA) · /ə ˈbɪt/
+- 뜻 · 조금
+- 예문 · Could you turn it down a bit?
+- 번역 · 조금만 줄여 줄 수 있어?
+
+### you're fine
+
+- 발음 (미국식 IPA) · /jɚ ˈfaɪn/
+- 뜻 · 괜찮다고 안심시킬 때 하는 말
+- 예문 · You're fine. Have a good one.
+- 번역 · 괜찮아요. 좋은 하루 보내세요.
+
+### table
+
+- 발음 (미국식 IPA) · /ˈteɪ.bəl/
+- 뜻 · 카페나 식당의 탁자, 테이블
+- 예문 · I can hear it from my table.
+- 번역 · 제 테이블에서도 들려서요.
 
 ## 발음 포인트
 

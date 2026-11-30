@@ -23,6 +23,10 @@ B는 옷을 사면서 나중에 다른 사이즈로 교환할 수 있는지 묻�
   - 네, 그리고 태그는 떼지 말아 주세요.
 - **B** Okay. I'll keep the receipt and the tags.
   - 알겠습니다. 영수증은 갖고 있고 태그는 그대로 둘게요.
+- **A** Great. / Do you want a bag for it?
+  - 좋아요. 봉투에 담아 드릴까요?
+- **B** No, thanks. / I'll wear it out.
+  - 아니요, 괜찮아요. 그냥 입고 갈게요.
 
 ## 핵심 문장
 
@@ -51,6 +55,10 @@ B는 옷을 사면서 나중에 다른 사이즈로 교환할 수 있는지 묻�
   - 할인 상품에도 그 조건이 적용되나요?
 - This one's exchange only.
   - 이 상품은 교환만 가능해요.
+- Is a refund possible?
+  - 환불도 가능한가요?
+- Can I exchange it for a different size?
+  - 다른 사이즈로 교환할 수 있나요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -63,14 +71,14 @@ B는 옷을 사면서 나중에 다른 사이즈로 교환할 수 있는지 묻�
 
 ### paper receipt
 
-- 발음 (미국식 IPA) · /ˈpeɪ.pɚ rɪˈsiːt/
+- 발음 (미국식 IPA) · /ˈpeɪ.pɚ ɹɪˈsit/
 - 뜻 · 종이에 인쇄해 받은 영수증
 - 예문 · A paper receipt, please.
 - 번역 · 종이 영수증 주세요.
 
 ### email receipt
 
-- 발음 (미국식 IPA) · /ˈiː.meɪl rɪˈsiːt/
+- 발음 (미국식 IPA) · /ˈi.meɪl ɹɪˈsit/
 - 뜻 · 이메일로 보내는 영수증
 - 예문 · Would you like a paper receipt or an email receipt?
 - 번역 · 종이 영수증과 이메일 영수증 중 어떤 걸 드릴까요?
@@ -98,7 +106,7 @@ B는 옷을 사면서 나중에 다른 사이즈로 교환할 수 있는지 묻�
 
 ### bring the receipt
 
-- 발음 (미국식 IPA) · /brɪŋ ðə rɪˈsiːt/
+- 발음 (미국식 IPA) · /bɹɪŋ ðə ɹɪˈsit/
 - 뜻 · 교환에 필요한 영수증을 가져오다
 - 예문 · Do I need to bring the receipt?
 - 번역 · 영수증을 가져와야 하나요?
@@ -119,7 +127,7 @@ B는 옷을 사면서 나중에 다른 사이즈로 교환할 수 있는지 묻�
 
 ### gift receipt
 
-- 발음 (미국식 IPA) · /ɡɪft rɪˈsiːt/
+- 발음 (미국식 IPA) · /ɡɪft ɹɪˈsit/
 - 뜻 · 선물 받은 사람이 교환 등에 사용할 수 있는 영수증
 - 예문 · Could I get a gift receipt?
 - 번역 · 선물용 영수증을 주실래요?
@@ -137,6 +145,34 @@ B는 옷을 사면서 나중에 다른 사이즈로 교환할 수 있는지 묻�
 - 뜻 · 교환만 가능한
 - 예문 · This one's exchange only.
 - 번역 · 이 상품은 교환만 가능해요.
+
+### refund
+
+- 발음 (미국식 IPA) · /ˈɹi.fʌnd/
+- 뜻 · 환불
+- 예문 · I'd like a full refund.
+- 번역 · 전액 환불받고 싶어요.
+
+### return
+
+- 발음 (미국식 IPA) · /ɹɪˈtɝn/
+- 뜻 · 반품하다, 반납하다
+- 예문 · Can I return it without the box?
+- 번역 · 상자 없이 반품할 수 있나요?
+
+### policy
+
+- 발음 (미국식 IPA) · /ˈpɑl.ə.si/
+- 뜻 · 방침, 규정
+- 예문 · What's the return policy?
+- 번역 · 반품 규정이 어떻게 되나요?
+
+### wrapped
+
+- 발음 (미국식 IPA) · /ɹæpt/
+- 뜻 · 포장된
+- 예문 · Is it gift-wrapped?
+- 번역 · 선물 포장돼 있나요?
 
 ## 발음 포인트
 
@@ -158,6 +194,10 @@ B는 옷을 사면서 나중에 다른 사이즈로 교환할 수 있는지 묻�
   - 십사 일 이내에 교환할 수 있어요.
 - **B** Okay. I'll let them know.
   - 알겠습니다. 선물 받는 사람에게 알려 줄게요.
+- **A** Great. / Would you like it gift-wrapped?
+  - 좋아요. 선물 포장해 드릴까요?
+- **B** Yes, please. / That would be nice.
+  - 네, 부탁해요. 그러면 좋겠어요.
 
 판매 조건은 상품이나 매장에 따라 다를 수 있으므로 그 자리에서 기한과 영수증, 태그 등 필요한 것을 확인합니다. `exchange only`를 들으면 환불과 교환을 구별하세요.
 

@@ -85,21 +85,21 @@ A는 첫 수업을 기다리는 Daniel이고 B는 같은 수업에 온 Mina입�
 
 ### nice to meet you
 
-- 발음 (미국식 IPA) · /naɪs tə miːt juː/
+- 발음 (미국식 IPA) · /naɪs tə mit ju/
 - 뜻 · 처음 만난 사람에게 ‘만나서 반가워요’
 - 예문 · Hi, Daniel. Nice to meet you.
 - 번역 · 안녕하세요, 대니얼. 만나서 반가워요.
 
 ### too
 
-- 발음 (미국식 IPA) · /tuː/
+- 발음 (미국식 IPA) · /tu/
 - 뜻 · ~도, 역시
 - 예문 · Nice to meet you, too.
 - 번역 · 저도 만나서 반가워요.
 
 ### first
 
-- 발음 (미국식 IPA) · /fɝːst/
+- 발음 (미국식 IPA) · /fɝst/
 - 뜻 · 첫 번째의, 처음인
 - 예문 · This is my first class.
 - 번역 · 이 수업은 처음이에요.
@@ -113,14 +113,14 @@ A는 첫 수업을 기다리는 Daniel이고 B는 같은 수업에 온 Mina입�
 
 ### see you
 
-- 발음 (미국식 IPA) · /siː juː/
+- 발음 (미국식 IPA) · /si ju/
 - 뜻 · 헤어질 때 ‘나중에 봐요’ 또는 ‘또 봐요’
 - 예문 · See you inside.
 - 번역 · 안에서 봐요.
 
 ### sorry
 
-- 발음 (미국식 IPA) · /ˈsɑːr.i/
+- 발음 (미국식 IPA) · /ˈsɑɹ.i/
 - 뜻 · 잘 듣지 못했을 때 다시 확인하는 말을 꺼내는 ‘죄송한데’
 - 예문 · Sorry, did you say Mina?
 - 번역 · 죄송한데, 미나라고 하셨나요?
@@ -134,7 +134,7 @@ A는 첫 수업을 기다리는 Daniel이고 B는 같은 수업에 온 Mina입�
 
 ### got it
 
-- 발음 (미국식 IPA) · /ɡɑːt ɪt/
+- 발음 (미국식 IPA) · /ɡɑt ɪt/
 - 뜻 · 상대의 설명을 이해했을 때 ‘알겠어요’
 - 예문 · Got it. Mina, with an M.
 - 번역 · 알겠어요. M으로 시작하는 미나군요.
@@ -152,6 +152,27 @@ A는 첫 수업을 기다리는 Daniel이고 B는 같은 수업에 온 Mina입�
 - 뜻 · 이름과 성을 나누어 부를 때 ‘성’
 - 예문 · My last name is Park.
 - 번역 · 제 성은 박이에요.
+
+### first name
+
+- 발음 (미국식 IPA) · /ˈfɝst ˌneɪm/
+- 뜻 · 성과 구분해서 부르는 ‘이름’
+- 예문 · My first name is Mina.
+- 번역 · 제 이름은 미나예요.
+
+### meet
+
+- 발음 (미국식 IPA) · /mit/
+- 뜻 · (사람을) 만나다
+- 예문 · It's great to meet you.
+- 번역 · 만나서 정말 반가워요.
+
+### call me
+
+- 발음 (미국식 IPA) · /kɔl mi/
+- 뜻 · 나를 ~라고 불러 달라고 할 때
+- 예문 · You can call me Dan.
+- 번역 · 저는 댄이라고 불러 주세요.
 
 ## 발음 포인트
 

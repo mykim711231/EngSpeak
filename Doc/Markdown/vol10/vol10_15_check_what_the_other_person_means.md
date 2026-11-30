@@ -55,6 +55,10 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 제안서에 대한 Ethan의 반응을
   - 큰일처럼 만들고 싶지 않았어.
 - Let's keep the original date and revisit next month.
   - 원래 날짜로 두고 다음 달에 다시 보자.
+- Thanks for being straight with me.
+  - 솔직하게 말해 줘서 고마워.
+- Do whatever you think is best.
+  - 네가 생각하는 대로 해.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -69,14 +73,14 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 제안서에 대한 Ethan의 반응을
 
 ### proposal
 
-- 발음 (미국식 IPA) · /prəˈpoʊ.zəl/
+- 발음 (미국식 IPA) · /pɹəˈpoʊ.zəl/
 - 뜻 · 제안서, 계획안
 - 예문 · What did you think of the proposal?
 - 번역 · 제안서 어떻게 생각해?
 
 ### interesting
 
-- 발음 (미국식 IPA) · /ˈɪn.trəs.tɪŋ/
+- 발음 (미국식 IPA) · /ˈɪn.tɹəs.tɪŋ/
 - 뜻 · 흥미로운, (문맥에 따라) 미묘한 반응
 - 예문 · It's ... interesting.
 - 번역 · 그게... 흥미롭네.
@@ -90,7 +94,7 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 제안서에 대한 Ethan의 반응을
 
 ### direction
 
-- 발음 (미국식 IPA) · /dəˈrek.ʃən/
+- 발음 (미국식 IPA) · /dəˈɹek.ʃən/
 - 뜻 · 방향, 접근 방식
 - 예문 · I like the direction.
 - 번역 · 방향은 좋아.
@@ -104,7 +108,7 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 제안서에 대한 Ethan의 반응을
 
 ### straight with
 
-- 발음 (미국식 IPA) · /ˈstreɪt wɪð/
+- 발음 (미국식 IPA) · /ˈstɹeɪt wɪð/
 - 뜻 · 솔직하게 대하는
 - 예문 · Thanks for being straight with me.
 - 번역 · 솔직하게 말해 줘서 고마워.
@@ -118,7 +122,7 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 제안서에 대한 Ethan의 반응을
 
 ### reading that right
 
-- 발음 (미국식 IPA) · /ˈriː.dɪŋ ðæt raɪt/
+- 발음 (미국식 IPA) · /ˈɹi.dɪŋ ðæt ɹaɪt/
 - 뜻 · 그것을 올바르게 이해하는 것
 - 예문 · I want to make sure I'm reading that right.
 - 번역 · 제가 제대로 이해한 건지 확인하고 싶어서.
@@ -132,24 +136,45 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 제안서에 대한 Ethan의 반응을
 
 ### big deal
 
-- 발음 (미국식 IPA) · /ˌbɪɡ ˈdiːl/
+- 발음 (미국식 IPA) · /ˌbɪɡ ˈdil/
 - 뜻 · 큰일, 문제
 - 예문 · I didn't want to make a big deal out of it.
 - 번역 · 큰일처럼 만들고 싶지 않았어.
 
 ### revisit
 
-- 발음 (미국식 IPA) · /ˌriːˈvɪz.ɪt/
+- 발음 (미국식 IPA) · /ˌɹiˈvɪz.ɪt/
 - 뜻 · 나중에 다시 논의하다
 - 예문 · Let's revisit this next month.
 - 번역 · 다음 달에 다시 보자.
 
 ### original
 
-- 발음 (미국식 IPA) · /əˈrɪdʒ.ə.nəl/
+- 발음 (미국식 IPA) · /əˈɹɪdʒ.ə.nəl/
 - 뜻 · 원래의
 - 예문 · I'd rather keep the original date.
 - 번역 · 원래 날짜를 유지하고 싶어.
+
+### worry
+
+- 발음 (미국식 IPA) · /ˈwɝ.i/
+- 뜻 · 걱정시키다, 걱정하다
+- 예문 · I like the direction, but the timeline worries me.
+- 번역 · 일정이 걱정돼.
+
+### honestly
+
+- 발음 (미국식 IPA) · /ˈɑ.nəst.li/
+- 뜻 · 솔직히 말하면
+- 예문 · A little of both, honestly.
+- 번역 · 솔직히 둘 다야.
+
+### fine
+
+- 발음 (미국식 IPA) · /faɪn/
+- 뜻 · 괜찮은, 문제없는
+- 예문 · So the idea is fine, but the schedule is the problem?
+- 번역 · 그럼 아이디어는 괜찮고, 일정이 문제라는 거지?
 
 ## 발음 포인트
 

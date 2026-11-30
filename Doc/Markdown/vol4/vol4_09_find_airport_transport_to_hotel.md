@@ -55,6 +55,11 @@ B는 공항 안내 데스크에서 호텔 셔틀을 찾습니다.
   - 지상 교통편 표지판을 따라가세요.
 - Is it a long drive from here?
   - 여기서 차로 멀어요?
+- Is there a shared shuttle I can take?
+  - 함께 타는 셔틀이 있나요?
+- The train is cheaper than a taxi.
+  - 기차가 택시보다 저렴해요.
+  - 여기서 차로 멀어요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -96,21 +101,21 @@ B는 공항 안내 데스크에서 호텔 셔틀을 찾습니다.
 
 ### door four
 
-- 발음 (미국식 IPA) · /dɔːr fɔːr/
+- 발음 (미국식 IPA) · /dɔɹ fɔɹ/
 - 뜻 · 공항의 사 번 출입문
 - 예문 · It picks up outside Door Four.
 - 번역 · 사 번 문 밖에서 탈 수 있어요.
 
 ### how often
 
-- 발음 (미국식 IPA) · /haʊ ˈɑː.fən/
+- 발음 (미국식 IPA) · /haʊ ˈɑ.fən/
 - 뜻 · 얼마나 자주
 - 예문 · How often does it run?
 - 번역 · 얼마나 자주 운행하나요?
 
 ### confirm
 
-- 발음 (미국식 IPA) · /kənˈfɝːm/
+- 발음 (미국식 IPA) · /kənˈfɝm/
 - 뜻 · 정보가 맞는지 확인하다
 - 예문 · Call your hotel to confirm the pickup.
 - 번역 · 호텔에 전화해서 타는 곳과 시간을 확인하세요.
@@ -131,17 +136,45 @@ B는 공항 안내 데스크에서 호텔 셔틀을 찾습니다.
 
 ### ground transportation
 
-- 발음 (미국식 IPA) · /ɡraʊnd ˌtræn.spɚˈteɪ.ʃən/
+- 발음 (미국식 IPA) · /ɡɹaʊnd ˌtɹæn.spɚˈteɪ.ʃən/
 - 뜻 · 공항과 주변을 잇는 버스나 택시 등의 교통편
 - 예문 · Follow the signs for ground transportation.
 - 번역 · 지상 교통편 표지판을 따라가세요.
 
 ### long drive
 
-- 발음 (미국식 IPA) · /lɑːŋ draɪv/
+- 발음 (미국식 IPA) · /lɑŋ dɹaɪv/
 - 뜻 · 차로 오랜 시간이 걸리는 이동
 - 예문 · Is it a long drive from here?
 - 번역 · 여기서 차로 멀어요?
+
+### downtown
+
+- 발음 (미국식 IPA) · /ˌdaʊnˈtaʊn/
+- 뜻 · 도시의 중심가
+- 예문 · How much is the taxi to downtown?
+- 번역 · 시내까지 택시 요금이 얼마예요?
+
+### thirty dollars
+
+- 발음 (미국식 IPA) · /ˈθɝ.ti ˈdɑ.lɚz/
+- 뜻 · 삼십 달러
+- 예문 · It's usually about thirty dollars.
+- 번역 · 보통 삼십 달러 정도예요.
+
+### shared shuttle
+
+- 발음 (미국식 IPA) · /ʃeɹd ˈʃʌt.əl/
+- 뜻 · 여러 승객이 함께 타는 셔틀
+- 예문 · Is there a shared shuttle I can take?
+- 번역 · 함께 타는 셔틀이 있나요?
+
+### cheaper
+
+- 발음 (미국식 IPA) · /ˈtʃi.pɚ/
+- 뜻 · 가격이 더 낮은
+- 예문 · The train is cheaper than a taxi.
+- 번역 · 기차가 택시보다 저렴해요.
 
 ## 발음 포인트
 
@@ -161,6 +194,10 @@ B는 공항 안내 데스크에서 호텔 셔틀을 찾습니다.
   - 택시는 어디에서 탈 수 있나요?
 - **A** Follow the signs for ground transportation. The taxi stand is outside.
   - 지상 교통편 표지판을 따라가세요. 택시 타는 곳은 밖에 있어요.
+- **B** How much is the taxi to downtown?
+  - 시내까지 택시 요금이 얼마예요?
+- **A** It's usually about thirty dollars.
+  - 보통 삼십 달러 정도예요.
 - **B** Got it. Thank you.
   - 알겠습니다. 감사합니다.
 

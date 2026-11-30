@@ -73,14 +73,14 @@ A는 Hannah, B는 Diego입니다. 학군이 내년에 주 1회 원격 수업을 
 
 ### district
 
-- 발음 (미국식 IPA) · /ˈdɪs.trɪkt/
+- 발음 (미국식 IPA) · /ˈdɪs.tɹɪkt/
 - 뜻 · 여러 학교를 묶은 교육구
 - 예문 · The district wants one remote day a week.
 - 번역 · 학군이 주 1회 원격 수업을 원합니다.
 
 ### remote
 
-- 발음 (미국식 IPA) · /rɪˈmoʊt/
+- 발음 (미국식 IPA) · /ɹɪˈmoʊt/
 - 뜻 · 교실에 가지 않고 멀리서 하는
 - 예문 · The district wants to keep one remote day.
 - 번역 · 학군이 원격 수업 하루를 유지하려 합니다.
@@ -101,14 +101,14 @@ A는 Hannah, B는 Diego입니다. 학군이 내년에 주 1회 원격 수업을 
 
 ### optional
 
-- 발음 (미국식 IPA) · /ˈɑːp.ʃən.əl/
+- 발음 (미국식 IPA) · /ˈɑp.ʃən.əl/
 - 뜻 · 반드시 해야 하는 것이 아닌, 선택인
 - 예문 · Maybe make the remote day optional.
 - 번역 · 원격 수업을 선택 사항으로 만드는 건 어떨까요.
 
 ### supervision
 
-- 발음 (미국식 IPA) · /ˌsuː.pɚˈvɪʒ.ən/
+- 발음 (미국식 IPA) · /ˌsu.pɚˈvɪʒ.ən/
 - 뜻 · 누군가 지켜보며 관리하는 것
 - 예문 · It's harder for students who need supervision.
 - 번역 · 감독이 필요한 학생에게는 더 어렵습니다.
@@ -122,28 +122,28 @@ A는 Hannah, B는 Diego입니다. 학군이 내년에 주 1회 원격 수업을 
 
 ### district-wide
 
-- 발음 (미국식 IPA) · /ˈdɪs.trɪkt ˌwaɪd/
+- 발음 (미국식 IPA) · /ˈdɪs.tɹɪkt ˌwaɪd/
 - 뜻 · 학군 전체에 적용되는
 - 예문 · A district-wide rule is hard to defend.
 - 번역 · 학군 전체 규칙은 옹호하기 어렵습니다.
 
 ### learner
 
-- 발음 (미국식 IPA) · /ˈlɝː.nɚ/
+- 발음 (미국식 IPA) · /ˈlɝ.nɚ/
 - 뜻 · 배우는 사람
 - 예문 · It depends on the learner.
 - 번역 · 학습자에 따라 다릅니다.
 
 ### hybrid
 
-- 발음 (미국식 IPA) · /ˈhaɪ.brɪd/
+- 발음 (미국식 IPA) · /ˈhaɪ.bɹɪd/
 - 뜻 · 대면과 원격을 섞은 방식
 - 예문 · They want a recommendation on the hybrid schedule.
 - 번역 · 하이브리드 일정에 대한 권고를 원합니다.
 
 ### schedule
 
-- 발음 (미국식 IPA) · /ˈskedʒ.uːl/
+- 발음 (미국식 IPA) · /ˈskedʒ.ul/
 - 뜻 · 수업이나 일의 시간 계획
 - 예문 · They want a recommendation on the hybrid schedule.
 - 번역 · 하이브리드 일정에 대한 권고를 원합니다.
@@ -157,14 +157,28 @@ A는 Hannah, B는 Diego입니다. 학군이 내년에 주 1회 원격 수업을 
 
 ### routine
 
-- 발음 (미국식 IPA) · /ruːˈtiːn/
+- 발음 (미국식 IPA) · /ɹuˈtin/
 - 뜻 · 매일 같은 순서로 반복되는 생활 방식
 - 예문 · Younger students need a routine.
 - 번역 · 어린 학생들은 일정한 생활 리듬이 필요합니다.
 
+### structure
+
+- 발음 (미국식 IPA) · /ˈstɹʌk.tʃɚ/
+- 뜻 · 하루의 흐름을 잡아 주는 규칙적인 틀
+- 예문 · My son needs the structure of a classroom.
+- 번역 · 우리 아들은 교실의 규칙적인 틀이 필요합니다.
+
+### fall behind
+
+- 발음 (미국식 IPA) · /ˌfɔl bɪˈhaɪnd/
+- 뜻 · 진도나 수준에서 뒤처지다
+- 예문 · Remote days can let struggling students fall behind.
+- 번역 · 원격 수업은 어려움을 겪는 학생들을 뒤처지게 할 수 있습니다.
+
 ## 발음 포인트
 
-`Given the mixed evidence, a district-wide rule is hard to defend.`에서 `Given the`는 `GIV-ən-thə`, `mixed evidence`는 `MIKST-EV-ə-dəns`처럼 붙여 말합니다. `district-wide`는 `DIS-trict-WIDE`로 두 부분을 살리고, `hard to`는 `HAR-də`로 약하게 줄이세요. 강조는 `MIXED`, `DIS-trict-WIDE`, `HARD`, `deFEND`에 두면 근거의 한계와 결론이 분명해집니다. `routine`은 /ruːˈtiːn/로 둘째 음절 `TEEN`을 길게, `supervision`은 /ˌsuː.pɚˈVĪZH-ən/으로 `VIZH`를 살려 말하세요.
+`Given the mixed evidence, a district-wide rule is hard to defend.`에서 `Given the`는 `GIV-ən-thə`, `mixed evidence`는 `MIKST-EV-ə-dəns`처럼 붙여 말합니다. `district-wide`는 `DIS-trict-WIDE`로 두 부분을 살리고, `hard to`는 `HAR-də`로 약하게 줄이세요. 강조는 `MIXED`, `DIS-trict-WIDE`, `HARD`, `deFEND`에 두면 근거의 한계와 결론이 분명해집니다. `routine`은 /ruˈtin/로 둘째 음절 `TEEN`을 길게, `supervision`은 /ˌsu.pɚˈVĪZH-ən/으로 `VIZH`를 살려 말하세요.
 
 ## 응용 대화
 

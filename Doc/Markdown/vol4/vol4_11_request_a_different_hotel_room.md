@@ -54,6 +54,11 @@ B의 방은 에어컨이 작동하지 않습니다. B가 프런트 직원 A에�
 - We can move you tomorrow morning.
   - 내일 아침에 방을 바꿔 드릴 수 있어요.
 - Could you let me know when it's ready?
+  - 준비되면 알려 주시겠어요?
+- Could someone bring me a fan tonight?
+  - 오늘 밤에 선풍기를 가져다주실 수 있나요?
+- I'd like a room away from the street.
+  - 길에서 떨어진 방으로 주세요.
   - 준비되면 알려 주실래요?
 
 ## 문장 구조와 바꿔 말하기
@@ -67,49 +72,49 @@ B의 방은 에어컨이 작동하지 않습니다. B가 프런트 직원 A에�
 
 ### front desk
 
-- 발음 (미국식 IPA) · /frʌnt desk/
+- 발음 (미국식 IPA) · /fɹʌnt desk/
 - 뜻 · 호텔 손님을 돕는 프런트
 - 예문 · Front desk. How can I help?
 - 번역 · 프런트입니다. 무엇을 도와드릴까요?
 
 ### air conditioner
 
-- 발음 (미국식 IPA) · /er kənˈdɪʃ.ən.ɚ/
+- 발음 (미국식 IPA) · /eɹ kənˈdɪʃ.ən.ɚ/
 - 뜻 · 방을 시원하게 하는 에어컨
 - 예문 · The air conditioner in my room isn't working.
 - 번역 · 제 방 에어컨이 작동하지 않아요.
 
 ### isn't working
 
-- 발음 (미국식 IPA) · /ˈɪz.ənt ˈwɝː.kɪŋ/
+- 발음 (미국식 IPA) · /ˈɪz.ənt ˈwɝ.kɪŋ/
 - 뜻 · 제대로 작동하지 않는다
 - 예문 · The air conditioner in my room isn't working.
 - 번역 · 제 방 에어컨이 작동하지 않아요.
 
 ### room number
 
-- 발음 (미국식 IPA) · /ruːm ˈnʌm.bɚ/
+- 발음 (미국식 IPA) · /ɹum ˈnʌm.bɚ/
 - 뜻 · 객실의 호수
 - 예문 · What's your room number?
 - 번역 · 방 번호가 어떻게 되세요?
 
 ### move to
 
-- 발음 (미국식 IPA) · /muːv tə/
+- 발음 (미국식 IPA) · /muv tə/
 - 뜻 · 다른 장소로 옮기다
 - 예문 · Could I move to another room?
 - 번역 · 다른 방으로 옮길 수 있나요?
 
 ### same room type
 
-- 발음 (미국식 IPA) · /seɪm ruːm taɪp/
+- 발음 (미국식 IPA) · /seɪm ɹum taɪp/
 - 뜻 · 예약한 방과 같은 종류
 - 예문 · Is it the same room type?
 - 번역 · 같은 종류의 방인가요?
 
 ### key
 
-- 발음 (미국식 IPA) · /kiː/
+- 발음 (미국식 IPA) · /ki/
 - 뜻 · 방을 여는 열쇠나 카드
 - 예문 · Where can I pick up the new key?
 - 번역 · 새 열쇠는 어디에서 받을 수 있나요?
@@ -130,10 +135,45 @@ B의 방은 에어컨이 작동하지 않습니다. B가 프런트 직원 A에�
 
 ### ready
 
-- 발음 (미국식 IPA) · /ˈred.i/
+- 발음 (미국식 IPA) · /ˈɹed.i/
 - 뜻 · 들어갈 수 있게 준비된
 - 예문 · Could you let me know when it's ready?
 - 번역 · 준비되면 알려 주실래요?
+
+### fan
+
+- 발음 (미국식 IPA) · /fæn/
+- 뜻 · 방을 시원하게 하는 선풍기
+- 예문 · Could someone bring me a fan tonight?
+- 번역 · 오늘 밤에 선풍기를 가져다주실 수 있나요?
+
+### away from
+
+- 발음 (미국식 IPA) · /əˈweɪ fɹəm/
+- 뜻 · ~에서 떨어진 곳에
+- 예문 · I'd like a room away from the street.
+- 번역 · 길에서 떨어진 방으로 주세요.
+
+### ten in the morning
+
+- 발음 (미국식 IPA) · /ten ɪn ðə ˈmɔɹ.nɪŋ/
+- 뜻 · 오전 열 시
+- 예문 · By ten in the morning.
+- 번역 · 오전 열 시까지 준비될 거예요.
+
+### fix
+
+- 발음 (미국식 IPA) · /fɪks/
+- 뜻 · 고장 난 것을 고치다
+- 예문 · Could you fix the air conditioner?
+- 번역 · 에어컨을 고쳐 주실래요?
+
+### floor
+
+- 발음 (미국식 IPA) · /flɔɹ/
+- 뜻 · 건물의 층
+- 예문 · We have a room on the fifth floor.
+- 번역 · 오층에 방이 하나 있어요.
 
 ## 발음 포인트
 
@@ -153,6 +193,10 @@ B는 엘리베이터 근처 소음 때문에 방을 바꾸고 싶습니다. 같�
   - 준비되면 알려 주실래요?
 - **A** Of course. We'll call your room.
   - 그럼요. 객실로 전화 드릴게요.
+- **B** What time will the new room be ready?
+  - 새 방은 몇 시에 준비되나요?
+- **A** By ten in the morning.
+  - 오전 열 시까지 준비될 거예요.
 - **B** Thank you. That would help.
   - 감사합니다. 그러면 도움이 되겠어요.
 

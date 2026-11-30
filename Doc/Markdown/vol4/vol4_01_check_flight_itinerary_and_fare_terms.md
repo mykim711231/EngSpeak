@@ -54,6 +54,11 @@ A는 항공사 상담원입니다. B는 예약하기 전에 화면에 나온 여
 - Could you show me the fare terms?
   - 운임 조건을 보여 주실래요?
 - I'll check the itinerary again before I book.
+  - 예약하기 전에 일정표를 다시 확인할게요.
+- Are there any restrictions on this fare?
+  - 이 운임에 제한 조건이 있나요?
+- The ticket is valid for one year.
+  - 이 항공권은 일 년 동안 유효해요.
   - 예약하기 전에 여정을 다시 확인할게요.
 
 ## 문장 구조와 바꿔 말하기
@@ -75,7 +80,7 @@ A는 항공사 상담원입니다. B는 예약하기 전에 화면에 나온 여
 
 ### nonstop flight
 
-- 발음 (미국식 IPA) · /ˈnɑːn.stɑːp flaɪt/
+- 발음 (미국식 IPA) · /ˈnɑn.stɑp flaɪt/
 - 뜻 · 중간 공항에 들르지 않는 항공편
 - 예문 · Is this a nonstop flight?
 - 번역 · 이건 직항편인가요?
@@ -96,45 +101,80 @@ A는 항공사 상담원입니다. B는 예약하기 전에 화면에 나온 여
 
 ### departure time
 
-- 발음 (미국식 IPA) · /dɪˈpɑːr.tʃɚ taɪm/
+- 발음 (미국식 IPA) · /dɪˈpɑɹ.tʃɚ taɪm/
 - 뜻 · 출발 시각
 - 예문 · What's the departure time?
 - 번역 · 출발 시간은 언제인가요?
 
 ### refundable
 
-- 발음 (미국식 IPA) · /rɪˈfʌn.də.bəl/
+- 발음 (미국식 IPA) · /ɹɪˈfʌn.də.bəl/
 - 뜻 · 요금을 돌려받을 수 있는
 - 예문 · Is the fare refundable?
 - 번역 · 이 운임은 환불 가능한가요?
 
 ### change fee
 
-- 발음 (미국식 IPA) · /tʃeɪndʒ fiː/
+- 발음 (미국식 IPA) · /tʃeɪndʒ fi/
 - 뜻 · 항공편을 바꿀 때 드는 수수료
 - 예문 · Is there a change fee?
 - 번역 · 변경 수수료가 있나요?
 
 ### fare difference
 
-- 발음 (미국식 IPA) · /fer ˈdɪf.ɚ.əns/
+- 발음 (미국식 IPA) · /feɹ ˈdɪf.ɚ.əns/
 - 뜻 · 기존 운임과 새 운임 사이의 차액
 - 예문 · You may have to pay the fare difference.
 - 번역 · 운임 차액을 내야 할 수 있어요.
 
 ### fare terms
 
-- 발음 (미국식 IPA) · /fer tɝːmz/
+- 발음 (미국식 IPA) · /feɹ tɝmz/
 - 뜻 · 운임에 적용되는 조건
 - 예문 · Could you show me the fare terms?
 - 번역 · 운임 조건을 보여 주실래요?
 
 ### itinerary
 
-- 발음 (미국식 IPA) · /aɪˈtɪn.ə.rer.i/
+- 발음 (미국식 IPA) · /aɪˈtɪn.ə.ɹeɹ.i/
 - 뜻 · 출발·도착·경유가 적힌 여정
 - 예문 · I'll check the itinerary again before I book.
 - 번역 · 예약하기 전에 여정을 다시 확인할게요.
+
+### restrictions
+
+- 발음 (미국식 IPA) · /ɹɪˈstɹɪk.ʃənz/
+- 뜻 · 운임에 붙는 제한 조건
+- 예문 · Are there any restrictions on this fare?
+- 번역 · 이 운임에 제한 조건이 있나요?
+
+### valid
+
+- 발음 (미국식 IPA) · /ˈvæl.ɪd/
+- 뜻 · 정해진 기간 동안 쓸 수 있는
+- 예문 · The ticket is valid for one year.
+- 번역 · 이 항공권은 일 년 동안 유효해요.
+
+### checked bag
+
+- 발음 (미국식 IPA) · /tʃekt bæɡ/
+- 뜻 · 항공사에 부치는 위탁수하물
+- 예문 · Does the ticket include a checked bag?
+- 번역 · 항공권에 위탁수하물이 포함되나요?
+
+### email
+
+- 발음 (미국식 IPA) · /ˈi.meɪl/
+- 뜻 · 전자 우편
+- 예문 · I've sent the terms to your email.
+- 번역 · 운임 조건을 이메일로 보냈어요.
+
+### include
+
+- 발음 (미국식 IPA) · /ɪnˈklu.d/
+- 뜻 · 가격이나 구성에 포함하다
+- 예문 · One bag is included on this fare.
+- 번역 · 이 운임에는 가방 한 개가 포함돼요.
 
 ## 발음 포인트
 
@@ -156,6 +196,10 @@ B는 일정이 바뀔 수 있어 운임 조건을 상담원에게 확인합니�
   - 운임 조건에 따라 달라요. 조건을 보내 드릴 수 있어요.
 - **B** Please do. I'll check the itinerary again before I book.
   - 부탁드립니다. 예약하기 전에 여정을 다시 확인할게요.
+- **A** I've sent the terms to your email.
+  - 운임 조건을 이메일로 보냈어요.
+- **B** Got it. Thanks for your help.
+  - 알겠습니다. 도와주셔서 감사합니다.
 
 `change fee`와 `fare difference`는 다른 비용입니다. 둘 다 적용되는지 물어보고 실제 조건은 여행 날짜와 선택 운임에 맞춰 확인하세요.
 

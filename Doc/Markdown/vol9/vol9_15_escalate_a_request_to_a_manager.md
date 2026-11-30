@@ -57,6 +57,8 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
   - 다음 주 화요일까지 결정을 받으실 수 있습니다.
 - Please send me the introduction today.
   - 오늘 소개 메일을 보내 주세요.
+- He'll call you by Thursday.
+  - 목요일까지 전화드리게 하겠습니다.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -71,35 +73,35 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 
 ### authority
 
-- 발음 (미국식 IPA) · /əˈθɔːr.ə.t̬i/
+- 발음 (미국식 IPA) · /əˈθɔɹ.ə.t̬i/
 - 뜻 · 결정하거나 승인할 수 있는 권한
 - 예문 · Fifteen percent is above my authority.
 - 번역 · 15퍼센트는 제 권한을 넘습니다.
 
 ### credit
 
-- 발음 (미국식 IPA) · /ˈkred.ɪt/
+- 발음 (미국식 IPA) · /ˈkɹed.ɪt/
 - 뜻 · 청구 금액에서 깎아 주는 금액
 - 예문 · I want to be direct about the credit request.
 - 번역 · 크레딧 요청에 대해 솔직하게 말씀드리고 싶습니다.
 
 ### on-site
 
-- 발음 (미국식 IPA) · /ˌɑːn ˈsaɪt/
+- 발음 (미국식 IPA) · /ˌɑn ˈsaɪt/
 - 뜻 · 고객 사업장에 직접 상주하는
 - 예문 · A dedicated on-site person isn't something I can commit to.
 - 번역 · 전담 상주 인력은 제가 약속할 수 있는 사항이 아닙니다.
 
 ### director
 
-- 발음 (미국식 IPA) · /dəˈrek.tɚ/
+- 발음 (미국식 IPA) · /dəˈɹek.tɚ/
 - 뜻 · 한 부문을 총괄하는 책임자
 - 예문 · Jordan Reyes is our director of client services.
 - 번역 · 조던 레예스는 저희 고객 서비스 디렉터입니다.
 
 ### brief
 
-- 발음 (미국식 IPA) · /briːf/
+- 발음 (미국식 IPA) · /bɹif/
 - 뜻 · 결정에 필요한 내용을 짧게 정리해 전달하다
 - 예문 · I'll brief Jordan today.
 - 번역 · 오늘 조던에게 요약해 전달하겠습니다.
@@ -113,7 +115,7 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 
 ### introduction
 
-- 발음 (미국식 IPA) · /ˌɪn.trəˈdʌk.ʃən/
+- 발음 (미국식 IPA) · /ˌɪn.tɹəˈdʌk.ʃən/
 - 뜻 · 두 사람을 서로 알게 해 주는 소개
 - 예문 · Please send me the introduction today.
 - 번역 · 오늘 소개 메일을 보내 주세요.
@@ -134,7 +136,7 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 
 ### rebuild trust
 
-- 발음 (미국식 IPA) · /riːˈbɪld trʌst/
+- 발음 (미국식 IPA) · /ɹiˈbɪld tɹʌst/
 - 뜻 · 잃은 신뢰를 다시 쌓다
 - 예문 · The on-site person would rebuild trust with the stores.
 - 번역 · 상주 인력은 매장과의 신뢰를 다시 쌓는 데 필요합니다.
@@ -159,6 +161,20 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 - 뜻 · 검토 끝에 내리는 확정
 - 예문 · You'll get a decision by next Tuesday.
 - 번역 · 다음 주 화요일까지 결정을 받으실 수 있습니다.
+
+### invoice
+
+- 발음 (미국식 IPA) · /ˈɪn.vɔɪs/
+- 뜻 · 물품이나 서비스 대금을 청구하는 문서
+- 예문 · It will appear as a credit on the May invoice.
+- 번역 · 5월 청구서에 크레딧으로 반영됩니다.
+
+### apply
+
+- 발음 (미국식 IPA) · /əˈplaɪ/
+- 뜻 · 금액이나 혜택을 실제로 적용하다
+- 예문 · The five percent will be applied to the current invoice.
+- 번역 · 5퍼센트는 현재 청구서에 적용됩니다.
 
 ## 발음 포인트
 

@@ -73,14 +73,14 @@ A는 엔지니어 Ryan이고 B는 기획자 Jisoo입니다. Ryan이 두 시스�
 
 ### record
 
-- 발음 (미국식 IPA) · /ˈrek.ɚd/
+- 발음 (미국식 IPA) · /ˈɹek.ɚd/
 - 뜻 · 업무나 거래를 남겨 둔 기록
 - 예문 · Our records are kept in two systems.
 - 번역 · 저희 기록은 두 시스템에 나뉘어 보관됩니다.
 
 ### store
 
-- 발음 (미국식 IPA) · /stɔːr/
+- 발음 (미국식 IPA) · /stɔɹ/
 - 뜻 · 데이터를 일정한 곳에 보관하다
 - 예문 · The same data is stored in two places.
 - 번역 · 같은 데이터가 두 곳에 저장됩니다.
@@ -101,7 +101,7 @@ A는 엔지니어 Ryan이고 B는 기획자 Jisoo입니다. Ryan이 두 시스�
 
 ### copy
 
-- 발음 (미국식 IPA) · /ˈkɑː.pi/
+- 발음 (미국식 IPA) · /ˈkɑ.pi/
 - 뜻 · 원본을 그대로 옮겨 만든 사본
 - 예문 · The billing copy is updated overnight.
 - 번역 · 청구 사본은 밤에 업데이트됩니다.
@@ -129,7 +129,7 @@ A는 엔지니어 Ryan이고 B는 기획자 Jisoo입니다. Ryan이 두 시스�
 
 ### summarize
 
-- 발음 (미국식 IPA) · /ˈsʌm.ə.raɪz/
+- 발음 (미국식 IPA) · /ˈsʌm.ə.ɹaɪz/
 - 뜻 · 핵심만 간추려 말하다
 - 예문 · You've summarized it well.
 - 번역 · 잘 정리해 주셨네요.
@@ -164,10 +164,17 @@ A는 엔지니어 Ryan이고 B는 기획자 Jisoo입니다. Ryan이 두 시스�
 
 ### approve
 
-- 발음 (미국식 IPA) · /əˈpruːv/
+- 발음 (미국식 IPA) · /əˈpɹuv/
 - 뜻 · 공식적으로 허락하다
 - 예문 · Any new cost needs to be approved before we commit.
 - 번역 · 새 비용은 확정하기 전에 승인을 받아야 합니다.
+
+### jargon
+
+- 발음 (미국식 IPA) · /ˈdʒɑɹ.ɡən/
+- 뜻 · 그 분야 사람만 아는 전문 용어
+- 예문 · Try to avoid jargon in the summary.
+- 번역 · 요약에서는 전문 용어를 피하세요.
 
 ## 발음 포인트
 

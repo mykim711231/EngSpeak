@@ -73,21 +73,21 @@ A는 Dana, B는 Ravi입니다. 회사에서 주 4일 근무 시범 도입을 두
 
 ### rebut
 
-- 발음 (미국식 IPA) · /rɪˈbʌt/
+- 발음 (미국식 IPA) · /ɹɪˈbʌt/
 - 뜻 · 상대 주장에 근거를 들어 반박하다
 - 예문 · I want to rebut the argument, not the person.
 - 번역 · 사람이 아니라 주장을 반박하고 싶습니다.
 
 ### restate
 
-- 발음 (미국식 IPA) · /ˌriːˈsteɪt/
+- 발음 (미국식 IPA) · /ˌɹiˈsteɪt/
 - 뜻 · 상대 주장을 다른 말로 다시 정리하다
 - 예문 · Let me restate your point.
 - 번역 · 말씀하신 요점을 다시 정리하겠습니다.
 
 ### transfer
 
-- 발음 (미국식 IPA) · /trænsˈfɝː/
+- 발음 (미국식 IPA) · /tɹænsˈfɝ/
 - 뜻 · 한 상황의 결과가 다른 상황에도 적용되다
 - 예문 · The results may not transfer to our work.
 - 번역 · 결과가 우리 업무에 그대로 적용되지 않을 수 있습니다.
@@ -101,21 +101,21 @@ A는 Dana, B는 Ravi입니다. 회사에서 주 4일 근무 시범 도입을 두
 
 ### project-based
 
-- 발음 (미국식 IPA) · /ˈprɑː.dʒekt ˌbeɪst/
+- 발음 (미국식 IPA) · /ˈpɹɑ.dʒekt ˌbeɪst/
 - 뜻 · 정해진 과제 단위로 일이 진행되는
 - 예문 · Our work is project-based.
 - 번역 · 우리 업무는 프로젝트 기반입니다.
 
 ### grant
 
-- 발음 (미국식 IPA) · /ɡrænt/
+- 발음 (미국식 IPA) · /ɡɹænt/
 - 뜻 · 상대 주장의 일부를 맞다고 인정하다
 - 예문 · Even granting that, the question remains.
 - 번역 · 그 점을 인정하더라도 질문은 남습니다.
 
 ### resolve
 
-- 발음 (미국식 IPA) · /rɪˈzɑːlv/
+- 발음 (미국식 IPA) · /ɹɪˈzɑlv/
 - 뜻 · 의문이나 논쟁을 해결하다
 - 예문 · The evidence doesn't resolve the question.
 - 번역 · 근거가 그 질문을 해결하지는 못합니다.
@@ -129,21 +129,21 @@ A는 Dana, B는 Ravi입니다. 회사에서 주 4일 근무 시범 도입을 두
 
 ### metric
 
-- 발음 (미국식 IPA) · /ˈme.trɪk/
+- 발음 (미국식 IPA) · /ˈmet.ɹɪk/
 - 뜻 · 성과를 재는 기준이나 지표
 - 예문 · The same metric may not apply.
 - 번역 · 같은 지표가 맞지 않을 수 있습니다.
 
 ### trial
 
-- 발음 (미국식 IPA) · /ˈtraɪ.əl/
+- 발음 (미국식 IPA) · /ˈtɹaɪ.əl/
 - 뜻 · 효과를 확인하려고 제한적으로 해 보는 시도
 - 예문 · A small trial would tell us something useful.
 - 번역 · 작은 시범이 유용한 것을 알려 줄 것입니다.
 
 ### fair
 
-- 발음 (미국식 IPA) · /fer/
+- 발음 (미국식 IPA) · /feɹ/
 - 뜻 · 한쪽으로 치우치지 않은, 공정한
 - 예문 · That's a fair question.
 - 번역 · 타당한 질문입니다.
@@ -157,14 +157,14 @@ A는 Dana, B는 Ravi입니다. 회사에서 주 4일 근무 시범 도입을 두
 
 ### counterargument
 
-- 발음 (미국식 IPA) · /ˈkaʊn.t̬ɚˌɑːr.ɡjə.mənt/
+- 발음 (미국식 IPA) · /ˈkaʊn.t̬ɚˌɑɹ.ɡjə.mənt/
 - 뜻 · 상대 주장에 맞서는 반론
 - 예문 · I want to hear the counterargument first.
 - 번역 · 먼저 반론을 듣고 싶습니다.
 
 ### misrepresent
 
-- 발음 (미국식 IPA) · /ˌmɪs.rep.rɪˈzent/
+- 발음 (미국식 IPA) · /ˌmɪs.ɹep.ɹɪˈzent/
 - 뜻 · 상대 주장을 실제와 다르게 표현하다
 - 예문 · I don't want to misrepresent your position.
 - 번역 · 말씀하신 입장을 왜곡하고 싶지 않습니다.

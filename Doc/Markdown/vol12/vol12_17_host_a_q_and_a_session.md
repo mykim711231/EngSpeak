@@ -87,21 +87,21 @@ A는 사회자, B는 패널 Dr. Chen입니다. 채용 자동화에 관한 세션
 
 ### floor
 
-- 발음 (미국식 IPA) · /flɔːr/
+- 발음 (미국식 IPA) · /flɔɹ/
 - 뜻 · 질문을 할 수 있는 현장 청중
 - 예문 · I'll take two questions from the floor.
 - 번역 · 현장에서 두 개의 질문을 받겠습니다.
 
 ### restate
 
-- 발음 (미국식 IPA) · /ˌriːˈsteɪt/
+- 발음 (미국식 IPA) · /ˌɹiˈsteɪt/
 - 뜻 · 질문이나 주장을 다른 말로 다시 말하다
 - 예문 · Let me restate the question.
 - 번역 · 질문을 다시 말해 보겠습니다.
 
 ### direct
 
-- 발음 (미국식 IPA) · /dəˈrekt/
+- 발음 (미국식 IPA) · /dəˈɹekt/
 - 뜻 · 질문을 특정 사람에게 향하게 하다
 - 예문 · I'll direct that question to Dr. Chen.
 - 번역 · 그 질문을 Chen 박사님께 넘기겠습니다.
@@ -115,14 +115,14 @@ A는 사회자, B는 패널 Dr. Chen입니다. 채용 자동화에 관한 세션
 
 ### screening
 
-- 발음 (미국식 IPA) · /ˈskriː.nɪŋ/
+- 발음 (미국식 IPA) · /ˈskɹi.nɪŋ/
 - 뜻 · 지원자나 자료를 걸러 내는 선별
 - 예문 · The screening model ranks applicants.
 - 번역 · 선별 모델이 지원자의 순위를 정합니다.
 
 ### audit
 
-- 발음 (미국식 IPA) · /ˈɔː.dɪt/
+- 발음 (미국식 IPA) · /ˈɔ.dɪt/
 - 뜻 · 시스템이나 기록을 독립적으로 점검하는 일
 - 예문 · Who audits the model after launch?
 - 번역 · 출시 후 누가 모델을 감사하나요?
@@ -136,24 +136,45 @@ A는 사회자, B는 패널 Dr. Chen입니다. 채용 자동화에 관한 세션
 
 ### follow up
 
-- 발음 (미국식 IPA) · /ˌfɑː.loʊ ˈʌp/
+- 발음 (미국식 IPA) · /ˌfɑ.loʊ ˈʌp/
 - 뜻 · 나중에 추가로 답하거나 확인하다
 - 예문 · We'll follow up in writing.
 - 번역 · 서면으로 후속 답변하겠습니다.
 
 ### online audience
 
-- 발음 (미국식 IPA) · /ˌɑːn.laɪn ˈɔː.di.əns/
+- 발음 (미국식 IPA) · /ˌɑn.laɪn ˈɔ.di.əns/
 - 뜻 · 온라인으로 참여하는 청중
 - 예문 · Let's take one question from the online audience.
 - 번역 · 온라인 청중에게서 한 질문을 받겠습니다.
 
 ### wrap up
 
-- 발음 (미국식 IPA) · /ˌræp ˈʌp/
+- 발음 (미국식 IPA) · /ˌɹæp ˈʌp/
 - 뜻 · 행사나 대화를 마무리하다
 - 예문 · Let's wrap up there.
 - 번역 · 여기서 마무리하겠습니다.
+
+### pointed
+
+- 발음 (미국식 IPA) · /ˈpɔɪn.tɪd/
+- 뜻 · 날카롭고 직접적인
+- 예문 · This next one is pointed.
+- 번역 · 다음 질문은 날카롭습니다.
+
+### out of time
+
+- 발음 (미국식 IPA) · /ˌaʊt əv ˈtaɪm/
+- 뜻 · 정해진 시간이 다 된
+- 예문 · We're almost out of time.
+- 번역 · 시간이 거의 다 됐습니다.
+
+### moderator
+
+- 발음 (미국식 IPA) · /ˈmɑd.ə.ɹeɪ.t̬ɚ/
+- 뜻 · 토론이나 질의응답을 진행하는 사회자
+- 예문 · The moderator kept the panel on topic.
+- 번역 · 사회자가 패널이 주제에서 벗어나지 않게 했습니다.
 
 ## 발음 포인트
 

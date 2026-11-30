@@ -23,6 +23,10 @@ A가 같은 모양이라서 B의 공책을 자기 것인 줄 알고 가져갔습
   - 여기요. 다음부터는 이름을 확인할게요.
 - **B** Thanks for bringing it back.
   - 돌려줘서 고마워요.
+- **A** I'm really sorry about that.
+  - 정말 죄송해요.
+- **B** No worries. It happens.
+  - 괜찮아요. 그럴 수 있죠.
 
 ## 핵심 문장
 
@@ -51,6 +55,10 @@ A가 같은 모양이라서 B의 공책을 자기 것인 줄 알고 가져갔습
   - 화난 것처럼 들리게 하려던 건 아니에요.
 - Thanks for clearing that up.
   - 오해를 풀어 줘서 고마워요.
+- I'm sorry about the mix-up.
+  - 착오가 있어서 미안해요.
+- No harm done.
+  - 별일 아니에요, 괜찮아요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -84,7 +92,7 @@ A가 같은 모양이라서 B의 공책을 자기 것인 줄 알고 가져갔습
 
 ### thought
 
-- 발음 (미국식 IPA) · /θɑːt/
+- 발음 (미국식 IPA) · /θɑt/
 - 뜻 · `think`의 과거형. 그때 그렇게 생각했다
 - 예문 · I thought it was mine.
 - 번역 · 제 것인 줄 알았어요.
@@ -112,7 +120,7 @@ A가 같은 모양이라서 B의 공책을 자기 것인 줄 알고 가져갔습
 
 ### bringing it back
 
-- 발음 (미국식 IPA) · /ˈbrɪŋ.ɪŋ ɪt bæk/
+- 발음 (미국식 IPA) · /ˈbɹɪŋ.ɪŋ ɪt bæk/
 - 뜻 · 원래 사람이나 장소로 다시 가져다주는 것
 - 예문 · Thanks for bringing it back.
 - 번역 · 돌려줘서 고마워요.
@@ -133,10 +141,38 @@ A가 같은 모양이라서 B의 공책을 자기 것인 줄 알고 가져갔습
 
 ### clearing that up
 
-- 발음 (미국식 IPA) · /ˈklɪr.ɪŋ ðæt ʌp/
+- 발음 (미국식 IPA) · /ˈklɪɹ.ɪŋ ðæt ʌp/
 - 뜻 · 오해한 내용을 설명해 분명하게 하는 것
 - 예문 · Thanks for clearing that up.
 - 번역 · 오해를 풀어 줘서 고마워요.
+
+### apologize
+
+- 발음 (미국식 IPA) · /əˈpɑl.ə.dʒaɪz/
+- 뜻 · 사과하다
+- 예문 · I want to apologize for yesterday.
+- 번역 · 어제 일 사과하고 싶어요.
+
+### confusion
+
+- 발음 (미국식 IPA) · /kənˈfju.ʒən/
+- 뜻 · 혼란, 혼동
+- 예문 · There was some confusion about the time.
+- 번역 · 시간에 대해 약간 혼동이 있었어요.
+
+### misunderstanding
+
+- 발음 (미국식 IPA) · /ˌmɪs.ʌn.dɚˈstæn.dɪŋ/
+- 뜻 · 오해
+- 예문 · It was just a misunderstanding.
+- 번역 · 그냥 오해였어요.
+
+### accident
+
+- 발음 (미국식 IPA) · /ˈæk.sə.dənt/
+- 뜻 · 사고, 우연
+- 예문 · I broke it by accident.
+- 번역 · 실수로 그걸 깨뜨렸어요.
 
 ## 발음 포인트
 
@@ -160,6 +196,8 @@ B의 채팅 메시지를 보고 A는 B가 화났다고 생각했습니다. B는 
   - 좋아요. 헷갈리게 해서 미안해요.
 - **A** No worries. Thanks for clearing that up.
   - 괜찮아요. 오해를 풀어 줘서 고마워요.
+- **B** Sure. Talk to you tomorrow.
+  - 그래요. 내일 얘기해요.
 
 사과한 뒤에는 `I thought …`로 내가 왜 그렇게 행동했는지 짧게 설명합니다. 글에서 뜻이 다르게 전해졌다면 `I meant …` 뒤에 실제 뜻을 말합니다.
 

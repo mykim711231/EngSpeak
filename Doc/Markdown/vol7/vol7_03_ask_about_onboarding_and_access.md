@@ -73,14 +73,14 @@ A는 입사 담당자 Emma이고 B는 새로 입사한 Jisoo입니다. Jisoo가 
 
 ### aboard
 
-- 발음 (미국식 IPA) · /əˈbɔːrd/
+- 발음 (미국식 IPA) · /əˈbɔɹd/
 - 뜻 · 배나 비행기, 또는 새 직장에 합류한 상태를 가리키는 말
 - 예문 · Welcome aboard.
 - 번역 · 입사를 환영해요.
 
 ### onboarding steps
 
-- 발음 (미국식 IPA) · /ˈɑːn.bɔːr.dɪŋ steps/
+- 발음 (미국식 IPA) · /ˈɑn.bɔɹ.dɪŋ steps/
 - 뜻 · 새 직원이 적응하기 위해 차례로 밟는 절차
 - 예문 · Could you tell me what the onboarding steps are?
 - 번역 · 온보딩 절차가 어떻게 되는지 알려 주시겠어요?
@@ -101,7 +101,7 @@ A는 입사 담당자 Emma이고 B는 새로 입사한 Jisoo입니다. Jisoo가 
 
 ### security training
 
-- 발음 (미국식 IPA) · /sɪˈkjʊr.ə.t̬i ˈtreɪ.nɪŋ/
+- 발음 (미국식 IPA) · /sɪˈkjʊɹ.ə.t̬i ˈtɹeɪ.nɪŋ/
 - 뜻 · 회사 보안 규칙을 익히는 필수 교육
 - 예문 · You complete the security training this week.
 - 번역 · 이번 주에 보안 교육을 이수합니다.
@@ -115,21 +115,21 @@ A는 입사 담당자 Emma이고 B는 새로 입사한 Jisoo입니다. Jisoo가 
 
 ### grant
 
-- 발음 (미국식 IPA) · /ɡrænt/
+- 발음 (미국식 IPA) · /ɡɹænt/
 - 뜻 · 권한이나 요청을 공식적으로 허락하다
 - 예문 · IT usually grants access within a day.
 - 번역 · IT팀은 보통 하루 안에 권한을 부여해요.
 
 ### login
 
-- 발음 (미국식 IPA) · /ˈlɑːɡ.ɪn/
+- 발음 (미국식 IPA) · /ˈlɑɡ.ɪn/
 - 뜻 · 시스템에 들어가기 위해 아이디와 비밀번호를 입력하는 일
 - 예문 · My login isn't working.
 - 번역 · 제 로그인이 안 돼요.
 
 ### IT help desk
 
-- 발음 (미국식 IPA) · /ˌaɪˈtiː ˈhelp desk/
+- 발음 (미국식 IPA) · /ˌaɪˈti ˈhelp desk/
 - 뜻 · 회사 내 IT 문제를 접수하고 처리하는 창구
 - 예문 · Submit a ticket to the IT help desk.
 - 번역 · IT 헬프 데스크에 문의를 등록하세요.
@@ -143,7 +143,7 @@ A는 입사 담당자 Emma이고 B는 새로 입사한 Jisoo입니다. Jisoo가 
 
 ### respond
 
-- 발음 (미국식 IPA) · /rɪˈspɑːnd/
+- 발음 (미국식 IPA) · /ɹɪˈspɑnd/
 - 뜻 · 문의나 요청에 답하다
 - 예문 · They respond pretty fast.
 - 번역 · 꽤 빨리 답해 줘요.
@@ -157,10 +157,24 @@ A는 입사 담당자 Emma이고 B는 새로 입사한 Jisoo입니다. Jisoo가 
 
 ### complete
 
-- 발음 (미국식 IPA) · /kəmˈpliːt/
+- 발음 (미국식 IPA) · /kəmˈplit/
 - 뜻 · 교육이나 절차를 끝까지 마치다
 - 예문 · You complete the security training first.
 - 번역 · 보안 교육을 먼저 이수합니다.
+
+### credentials
+
+- 발음 (미국식 IPA) · /kɹɪˈden.ʃəlz/
+- 뜻 · 시스템에 로그인할 때 쓰는 아이디와 비밀번호
+- 예문 · Enter your credentials to sign in.
+- 번역 · 로그인하려면 아이디와 비밀번호를 입력하세요.
+
+### two-factor authentication
+
+- 발음 (미국식 IPA) · /ˌtu ˈfæk.tɚ ɔˌθen.tɪˈkeɪ.ʃən/
+- 뜻 · 비밀번호와 인증 코드를 함께 확인하는 2단계 인증
+- 예문 · Two-factor authentication is required for remote access.
+- 번역 · 원격 접속에는 2단계 인증이 필요해요.
 
 ## 발음 포인트
 

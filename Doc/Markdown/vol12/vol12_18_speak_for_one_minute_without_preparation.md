@@ -73,7 +73,7 @@ A는 팀 회의 진행자, B는 팀원입니다. 다음 세션 전 5분이 남�
 
 ### impromptu
 
-- 발음 (미국식 IPA) · /ɪmˈprɑːmp.tuː/
+- 발음 (미국식 IPA) · /ɪmˈpɹɑmp.tu/
 - 뜻 · 준비 없이 즉석에서 하는
 - 예문 · It was an impromptu one-minute talk.
 - 번역 · 준비 없는 1분 발언이었습니다.
@@ -122,7 +122,7 @@ A는 팀 회의 진행자, B는 팀원입니다. 다음 세션 전 5분이 남�
 
 ### pause
 
-- 발음 (미국식 IPA) · /pɔːz/
+- 발음 (미국식 IPA) · /pɔz/
 - 뜻 · 말을 잠깐 멈추는 것
 - 예문 · A short pause is better than a filler.
 - 번역 · 짧은 멈춤이 군더더기보다 낫습니다.
@@ -136,14 +136,14 @@ A는 팀 회의 진행자, B는 팀원입니다. 다음 세션 전 5분이 남�
 
 ### concrete
 
-- 발음 (미국식 IPA) · /ˈkɑːn.kriːt/
+- 발음 (미국식 IPA) · /ˈkɑn.kɹit/
 - 뜻 · 구체적이고 분명한
 - 예문 · Give one concrete example.
 - 번역 · 구체적인 사례 하나를 드세요.
 
 ### ramble
 
-- 발음 (미국식 IPA) · /ˈræm.bəl/
+- 발음 (미국식 IPA) · /ˈɹæm.bəl/
 - 뜻 · 요점 없이 길게 말하다
 - 예문 · Don't ramble past the one-minute mark.
 - 번역 · 1분을 넘겨 두서없이 말하지 마세요.
@@ -154,6 +154,27 @@ A는 팀 회의 진행자, B는 팀원입니다. 다음 세션 전 5분이 남�
 - 뜻 · 발언을 마무리하다
 - 예문 · Close with a clear ask.
 - 번역 · 명확한 요청으로 마무리하세요.
+
+### off the cuff
+
+- 발음 (미국식 IPA) · /ˌɔf ðə ˈkʌf/
+- 뜻 · 준비 없이 즉석에서
+- 예문 · I gave an off-the-cuff answer.
+- 번역 · 즉석에서 답했습니다.
+
+### buy time
+
+- 발음 (미국식 IPA) · /ˌbaɪ ˈtaɪm/
+- 뜻 · 생각할 여유를 얻기 위해 시간을 벌다
+- 예문 · A short pause buys time without filler.
+- 번역 · 짧은 멈춤은 군더더기 없이 시간을 법니다.
+
+### keep it brief
+
+- 발음 (미국식 IPA) · /ˌkip ɪt ˈbɹif/
+- 뜻 · 짧고 간단하게 말하다
+- 예문 · Keep it brief and end with the ask.
+- 번역 · 짧게 말하고 요청으로 끝내세요.
 
 ## 발음 포인트
 

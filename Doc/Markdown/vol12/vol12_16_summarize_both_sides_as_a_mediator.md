@@ -73,21 +73,21 @@ A는 Nadia(중재자), B는 Sam(제품 책임자)입니다. 제품팀은 주간 
 
 ### mediate
 
-- 발음 (미국식 IPA) · /ˈmiː.di.eɪt/
+- 발음 (미국식 IPA) · /ˈmi.di.eɪt/
 - 뜻 · 양측 사이에서 합의를 이끌다
 - 예문 · She was asked to mediate the dispute.
 - 번역 · 그녀에게 분쟁 중재를 요청했습니다.
 
 ### mediator
 
-- 발음 (미국식 IPA) · /ˈmiː.di.eɪ.t̬ɚ/
+- 발음 (미국식 IPA) · /ˈmi.di.eɪ.t̬ɚ/
 - 뜻 · 갈등 당사자가 아닌 중재자
 - 예문 · A mediator doesn't pick a winner.
 - 번역 · 중재자는 승자를 고르지 않습니다.
 
 ### interest
 
-- 발음 (미국식 IPA) · /ˈɪn.trəst/
+- 발음 (미국식 IPA) · /ˈɪn.tɹəst/
 - 뜻 · 표면적 요구 아래의 실제 필요
 - 예문 · Their interest is fewer surprise escalations.
 - 번역 · 그들의 이해관계는 갑작스러운 에스컬레이션을 줄이는 것입니다.
@@ -101,7 +101,7 @@ A는 Nadia(중재자), B는 Sam(제품 책임자)입니다. 제품팀은 주간 
 
 ### common ground
 
-- 발음 (미국식 IPA) · /ˈkɑː.mən ɡraʊnd/
+- 발음 (미국식 IPA) · /ˈkɑ.mən ɡɹaʊnd/
 - 뜻 · 양측이 함께 받아들일 수 있는 부분
 - 예문 · That sounds like common ground.
 - 번역 · 공통점이 있는 것 같습니다.
@@ -129,7 +129,7 @@ A는 Nadia(중재자), B는 Sam(제품 책임자)입니다. 제품팀은 주간 
 
 ### trial
 
-- 발음 (미국식 IPA) · /ˈtraɪ.əl/
+- 발음 (미국식 IPA) · /ˈtɹaɪ.əl/
 - 뜻 · 정식 결정 전에 해 보는 시범 운영
 - 예문 · I'd propose a two-week trial.
 - 번역 · 2주 시범 운영을 제안하고 싶습니다.
@@ -143,10 +143,38 @@ A는 Nadia(중재자), B는 Sam(제품 책임자)입니다. 제품팀은 주간 
 
 ### process
 
-- 발음 (미국식 IPA) · /ˈprɑː.ses/
+- 발음 (미국식 IPA) · /ˈpɹɑ.ses/
 - 뜻 · 합의에 이르기 위한 절차
 - 예문 · Could we agree on a process first?
 - 번역 · 먼저 절차부터 합의할 수 있을까요?
+
+### dispute
+
+- 발음 (미국식 IPA) · /ˈdɪs.pjut/
+- 뜻 · 양측이 벌이는 분쟁
+- 예문 · The dispute was about release timing.
+- 번역 · 분쟁은 배포 시점에 관한 것이었습니다.
+
+### facilitate
+
+- 발음 (미국식 IPA) · /fəˈsɪl.ə.teɪt/
+- 뜻 · 대화나 합의가 이뤄지도록 돕다
+- 예문 · A mediator facilitates the conversation.
+- 번역 · 중재자는 대화가 이뤄지도록 돕습니다.
+
+### win-win
+
+- 발음 (미국식 IPA) · /ˌwɪn ˈwɪn/
+- 뜻 · 양쪽 모두 이득인
+- 예문 · A fixed window is closer to a win-win.
+- 번역 · 고정된 배포 시간대가 양쪽 모두에게 이득인 쪽에 가깝습니다.
+
+### concede
+
+- 발음 (미국식 IPA) · /kənˈsid/
+- 뜻 · 자기 요구의 일부를 물러서 받아들이다
+- 예문 · Each side has to concede something.
+- 번역 · 양측이 각각 무언가를 양보해야 합니다.
 
 ## 발음 포인트
 

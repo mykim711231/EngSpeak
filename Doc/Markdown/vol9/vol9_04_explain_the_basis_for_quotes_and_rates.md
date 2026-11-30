@@ -57,6 +57,8 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 재무 책임자 
   - 그 부분의 실수는 나중에 고치는 비용이 큽니다.
 - I can send a version that separates the buffer from the base cost.
   - 버퍼와 기본 원가를 분리한 버전을 보내 드릴 수 있습니다.
+- Please send it by Monday, and we'll review it with our CFO.
+  - 월요일까지 보내 주시면 CFO와 검토하겠습니다.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -85,21 +87,21 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 재무 책임자 
 
 ### based on
 
-- 발음 (미국식 IPA) · /ˈbeɪst ɑːn/
+- 발음 (미국식 IPA) · /ˈbeɪst ɑn/
 - 뜻 · 무엇을 근거로
 - 예문 · The estimate is based on the discovery notes.
 - 번역 · 견적은 요구 파악 기록을 근거로 합니다.
 
 ### blended rate
 
-- 발음 (미국식 IPA) · /ˈblen.dɪd reɪt/
+- 발음 (미국식 IPA) · /ˈblen.dɪd ɹeɪt/
 - 뜻 · 여러 역할의 단가를 섞어 만든 평균 단가
 - 예문 · And the blended rate?
 - 번역 · 통합 단가는 얼마인가요?
 
 ### senior
 
-- 발음 (미국식 IPA) · /ˈsiː.njɚ/
+- 발음 (미국식 IPA) · /ˈsi.njɚ/
 - 뜻 · 경력이 많고 책임이 큰 직급의
 - 예문 · Senior time bills at $210 an hour.
 - 번역 · 시니어 시간은 시간당 210달러입니다.
@@ -113,28 +115,28 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 재무 책임자 
 
 ### architecture
 
-- 발음 (미국식 IPA) · /ˈɑːr.kə.tek.tʃɚ/
+- 발음 (미국식 IPA) · /ˈɑɹ.kə.tek.tʃɚ/
 - 뜻 · 시스템 전체의 구조 설계
 - 예문 · Senior time goes to architecture and the payment integration.
 - 번역 · 시니어 시간은 아키텍처와 결제 연동에 투입됩니다.
 
 ### integration
 
-- 발음 (미국식 IPA) · /ˌɪn.t̬əˈɡreɪ.ʃən/
+- 발음 (미국식 IPA) · /ˌɪn.t̬əˈɡɹeɪ.ʃən/
 - 뜻 · 두 시스템을 연결하는 작업
 - 예문 · Given the payment integration, we added a risk buffer.
 - 번역 · 결제 연동을 고려해 위험 버퍼를 더했습니다.
 
 ### base cost
 
-- 발음 (미국식 IPA) · /ˈbeɪs kɑːst/
+- 발음 (미국식 IPA) · /ˈbeɪs kɑst/
 - 뜻 · 위험이나 추가 항목을 더하기 전의 기본 원가
 - 예문 · I can separate the buffer from the base cost.
 - 번역 · 버퍼와 기본 원가를 분리할 수 있습니다.
 
 ### risk buffer
 
-- 발음 (미국식 IPA) · /ˈrɪsk ˌbʌf.ɚ/
+- 발음 (미국식 IPA) · /ˈɹɪsk ˌbʌf.ɚ/
 - 뜻 · 예상치 못한 위험에 대비해 더해 두는 여유
 - 예문 · We added a ten percent risk buffer.
 - 번역 · 10퍼센트 위험 버퍼를 더했습니다.
@@ -148,17 +150,31 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 재무 책임자 
 
 ### come to
 
-- 발음 (미국식 IPA) · /ˈkʌm tuː/
+- 발음 (미국식 IPA) · /ˈkʌm tu/
 - 뜻 · 계산 결과가 ~이 되다
 - 예문 · At 520 hours, the base comes to $85,800.
 - 번역 · 520시간이면 기본 금액이 85,800달러입니다.
 
 ### costly
 
-- 발음 (미국식 IPA) · /ˈkɑːst.li/
+- 발음 (미국식 IPA) · /ˈkɑst.li/
 - 뜻 · 비용이 많이 드는
 - 예문 · Mistakes there are costly to fix later.
 - 번역 · 그 부분의 실수는 나중에 고치는 비용이 큽니다.
+
+### bid
+
+- 발음 (미국식 IPA) · /bɪd/
+- 뜻 · 특정 일을 하겠다고 제시하는 가격 제안
+- 예문 · I understand you've received a lower bid from another vendor.
+- 번역 · 다른 업체에서 더 낮은 견적을 받으셨다고 들었습니다.
+
+### rework
+
+- 발음 (미국식 IPA) · /ˈɹi.wɝk/
+- 뜻 · 이미 한 작업을 다시 손보는 일
+- 예문 · Our rate also covers a senior architect, which reduces rework later.
+- 번역 · 저희 단가에는 시니어 아키텍트도 포함되어 있어 나중에 재작업이 줄어듭니다.
 
 ## 발음 포인트
 

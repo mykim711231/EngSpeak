@@ -55,6 +55,10 @@ A가 거의 모든 접시를 가져왔지만 B 일행이 주문한 수프가 아
   - 저희가 곧 가야 해요.
 - Could you cancel that item, please?
   - 그 메뉴를 취소해 주시겠어요?
+- Could you check where our food is?
+  - 저희 음식이 어디쯤인지 확인해 주실래요?
+- We've been waiting for a while.
+  - 저희 꽤 오래 기다렸어요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -67,7 +71,7 @@ A가 거의 모든 접시를 가져왔지만 B 일행이 주문한 수프가 아
 
 ### haven't gotten
 
-- 발음 (미국식 IPA) · /ˈhæv.ənt ˈɡɑː.tən/
+- 발음 (미국식 IPA) · /ˈhæv.ənt ˈɡɑ.tən/
 - 뜻 · 지금까지 받지 못했다
 - 예문 · We haven't gotten our soup yet.
 - 번역 · 수프가 아직 안 나왔어요.
@@ -81,21 +85,21 @@ A가 거의 모든 접시를 가져왔지만 B 일행이 주문한 수프가 아
 
 ### tomato soup
 
-- 발음 (미국식 IPA) · /təˈmeɪ.t̬oʊ suːp/
+- 발음 (미국식 IPA) · /təˈmeɪ.t̬oʊ sup/
 - 뜻 · 토마토 수프
 - 예문 · It was the tomato soup.
 - 번역 · 토마토 수프였어요.
 
 ### check on
 
-- 발음 (미국식 IPA) · /tʃek ɑːn/
+- 발음 (미국식 IPA) · /tʃek ɑn/
 - 뜻 · 어떤 것의 상태를 알아보다
 - 예문 · Could you check on our order?
 - 번역 · 저희 주문을 확인해 주실래요?
 
 ### order
 
-- 발음 (미국식 IPA) · /ˈɔːr.dɚ/
+- 발음 (미국식 IPA) · /ˈɔɹ.dɚ/
 - 뜻 · 손님이 주문한 음식이나 주문 내역
 - 예문 · It's on the order.
 - 번역 · 주문은 들어가 있어요.
@@ -109,28 +113,28 @@ A가 거의 모든 접시를 가져왔지만 B 일행이 주문한 수프가 아
 
 ### how much longer
 
-- 발음 (미국식 IPA) · /haʊ mʌtʃ ˈlɑːŋ.ɡɚ/
+- 발음 (미국식 IPA) · /haʊ mʌtʃ ˈlɑŋ.ɡɚ/
 - 뜻 · 얼마나 더 오래
 - 예문 · How much longer will it take?
 - 번역 · 얼마나 더 걸릴까요?
 
 ### five more minutes
 
-- 발음 (미국식 IPA) · /faɪv mɔːr ˈmɪn.ɪts/
+- 발음 (미국식 IPA) · /faɪv mɔɹ ˈmɪn.ɪts/
 - 뜻 · 오 분 더
 - 예문 · It'll be about five more minutes.
 - 번역 · 오 분 정도 더 걸려요.
 
 ### went through
 
-- 발음 (미국식 IPA) · /went θruː/
+- 발음 (미국식 IPA) · /went θɹu/
 - 뜻 · 주문이 제대로 전달됐다
 - 예문 · It looks like it never went through.
 - 번역 · 주문이 들어가지 않은 것 같아요.
 
 ### leave soon
 
-- 발음 (미국식 IPA) · /liːv suːn/
+- 발음 (미국식 IPA) · /liv sun/
 - 뜻 · 곧 나가야 하다
 - 예문 · We have to leave soon.
 - 번역 · 저희가 곧 가야 해요.
@@ -141,6 +145,34 @@ A가 거의 모든 접시를 가져왔지만 B 일행이 주문한 수프가 아
 - 뜻 · 주문을 취소하다
 - 예문 · Could you cancel that item, please?
 - 번역 · 그 메뉴를 취소해 주시겠어요?
+
+### wait
+
+- 발음 (미국식 IPA) · /weɪt/
+- 뜻 · 기다리다, 기다림
+- 예문 · The wait feels long tonight.
+- 번역 · 오늘 밤은 기다림이 길게 느껴져요.
+
+### arrive
+
+- 발음 (미국식 IPA) · /əˈɹaɪv/
+- 뜻 · 도착하다, 나오다
+- 예문 · When will the main course arrive?
+- 번역 · 메인 요리는 언제 나오나요?
+
+### refund
+
+- 발음 (미국식 IPA) · /ˈɹi.fʌnd/
+- 뜻 · 환불
+- 예문 · Can I get a refund for this?
+- 번역 · 이거 환불받을 수 있나요?
+
+### still
+
+- 발음 (미국식 IPA) · /stɪl/
+- 뜻 · 아직, 여전히
+- 예문 · We're still waiting for our food.
+- 번역 · 저희는 아직 음식을 기다리고 있어요.
 
 ## 발음 포인트
 

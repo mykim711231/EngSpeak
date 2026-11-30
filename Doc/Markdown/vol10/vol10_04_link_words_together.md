@@ -55,12 +55,16 @@ A는 Sara, B는 Min입니다. Min이 다음 주 행사에 쓸 커피를 주문�
   - 정말 자연스러워.
 - One more time, with the whole message?
   - 전체 메시지로 한 번 더 해 볼래?
+- Okay, that's smoother.
+  - 좋아, 이게 더 부드럽다.
+- How was that?
+  - 어땠어?
 
 ## 문장 구조와 바꿔 말하기
 
 - 대화 문장 · Can I get a cup of coffee?
 - 문장 구조 · `Can`(조동사) + `I`(주어) + `get`(동사) + `a cup of coffee`(목적어)
-- 뜻과 어순 · G02의 연결 발음은 단어 끝 자음이 다음 단어 첫 모음으로 넘어가면서 생깁니다. `get a`는 /ɡet ə/가 아니라 /ɡetə/로, `cup of`는 /kʌp əv/가 아니라 /kʌpə/로 들립니다. `need it`도 /ˈniːdɪt/처럼 붙습니다. 같은 자음이 겹치면 하나로 합쳐져 한 번만 들립니다. /t/·/d/는 뒤 자음 앞에서 약해지거나 생략될 수 있습니다. `next Tuesday`는 /nekst ˈtuːzdeɪ/에서 t 두 개가 겹쳐 `nex-Tuesday`처럼 들립니다. `Can I`는 /kənaɪ/로 붙어 `cuh-nai`처럼 들리기도 합니다. 리듬은 내용어인 `GET`, `CUP`, `COFFEE`, `NEED`, `NEXT`, `TUESDAY`에 두고, `can`, `a`, `of`, `it`, `by`는 약하게 지나가게 합니다.
+- 뜻과 어순 · G02의 연결 발음은 단어 끝 자음이 다음 단어 첫 모음으로 넘어가면서 생깁니다. `get a`는 /ɡet ə/가 아니라 /ɡetə/로, `cup of`는 /kʌp əv/가 아니라 /kʌpə/로 들립니다. `need it`도 /ˈnidɪt/처럼 붙습니다. 같은 자음이 겹치면 하나로 합쳐져 한 번만 들립니다. /t/·/d/는 뒤 자음 앞에서 약해지거나 생략될 수 있습니다. `next Tuesday`는 /nekst ˈtuzdeɪ/에서 t 두 개가 겹쳐 `nex-Tuesday`처럼 들립니다. `Can I`는 /kənaɪ/로 붙어 `cuh-nai`처럼 들리기도 합니다. 리듬은 내용어인 `GET`, `CUP`, `COFFEE`, `NEED`, `NEXT`, `TUESDAY`에 두고, `can`, `a`, `of`, `it`, `by`는 약하게 지나가게 합니다.
 - 바꿔 말하기 · 음료를 바꿀 때는 `Can I get an iced tea?`라고 합니다. `get an`은 `geh-dan`처럼 이어집니다. 날짜를 바꿀 때는 `I need it by Friday.`, 픽업을 말할 때는 `Pick it up at six.`이라고 해 보세요.
 
 ## 주요 단어와 표현
@@ -69,7 +73,7 @@ A는 Sara, B는 Min입니다. Min이 다음 주 행사에 쓸 커피를 주문�
 
 ### cup of coffee
 
-- 발음 (미국식 IPA) · /ˌkʌp əv ˈkɔː.fi/
+- 발음 (미국식 IPA) · /ˌkʌp əv ˈkɔ.fi/
 - 뜻 · 커피 한 잔
 - 예문 · Can I get a cup of coffee?
 - 번역 · 커피 한 잔 주시겠어요?
@@ -83,7 +87,7 @@ A는 Sara, B는 Min입니다. Min이 다음 주 행사에 쓸 커피를 주문�
 
 ### rhythm
 
-- 발음 (미국식 IPA) · /ˈrɪð.əm/
+- 발음 (미국식 IPA) · /ˈɹɪð.əm/
 - 뜻 · 말의 강약과 박자
 - 예문 · Keep the rhythm light and steady.
 - 번역 · 리듬을 가볍고 일정하게 유지해.
@@ -104,7 +108,7 @@ A는 Sara, B는 Min입니다. Min이 다음 주 행사에 쓸 커피를 주문�
 
 ### smoother
 
-- 발음 (미국식 IPA) · /ˈsmuː.ðɚ/
+- 발음 (미국식 IPA) · /ˈsmu.ðɚ/
 - 뜻 · 더 부드러운
 - 예문 · Okay, that's smoother.
 - 번역 · 좋아, 이게 더 부드럽다.
@@ -139,7 +143,7 @@ A는 Sara, B는 Min입니다. Min이 다음 주 행사에 쓸 커피를 주문�
 
 ### hard
 
-- 발음 (미국식 IPA) · /hɑːrd/
+- 발음 (미국식 IPA) · /hɑɹd/
 - 뜻 · 어려운
 - 예문 · That one's hard.
 - 번역 · 이건 어렵네.
@@ -160,14 +164,21 @@ A는 Sara, B는 Min입니다. Min이 다음 주 행사에 쓸 커피를 주문�
 
 ### one long word
 
-- 발음 (미국식 IPA) · /ˌwʌn lɔːŋ ˈwɝːd/
+- 발음 (미국식 IPA) · /ˌwʌn lɔŋ ˈwɝd/
 - 뜻 · 아주 긴 단어 하나처럼 들리는 말
 - 예문 · It sounds like one long word.
 - 번역 · 한 단어처럼 들려.
 
+### come out
+
+- 발음 (미국식 IPA) · /ˌkʌm ˈaʊt/
+- 뜻 · 말이나 소리가 특정하게 들리다, 발음되다
+- 예문 · "Cup of" came out as "cuh-puh."
+- 번역 · cup of가 커퍼처럼 나왔어.
+
 ## 발음 포인트
 
-`Can I get a cup of coffee?`는 또박또박 읽으면 일곱 단어지만, 자연스럽게 말하면 네 덩어리처럼 들립니다. `Can I`는 /kənaɪ/로 붙어 `cuh-nai`, `get a`는 /ɡetə/로 `geh-duh`, `cup of`는 /kʌpə/로 `cuh-puh`가 됩니다. `I need it by next Tuesday`에서는 `need it`이 /ˈniːdɪt/로 이어지고, `next Tuesday`는 t가 겹쳐 `nex-Tuesday`처럼 들립니다. 먼저 한 덩어리씩 느리게 말하고, 이어서 문장 전체를 같은 리듬으로 말해 보세요. 단어를 하나씩 끊어 읽지 않는 것이 핵심입니다.
+`Can I get a cup of coffee?`는 또박또박 읽으면 일곱 단어지만, 자연스럽게 말하면 네 덩어리처럼 들립니다. `Can I`는 /kənaɪ/로 붙어 `cuh-nai`, `get a`는 /ɡetə/로 `geh-duh`, `cup of`는 /kʌpə/로 `cuh-puh`가 됩니다. `I need it by next Tuesday`에서는 `need it`이 /ˈnidɪt/로 이어지고, `next Tuesday`는 t가 겹쳐 `nex-Tuesday`처럼 들립니다. 먼저 한 덩어리씩 느리게 말하고, 이어서 문장 전체를 같은 리듬으로 말해 보세요. 단어를 하나씩 끊어 읽지 않는 것이 핵심입니다.
 
 ## 응용 대화
 

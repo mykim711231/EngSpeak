@@ -55,6 +55,10 @@ A의 휴대전화 배터리가 거의 다 닳았습니다. 수업 전에 B에게
   - 세 시는 괜찮아요?
 - Just the first paragraph.
   - 첫 문단만 봐 주세요.
+- Could you help me for a second?
+  - 잠깐만 도와주실 수 있나요?
+- I'll return it right after class.
+  - 수업이 끝나자마자 돌려드릴게요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -67,14 +71,14 @@ A의 휴대전화 배터리가 거의 다 닳았습니다. 수업 전에 B에게
 
 ### borrow
 
-- 발음 (미국식 IPA) · /ˈbɑːr.oʊ/
+- 발음 (미국식 IPA) · /ˈbɑɹ.oʊ/
 - 뜻 · 남의 물건을 잠시 빌리다
 - 예문 · Could I borrow your charger?
 - 번역 · 충전기를 빌려도 될까요?
 
 ### charger
 
-- 발음 (미국식 IPA) · /ˈtʃɑːr.dʒɚ/
+- 발음 (미국식 IPA) · /ˈtʃɑɹ.dʒɚ/
 - 뜻 · 기기를 충전하는 충전기
 - 예문 · Could I borrow your charger?
 - 번역 · 충전기를 빌려도 될까요?
@@ -88,14 +92,14 @@ A의 휴대전화 배터리가 거의 다 닳았습니다. 수업 전에 B에게
 
 ### what kind
 
-- 발음 (미국식 IPA) · /wɑːt kaɪnd/
+- 발음 (미국식 IPA) · /wɑt kaɪnd/
 - 뜻 · 어떤 종류
 - 예문 · What kind do you need?
 - 번역 · 어떤 종류가 필요해요?
 
 ### before class
 
-- 발음 (미국식 IPA) · /bɪˈfɔːr klæs/
+- 발음 (미국식 IPA) · /bɪˈfɔɹ klæs/
 - 뜻 · 수업 시작 전에
 - 예문 · Before class, right?
 - 번역 · 수업 전까지 맞죠?
@@ -109,7 +113,7 @@ A의 휴대전화 배터리가 거의 다 닳았습니다. 수업 전에 B에게
 
 ### here you go
 
-- 발음 (미국식 IPA) · /hɪr juː ɡoʊ/
+- 발음 (미국식 IPA) · /hɪɹ ju ɡoʊ/
 - 뜻 · 물건을 건네며 하는 ‘여기요’
 - 예문 · Here you go.
 - 번역 · 여기요.
@@ -123,24 +127,52 @@ A의 휴대전화 배터리가 거의 다 닳았습니다. 수업 전에 B에게
 
 ### paragraph
 
-- 발음 (미국식 IPA) · /ˈper.ə.ɡræf/
+- 발음 (미국식 IPA) · /ˈpeɹ.ə.ɡɹæf/
 - 뜻 · 글의 문단
 - 예문 · Just the first paragraph.
 - 번역 · 첫 문단만 봐 주세요.
 
 ### get to it
 
-- 발음 (미국식 IPA) · /ɡet tuː ɪt/
+- 발음 (미국식 IPA) · /ɡet tu ɪt/
 - 뜻 · 할 일에 착수할 시간이 나다
 - 예문 · I can't get to it before noon.
 - 번역 · 정오 전에는 볼 시간이 안 될 것 같아요.
 
 ### noon
 
-- 발음 (미국식 IPA) · /nuːn/
+- 발음 (미국식 IPA) · /nun/
 - 뜻 · 정오
 - 예문 · I can't get to it before noon.
 - 번역 · 정오 전에는 볼 시간이 안 될 것 같아요.
+
+### lend
+
+- 발음 (미국식 IPA) · /lend/
+- 뜻 · 빌려주다
+- 예문 · Can you lend me a pen?
+- 번역 · 펜 좀 빌려줄 수 있어요?
+
+### return
+
+- 발음 (미국식 IPA) · /ɹɪˈtɝn/
+- 뜻 · 돌려주다, 반납하다
+- 예문 · Please return the book by Friday.
+- 번역 · 금요일까지 책을 반납해 주세요.
+
+### favor
+
+- 발음 (미국식 IPA) · /ˈfeɪ.vɚ/
+- 뜻 · 부탁, 호의
+- 예문 · Can I ask you a favor?
+- 번역 · 부탁 하나 해도 될까요?
+
+### deadline
+
+- 발음 (미국식 IPA) · /ˈded.laɪn/
+- 뜻 · 마감 기한
+- 예문 · The deadline is tomorrow.
+- 번역 · 마감이 내일이에요.
 
 ## 발음 포인트
 
@@ -162,6 +194,10 @@ A는 수업 과제의 첫 문단을 검토해 달라고 합니다. B는 정오�
   - 네, 부탁해요. 링크를 보낼게요.
 - **B** Great. I'll leave my comments by three.
   - 좋아요. 세 시까지 의견을 남길게요.
+- **A** Thanks a lot. / That would really help.
+  - 정말 고마워요. 큰 도움이 될 거예요.
+- **B** Happy to help.
+  - 기꺼이 도와드릴게요.
 
 부탁을 받은 사람이 다른 조건을 제안하면 날짜나 범위를 되짚어 답하는 것이 좋습니다. `Just the first paragraph.`처럼 필요한 부분을 작게 정해 줄 수도 있습니다.
 

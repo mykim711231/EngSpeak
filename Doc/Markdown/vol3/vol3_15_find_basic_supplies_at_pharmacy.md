@@ -55,6 +55,11 @@ B는 약국에서 반창고와 체온계를 찾습니다. A는 매장 직원입�
   - 약사님과 이야기할 수 있을까요?
 - I'll take the small pack.
   - 작은 포장으로 할게요.
+- Are these behind the counter?
+  - 이건 카운터 뒤에 있나요?
+- Can I pay at the pharmacy counter?
+  - 약국 카운터에서 결제할 수 있나요?
+  - 작은 포장으로 할게요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -81,21 +86,21 @@ B는 약국에서 반창고와 체온계를 찾습니다. A는 매장 직원입�
 
 ### first aid supplies
 
-- 발음 (미국식 IPA) · /fɝːst eɪd səˈplaɪz/
+- 발음 (미국식 IPA) · /fɝst eɪd səˈplaɪz/
 - 뜻 · 기본적인 구급용품
 - 예문 · They're with the first aid supplies.
 - 번역 · 구급용품과 함께 있어요.
 
 ### digital thermometers
 
-- 발음 (미국식 IPA) · /ˈdɪdʒ.ə.t̬əl θɚˈmɑː.mə.t̬ɚz/
+- 발음 (미국식 IPA) · /ˈdɪdʒ.ə.t̬əl θɚˈmɑ.mə.t̬ɚz/
 - 뜻 · 숫자로 표시되는 디지털 체온계
 - 예문 · Do you have digital thermometers?
 - 번역 · 디지털 체온계가 있나요?
 
 ### top shelf
 
-- 발음 (미국식 IPA) · /tɑːp ʃelf/
+- 발음 (미국식 IPA) · /tɑp ʃelf/
 - 뜻 · 진열대에서 맨 위에 있는 선반
 - 예문 · They're on the top shelf.
 - 번역 · 맨 위 선반에 있어요.
@@ -109,7 +114,7 @@ B는 약국에서 반창고와 체온계를 찾습니다. A는 매장 직원입�
 
 ### right
 
-- 발음 (미국식 IPA) · /raɪt/
+- 발음 (미국식 IPA) · /ɹaɪt/
 - 뜻 · 오른쪽
 - 예문 · Is that on the left or the right?
 - 번역 · 왼쪽인가요, 오른쪽인가요?
@@ -123,24 +128,52 @@ B는 약국에서 반창고와 체온계를 찾습니다. A는 매장 직원입�
 
 ### in stock
 
-- 발음 (미국식 IPA) · /ɪn stɑːk/
+- 발음 (미국식 IPA) · /ɪn stɑk/
 - 뜻 · 살 수 있는 재고가 있는
 - 예문 · Let me check if we have more in stock.
 - 번역 · 재고가 더 있는지 확인해 볼게요.
 
 ### pharmacist
 
-- 발음 (미국식 IPA) · /ˈfɑːr.mə.sɪst/
+- 발음 (미국식 IPA) · /ˈfɑɹ.mə.sɪst/
 - 뜻 · 약국에서 상담하는 약사
 - 예문 · Can I speak to the pharmacist?
 - 번역 · 약사님과 이야기할 수 있을까요?
 
 ### small pack
 
-- 발음 (미국식 IPA) · /smɑːl pæk/
+- 발음 (미국식 IPA) · /smɑl pæk/
 - 뜻 · 수량이 적은 작은 묶음
 - 예문 · I'll take the small pack.
 - 번역 · 작은 포장으로 할게요.
+
+### generic
+
+- 발음 (미국식 IPA) · /dʒəˈneɹ.ɪk/
+- 뜻 · 상표 없이 더 저렴하게 파는 일반 제품
+- 예문 · Do you have any generic options?
+- 번역 · 저렴한 일반 제품도 있나요?
+
+### behind the counter
+
+- 발음 (미국식 IPA) · /bɪˈhaɪnd ðə ˈkaʊn.tɚ/
+- 뜻 · 계산대 뒤쪽에
+- 예문 · Are these behind the counter?
+- 번역 · 이건 카운터 뒤에 있나요?
+
+### pay
+
+- 발음 (미국식 IPA) · /peɪ/
+- 뜻 · 값을 치르다
+- 예문 · Can I pay at the pharmacy counter?
+- 번역 · 약국 카운터에서 결제할 수 있나요?
+
+### pharmacy counter
+
+- 발음 (미국식 IPA) · /ˈfɑɹ.mə.si ˈkaʊn.tɚ/
+- 뜻 · 약국 계산대
+- 예문 · Can I pay at the pharmacy counter?
+- 번역 · 약국 카운터에서 결제할 수 있나요?
 
 ## 발음 포인트
 
@@ -160,6 +193,10 @@ B가 찾은 반창고는 진열대에 남은 것이 없습니다. 재고와 포�
   - 감사합니다. 다른 크기가 있나요?
 - **A** Yes, we have a small pack behind the counter.
   - 네, 카운터 뒤에 작은 포장이 있어요.
+- **B** Do you have any generic options?
+  - 저렴한 일반 제품도 있나요?
+- **A** Yes, they're on the same shelf.
+  - 네, 같은 선반에 있어요.
 - **B** Great. I'll take the small pack.
   - 좋아요. 작은 포장으로 할게요.
 

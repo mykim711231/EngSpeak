@@ -57,6 +57,8 @@ A와 B는 새로 알게 된 이웃입니다. 반려견 사진을 보며 대화�
   - 일요일마다 그분들을 뵈어요.
 - I'm an only child.
   - 저는 외동이에요.
+- I have two older sisters.
+  - 저는 언니가 둘이에요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -83,21 +85,21 @@ A와 B는 새로 알게 된 이웃입니다. 반려견 사진을 보며 대화�
 
 ### younger brother
 
-- 발음 (미국식 IPA) · /ˈjʌŋ.ɡɚ ˈbrʌð.ɚ/
+- 발음 (미국식 IPA) · /ˈjʌŋ.ɡɚ ˈbɹʌð.ɚ/
 - 뜻 · 남동생
 - 예문 · I have a younger brother.
 - 번역 · 남동생이 있어요.
 
 ### parents
 
-- 발음 (미국식 IPA) · /ˈper.ənts/
+- 발음 (미국식 IPA) · /ˈpeɹ.ənts/
 - 뜻 · 부모님
 - 예문 · My parents live nearby.
 - 번역 · 부모님은 가까운 곳에 사세요.
 
 ### nearby
 
-- 발음 (미국식 IPA) · /ˌnɪrˈbaɪ/
+- 발음 (미국식 IPA) · /ˌnɪɹˈbaɪ/
 - 뜻 · 가까운 곳에
 - 예문 · My parents live nearby.
 - 번역 · 부모님은 가까운 곳에 사세요.
@@ -111,21 +113,21 @@ A와 B는 새로 알게 된 이웃입니다. 반려견 사진을 보며 대화�
 
 ### roommate
 
-- 발음 (미국식 IPA) · /ˈruːm.meɪt/
+- 발음 (미국식 IPA) · /ˈɹum.meɪt/
 - 뜻 · 같은 집이나 방을 함께 쓰는 사람
 - 예문 · I live with a roommate.
 - 번역 · 룸메이트와 살아요.
 
 ### on my own
 
-- 발음 (미국식 IPA) · /ɑːn maɪ oʊn/
+- 발음 (미국식 IPA) · /ɑn maɪ oʊn/
 - 뜻 · 혼자, 다른 사람과 함께 살지 않고
 - 예문 · I live on my own.
 - 번역 · 저는 혼자 살아요.
 
 ### dog
 
-- 발음 (미국식 IPA) · /dɑːɡ/
+- 발음 (미국식 IPA) · /dɑɡ/
 - 뜻 · 개, 강아지
 - 예문 · We have a dog.
 - 번역 · 저희는 강아지를 키워요.
@@ -143,6 +145,34 @@ A와 B는 새로 알게 된 이웃입니다. 반려견 사진을 보며 대화�
 - 뜻 · 형제자매가 없는 외동
 - 예문 · I'm an only child.
 - 번역 · 저는 외동이에요.
+
+### family
+
+- 발음 (미국식 IPA) · /ˈfæm.ə.li/
+- 뜻 · 가족
+- 예문 · My family is small.
+- 번역 · 우리 가족은 작아요.
+
+### husband
+
+- 발음 (미국식 IPA) · /ˈhʌz.bənd/
+- 뜻 · 남편
+- 예문 · Her husband is a teacher.
+- 번역 · 그녀의 남편은 선생님이에요.
+
+### wife
+
+- 발음 (미국식 IPA) · /waɪf/
+- 뜻 · 아내
+- 예문 · His wife works downtown.
+- 번역 · 그의 아내는 시내에서 일해요.
+
+### grandparents
+
+- 발음 (미국식 IPA) · /ˈɡɹæn.peɹ.ənts/
+- 뜻 · 조부모님
+- 예문 · My grandparents live in the countryside.
+- 번역 · 제 조부모님은 시골에 사세요.
 
 ## 발음 포인트
 
@@ -164,6 +194,10 @@ A는 전화에서 함께 사는 사람과 따로 사는 가족을 헷갈렸습�
   - 자주 만나세요?
 - **B** About once a month. We talk on the phone a lot.
   - 한 달에 한 번쯤 만나요. 통화는 자주 해요.
+- **A** That's nice. / Do you ever visit her?
+  - 좋네요. 가끔 그쪽에 놀러 가세요?
+- **B** Sometimes, / on holidays.
+  - 가끔요, 명절에요.
 
 `sister`만 말하면 손위인지 손아래인지 알 수 없습니다. 나이 차이를 말해야 할 때는 `older sister`나 `younger sister`라고 합니다. 개인적인 질문에는 편하게 말할 수 있는 정도만 답해도 됩니다.
 

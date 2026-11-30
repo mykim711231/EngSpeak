@@ -57,6 +57,8 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
   - 지원과 200시간의 개선 작업을 5만 8천 달러에 제공합니다.
 - I'll confirm our intent by July 1.
   - 7월 1일까지 의향을 확정하겠습니다.
+- Or a full year-two program with a dedicated squad at one hundred twenty thousand.
+  - 또는 전담 팀이 붙는 2년 차 전체 프로그램은 12만 달러입니다.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -71,7 +73,7 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 
 ### renew
 
-- 발음 (미국식 IPA) · /rɪˈnuː/
+- 발음 (미국식 IPA) · /ɹɪˈnu/
 - 뜻 · 계약이나 협업을 다음 기간으로 이어 가다
 - 예문 · Are you planning to renew with us?
 - 번역 · 저희와 갱신하실 계획인가요?
@@ -92,21 +94,21 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 
 ### dedicated squad
 
-- 발음 (미국식 IPA) · /ˈded.ə.keɪ.t̬ɪd skwɑːd/
+- 발음 (미국식 IPA) · /ˈded.ə.keɪ.t̬ɪd skwɑd/
 - 뜻 · 한 고객만을 위해 따로 구성한 팀
 - 예문 · A full program with a dedicated squad costs more.
 - 번역 · 전담 팀이 붙는 전체 프로그램은 비용이 더 듭니다.
 
 ### roadmap
 
-- 발음 (미국식 IPA) · /ˈroʊd.mæp/
+- 발음 (미국식 IPA) · /ˈɹoʊd.mæp/
 - 뜻 · 앞으로 무엇을 언제 할지 정한 계획
 - 예문 · The middle option covers next year's roadmap.
 - 번역 · 중간 안은 내년 로드맵을 포괄합니다.
 
 ### target
 
-- 발음 (미국식 IPA) · /ˈtɑːr.ɡət/
+- 발음 (미국식 IPA) · /ˈtɑɹ.ɡət/
 - 뜻 · 달성하려고 정한 목표치
 - 예문 · Above the thirty percent target.
 - 번역 · 30퍼센트 목표를 넘었습니다.
@@ -120,45 +122,59 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 
 ### hit the target
 
-- 발음 (미국식 IPA) · /ˌhɪt ðə ˈtɑːr.ɡət/
+- 발음 (미국식 IPA) · /ˌhɪt ðə ˈtɑɹ.ɡət/
 - 뜻 · 정한 목표를 달성하다
 - 예문 · Did we hit the targets?
 - 번역 · 목표는 달성했나요?
 
 ### quarterly review
 
-- 발음 (미국식 IPA) · /ˈkwɔːr.tɚ.li rɪˈvjuː/
+- 발음 (미국식 IPA) · /ˈkwɔɹ.tɚ.li ɹɪˈvju/
 - 뜻 · 분기마다 성과와 계획을 검토하는 자리
 - 예문 · The middle option includes quarterly reviews.
 - 번역 · 중간 안에는 분기 검토가 포함됩니다.
 
 ### monthly review
 
-- 발음 (미국식 IPA) · /ˈmʌnθ.li rɪˈvjuː/
+- 발음 (미국식 IPA) · /ˈmʌnθ.li ɹɪˈvju/
 - 뜻 · 매달 진행 상황을 검토하는 자리
 - 예문 · The renewal includes a monthly review.
 - 번역 · 갱신안에는 월간 검토가 포함됩니다.
 
 ### on our minds
 
-- 발음 (미국식 IPA) · /ɑːn aʊ.ɚ ˈmaɪndz/
+- 발음 (미국식 IPA) · /ɑn aʊ.ɚ ˈmaɪndz/
 - 뜻 · 계속 신경 쓰이고 생각나는
 - 예문 · The incident is still on our minds.
 - 번역 · 그 장애는 아직 마음에 걸립니다.
 
 ### details
 
-- 발음 (미국식 IPA) · /ˈdiː.teɪlz/
+- 발음 (미국식 IPA) · /ˈdi.teɪlz/
 - 뜻 · 결정에 필요한 구체적인 내용
 - 예문 · Send me the details for the middle option.
 - 번역 · 중간 안의 세부 내용을 보내 주세요.
 
 ### proposal
 
-- 발음 (미국식 IPA) · /prəˈpoʊ.zəl/
+- 발음 (미국식 IPA) · /pɹəˈpoʊ.zəl/
 - 뜻 · 조건과 범위를 정리한 제안서
 - 예문 · Send me a formal proposal.
 - 번역 · 정식 제안서를 보내 주세요.
+
+### flat
+
+- 발음 (미국식 IPA) · /flæt/
+- 뜻 · 오르내림 없이 그대로인
+- 예문 · Our budget is flat next year.
+- 번역 · 내년 예산이 동결되었습니다.
+
+### live with
+
+- 발음 (미국식 IPA) · /ˈlɪv wɪð/
+- 뜻 · 불편하지만 감수하고 받아들이다
+- 예문 · We can live with a four-hour response for critical issues.
+- 번역 · 치명적 문제에 4시간 응답은 감수할 수 있습니다.
 
 ## 발음 포인트
 

@@ -73,7 +73,7 @@ A는 Elena(면접관), B는 Sam(지원자)입니다. Elena가 지원 동기를 �
 
 ### conclusion
 
-- 발음 (미국식 IPA) · /kənˈkluː.ʒən/
+- 발음 (미국식 IPA) · /kənˈklu.ʒən/
 - 뜻 · 답의 핵심 결론
 - 예문 · Let me give you the conclusion first.
 - 번역 · 결론을 먼저 말씀드리겠습니다.
@@ -108,7 +108,7 @@ A는 Elena(면접관), B는 Sam(지원자)입니다. Elena가 지원 동기를 �
 
 ### feedback
 
-- 발음 (미국식 IPA) · /ˈfiːd.bæk/
+- 발음 (미국식 IPA) · /ˈfid.bæk/
 - 뜻 · 업무에 대한 의견과 조언
 - 예문 · I need early feedback.
 - 번역 · 이른 피드백이 필요합니다.
@@ -129,21 +129,21 @@ A는 Elena(면접관), B는 Sam(지원자)입니다. Elena가 지원 동기를 �
 
 ### go deeper
 
-- 발음 (미국식 IPA) · /ˌɡoʊ ˈdiː.pɚ/
+- 발음 (미국식 IPA) · /ˌɡoʊ ˈdi.pɚ/
 - 뜻 · 더 자세히 설명하다
 - 예문 · I can go deeper on any of those.
 - 번역 · 그중 어느 것이든 더 자세히 말씀드릴 수 있습니다.
 
 ### talk past
 
-- 발음 (미국식 IPA) · /ˌtɔːk ˈpæst/
+- 발음 (미국식 IPA) · /ˌtɔk ˈpæst/
 - 뜻 · 요점을 지나쳐 엉뚱한 말을 하다
 - 예문 · I'd rather stop than talk past the point.
 - 번역 · 요점을 벗어나 말하느니 멈추겠습니다.
 
 ### main risk
 
-- 발음 (미국식 IPA) · /ˌmeɪn ˈrɪsk/
+- 발음 (미국식 IPA) · /ˌmeɪn ˈɹɪsk/
 - 뜻 · 가장 중요한 위험 요인
 - 예문 · The main risk is scope creep.
 - 번역 · 주요 위험은 업무 범위가 계속 늘어나는 것입니다.
@@ -154,6 +154,27 @@ A는 Elena(면접관), B는 Sam(지원자)입니다. Elena가 지원 동기를 �
 - 뜻 · 필요한 말만 간결하게 하는
 - 예문 · Keep the answer concise.
 - 번역 · 답변을 간결하게 유지하세요.
+
+### bottom line
+
+- 발음 (미국식 IPA) · /ˌbɑt.əm ˈlaɪn/
+- 뜻 · 가장 중요한 결론
+- 예문 · The bottom line is that I'm ready to own the account.
+- 번역 · 핵심은 제가 이 계정을 맡을 준비가 됐다는 것입니다.
+
+### on the spot
+
+- 발음 (미국식 IPA) · /ˌɑn ðə ˈspɑt/
+- 뜻 · 준비 없이 그 자리에서 바로
+- 예문 · I can answer that on the spot.
+- 번역 · 그것은 바로 답할 수 있습니다.
+
+### ramp-up
+
+- 발음 (미국식 IPA) · /ˈɹæmp.ʌp/
+- 뜻 · 본격적인 업무 전에 적응하는 기간
+- 예문 · I can run this account without a ramp-up.
+- 번역 · 적응 기간 없이 이 계정을 운영할 수 있습니다.
 
 ## 발음 포인트
 

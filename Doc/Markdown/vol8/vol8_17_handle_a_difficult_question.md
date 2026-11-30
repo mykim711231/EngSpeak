@@ -73,14 +73,14 @@ A는 예측 모델 발표를 맡은 Maya이고 B는 회의적인 경영진 Danie
 
 ### fair question
 
-- 발음 (미국식 IPA) · /ˌfer ˈkwes.tʃən/
+- 발음 (미국식 IPA) · /ˌfeɹ ˈkwes.tʃən/
 - 뜻 · 충분히 나올 만한 타당한 질문
 - 예문 · That's a fair question.
 - 번역 · 타당한 질문입니다.
 
 ### forecast
 
-- 발음 (미국식 IPA) · /ˈfɔːr.kæst/
+- 발음 (미국식 IPA) · /ˈfɔɹ.kæst/
 - 뜻 · 앞으로의 수치를 예측한 것
 - 예문 · Last year's forecast was wrong.
 - 번역 · 작년 예측은 틀렸습니다.
@@ -94,7 +94,7 @@ A는 예측 모델 발표를 맡은 Maya이고 B는 회의적인 경영진 Danie
 
 ### quarterly estimate
 
-- 발음 (미국식 IPA) · /ˈkwɔːr.tɚ.li ˈes.tə.mət/
+- 발음 (미국식 IPA) · /ˈkwɔɹ.tɚ.li ˈes.tə.mət/
 - 뜻 · 분기 단위로 추정한 값
 - 예문 · It doesn't rely on quarterly estimates.
 - 번역 · 분기 추정치에 의존하지 않습니다.
@@ -108,7 +108,7 @@ A는 예측 모델 발표를 맡은 Maya이고 B는 회의적인 경영진 Danie
 
 ### error range
 
-- 발음 (미국식 IPA) · /ˈer.ɚ reɪndʒ/
+- 발음 (미국식 IPA) · /ˈeɹ.ɚ ɹeɪndʒ/
 - 뜻 · 오차가 있을 수 있는 범위
 - 예문 · I can share the error range.
 - 번역 · 오차 범위를 공유할 수 있습니다.
@@ -129,14 +129,14 @@ A는 예측 모델 발표를 맡은 Maya이고 B는 회의적인 경영진 Danie
 
 ### direction
 
-- 발음 (미국식 IPA) · /dəˈrek.ʃən/
+- 발음 (미국식 IPA) · /dəˈɹek.ʃən/
 - 뜻 · 나아가는 방향
 - 예문 · The direction is still to move forward.
 - 번역 · 방향은 여전히 앞으로 나아가는 것입니다.
 
 ### follow-up
 
-- 발음 (미국식 IPA) · /ˈfɑː.loʊ.ʌp/
+- 발음 (미국식 IPA) · /ˈfɑ.loʊ.ʌp/
 - 뜻 · 추가로 확인해 전달하는 자료나 연락
 - 예문 · I'll look at the follow-up.
 - 번역 · 후속 자료를 보겠습니다.
@@ -150,14 +150,14 @@ A는 예측 모델 발표를 맡은 Maya이고 B는 회의적인 경영진 Danie
 
 ### guarantee
 
-- 발음 (미국식 IPA) · /ˌɡer.ənˈtiː/
+- 발음 (미국식 IPA) · /ˌɡeɹ.ənˈti/
 - 뜻 · 반드시 보장하다
 - 예문 · Testing doesn't guarantee a launch.
 - 번역 · 테스트가 출시를 보장하지는 않습니다.
 
 ### revised timeline
 
-- 발음 (미국식 IPA) · /rɪˈvaɪzd ˈtaɪm.laɪn/
+- 발음 (미국식 IPA) · /ɹɪˈvaɪzd ˈtaɪm.laɪn/
 - 뜻 · 수정된 일정
 - 예문 · I can share a revised timeline by Tuesday.
 - 번역 · 화요일까지 수정된 일정을 공유할 수 있습니다.
@@ -168,6 +168,13 @@ A는 예측 모델 발표를 맡은 Maya이고 B는 회의적인 경영진 Danie
 - 뜻 · 질문을 받다
 - 예문 · I'll take questions.
 - 번역 · 질문을 받겠습니다.
+
+### pushback
+
+- 발음 (미국식 IPA) · /ˈpʊʃ.bæk/
+- 뜻 · 제안이나 결정에 대한 반발
+- 예문 · We expect some pushback on the price.
+- 번역 · 가격에 대해 어느 정도 반발이 있을 거예요.
 
 ## 발음 포인트
 

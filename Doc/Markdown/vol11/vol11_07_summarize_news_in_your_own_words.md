@@ -80,35 +80,35 @@ A는 Lena, B는 Omar입니다. Lena가 놓친 지역 항공사 노선 감축 소
 
 ### regional
 
-- 발음 (미국식 IPA) · /ˈriː.dʒən.əl/
+- 발음 (미국식 IPA) · /ˈɹi.dʒən.əl/
 - 뜻 · 특정 지역을 잇는, 지역의
 - 예문 · The cuts affect regional routes.
 - 번역 · 감축은 지역 노선에 영향을 줍니다.
 
 ### shortage
 
-- 발음 (미국식 IPA) · /ˈʃɔːr.t̬ɪdʒ/
+- 발음 (미국식 IPA) · /ˈʃɔɹ.t̬ɪdʒ/
 - 뜻 · 필요한 인력이나 물자가 모자란 상태
 - 예문 · The airline blamed a pilot shortage.
 - 번역 · 항공사는 조종사 부족을 탓했습니다.
 
 ### union
 
-- 발음 (미국식 IPA) · /ˈjuː.njən/
+- 발음 (미국식 IPA) · /ˈju.njən/
 - 뜻 · 근로자들이 만든 노동조합
 - 예문 · The union disputes the airline's explanation.
 - 번역 · 노조는 항공사의 설명에 반박합니다.
 
 ### dispute
 
-- 발음 (미국식 IPA) · /dɪˈspjuːt/
+- 발음 (미국식 IPA) · /dɪˈspjut/
 - 뜻 · 상대의 주장이 맞지 않는다고 이의를 제기하다
 - 예문 · The union disputes that explanation.
 - 번역 · 노조는 그 설명에 반박합니다.
 
 ### confirm
 
-- 발음 (미국식 IPA) · /kənˈfɝːm/
+- 발음 (미국식 IPA) · /kənˈfɝm/
 - 뜻 · 사실이라고 공식적으로 밝히다
 - 예문 · The airline confirmed the route cuts.
 - 번역 · 항공사는 노선 감축을 확인했습니다.
@@ -129,7 +129,7 @@ A는 Lena, B는 Omar입니다. Lena가 놓친 지역 항공사 노선 감축 소
 
 ### permanent
 
-- 발음 (미국식 IPA) · /ˈpɝː.mə.nənt/
+- 발음 (미국식 IPA) · /ˈpɝ.mə.nənt/
 - 뜻 · 없어지지 않고 계속되는
 - 예문 · It's not yet clear whether the cuts are permanent.
 - 번역 · 감축이 영구적인지 아직 분명하지 않습니다.
@@ -157,14 +157,14 @@ A는 Lena, B는 Omar입니다. Lena가 놓친 지역 항공사 노선 감축 소
 
 ### unclear
 
-- 발음 (미국식 IPA) · /ʌnˈklɪr/
+- 발음 (미국식 IPA) · /ʌnˈklɪɹ/
 - 뜻 · 분명하지 않은
 - 예문 · It's unclear how many jobs will be affected.
 - 번역 · 몇 개 일자리가 영향을 받는지 분명하지 않습니다.
 
 ### attribute
 
-- 발음 (미국식 IPA) · /əˈtrɪb.juːt/
+- 발음 (미국식 IPA) · /əˈtɹɪb.jut/
 - 뜻 · 원인을 특정 대상으로 돌리다
 - 예문 · The airline attributed the cuts to a pilot shortage.
 - 번역 · 항공사는 감축 원인을 조종사 부족으로 돌렸습니다.

@@ -55,6 +55,10 @@ A는 Alex, B는 Nia입니다. 두 사람은 저녁 약속 시간을 두고 생�
   - 그럴 만하네.
 - I'll text Mia and fix the time.
   - 미아한테 문자해서 시간 고칠게.
+- Well, it wasn't me.
+  - 글쎄, 나는 아니야.
+- I think there was a mix-up.
+  - 뭔가 착오가 있었던 것 같아.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -97,7 +101,7 @@ A는 Alex, B는 Nia입니다. 두 사람은 저녁 약속 시간을 두고 생�
 
 ### make sure
 
-- 발음 (미국식 IPA) · /ˌmeɪk ˈʃʊr/
+- 발음 (미국식 IPA) · /ˌmeɪk ˈʃʊɹ/
 - 뜻 · 확실히 하다
 - 예문 · Let's make sure we all say the same thing.
 - 번역 · 우리 다 같은 말을 하도록 하자.
@@ -111,21 +115,21 @@ A는 Alex, B는 Nia입니다. 두 사람은 저녁 약속 시간을 두고 생�
 
 ### confirm
 
-- 발음 (미국식 IPA) · /kənˈfɝːm/
+- 발음 (미국식 IPA) · /kənˈfɝm/
 - 뜻 · 확인하다
 - 예문 · I'll text everyone and confirm.
 - 번역 · 모두에게 문자해서 확인할게.
 
 ### misheard
 
-- 발음 (미국식 IPA) · /ˌmɪsˈhɝːd/
+- 발음 (미국식 IPA) · /ˌmɪsˈhɝd/
 - 뜻 · 잘못 들었다
 - 예문 · I might've misheard.
 - 번역 · 내가 잘못 들었을 수도 있어.
 
 ### confused
 
-- 발음 (미국식 IPA) · /kənˈfjuːzd/
+- 발음 (미국식 IPA) · /kənˈfjuzd/
 - 뜻 · 헷갈린
 - 예문 · I just got confused.
 - 번역 · 그냥 헷갈렸어.
@@ -146,10 +150,31 @@ A는 Alex, B는 Nia입니다. 두 사람은 저녁 약속 시간을 두고 생�
 
 ### stress
 
-- 발음 (미국식 IPA) · /stres/
+- 발음 (미국식 IPA) · /stɹes/
 - 뜻 · 강세
 - 예문 · Put the stress on "six," not "seven."
 - 번역 · "seven"이 아니라 "six"에 강세를 두세요.
+
+### fault
+
+- 발음 (미국식 IPA) · /fɔlt/
+- 뜻 · 잘못이나 책임
+- 예문 · So it's my fault?
+- 번역 · 그럼 내 잘못이야?
+
+### booking
+
+- 발음 (미국식 IPA) · /ˈbʊk.ɪŋ/
+- 뜻 · 미리 잡아 둔 예약
+- 예문 · The booking says six.
+- 번역 · 예약은 6시래.
+
+### no worries
+
+- 발음 (미국식 IPA) · /noʊ ˈwɝ.iz/
+- 뜻 · 괜찮아, 걱정 마
+- 예문 · No worries. I just don't want to be late.
+- 번역 · 괜찮아. 그냥 늦고 싶지 않을 뿐이야.
 
 ## 발음 포인트
 

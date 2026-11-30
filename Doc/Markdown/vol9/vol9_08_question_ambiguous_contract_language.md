@@ -73,14 +73,14 @@ A는 Harbor Market의 재무 책임자 Priya이고, B는 Pinecrest의 담당 리
 
 ### clause
 
-- 발음 (미국식 IPA) · /klɔːz/
+- 발음 (미국식 IPA) · /klɔz/
 - 뜻 · 계약서에서 한 가지 내용을 담은 항목
 - 예문 · I'd like to go through clause 4.3.
 - 번역 · 4.3조를 함께 검토하고 싶습니다.
 
 ### wording
 
-- 발음 (미국식 IPA) · /ˈwɝː.dɪŋ/
+- 발음 (미국식 IPA) · /ˈwɝ.dɪŋ/
 - 뜻 · 문장을 이루는 구체적인 단어 선택
 - 예문 · The wording on support is a little open.
 - 번역 · 지원 관련 문구가 조금 모호합니다.
@@ -94,28 +94,28 @@ A는 Harbor Market의 재무 책임자 Priya이고, B는 Pinecrest의 담당 리
 
 ### interpretation
 
-- 발음 (미국식 IPA) · /ɪnˌtɝː.prəˈteɪ.ʃən/
+- 발음 (미국식 IPA) · /ɪnˌtɝ.pɹəˈteɪ.ʃən/
 - 뜻 · 문구를 읽고 이해하는 방식
 - 예문 · That's one interpretation, but there's another.
 - 번역 · 그것이 한 가지 해석이지만 다른 해석도 있습니다.
 
 ### in practice
 
-- 발음 (미국식 IPA) · /ɪn ˈpræk.tɪs/
+- 발음 (미국식 IPA) · /ɪn ˈpɹæk.tɪs/
 - 뜻 · 실제 업무에서
 - 예문 · Could you tell me what 'reasonable' means in practice?
 - 번역 · '합리적'이 실제로 어떤 의미인지 알려 주시겠어요?
 
 ### statement of work
 
-- 발음 (미국식 IPA) · /ˈsteɪt.mənt əv ˈwɝːk/
+- 발음 (미국식 IPA) · /ˈsteɪt.mənt əv ˈwɝk/
 - 뜻 · 작업 범위와 조건을 적은 문서
 - 예문 · New integrations would need a separate statement of work.
 - 번역 · 신규 연동은 별도의 작업 기술서가 필요합니다.
 
 ### response time
 
-- 발음 (미국식 IPA) · /rɪˈspɑːns taɪm/
+- 발음 (미국식 IPA) · /ɹɪˈspɑns taɪm/
 - 뜻 · 요청을 받고 응답하기까지 걸리는 시간
 - 예문 · We'd set a four-hour response time during business hours.
 - 번역 · 업무 시간 내 4시간 응답 시간을 두게 됩니다.
@@ -136,7 +136,7 @@ A는 Harbor Market의 재무 책임자 Priya이고, B는 Pinecrest의 담당 리
 
 ### revise
 
-- 발음 (미국식 IPA) · /rɪˈvaɪz/
+- 발음 (미국식 IPA) · /ɹɪˈvaɪz/
 - 뜻 · 문구나 내용을 고쳐 다듬다
 - 예문 · Send me the revised wording.
 - 번역 · 수정 문구를 보내 주세요.
@@ -157,10 +157,24 @@ A는 Harbor Market의 재무 책임자 Priya이고, B는 Pinecrest의 담당 리
 
 ### legal team
 
-- 발음 (미국식 IPA) · /ˈliː.ɡəl tiːm/
+- 발음 (미국식 IPA) · /ˈli.ɡəl tim/
 - 뜻 · 계약과 법률 문제를 검토하는 부서
 - 예문 · I'll confirm it with our legal team.
 - 번역 · 법무팀과 확인하겠습니다.
+
+### subcontractor
+
+- 발음 (미국식 IPA) · /səbˈkɑn.tɹæk.tɚ/
+- 뜻 · 일의 일부를 맡아 처리하는 하도급 업체
+- 예문 · It says you may use subcontractors at your discretion.
+- 번역 · 하도급 업체를 재량으로 사용할 수 있다고 되어 있습니다.
+
+### redline
+
+- 발음 (미국식 IPA) · /ˈɹed.laɪn/
+- 뜻 · 계약의 수정 사항을 표시한 수정안
+- 예문 · I'll add both points to the redline.
+- 번역 · 두 사항을 수정안에 반영하겠습니다.
 
 ## 발음 포인트
 

@@ -73,7 +73,7 @@ A는 Mira, B는 Dev입니다. 두 사람은 학군이 새 읽기 프로그램을
 
 ### adopt
 
-- 발음 (미국식 IPA) · /əˈdɑːpt/
+- 발음 (미국식 IPA) · /əˈdɑpt/
 - 뜻 · 제도나 프로그램을 받아들여 시행하다
 - 예문 · The schools that adopted it volunteered.
 - 번역 · 그 프로그램을 도입한 학교들은 자원한 곳이었습니다.
@@ -87,7 +87,7 @@ A는 Mira, B는 Dev입니다. 두 사람은 학군이 새 읽기 프로그램을
 
 ### volunteer
 
-- 발음 (미국식 IPA) · /ˌvɑː.lənˈtɪr/
+- 발음 (미국식 IPA) · /ˌvɑ.lənˈtɪɹ/
 - 뜻 · 자원해서 참여하다
 - 예문 · The schools volunteered for the pilot.
 - 번역 · 학교들이 시범 사업에 자원해서 참여했습니다.
@@ -108,14 +108,14 @@ A는 Mira, B는 Dev입니다. 두 사람은 학군이 새 읽기 프로그램을
 
 ### replicate
 
-- 발음 (미국식 IPA) · /ˈrep.lɪ.keɪt/
+- 발음 (미국식 IPA) · /ˈɹep.lɪ.keɪt/
 - 뜻 · 같은 연구를 다시 해 결과를 확인하다
 - 예문 · Has anyone replicated it?
 - 번역 · 재현한 연구가 있나요?
 
 ### conclusive
 
-- 발음 (미국식 IPA) · /kənˈkluː.sɪv/
+- 발음 (미국식 IPA) · /kənˈklu.sɪv/
 - 뜻 · 의문을 남기지 않고 결론을 확정하는
 - 예문 · The evidence is encouraging, not conclusive.
 - 번역 · 근거는 고무적이지만 결정적이지는 않습니다.
@@ -129,7 +129,7 @@ A는 Mira, B는 Dev입니다. 두 사람은 학군이 새 읽기 프로그램을
 
 ### confidence
 
-- 발음 (미국식 IPA) · /ˈkɑːn.fə.dəns/
+- 발음 (미국식 IPA) · /ˈkɑn.fə.dəns/
 - 뜻 · 결론에 두는 확신의 정도
 - 예문 · I'd put moderate confidence in that finding.
 - 번역 · 그 결과에는 중간 정도의 확신을 두겠습니다.
@@ -143,14 +143,14 @@ A는 Mira, B는 Dev입니다. 두 사람은 학군이 새 읽기 프로그램을
 
 ### account for
 
-- 발음 (미국식 IPA) · /əˈkaʊnt fɔːr/
+- 발음 (미국식 IPA) · /əˈkaʊnt fɔɹ/
 - 뜻 · 어떤 결과의 원인을 설명하다
 - 예문 · Other factors could account for part of the gain.
 - 번역 · 다른 요인이 상승의 일부를 설명할 수 있습니다.
 
 ### promising
 
-- 발음 (미국식 IPA) · /ˈprɑː.mɪ.sɪŋ/
+- 발음 (미국식 IPA) · /ˈpɹɑ.mɪ.sɪŋ/
 - 뜻 · 좋은 결과로 이어질 가능성이 있는
 - 예문 · It's promising, but it's not proof.
 - 번역 · 유망하지만 증명은 아닙니다.
@@ -164,7 +164,7 @@ A는 Mira, B는 Dev입니다. 두 사람은 학군이 새 읽기 프로그램을
 
 ### timeframe
 
-- 발음 (미국식 IPA) · /ˈtaɪm.freɪm/
+- 발음 (미국식 IPA) · /ˈtaɪm.fɹeɪm/
 - 뜻 · 연구나 계획이 다루는 기간
 - 예문 · The timeframe is short—just one semester.
 - 번역 · 기간이 짧습니다. 한 학기뿐입니다.

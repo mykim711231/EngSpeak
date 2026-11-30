@@ -80,21 +80,21 @@ A는 고객 유지 발표를 맡은 Maya이고 B는 경영진 Daniel입니다. M
 
 ### acquisition cost
 
-- 발음 (미국식 IPA) · /ˌæk.wəˈzɪʃ.ən kɔːst/
+- 발음 (미국식 IPA) · /ˌæk.wəˈzɪʃ.ən kɔst/
 - 뜻 · 새 고객을 데려오는 데 드는 비용
 - 예문 · Acquisition costs are up.
 - 번역 · 고객 획득 비용이 올랐습니다.
 
 ### drop-off
 
-- 발음 (미국식 IPA) · /ˈdrɑːp.ɑːf/
+- 발음 (미국식 IPA) · /ˈdɹɑp.ɑf/
 - 뜻 · 중간에 이탈하는 고객
 - 예문 · Every early drop-off is more expensive.
 - 번역 · 초기 이탈 하나하나가 더 비쌉니다.
 
 ### first-week experience
 
-- 발음 (미국식 IPA) · /ˌfɝːst ˈwiːk ɪkˈspɪr.i.əns/
+- 발음 (미국식 IPA) · /ˌfɝst ˈwik ɪkˈspɪɹ.i.əns/
 - 뜻 · 고객이 가입한 첫 주에 겪는 경험
 - 예문 · A better first-week experience can recover customers.
 - 번역 · 더 나은 첫 주 경험이 고객을 되찾을 수 있습니다.
@@ -115,21 +115,21 @@ A는 고객 유지 발표를 맡은 Maya이고 B는 경영진 Daniel입니다. M
 
 ### preview
 
-- 발음 (미국식 IPA) · /ˈpriː.vjuː/
+- 발음 (미국식 IPA) · /ˈpɹi.vju/
 - 뜻 · 앞으로 다룰 내용을 미리 보여 주다
 - 예문 · Let me preview the structure.
 - 번역 · 발표 순서를 미리 말씀드리죠.
 
 ### structure
 
-- 발음 (미국식 IPA) · /ˈstrʌk.tʃɚ/
+- 발음 (미국식 IPA) · /ˈstɹʌk.tʃɚ/
 - 뜻 · 발표의 전체 짜임새
 - 예문 · Let me preview the structure.
 - 번역 · 발표 순서를 미리 말씀드리죠.
 
 ### recommendation
 
-- 발음 (미국식 IPA) · /ˌrek.ə.menˈdeɪ.ʃən/
+- 발음 (미국식 IPA) · /ˌɹek.ə.menˈdeɪ.ʃən/
 - 뜻 · 검토 후 내리는 제안
 - 예문 · We'll finish with a recommendation.
 - 번역 · 추천으로 마무리하겠습니다.
@@ -143,21 +143,21 @@ A는 고객 유지 발표를 맡은 Maya이고 B는 경영진 Daniel입니다. M
 
 ### ticket volume
 
-- 발음 (미국식 IPA) · /ˈtɪk.ɪt ˈvɑːl.juːm/
+- 발음 (미국식 IPA) · /ˈtɪk.ɪt ˈvɑl.jum/
 - 뜻 · 들어오는 문의 건수
 - 예문 · Our ticket volume has doubled.
 - 번역 · 문의 건수가 두 배가 됐습니다.
 
 ### return policy
 
-- 발음 (미국식 IPA) · /rɪˈtɝːn ˈpɑː.lə.si/
+- 발음 (미국식 IPA) · /ɹɪˈtɝn ˈpɑ.lə.si/
 - 뜻 · 반품에 관한 규정
 - 예문 · I'll cover the return policy first.
 - 번역 · 반품 규정부터 다루겠습니다.
 
 ### FAQ
 
-- 발음 (미국식 IPA) · /ˌef eɪ ˈkjuː/
+- 발음 (미국식 IPA) · /ˌef eɪ ˈkju/
 - 뜻 · 자주 묻는 질문
 - 예문 · Then the FAQ.
 - 번역 · 그다음 FAQ입니다.
@@ -168,6 +168,13 @@ A는 고객 유지 발표를 맡은 Maya이고 B는 경영진 Daniel입니다. M
 - 뜻 · 가장 중요한 메시지
 - 예문 · So what's the main message?
 - 번역 · 그래서 핵심 메시지는 무엇인가요?
+
+### storyline
+
+- 발음 (미국식 IPA) · /ˈstɔɹ.i.laɪn/
+- 뜻 · 발표에서 내용이 이어지는 이야기 흐름
+- 예문 · The storyline moves from problem to result.
+- 번역 · 이야기 흐름이 문제에서 결과로 이어져요.
 
 ## 발음 포인트
 

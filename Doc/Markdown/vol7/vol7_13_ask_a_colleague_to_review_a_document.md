@@ -73,14 +73,14 @@ A는 동료 Ryan이고 B는 검토를 부탁하는 Jisoo입니다. Jisoo가 출�
 
 ### review
 
-- 발음 (미국식 IPA) · /rɪˈvjuː/
+- 발음 (미국식 IPA) · /ɹɪˈvju/
 - 뜻 · 자료를 읽고 의견을 주다
 - 예문 · Could you review my launch plan?
 - 번역 · 제 출시 계획을 검토해 주시겠어요?
 
 ### launch plan
 
-- 발음 (미국식 IPA) · /ˈlɔːntʃ plæn/
+- 발음 (미국식 IPA) · /ˈlɔntʃ plæn/
 - 뜻 · 제품이나 서비스를 시작하기 위한 계획
 - 예문 · The launch plan is four pages long.
 - 번역 · 출시 계획은 네 페이지예요.
@@ -94,7 +94,7 @@ A는 동료 Ryan이고 B는 검토를 부탁하는 Jisoo입니다. Jisoo가 출�
 
 ### concern
 
-- 발음 (미국식 IPA) · /kənˈsɝːn/
+- 발음 (미국식 IPA) · /kənˈsɝn/
 - 뜻 · 마음에 걸리는 우려나 걱정거리
 - 예문 · I have one concern about staffing.
 - 번역 · 인력에 대한 우려가 하나 있어요.
@@ -108,14 +108,14 @@ A는 동료 Ryan이고 B는 검토를 부탁하는 Jisoo입니다. Jisoo가 출�
 
 ### reschedule
 
-- 발음 (미국식 IPA) · /ˌriːˈskedʒ.uːl/
+- 발음 (미국식 IPA) · /ˌɹiˈskedʒ.ul/
 - 뜻 · 정해진 일정을 다른 때로 바꾸다
 - 예문 · We can reschedule for Friday morning.
 - 번역 · 금요일 오전으로 조정해도 돼요.
 
 ### comments
 
-- 발음 (미국식 IPA) · /ˈkɑː.ments/
+- 발음 (미국식 IPA) · /ˈkɑ.ments/
 - 뜻 · 자료를 읽고 남기는 의견
 - 예문 · I'll send comments by lunch.
 - 번역 · 점심 전까지 의견을 보낼게요.
@@ -136,7 +136,7 @@ A는 동료 Ryan이고 B는 검토를 부탁하는 Jisoo입니다. Jisoo가 출�
 
 ### context
 
-- 발음 (미국식 IPA) · /ˈkɑːn.tekst/
+- 발음 (미국식 IPA) · /ˈkɑn.tekst/
 - 뜻 · 내용을 이해하는 데 필요한 배경 정보
 - 예문 · I'll send the context with the draft.
 - 번역 · 초안과 함께 배경 정보를 보내 드릴게요.
@@ -150,7 +150,7 @@ A는 동료 Ryan이고 B는 검토를 부탁하는 Jisoo입니다. Jisoo가 출�
 
 ### focus on
 
-- 발음 (미국식 IPA) · /ˈfoʊ.kəs ɑːn/
+- 발음 (미국식 IPA) · /ˈfoʊ.kəs ɑn/
 - 뜻 · 특정 부분에 주의를 집중하다
 - 예문 · What should I focus on?
 - 번역 · 어디를 중점적으로 봐야 하죠?
@@ -161,6 +161,20 @@ A는 동료 Ryan이고 B는 검토를 부탁하는 Jisoo입니다. Jisoo가 출�
 - 뜻 · 시간을 낼 수 있는
 - 예문 · Are you available this week?
 - 번역 · 이번 주에 시간 괜찮으세요?
+
+### turnaround
+
+- 발음 (미국식 IPA) · /ˈtɝn.ə.ɹaʊnd/
+- 뜻 · 요청을 받고 결과를 내기까지 걸리는 시간
+- 예문 · What's your turnaround on reviews?
+- 번역 · 검토는 얼마나 걸리나요?
+
+### deadline
+
+- 발음 (미국식 IPA) · /ˈded.laɪn/
+- 뜻 · 일을 끝내야 하는 정해진 시각
+- 예문 · The deadline is Wednesday at noon.
+- 번역 · 마감은 수요일 정오예요.
 
 ## 발음 포인트
 

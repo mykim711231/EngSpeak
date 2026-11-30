@@ -55,6 +55,11 @@ B는 다음 날 도보 투어 참가를 앞두고 담당자 A에게 안내를 �
   - 옆 입구로 가세요.
 - What should I do if I'm late?
   - 늦으면 어떻게 해야 하나요?
+- Should I bring cash for a tip?
+  - 팁으로 줄 현금을 가져가야 하나요?
+- The tour lasts about two hours.
+  - 투어는 두 시간 정도 걸려요.
+  - 늦으면 어떻게 해야 하나요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -67,7 +72,7 @@ B는 다음 날 도보 투어 참가를 앞두고 담당자 A에게 안내를 �
 
 ### walking tour
 
-- 발음 (미국식 IPA) · /ˈwɔː.kɪŋ tʊr/
+- 발음 (미국식 IPA) · /ˈwɔ.kɪŋ tʊɹ/
 - 뜻 · 걸어 다니며 안내를 받는 도보 투어
 - 예문 · Are you joining the walking tour tomorrow?
 - 번역 · 내일 도보 투어에 참여하세요?
@@ -81,7 +86,7 @@ B는 다음 날 도보 투어 참가를 앞두고 담당자 A에게 안내를 �
 
 ### meeting point
 
-- 발음 (미국식 IPA) · /ˈmiː.t̬ɪŋ pɔɪnt/
+- 발음 (미국식 IPA) · /ˈmi.t̬ɪŋ pɔɪnt/
 - 뜻 · 투어 전에 참가자들이 모이는 곳
 - 예문 · Where's the meeting point?
 - 번역 · 어디에 모이나요?
@@ -95,45 +100,80 @@ B는 다음 날 도보 투어 참가를 앞두고 담당자 A에게 안내를 �
 
 ### main doors
 
-- 발음 (미국식 IPA) · /meɪn dɔːrz/
+- 발음 (미국식 IPA) · /meɪn dɔɹz/
 - 뜻 · 건물의 주요 출입문
 - 예문 · Meet outside the visitor center, by the main doors.
 - 번역 · 방문자 센터 밖 정문 옆에서 만나세요.
 
 ### arrive
 
-- 발음 (미국식 IPA) · /əˈraɪv/
+- 발음 (미국식 IPA) · /əˈɹaɪv/
 - 뜻 · 정해진 곳에 도착하다
 - 예문 · Please arrive ten minutes early.
 - 번역 · 십 분 일찍 와 주세요.
 
 ### early
 
-- 발음 (미국식 IPA) · /ˈɝː.li/
+- 발음 (미국식 IPA) · /ˈɝ.li/
 - 뜻 · 정한 시간보다 일찍
 - 예문 · Great. I'll be there early.
 - 번역 · 좋습니다. 일찍 가 있을게요.
 
 ### bring
 
-- 발음 (미국식 IPA) · /brɪŋ/
+- 발음 (미국식 IPA) · /bɹɪŋ/
 - 뜻 · 필요한 물건을 가지고 오다
 - 예문 · Do I need to bring anything?
 - 번역 · 준비해야 할 게 있나요?
 
 ### comfortable shoes
 
-- 발음 (미국식 IPA) · /ˈkʌm.fɚ.t̬ə.bəl ʃuːz/
+- 발음 (미국식 IPA) · /ˈkʌm.fɚ.t̬ə.bəl ʃuz/
 - 뜻 · 오래 걷기에 편한 신발
 - 예문 · Bring water and comfortable shoes.
 - 번역 · 물을 가져오시고 편한 신발을 신으세요.
 
 ### side entrance
 
-- 발음 (미국식 IPA) · /saɪd ˈen.trəns/
+- 발음 (미국식 IPA) · /saɪd ˈen.tɹəns/
 - 뜻 · 옆쪽 입구
 - 예문 · Go to the side entrance.
 - 번역 · 옆 입구로 가세요.
+
+### cash
+
+- 발음 (미국식 IPA) · /kæʃ/
+- 뜻 · 지폐나 동전 같은 현금
+- 예문 · Should I bring cash for a tip?
+- 번역 · 팁으로 줄 현금을 가져가야 하나요?
+
+### tip
+
+- 발음 (미국식 IPA) · /tɪp/
+- 뜻 · 서비스에 대한 감사의 돈
+- 예문 · A small tip for the guide is optional.
+- 번역 · 가이드에게 주는 작은 팁은 선택이에요.
+
+### optional
+
+- 발음 (미국식 IPA) · /ˈɑp.ʃən.əl/
+- 뜻 · 반드시 하지 않아도 되는
+- 예문 · A small tip is nice, but it's optional.
+- 번역 · 작은 팁은 좋지만 필수는 아니에요.
+
+### last
+
+- 발음 (미국식 IPA) · /læst/
+- 뜻 · 시간이 얼마간 걸리다
+- 예문 · The tour lasts about two hours.
+- 번역 · 투어는 두 시간 정도 걸려요.
+
+### guide
+
+- 발음 (미국식 IPA) · /ɡaɪd/
+- 뜻 · 관광을 안내하는 사람
+- 예문 · A small tip for the guide is optional.
+- 번역 · 가이드에게 주는 작은 팁은 선택이에요.
 
 ## 발음 포인트
 
@@ -155,6 +195,10 @@ B는 다음 날 도보 투어 참가를 앞두고 담당자 A에게 안내를 �
   - 예약 이메일에 있는 번호로 전화하세요.
 - **B** Thanks. I'll keep the email handy.
   - 감사합니다. 이메일을 바로 볼 수 있게 해 둘게요.
+- **A** A small tip for the guide is optional.
+  - 가이드에게 주는 작은 팁은 선택이에요.
+- **B** Good to know. Thanks.
+  - 알아 두면 좋겠네요. 감사합니다.
 
 집결 시각은 투어 시작보다 빠를 수 있습니다. 장소가 바뀌면 새 입구와 주변 표지를 다시 확인합니다.
 

@@ -80,42 +80,42 @@ A는 B의 게시물을 보고 하프 마라톤 완주 소식을 알게 된 친�
 
 ### half marathon
 
-- 발음 (미국식 IPA) · /ˌhæf ˈmær.ə.θɑːn/
+- 발음 (미국식 IPA) · /ˌhæf ˈmæɹ.ə.θɑn/
 - 뜻 · 약 21킬로미터를 달리는 경기
 - 예문 · You finished the half marathon!
 - 번역 · 하프 마라톤 완주했구나!
 
 ### sore
 
-- 발음 (미국식 IPA) · /sɔːr/
+- 발음 (미국식 IPA) · /sɔɹ/
 - 뜻 · 운동 뒤에 몸이 뻐근하고 아픈
 - 예문 · I'm still sore, but I'm really happy.
 - 번역 · 아직 몸이 뻐근한데 정말 기뻐.
 
 ### accomplishment
 
-- 발음 (미국식 IPA) · /əˈkɑːm.plɪʃ.mənt/
+- 발음 (미국식 IPA) · /əˈkɑm.plɪʃ.mənt/
 - 뜻 · 노력해서 이루어 낸 성과
 - 예문 · That's a huge accomplishment.
 - 번역 · 정말 대단한 성과야.
 
 ### train
 
-- 발음 (미국식 IPA) · /treɪn/
+- 발음 (미국식 IPA) · /tɹeɪn/
 - 뜻 · 목표를 위해 몸이나 기술을 단련하다
 - 예문 · I've been training since January.
 - 번역 · 일월부터 훈련해 왔어.
 
 ### surreal
 
-- 발음 (미국식 IPA) · /səˈrɪəl/
+- 발음 (미국식 IPA) · /səˈɹɪəl/
 - 뜻 · 현실 같지 않고 꿈처럼 느껴지는
 - 예문 · It feels surreal.
 - 번역 · 아직도 믿기지 않아.
 
 ### course
 
-- 발음 (미국식 IPA) · /kɔːrs/
+- 발음 (미국식 IPA) · /kɔɹs/
 - 뜻 · 달리기나 경기가 열리는 길
 - 예문 · How was the course?
 - 번역 · 코스는 어땠어?
@@ -136,31 +136,45 @@ A는 B의 게시물을 보고 하프 마라톤 완주 소식을 알게 된 친�
 
 ### view
 
-- 발음 (미국식 IPA) · /vjuː/
+- 발음 (미국식 IPA) · /vju/
 - 뜻 · 눈에 보이는 풍경
 - 예문 · The view along the river was worth it.
 - 번역 · 강을 따라가는 경치가 그만한 가치가 있었어.
 
 ### worth it
 
-- 발음 (미국식 IPA) · /ˌwɝːθ ˈɪt/
+- 발음 (미국식 IPA) · /ˌwɝθ ˈɪt/
 - 뜻 · 힘든 만큼 가치가 있다
 - 예문 · The view was worth it.
 - 번역 · 그 경치는 그만한 가치가 있었어.
 
 ### earn
 
-- 발음 (미국식 IPA) · /ɝːn/
+- 발음 (미국식 IPA) · /ɝn/
 - 뜻 · 노력으로 마땅히 얻다
 - 예문 · You've earned it.
 - 번역 · 그럴 자격이 있어.
 
 ### honestly
 
-- 발음 (미국식 IPA) · /ˈɑː.nɪst.li/
+- 발음 (미국식 IPA) · /ˈɑ.nɪst.li/
 - 뜻 · 솔직히 말해서
 - 예문 · Honestly, I just want to sit down.
 - 번역 · 솔직히 그냥 앉아 있고 싶어.
+
+### promotion
+
+- 발음 (미국식 IPA) · /pɹəˈmoʊ.ʃən/
+- 뜻 · 직장에서 더 높은 직책으로 오르는 일
+- 예문 · Congratulations on the promotion!
+- 번역 · 승진 축하해!
+
+### delegate
+
+- 발음 (미국식 IPA) · /ˈdel.ə.ɡeɪt/
+- 뜻 · 맡은 일을 다른 사람에게 나눠 주다
+- 예문 · I'm going to need to delegate more.
+- 번역 · 업무를 더 많이 나눠 맡겨야 할 것 같아.
 
 ## 발음 포인트
 

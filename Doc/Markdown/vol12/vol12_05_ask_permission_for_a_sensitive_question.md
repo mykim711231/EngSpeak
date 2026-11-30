@@ -57,6 +57,8 @@ A는 Priya, B는 화학 공장의 전 야간 관리자 Mr. Hall입니다. Priya�
   - 계속하기 전에 어디까지 인용할 수 있을지 먼저 정하죠.
 - Thank you for trusting me with that.
   - 그 이야기를 믿고 해 주셔서 감사합니다.
+- If a question feels too personal, we can rephrase it.
+  - 질문이 지나치게 개인적이라고 느껴지면 표현을 바꿀 수 있습니다.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -78,21 +80,21 @@ A는 Priya, B는 화학 공장의 전 야간 관리자 Mr. Hall입니다. Priya�
 
 ### go into
 
-- 발음 (미국식 IPA) · /ˌɡoʊ ˈɪn.tuː/
+- 발음 (미국식 IPA) · /ˌɡoʊ ˈɪn.tu/
 - 뜻 · 어떤 주제를 자세히 다루다
 - 예문 · I'd understand if you'd rather not go into it.
 - 번역 · 자세히 말씀하고 싶지 않으시면 이해합니다.
 
 ### off the record
 
-- 발음 (미국식 IPA) · /ˌɔːf ðə ˈrek.ɚd/
+- 발음 (미국식 IPA) · /ˌɔf ðə ˈɹek.ɚd/
 - 뜻 · 양측이 미리 합의해 보도에 사용하지 않는 조건
 - 예문 · We can keep this off the record if you prefer.
 - 번역 · 원하시면 이 이야기는 공개하지 않겠습니다.
 
 ### on the record
 
-- 발음 (미국식 IPA) · /ˌɑːn ðə ˈrek.ɚd/
+- 발음 (미국식 IPA) · /ˌɑn ðə ˈɹek.ɚd/
 - 뜻 · 이름을 밝혀 인용하고 보도할 수 있는 조건
 - 예문 · Are you comfortable speaking on the record?
 - 번역 · 이름을 밝히고 인용해도 괜찮으신가요?
@@ -127,38 +129,52 @@ A는 Priya, B는 화학 공장의 전 야간 관리자 Mr. Hall입니다. Priya�
 
 ### pause
 
-- 발음 (미국식 IPA) · /pɔːz/
+- 발음 (미국식 IPA) · /pɔz/
 - 뜻 · 잠시 멈추다
 - 예문 · Let's pause here if you need a minute.
 - 번역 · 잠깐 쉬고 싶으시면 여기서 멈춥시다.
 
 ### trust
 
-- 발음 (미국식 IPA) · /trʌst/
+- 발음 (미국식 IPA) · /tɹʌst/
 - 뜻 · 믿고 맡기다
 - 예문 · Thank you for trusting me with that.
 - 번역 · 그 이야기를 믿고 해 주셔서 감사합니다.
 
 ### in general terms
 
-- 발음 (미국식 IPA) · /ɪn ˈdʒen.ɚ.əl tɝːmz/
+- 발음 (미국식 IPA) · /ɪn ˈdʒen.ɚ.əl tɝmz/
 - 뜻 · 구체적 이름이나 세부 없이 일반적인 수준에서
 - 예문 · Would it be easier to talk about it in general terms?
 - 번역 · 일반적인 수준에서 말씀하시는 편이 더 편하실까요?
 
 ### leave out
 
-- 발음 (미국식 IPA) · /ˌliːv ˈaʊt/
+- 발음 (미국식 IPA) · /ˌliv ˈaʊt/
 - 뜻 · 빼다, 포함하지 않다
 - 예문 · Is there anything you'd like me to leave out?
 - 번역 · 빼고 싶은 부분이 있으신가요?
 
 ### consent
 
-- 발음 (미국식 IPA) · /kənˈsent/
+- 발음 (미국식 IPA) · /ˈkɑn.sent/
 - 뜻 · 인터뷰 내용을 쓰거나 공개해도 된다는 동의
 - 예문 · Consent can be limited to the parts they choose.
 - 번역 · 동의는 상대가 고른 부분으로 범위를 좁힐 수 있습니다.
+
+### draw the line
+
+- 발음 (미국식 IPA) · /ˌdɹɔ ðə ˈlaɪn/
+- 뜻 · 어디까지는 괜찮고 어디부터는 안 된다고 선을 긋다
+- 예문 · He drew the line at talking about his team.
+- 번역 · 그는 팀 이야기에서 선을 그었습니다.
+
+### reach out
+
+- 발음 (미국식 IPA) · /ˌɹitʃ ˈaʊt/
+- 뜻 · 나중에 연락을 취하다
+- 예문 · You can always reach out if something comes to mind.
+- 번역 · 생각나는 게 있으면 언제든 연락하세요.
 
 ## 발음 포인트
 

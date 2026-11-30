@@ -57,6 +57,8 @@ A는 카운티 민원실 직원이고 B는 지난달 사업자 허가를 신청�
   - 조회해 볼게요.
 - The application is still being processed.
   - 신청서는 아직 처리 중이에요.
+- Can you email me a confirmation?
+  - 확인 이메일을 보내 주실 수 있나요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -90,21 +92,21 @@ A는 카운티 민원실 직원이고 B는 지난달 사업자 허가를 신청�
 
 ### reference number
 
-- 발음 (미국식 IPA) · /ˈref.ɚ.əns ˌnʌm.bɚ/
+- 발음 (미국식 IPA) · /ˈɹef.ɚ.əns ˌnʌm.bɚ/
 - 뜻 · 신청 건을 찾을 때 쓰는 접수번호
 - 예문 · Please have your reference number ready.
 - 번역 · 접수번호를 준비해 주세요.
 
 ### proof of address
 
-- 발음 (미국식 IPA) · /ˌpruːf əv əˈdres/
+- 발음 (미국식 IPA) · /ˌpɹuf əv əˈdɹes/
 - 뜻 · 현재 사는 곳을 보여 주는 서류
 - 예문 · We need proof of address with your name on it.
 - 번역 · 이름이 적힌 주소 증명 서류가 필요해요.
 
 ### review
 
-- 발음 (미국식 IPA) · /rɪˈvjuː/
+- 발음 (미국식 IPA) · /ɹɪˈvju/
 - 뜻 · 제출한 신청서를 검토하는 절차
 - 예문 · The review usually takes five business days.
 - 번역 · 심사는 보통 영업일 기준 닷새가 걸려요.
@@ -146,10 +148,31 @@ A는 카운티 민원실 직원이고 B는 지난달 사업자 허가를 신청�
 
 ### process
 
-- 발음 (미국식 IPA) · /ˈprɑː.ses/
+- 발음 (미국식 IPA) · /ˈpɹɑ.ses/
 - 뜻 · 접수한 신청을 절차에 따라 처리하다
 - 예문 · We're still processing your application.
 - 번역 · 신청서를 아직 처리하고 있어요.
+
+### look up
+
+- 발음 (미국식 IPA) · /lʊk ʌp/
+- 뜻 · 정보를 찾아 조회하다
+- 예문 · Can you look it up by name?
+- 번역 · 이름으로 조회할 수 있나요?
+
+### utility bill
+
+- 발음 (미국식 IPA) · /juˈtɪl.ə.t̬i bɪl/
+- 뜻 · 전기나 수도 사용료가 적힌 고지서
+- 예문 · Bring a utility bill with your new address.
+- 번역 · 새 주소가 적힌 공과금 고지서를 가져오세요.
+
+### scan
+
+- 발음 (미국식 IPA) · /skæn/
+- 뜻 · 종이 서류를 사진처럼 디지털로 바꾸다
+- 예문 · Once we scan it, I'll note the change.
+- 번역 · 스캔하면 변경 사항을 기록할게요.
 
 ## 발음 포인트
 

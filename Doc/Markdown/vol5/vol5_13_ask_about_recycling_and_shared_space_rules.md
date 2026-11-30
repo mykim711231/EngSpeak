@@ -57,6 +57,8 @@ A는 건물 관리자이고 B는 새로 입주한 세입자입니다. B가 로�
   - 택배는 우편함 옆 보관실에 넣어 두요.
 - Please don't leave boxes in the hallway.
   - 복도에 박스를 두지 마세요.
+- Where should I put large boxes?
+  - 큰 상자는 어디에 두어야 하나요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -69,7 +71,7 @@ A는 건물 관리자이고 B는 새로 입주한 세입자입니다. B가 로�
 
 ### recycling
 
-- 발음 (미국식 IPA) · /ˌriːˈsaɪ.klɪŋ/
+- 발음 (미국식 IPA) · /ˌɹiˈsaɪ.klɪŋ/
 - 뜻 · 다시 쓸 수 있게 분리해 내놓는 물건이나 활동
 - 예문 · Recycling is picked up on Wednesdays.
 - 번역 · 재활용은 수요일에 수거해요.
@@ -83,28 +85,28 @@ A는 건물 관리자이고 B는 새로 입주한 세입자입니다. B가 로�
 
 ### cardboard
 
-- 발음 (미국식 IPA) · /ˈkɑːrd.bɔːrd/
+- 발음 (미국식 IPA) · /ˈkɑɹd.bɔɹd/
 - 뜻 · 상자에 쓰이는 두꺼운 종이
 - 예문 · Flatten the cardboard before you recycle it.
 - 번역 · 판지는 접어서 재활용하세요.
 
 ### trash room
 
-- 발음 (미국식 IPA) · /ˈtræʃ ruːm/
+- 발음 (미국식 IPA) · /ˈtɹæʃ ɹum/
 - 뜻 · 건물에서 쓰레기를 모아 두는 방
 - 예문 · The trash room is on the ground floor.
 - 번역 · 쓰레기실은 1층에 있어요.
 
 ### laundry room
 
-- 발음 (미국식 IPA) · /ˈlɔːn.dri ruːm/
+- 발음 (미국식 IPA) · /ˈlɔn.dɹi ɹum/
 - 뜻 · 입주민이 함께 쓰는 세탁 공간
 - 예문 · The laundry room is in the basement.
 - 번역 · 세탁실은 지하에 있어요.
 
 ### laundry card
 
-- 발음 (미국식 IPA) · /ˈlɔːn.dri kɑːrd/
+- 발음 (미국식 IPA) · /ˈlɔn.dɹi kɑɹd/
 - 뜻 · 세탁기와 건조기를 작동시키는 충전 카드
 - 예문 · I put ten dollars on my laundry card.
 - 번역 · 세탁 카드에 10달러를 충전했어요.
@@ -118,38 +120,59 @@ A는 건물 관리자이고 B는 새로 입주한 세입자입니다. B가 로�
 
 ### package room
 
-- 발음 (미국식 IPA) · /ˈpæk.ɪdʒ ruːm/
+- 발음 (미국식 IPA) · /ˈpæk.ɪdʒ ɹum/
 - 뜻 · 택배를 보관해 두는 방
 - 예문 · Your package is in the package room.
 - 번역 · 택배는 택배 보관실에 있어요.
 
 ### mailbox
 
-- 발음 (미국식 IPA) · /ˈmeɪl.bɑːks/
+- 발음 (미국식 IPA) · /ˈmeɪl.bɑks/
 - 뜻 · 입주민의 우편물을 받는 함
 - 예문 · My mailbox key doesn't work.
 - 번역 · 우편함 열쇠가 작동하지 않아요.
 
 ### hallway
 
-- 발음 (미국식 IPA) · /ˈhɔːl.weɪ/
+- 발음 (미국식 IPA) · /ˈhɔl.weɪ/
 - 뜻 · 집과 집을 잇는 공동 복도
 - 예문 · Keep the hallway clear for your neighbors.
 - 번역 · 이웃을 위해 복도를 비워 두세요.
 
 ### sort
 
-- 발음 (미국식 IPA) · /sɔːrt/
+- 발음 (미국식 IPA) · /sɔɹt/
 - 뜻 · 종류별로 나누어 분류하다
 - 예문 · I sort glass and plastic separately.
 - 번역 · 유리와 플라스틱은 따로 분류해요.
 
 ### shared space
 
-- 발음 (미국식 IPA) · /ʃerd speɪs/
+- 발음 (미국식 IPA) · /ʃeɹd speɪs/
 - 뜻 · 모든 입주민이 함께 쓰는 공간
 - 예문 · The roof is a shared space for all residents.
 - 번역 · 옥상은 모든 입주민의 공용공간이에요.
+
+### flatten
+
+- 발음 (미국식 IPA) · /ˈflæt.ən/
+- 뜻 · 상자나 종이를 납작하게 눌러 펴다
+- 예문 · Flatten the boxes before you recycle them.
+- 번역 · 상자는 재활용하기 전에 접으세요.
+
+### loading dock
+
+- 발음 (미국식 IPA) · /ˈloʊ.dɪŋ dɑk/
+- 뜻 · 건물에 짐을 싣고 내리는 공간
+- 예문 · Leave the extra boxes by the loading dock.
+- 번역 · 남는 상자는 하역장 옆에 두세요.
+
+### sign in
+
+- 발음 (미국식 IPA) · /saɪn ɪn/
+- 뜻 · 방문 기록에 이름을 적다
+- 예문 · Guests need to sign in at the front desk.
+- 번역 · 손님은 프런트에서 이름을 적어야 해요.
 
 ## 발음 포인트
 

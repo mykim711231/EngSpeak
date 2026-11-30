@@ -73,21 +73,21 @@ A는 벤더 검토를 맡은 Maya이고 B는 의사결정권자 Daniel입니다.
 
 ### criteria
 
-- 발음 (미국식 IPA) · /kraɪˈtɪr.i.ə/
+- 발음 (미국식 IPA) · /kɹaɪˈtɪɹ.i.ə/
 - 뜻 · 선택을 판단하는 기준
 - 예문 · What criteria did you use?
 - 번역 · 어떤 기준을 사용했나요?
 
 ### compare
 
-- 발음 (미국식 IPA) · /kəmˈper/
+- 발음 (미국식 IPA) · /kəmˈpeɹ/
 - 뜻 · 둘 이상을 견주어 차이를 보다
 - 예문 · How do they compare on cost?
 - 번역 · 비용은 어떻게 비교되나요?
 
 ### recommend
 
-- 발음 (미국식 IPA) · /ˌrek.əˈmend/
+- 발음 (미국식 IPA) · /ˌɹek.əˈmend/
 - 뜻 · 검토한 뒤 하나를 권하다
 - 예문 · I recommend the middle option.
 - 번역 · 중간 옵션을 추천합니다.
@@ -101,28 +101,28 @@ A는 벤더 검토를 맡은 Maya이고 B는 의사결정권자 Daniel입니다.
 
 ### custom integration
 
-- 발음 (미국식 IPA) · /ˈkʌs.təm ˌɪn.t̬əˈɡreɪ.ʃən/
+- 발음 (미국식 IPA) · /ˈkʌs.təm ˌɪn.t̬əˈɡɹeɪ.ʃən/
 - 뜻 · 기존 시스템에 맞춰 별도로 연결하는 작업
 - 예문 · The basic option needs a custom integration.
 - 번역 · 기본 옵션은 별도 통합 작업이 필요해요.
 
 ### overall
 
-- 발음 (미국식 IPA) · /ˌoʊ.vɚˈɔːl/
+- 발음 (미국식 IPA) · /ˌoʊ.vɚˈɔl/
 - 뜻 · 전체를 놓고 볼 때
 - 예문 · That would cost us more overall.
 - 번역 · 전체적으로 비용이 더 들 거예요.
 
 ### feature
 
-- 발음 (미국식 IPA) · /ˈfiː.tʃɚ/
+- 발음 (미국식 IPA) · /ˈfi.tʃɚ/
 - 뜻 · 제품이 제공하는 기능
 - 예문 · It has the best features.
 - 번역 · 기능은 가장 좋아요.
 
 ### training
 
-- 발음 (미국식 IPA) · /ˈtreɪ.nɪŋ/
+- 발음 (미국식 IPA) · /ˈtɹeɪ.nɪŋ/
 - 뜻 · 직원이 도구나 절차를 익히도록 하는 교육
 - 예문 · Our team needed two weeks of training.
 - 번역 · 우리 팀은 2주 동안 교육을 받아야 했어요.
@@ -143,7 +143,7 @@ A는 벤더 검토를 맡은 Maya이고 B는 의사결정권자 Daniel입니다.
 
 ### format
 
-- 발음 (미국식 IPA) · /ˈfɔːr.mæt/
+- 발음 (미국식 IPA) · /ˈfɔɹ.mæt/
 - 뜻 · 교육이나 행사를 진행하는 방식
 - 예문 · I looked at three onboarding formats.
 - 번역 · 세 가지 온보딩 방식을 검토했어요.
@@ -157,7 +157,7 @@ A는 벤더 검토를 맡은 Maya이고 B는 의사결정권자 Daniel입니다.
 
 ### in-person
 
-- 발음 (미국식 IPA) · /ˌɪn ˈpɝː.sən/
+- 발음 (미국식 IPA) · /ˌɪn ˈpɝ.sən/
 - 뜻 · 직접 얼굴을 마주하고 하는
 - 예문 · The in-person option had the highest engagement.
 - 번역 · 대면 방식은 참여도가 가장 높았어요.
@@ -168,6 +168,13 @@ A는 벤더 검토를 맡은 Maya이고 B는 의사결정권자 Daniel입니다.
 - 뜻 · 사람들이 관심을 갖고 참여하는 정도
 - 예문 · It had the highest engagement.
 - 번역 · 참여도가 가장 높았어요.
+
+### trade-off
+
+- 발음 (미국식 IPA) · /ˈtɹeɪd.ɔf/
+- 뜻 · 하나를 얻는 대신 다른 하나를 포기하는 관계
+- 예문 · Every option has a trade-off.
+- 번역 · 모든 선택지에는 상충 관계가 있어요.
 
 ## 발음 포인트
 

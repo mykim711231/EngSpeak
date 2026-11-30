@@ -57,6 +57,8 @@ A는 건물 관리자이고 B는 입주 전에 집을 점검하는 사람입니�
   - 입주일까지 고쳐지지 않으면 어떻게 되나요?
 - Can I add something to the walkthrough checklist?
   - 점검 체크리스트에 항목을 추가할 수 있나요?
+- Could we do the walkthrough together?
+  - 점검은 함께 할 수 있을까요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -69,14 +71,14 @@ A는 건물 관리자이고 B는 입주 전에 집을 점검하는 사람입니�
 
 ### faucet
 
-- 발음 (미국식 IPA) · /ˈfɑː.sət/
+- 발음 (미국식 IPA) · /ˈfɑ.sət/
 - 뜻 · 부엌이나 욕실에서 물이 나오는 수도꼭지
 - 예문 · The faucet leaks a little.
 - 번역 · 수도꼭지에서 물이 조금 새요.
 
 ### leak
 
-- 발음 (미국식 IPA) · /liːk/
+- 발음 (미국식 IPA) · /lik/
 - 뜻 · 물이나 기체가 틈으로 새다
 - 예문 · Water is leaking under the sink.
 - 번역 · 싱크대 아래에서 물이 새고 있어요.
@@ -104,7 +106,7 @@ A는 건물 관리자이고 B는 입주 전에 집을 점검하는 사람입니�
 
 ### repair list
 
-- 발음 (미국식 IPA) · /rɪˈper lɪst/
+- 발음 (미국식 IPA) · /ɹɪˈpeɹ lɪst/
 - 뜻 · 고쳐야 할 것들을 적어 둔 목록
 - 예문 · I'll add that to the repair list.
 - 번역 · 수리 목록에 추가할게요.
@@ -118,7 +120,7 @@ A는 건물 관리자이고 B는 입주 전에 집을 점검하는 사람입니�
 
 ### walkthrough
 
-- 발음 (미국식 IPA) · /ˈwɑːk.θruː/
+- 발음 (미국식 IPA) · /ˈwɑk.θɹu/
 - 뜻 · 입주 전에 집 안을 직접 돌아보며 점검하는 일
 - 예문 · We can do a walkthrough before you move in.
 - 번역 · 입주 전에 집 안을 점검할 수 있어요.
@@ -132,14 +134,14 @@ A는 건물 관리자이고 B는 입주 전에 집을 점검하는 사람입니�
 
 ### heater
 
-- 발음 (미국식 IPA) · /ˈhiː.t̬ɚ/
+- 발음 (미국식 IPA) · /ˈhi.t̬ɚ/
 - 뜻 · 집 안을 따뜻하게 하는 난방기
 - 예문 · The heater makes a noise at night.
 - 번역 · 난방기에서 밤에 소리가 나요.
 
 ### move-in date
 
-- 발음 (미국식 IPA) · /ˈmuːv.ɪn deɪt/
+- 발음 (미국식 IPA) · /ˈmuv.ɪn deɪt/
 - 뜻 · 새집으로 들어가기로 한 날
 - 예문 · What happens if it isn't fixed by the move-in date?
 - 번역 · 입주일까지 고쳐지지 않으면 어떻게 되나요?
@@ -150,6 +152,27 @@ A는 건물 관리자이고 B는 입주 전에 집을 점검하는 사람입니�
 - 뜻 · 고장 난 것을 고치다
 - 예문 · Could you have the sink fixed?
 - 번역 · 싱크대를 고쳐 주실 수 있나요?
+
+### replace
+
+- 발음 (미국식 IPA) · /ɹɪˈpleɪs/
+- 뜻 · 낡거나 망가진 것을 새것으로 바꾸다
+- 예문 · We'll replace the window screen before you move in.
+- 번역 · 입주 전에 창문 방충망을 교체해 드릴게요.
+
+### torn
+
+- 발음 (미국식 IPA) · /tɔɹn/
+- 뜻 · 천이나 망이 찢어진
+- 예문 · The window screen is torn.
+- 번역 · 창문 방충망이 찢어져 있어요.
+
+### smoke detector
+
+- 발음 (미국식 IPA) · /ˈsmoʊk dɪˌtek.tɚ/
+- 뜻 · 연기를 감지해 경보음을 내는 화재 경보기
+- 예문 · The smoke detector is chirping.
+- 번역 · 화재 경보기에서 삐 소리가 나요.
 
 ## 발음 포인트
 

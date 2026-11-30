@@ -55,6 +55,10 @@ A는 음식을 가져온 직원이고 B는 주문한 것과 다른 샌드위치�
   - 양파 없이 다시 만들어 주실래요?
 - Sorry for the mix-up.
   - 주문이 뒤바뀌어서 죄송해요.
+- This isn't what I ordered.
+  - 이건 제가 주문한 게 아니에요.
+- Could you change it for me?
+  - 제 주문으로 바꿔 주실 수 있나요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -67,14 +71,14 @@ A는 음식을 가져온 직원이고 B는 주문한 것과 다른 샌드위치�
 
 ### wrong order
 
-- 발음 (미국식 IPA) · /rɑːŋ ˈɔːr.dɚ/
+- 발음 (미국식 IPA) · /ɹɑŋ ˈɔɹ.dɚ/
 - 뜻 · 주문한 내용과 다른 음식이나 음료
 - 예문 · I think this is the wrong order.
 - 번역 · 주문한 것과 다른 것 같아요.
 
 ### ordered
 
-- 발음 (미국식 IPA) · /ˈɔːr.dɚd/
+- 발음 (미국식 IPA) · /ˈɔɹ.dɚd/
 - 뜻 · 주문했다
 - 예문 · I ordered the chicken sandwich.
 - 번역 · 닭고기 샌드위치를 주문했어요.
@@ -88,7 +92,7 @@ A는 음식을 가져온 직원이고 B는 주문한 것과 다른 샌드위치�
 
 ### turkey
 
-- 발음 (미국식 IPA) · /ˈtɝː.ki/
+- 발음 (미국식 IPA) · /ˈtɝ.ki/
 - 뜻 · 여기서는 칠면조 고기 샌드위치를 줄인 말
 - 예문 · I got the turkey.
 - 번역 · 칠면조 샌드위치가 나왔어요.
@@ -102,14 +106,14 @@ A는 음식을 가져온 직원이고 B는 주문한 것과 다른 샌드위치�
 
 ### right sandwich
 
-- 발음 (미국식 IPA) · /raɪt ˈsænd.wɪtʃ/
+- 발음 (미국식 IPA) · /ɹaɪt ˈsænd.wɪtʃ/
 - 뜻 · 원래 주문에 맞는 샌드위치
 - 예문 · Yes, you're right. I'll get the right sandwich for you.
 - 번역 · 네, 말씀이 맞아요. 주문하신 샌드위치로 가져다드릴게요.
 
 ### receipt
 
-- 발음 (미국식 IPA) · /rɪˈsiːt/
+- 발음 (미국식 IPA) · /ɹɪˈsit/
 - 뜻 · 주문이나 결제를 확인할 수 있는 영수증
 - 예문 · Here's my receipt.
 - 번역 · 여기 영수증이 있어요.
@@ -123,7 +127,7 @@ A는 음식을 가져온 직원이고 B는 주문한 것과 다른 샌드위치�
 
 ### remake
 
-- 발음 (미국식 IPA) · /ˌriːˈmeɪk/
+- 발음 (미국식 IPA) · /ˌɹiˈmeɪk/
 - 뜻 · 주문한 방식에 맞춰 다시 만들다
 - 예문 · Could you remake it without onions?
 - 번역 · 양파 없이 다시 만들어 주실래요?
@@ -141,6 +145,34 @@ A는 음식을 가져온 직원이고 B는 주문한 것과 다른 샌드위치�
 - 뜻 · 주문이나 물건이 서로 뒤바뀐 실수
 - 예문 · Sorry for the mix-up.
 - 번역 · 주문이 뒤바뀌어서 죄송해요.
+
+### mistake
+
+- 발음 (미국식 IPA) · /mɪˈsteɪk/
+- 뜻 · 실수
+- 예문 · There must be a mistake with my drink.
+- 번역 · 제 음료에 실수가 있는 것 같아요.
+
+### correct
+
+- 발음 (미국식 IPA) · /kəˈɹekt/
+- 뜻 · 올바른, 바로잡다
+- 예문 · Could you correct the order?
+- 번역 · 주문을 바로잡아 주실래요?
+
+### exchange
+
+- 발음 (미국식 IPA) · /ɪksˈtʃeɪndʒ/
+- 뜻 · 교환하다, 교환
+- 예문 · Can I exchange this for the right one?
+- 번역 · 이걸 맞는 걸로 교환할 수 있나요?
+
+### replace
+
+- 발음 (미국식 IPA) · /ɹɪˈpleɪs/
+- 뜻 · 교체하다, 대신하다
+- 예문 · Could you replace it with a fresh one?
+- 번역 · 새것으로 교체해 주실래요?
 
 ## 발음 포인트
 

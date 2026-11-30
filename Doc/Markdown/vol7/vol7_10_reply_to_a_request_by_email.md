@@ -73,21 +73,21 @@ A는 매니저 Daniel이고 B는 고객 Laura의 요청에 답장한 Jisoo입니
 
 ### reply
 
-- 발음 (미국식 IPA) · /rɪˈplaɪ/
+- 발음 (미국식 IPA) · /ɹɪˈplaɪ/
 - 뜻 · 받은 이메일이나 메시지에 답장하다
 - 예문 · Did you reply to Laura's email?
 - 번역 · 로라의 이메일에 답장했어요?
 
 ### receipt
 
-- 발음 (미국식 IPA) · /rɪˈsiːt/
+- 발음 (미국식 IPA) · /ɹɪˈsit/
 - 뜻 · 요청이나 메시지를 받았다는 확인
 - 예문 · I've confirmed receipt.
 - 번역 · 수신 확인을 했습니다.
 
 ### current status
 
-- 발음 (미국식 IPA) · /ˈkɝː.ənt ˈsteɪ.t̬əs/
+- 발음 (미국식 IPA) · /ˈkɝ.ənt ˈsteɪ.t̬əs/
 - 뜻 · 지금 이 시점의 처리 상황
 - 예문 · I gave her the current status.
 - 번역 · 그녀에게 현재 상황을 알려 줬어요.
@@ -101,7 +101,7 @@ A는 매니저 Daniel이고 B는 고객 Laura의 요청에 답장한 Jisoo입니
 
 ### draft schedule
 
-- 발음 (미국식 IPA) · /dræft ˈskedʒ.uːl/
+- 발음 (미국식 IPA) · /dɹæft ˈskedʒ.ul/
 - 뜻 · 아직 확정 전인 일정 초안
 - 예문 · The draft schedule is attached.
 - 번역 · 일정 초안을 첨부했습니다.
@@ -122,38 +122,59 @@ A는 매니저 Daniel이고 B는 고객 Laura의 요청에 답장한 Jisoo입니
 
 ### launch date
 
-- 발음 (미국식 IPA) · /lɔːntʃ deɪt/
+- 발음 (미국식 IPA) · /lɔntʃ deɪt/
 - 뜻 · 제품이나 서비스를 시작하는 날짜
 - 예문 · I asked for the launch date.
 - 번역 · 출시일을 요청했어요.
 
 ### approval contact
 
-- 발음 (미국식 IPA) · /əˈpruː.vəl ˈkɑːn.tækt/
+- 발음 (미국식 IPA) · /əˈpɹu.vəl ˈkɑn.tækt/
 - 뜻 · 최종 승인을 담당하는 사람
 - 예문 · Who is the approval contact?
 - 번역 · 승인 담당자는 누구인가요?
 
 ### final version
 
-- 발음 (미국식 IPA) · /ˈfaɪ.nəl ˈvɝː.ʒən/
+- 발음 (미국식 IPA) · /ˈfaɪ.nəl ˈvɝ.ʒən/
 - 뜻 · 수정을 마친 마지막 판본
 - 예문 · I'll send the final version by Friday.
 - 번역 · 금요일까지 최종본을 보내겠습니다.
 
 ### copy
 
-- 발음 (미국식 IPA) · /ˈkɑː.pi/
+- 발음 (미국식 IPA) · /ˈkɑ.pi/
 - 뜻 · 이메일에서 다른 사람을 참조로 넣다
 - 예문 · I'll copy her manager on the reply.
 - 번역 · 답장에 그녀의 매니저를 참조로 넣을게요.
 
 ### follow up
 
-- 발음 (미국식 IPA) · /ˌfɑː.loʊ ˈʌp/
+- 발음 (미국식 IPA) · /ˌfɑ.loʊ ˈʌp/
 - 뜻 · 답이나 진행을 확인하려고 다시 연락하는 일
 - 예문 · I'll follow up on Friday.
 - 번역 · 금요일에 후속 연락할게요.
+
+### loop in
+
+- 발음 (미국식 IPA) · /lup ɪn/
+- 뜻 · 대화나 업무에 사람을 참여시키다
+- 예문 · Please loop in the legal team.
+- 번역 · 법무팀도 참여시켜 주세요.
+
+### thread
+
+- 발음 (미국식 IPA) · /θɹed/
+- 뜻 · 같은 제목으로 이어지는 이메일 대화
+- 예문 · Reply in the same email thread.
+- 번역 · 같은 이메일 스레드에서 답장하세요.
+
+### acknowledge
+
+- 발음 (미국식 IPA) · /əkˈnɑ.lɪdʒ/
+- 뜻 · 메일이나 요청을 받았다고 확인해 주다
+- 예문 · Please acknowledge the request today.
+- 번역 · 오늘 요청을 받았다고 확인해 주세요.
 
 ## 발음 포인트
 

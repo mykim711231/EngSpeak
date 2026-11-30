@@ -54,6 +54,11 @@ B는 책을 담은 소포를 국내 다른 도시로 보냅니다. A는 우체�
 - Please check the ZIP code.
   - 우편번호를 확인해 주세요.
 - The tracking number is on the receipt.
+  - 운송장 번호는 영수증에 있어요.
+- I'd like to send this by express mail.
+  - 이걸 속달로 보내고 싶어요.
+- Please write the return address here.
+  - 여기에 반송 주소를 적어 주세요.
   - 배송 추적 번호는 영수증에 있습니다.
 
 ## 문장 구조와 바꿔 말하기
@@ -89,14 +94,14 @@ B는 책을 담은 소포를 국내 다른 도시로 보냅니다. A는 우체�
 
 ### arrive
 
-- 발음 (미국식 IPA) · /əˈraɪv/
+- 발음 (미국식 IPA) · /əˈɹaɪv/
 - 뜻 · 목적지에 도착하다
 - 예문 · How soon does it need to arrive?
 - 번역 · 얼마나 빨리 도착해야 하나요?
 
 ### by Friday
 
-- 발음 (미국식 IPA) · /baɪ ˈfraɪ.deɪ/
+- 발음 (미국식 IPA) · /baɪ ˈfɹaɪ.deɪ/
 - 뜻 · 금요일까지
 - 예문 · By Friday, if possible.
 - 번역 · 가능하면 금요일까지요.
@@ -110,21 +115,21 @@ B는 책을 담은 소포를 국내 다른 도시로 보냅니다. A는 우체�
 
 ### include
 
-- 발음 (미국식 IPA) · /ɪnˈkluːd/
+- 발음 (미국식 IPA) · /ɪnˈklud/
 - 뜻 · 구성이나 서비스에 포함하다
 - 예문 · Does this option include tracking?
 - 번역 · 이 방법에 배송 추적도 포함되나요?
 
 ### tracking number
 
-- 발음 (미국식 IPA) · /ˈtræk.ɪŋ ˈnʌm.bɚ/
+- 발음 (미국식 IPA) · /ˈtɹæk.ɪŋ ˈnʌm.bɚ/
 - 뜻 · 배송 상태를 조회하는 번호
 - 예문 · Where can I find the tracking number?
 - 번역 · 배송 추적 번호는 어디에서 찾을 수 있나요?
 
 ### cheaper
 
-- 발음 (미국식 IPA) · /ˈtʃiː.pɚ/
+- 발음 (미국식 IPA) · /ˈtʃi.pɚ/
 - 뜻 · 가격이 더 저렴한
 - 예문 · I'll take the cheaper option.
 - 번역 · 더 저렴한 방법으로 할게요.
@@ -138,10 +143,38 @@ B는 책을 담은 소포를 국내 다른 도시로 보냅니다. A는 우체�
 
 ### receipt
 
-- 발음 (미국식 IPA) · /rɪˈsiːt/
+- 발음 (미국식 IPA) · /ɹɪˈsit/
 - 뜻 · 요금을 결제한 뒤 받은 영수증
 - 예문 · Great. I'll keep the receipt.
 - 번역 · 좋습니다. 영수증은 가지고 있을게요.
+
+### insurance
+
+- 발음 (미국식 IPA) · /ɪnˈʃʊɹ.əns/
+- 뜻 · 분실이나 파손에 대비해 드는 소포 보험
+- 예문 · Can I add insurance to the package?
+- 번역 · 소포에 보험을 추가할 수 있나요?
+
+### express mail
+
+- 발음 (미국식 IPA) · /ɪkˈspɹes meɪl/
+- 뜻 · 빠르게 배달되는 속달 우편
+- 예문 · I'd like to send this by express mail.
+- 번역 · 이걸 속달로 보내고 싶어요.
+
+### return address
+
+- 발음 (미국식 IPA) · /ɹɪˈtɝn əˈdɹes/
+- 뜻 · 배달이 안 될 때 돌아갈 보내는 사람 주소
+- 예문 · Please write the return address here.
+- 번역 · 여기에 반송 주소를 적어 주세요.
+
+### extra
+
+- 발음 (미국식 IPA) · /ˈek.stɹə/
+- 뜻 · 추가로 드는
+- 예문 · Yes, it's a few dollars extra.
+- 번역 · 네, 몇 달러가 더 듭니다.
 
 ## 발음 포인트
 
@@ -161,6 +194,10 @@ B에게는 빠른 배송이 필요하지 않습니다. 주소와 배송 추적 �
   - 맞아요. 배송 추적 번호는 어디에서 찾을 수 있나요?
 - **A** The tracking number is on the receipt.
   - 배송 추적 번호는 영수증에 있습니다.
+- **B** Can I add insurance to the package?
+  - 소포에 보험을 추가할 수 있나요?
+- **A** Yes, it's a few dollars extra.
+  - 네, 몇 달러가 더 듭니다.
 - **B** Great. I'll keep the receipt.
   - 좋습니다. 영수증은 가지고 있을게요.
 

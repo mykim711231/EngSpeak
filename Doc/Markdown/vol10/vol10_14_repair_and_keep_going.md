@@ -55,6 +55,10 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 사촌에게 자전거를 빌려준 �
   - 발표는 5월 5일로 미뤄져.
 - That's clear now.
   - 이제 확실해.
+- I wasn't angry—just disappointed.
+  - 화난 건 아니고 그냥 서운했어.
+- The product launches on April 28th.
+  - 제품은 4월 28일에 출시돼.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -69,7 +73,7 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 사촌에게 자전거를 빌려준 �
 
 ### borrow
 
-- 발음 (미국식 IPA) · /ˈbɑː.roʊ/
+- 발음 (미국식 IPA) · /ˈbɑ.ɹoʊ/
 - 뜻 · (남의 것을) 빌리다
 - 예문 · I borrowed a bike from my cousin.
 - 번역 · 사촌한테 자전거를 빌렸어.
@@ -104,14 +108,14 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 사촌에게 자전거를 빌려준 �
 
 ### what I'm trying to say
 
-- 발음 (미국식 IPA) · /ˌwʌt aɪm ˈtraɪ.ɪŋ tə seɪ/
+- 발음 (미국식 IPA) · /ˌwʌt aɪm ˈtɹaɪ.ɪŋ tə seɪ/
 - 뜻 · 내가 말하려는 것은
 - 예문 · What I'm trying to say is, I wasn't angry.
 - 번역 · 내가 말하려는 건, 화난 건 아니야.
 
 ### mean
 
-- 발음 (미국식 IPA) · /miːn/
+- 발음 (미국식 IPA) · /min/
 - 뜻 · (말로) ~을 뜻하다
 - 예문 · I said "email," but I meant the press release.
 - 번역 · "이메일"이라고 했는데, 보도자료를 말한 거였어.
@@ -125,31 +129,52 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 사촌에게 자전거를 빌려준 �
 
 ### press release
 
-- 발음 (미국식 IPA) · /ˈpres rɪˌliːs/
+- 발음 (미국식 IPA) · /ˈpɹes ɹɪˌlis/
 - 뜻 · 보도자료
 - 예문 · I meant the press release.
 - 번역 · 보도자료를 말한 거였어.
 
 ### confusion
 
-- 발음 (미국식 IPA) · /kənˈfjuː.ʒən/
+- 발음 (미국식 IPA) · /kənˈfju.ʒən/
 - 뜻 · 혼란, 혼동
 - 예문 · Sorry for the confusion.
 - 번역 · 혼란스럽게 해서 미안.
 
 ### launch
 
-- 발음 (미국식 IPA) · /lɔːntʃ/
+- 발음 (미국식 IPA) · /lɔntʃ/
 - 뜻 · 제품을 출시하다, 출시
 - 예문 · The product launches on April 28th.
 - 번역 · 제품은 4월 28일에 출시돼.
 
 ### clear
 
-- 발음 (미국식 IPA) · /klɪr/
+- 발음 (미국식 IPA) · /klɪɹ/
 - 뜻 · 분명한
 - 예문 · That's clear now.
 - 번역 · 이제 확실해.
+
+### right move
+
+- 발음 (미국식 IPA) · /ˌɹaɪt ˈmuv/
+- 뜻 · 올바른 선택, 적절한 조치
+- 예문 · That's probably the right move.
+- 번역 · 그게 맞는 것 같아.
+
+### fix
+
+- 발음 (미국식 IPA) · /fɪks/
+- 뜻 · 고치다, 수리하다
+- 예문 · Did he fix it?
+- 번역 · 고쳐 줬어?
+
+### start over
+
+- 발음 (미국식 IPA) · /ˌstɑɹt ˈoʊ.vɚ/
+- 뜻 · 처음부터 다시 시작하거나 다시 말하다
+- 예문 · Let me start over.
+- 번역 · 처음부터 다시 말할게.
 
 ## 발음 포인트
 

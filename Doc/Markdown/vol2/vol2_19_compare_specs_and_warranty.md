@@ -55,6 +55,10 @@ B는 출퇴근에 사용할 무선 헤드폰 두 종류를 비교합니다. A는
   - 사고로 인한 손상은 보증하지 않아요.
 - Where can I read the warranty details?
   - 어디에서 자세한 보증 내용을 볼 수 있나요?
+- Which one is more comfortable?
+  - 어느 쪽이 더 편해요?
+- Does the cheaper one last as long?
+  - 더 저렴한 쪽도 그만큼 오래 가나요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -67,7 +71,7 @@ B는 출퇴근에 사용할 무선 헤드폰 두 종류를 비교합니다. A는
 
 ### models
 
-- 발음 (미국식 IPA) · /ˈmɑː.dəlz/
+- 발음 (미국식 IPA) · /ˈmɑ.dəlz/
 - 뜻 · 제품의 종류를 구분하는 모델들
 - 예문 · Are you comparing these two models?
 - 번역 · 이 두 모델을 비교하고 계세요?
@@ -116,7 +120,7 @@ B는 출퇴근에 사용할 무선 헤드폰 두 종류를 비교합니다. A는
 
 ### warranty
 
-- 발음 (미국식 IPA) · /ˈwɔːr.ən.t̬i/
+- 발음 (미국식 IPA) · /ˈwɔɹ.ən.t̬i/
 - 뜻 · 정해진 조건에 따라 수리나 교체 등을 해 주는 제품 보증
 - 예문 · How long is the warranty?
 - 번역 · 보증 기간은 얼마나 되나요?
@@ -137,10 +141,38 @@ B는 출퇴근에 사용할 무선 헤드폰 두 종류를 비교합니다. A는
 
 ### warranty details
 
-- 발음 (미국식 IPA) · /ˈwɔːr.ən.t̬i ˈdiː.teɪlz/
+- 발음 (미국식 IPA) · /ˈwɔɹ.ən.t̬i ˈdi.teɪlz/
 - 뜻 · 보증의 기간과 포함 범위 등 세부 내용
 - 예문 · Where can I read the warranty details?
 - 번역 · 어디에서 자세한 보증 내용을 볼 수 있나요?
+
+### feature
+
+- 발음 (미국식 IPA) · /ˈfi.tʃɚ/
+- 뜻 · 기능, 특징
+- 예문 · It has a nice charging feature.
+- 번역 · 충전 기능이 좋아요.
+
+### durable
+
+- 발음 (미국식 IPA) · /ˈdʊɹ.ə.bəl/
+- 뜻 · 튼튼한, 내구성 있는
+- 예문 · This model is more durable.
+- 번역 · 이 모델이 더 튼튼해요.
+
+### compare
+
+- 발음 (미국식 IPA) · /kəmˈpeɹ/
+- 뜻 · 비교하다
+- 예문 · Let's compare the two models.
+- 번역 · 두 모델을 비교해 봐요.
+
+### specs
+
+- 발음 (미국식 IPA) · /speks/
+- 뜻 · 사양, 제원
+- 예문 · Can I see the specs?
+- 번역 · 사양을 볼 수 있나요?
 
 ## 발음 포인트
 

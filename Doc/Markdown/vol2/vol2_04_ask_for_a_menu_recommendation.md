@@ -55,6 +55,10 @@ A는 직원이고 B는 점심으로 가볍게 먹을 메뉴를 찾는 손님입�
   - 비슷한 메뉴가 있나요?
 - Is the chicken grilled?
   - 닭고기는 그릴에 구운 건가요?
+- What's good for lunch?
+  - 점심으로 뭐가 좋아요?
+- I'll go with your recommendation.
+  - 추천하신 걸로 할게요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -67,21 +71,21 @@ A는 직원이고 B는 점심으로 가볍게 먹을 메뉴를 찾는 손님입�
 
 ### menu
 
-- 발음 (미국식 IPA) · /ˈmen.juː/
+- 발음 (미국식 IPA) · /ˈmen.ju/
 - 뜻 · 식당에서 주문할 수 있는 음식 목록
 - 예문 · Can I help you with the menu?
 - 번역 · 메뉴 고르는 걸 도와드릴까요?
 
 ### recommend
 
-- 발음 (미국식 IPA) · /ˌrek.əˈmend/
+- 발음 (미국식 IPA) · /ˌɹek.əˈmend/
 - 뜻 · 좋다고 권하다
 - 예문 · What do you recommend?
 - 번역 · 어떤 메뉴를 추천하세요?
 
 ### popular
 
-- 발음 (미국식 IPA) · /ˈpɑː.pjə.lɚ/
+- 발음 (미국식 IPA) · /ˈpɑ.pjə.lɚ/
 - 뜻 · 많은 손님이 좋아하거나 고르는
 - 예문 · What's popular here?
 - 번역 · 여기서 뭐가 인기예요?
@@ -95,7 +99,7 @@ A는 직원이고 B는 점심으로 가볍게 먹을 메뉴를 찾는 손님입�
 
 ### full meal
 
-- 발음 (미국식 IPA) · /fʊl miːl/
+- 발음 (미국식 IPA) · /fʊl mil/
 - 뜻 · 한 끼로 든든하게 먹을 식사
 - 예문 · Are you looking for something light or a full meal?
 - 번역 · 가볍게 드실 걸 찾으세요, 든든한 한 끼를 원하세요?
@@ -130,10 +134,45 @@ A는 직원이고 B는 점심으로 가볍게 먹을 메뉴를 찾는 손님입�
 
 ### grilled
 
-- 발음 (미국식 IPA) · /ɡrɪld/
+- 발음 (미국식 IPA) · /ɡɹɪld/
 - 뜻 · 그릴에 구운
 - 예문 · Is the chicken grilled?
 - 번역 · 닭고기는 그릴에 구운 건가요?
+
+### vegetarian
+
+- 발음 (미국식 IPA) · /ˌvedʒ.əˈteɹ.i.ən/
+- 뜻 · 채식주의자, 채식의
+- 예문 · Do you have a vegetarian option?
+- 번역 · 채식 메뉴가 있나요?
+
+### portion
+
+- 발음 (미국식 IPA) · /ˈpɔɹ.ʃən/
+- 뜻 · 음식의 1인분, 양
+- 예문 · The portions here are big.
+- 번역 · 여기 음식 양이 많아요.
+
+### filling
+
+- 발음 (미국식 IPA) · /ˈfɪl.ɪŋ/
+- 뜻 · 배부르게 하는
+- 예문 · The stew is really filling.
+- 번역 · 스튜가 정말 배부르게 해요.
+
+### try
+
+- 발음 (미국식 IPA) · /tɹaɪ/
+- 뜻 · 시도하다, 맛보다
+- 예문 · I'd like to try the pasta.
+- 번역 · 파스타를 먹어 보고 싶어요.
+
+### special
+
+- 발음 (미국식 IPA) · /ˈspeʃ.əl/
+- 뜻 · 오늘의 특선 요리
+- 예문 · What's today's special?
+- 번역 · 오늘의 특선 요리가 뭐예요?
 
 ## 발음 포인트
 

@@ -73,7 +73,7 @@ A는 회의 진행자 Maya이고 B는 참석자 Jisoo입니다. Maya가 아직 �
 
 ### hear from
 
-- 발음 (미국식 IPA) · /ˈhɪr frəm/
+- 발음 (미국식 IPA) · /ˈhɪɹ fɹəm/
 - 뜻 · 누군가의 의견이나 소식을 듣다
 - 예문 · We've heard from a few people.
 - 번역 · 몇 분 의견은 들었습니다.
@@ -101,28 +101,28 @@ A는 회의 진행자 Maya이고 B는 참석자 Jisoo입니다. Maya가 아직 �
 
 ### review
 
-- 발음 (미국식 IPA) · /rɪˈvjuː/
+- 발음 (미국식 IPA) · /ɹɪˈvju/
 - 뜻 · 결과나 자료를 살펴보고 확인하는 일
 - 예문 · The review window is fine.
 - 번역 · 검토 기간은 괜찮습니다.
 
 ### concern
 
-- 발음 (미국식 IPA) · /kənˈsɝːn/
+- 발음 (미국식 IPA) · /kənˈsɝn/
 - 뜻 · 마음에 걸리는 걱정거리
 - 예문 · I have one concern about the numbers.
 - 번역 · 숫자에 대해 걱정되는 게 하나 있어요.
 
 ### include
 
-- 발음 (미국식 IPA) · /ɪnˈkluːd/
+- 발음 (미국식 IPA) · /ɪnˈklud/
 - 뜻 · 어떤 범위 안에 함께 넣다
 - 예문 · Could you tell us if the numbers include returns?
 - 번역 · 숫자에 반품이 포함되는지 알려 주시겠어요?
 
 ### returns
 
-- 발음 (미국식 IPA) · /rɪˈtɝːnz/
+- 발음 (미국식 IPA) · /ɹɪˈtɝnz/
 - 뜻 · 고객이 다시 돌려보낸 상품
 - 예문 · The numbers don't include returns.
 - 번역 · 숫자에는 반품이 포함되지 않았어요.
@@ -150,17 +150,31 @@ A는 회의 진행자 Maya이고 B는 참석자 Jisoo입니다. Maya가 아직 �
 
 ### move on
 
-- 발음 (미국식 IPA) · /ˌmuːv ˈɑːn/
+- 발음 (미국식 IPA) · /ˌmuv ˈɑn/
 - 뜻 · 다음 주제나 순서로 넘어가다
 - 예문 · Before we move on, I'd like to hear from Jisoo.
 - 번역 · 넘어가기 전에 지수 씨 의견을 듣고 싶습니다.
 
 ### possible
 
-- 발음 (미국식 IPA) · /ˈpɑː.sə.bəl/
+- 발음 (미국식 IPA) · /ˈpɑ.sə.bəl/
 - 뜻 · 할 수 있는, 실현 가능한
 - 예문 · I think it's tight, but possible.
 - 번역 · 빠듯하지만 가능하다고 생각해요.
+
+### input
+
+- 발음 (미국식 IPA) · /ˈɪn.pʊt/
+- 뜻 · 의견이나 제안
+- 예문 · I'd like your input on the plan.
+- 번역 · 그 계획에 대한 의견을 듣고 싶어요.
+
+### alignment
+
+- 발음 (미국식 IPA) · /əˈlaɪn.mənt/
+- 뜻 · 참석자들이 같은 방향으로 의견을 맞춘 상태
+- 예문 · We need alignment before we decide.
+- 번역 · 결정하기 전에 의견을 맞춰야 해요.
 
 ## 발음 포인트
 

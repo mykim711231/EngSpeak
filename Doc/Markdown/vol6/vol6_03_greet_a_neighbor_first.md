@@ -57,6 +57,8 @@ A는 3B로 새로 이사 온 사람이고 B는 같은 층 3A에 사는 이웃입
   - 안뜰을 써도 괜찮을까요?
 - We'll keep the music low.
   - 음악은 작게 틀게요.
+- Is there a gym in the building?
+  - 건물에 헬스장이 있나요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -83,42 +85,42 @@ A는 3B로 새로 이사 온 사람이고 B는 같은 층 3A에 사는 이웃입
 
 ### sound carries
 
-- 발음 (미국식 IPA) · /saʊnd ˈkær.iz/
+- 발음 (미국식 IPA) · /saʊnd ˈkæɹ.iz/
 - 뜻 · 소리가 벽이나 공간을 지나 잘 퍼지다
 - 예문 · Sound carries between the units.
 - 번역 · 집들 사이로 소리가 잘 퍼져요.
 
 ### keep it down
 
-- 발음 (미국식 IPA) · /ˌkiːp ɪt ˈdaʊn/
+- 발음 (미국식 IPA) · /ˌkip ɪt ˈdaʊn/
 - 뜻 · 소리를 낮추다
 - 예문 · We all try to keep it down.
 - 번역 · 다들 조용히 하려고 해요.
 
 ### laundry
 
-- 발음 (미국식 IPA) · /ˈlɔːn.dri/
+- 발음 (미국식 IPA) · /ˈlɔn.dɹi/
 - 뜻 · 빨래나 빨래하는 일
 - 예문 · Could I do laundry on Sunday mornings?
 - 번역 · 일요일 아침에 빨래를 해도 될까요?
 
 ### elevator reservation
 
-- 발음 (미국식 IPA) · /ˈel.ə.veɪ.t̬ɚ ˌrez.ɚˈveɪ.ʃən/
+- 발음 (미국식 IPA) · /ˈel.ə.veɪ.t̬ɚ ˌɹez.ɚˈveɪ.ʃən/
 - 뜻 · 입주나 이사 때 엘리베이터 사용 시간을 미리 잡는 것
 - 예문 · Call the office to reserve the elevator.
 - 번역 · 엘리베이터를 예약하려면 관리사무소에 전화하세요.
 
 ### office
 
-- 발음 (미국식 IPA) · /ˈɑː.fɪs/
+- 발음 (미국식 IPA) · /ˈɑ.fɪs/
 - 뜻 · 건물 관리와 예약 업무를 보는 사무실
 - 예문 · The office is open from nine to five.
 - 번역 · 관리사무소는 아홉 시부터 다섯 시까지 열어요.
 
 ### courtyard
 
-- 발음 (미국식 IPA) · /ˈkɔːrt.jɑːrd/
+- 발음 (미국식 IPA) · /ˈkɔɹt.jɑɹd/
 - 뜻 · 건물 안이나 뒤에 있는 안뜰
 - 예문 · Would it be okay if we used the courtyard?
 - 번역 · 안뜰을 써도 괜찮을까요?
@@ -132,14 +134,14 @@ A는 3B로 새로 이사 온 사람이고 B는 같은 층 3A에 사는 이웃입
 
 ### security guard
 
-- 발음 (미국식 IPA) · /sɪˈkjʊr.ə.t̬i ˌɡɑːrd/
+- 발음 (미국식 IPA) · /sɪˈkjʊɹ.ə.t̬i ˌɡɑɹd/
 - 뜻 · 건물 출입과 안전을 맡는 경비원
 - 예문 · The security guard will ask you to wrap up.
 - 번역 · 경비원이 마무리해 달라고 할 거예요.
 
 ### wrap up
 
-- 발음 (미국식 IPA) · /ˌræp ˈʌp/
+- 발음 (미국식 IPA) · /ˌɹæp ˈʌp/
 - 뜻 · 하던 일이나 모임을 마무리하다
 - 예문 · We'll wrap up by ten.
 - 번역 · 열 시까지 마무리할게요.
@@ -150,6 +152,27 @@ A는 3B로 새로 이사 온 사람이고 B는 같은 층 3A에 사는 이웃입
 - 뜻 · 사람이 사는 건물
 - 예문 · Welcome to the building.
 - 번역 · 우리 건물에 오신 걸 환영해요.
+
+### move into
+
+- 발음 (미국식 IPA) · /muv ˈɪn.tu/
+- 뜻 · 새집으로 들어가 살기 시작하다
+- 예문 · I just moved into 3B.
+- 번역 · 3B로 막 이사 왔어요.
+
+### have friends over
+
+- 발음 (미국식 IPA) · /hæv fɹendz ˈoʊ.vɚ/
+- 뜻 · 친구를 집으로 초대하다
+- 예문 · I'm having a few friends over Saturday.
+- 번역 · 토요일에 친구 몇 명을 초대하려고요.
+
+### ground floor
+
+- 발음 (미국식 IPA) · /ˈɡɹaʊnd flɔɹ/
+- 뜻 · 건물의 1층
+- 예문 · We have a courtyard on the ground floor.
+- 번역 · 1층에 안뜰이 있어요.
 
 ## 발음 포인트
 

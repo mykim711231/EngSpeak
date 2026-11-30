@@ -73,7 +73,7 @@ A는 같은 팀 동료 Alex이고 B는 새로 합류한 Jisoo입니다. Jisoo가
 
 ### board
 
-- 발음 (미국식 IPA) · /bɔːrd/
+- 발음 (미국식 IPA) · /bɔɹd/
 - 뜻 · 업무 카드를 열별로 배치해 진행 상황을 보는 화면
 - 예문 · Need a hand with the board?
 - 번역 · 보드 사용하는 거 도와줄까요?
@@ -101,21 +101,21 @@ A는 같은 팀 동료 Alex이고 B는 새로 합류한 Jisoo입니다. Jisoo가
 
 ### share
 
-- 발음 (미국식 IPA) · /ʃer/
+- 발음 (미국식 IPA) · /ʃeɹ/
 - 뜻 · 문서나 파일을 다른 사람도 열 수 있게 하다
 - 예문 · How do I share a document?
 - 번역 · 문서는 어떻게 공유하나요?
 
 ### document
 
-- 발음 (미국식 IPA) · /ˈdɑː.kjə.mənt/
+- 발음 (미국식 IPA) · /ˈdɑ.kjə.mənt/
 - 뜻 · 업무 내용을 적어 둔 문서 파일
 - 예문 · Share the document with the team.
 - 번역 · 문서를 팀과 공유하세요.
 
 ### group
 
-- 발음 (미국식 IPA) · /ɡruːp/
+- 발음 (미국식 IPA) · /ɡɹup/
 - 뜻 · 여러 사람을 묶어 권한을 주는 단위
 - 예문 · Add the team group.
 - 번역 · 팀 그룹을 추가하세요.
@@ -129,21 +129,21 @@ A는 같은 팀 동료 Alex이고 B는 새로 합류한 Jisoo입니다. Jisoo가
 
 ### drag
 
-- 발음 (미국식 IPA) · /dræɡ/
+- 발음 (미국식 IPA) · /dɹæɡ/
 - 뜻 · 마우스로 잡아 끌어 옮기다
 - 예문 · Drag the card to the next column.
 - 번역 · 카드를 다음 열로 끌어다 놓으세요.
 
 ### card
 
-- 발음 (미국식 IPA) · /kɑːrd/
+- 발음 (미국식 IPA) · /kɑɹd/
 - 뜻 · 보드에서 업무 하나를 나타내는 네모 칸
 - 예문 · Each card is one task.
 - 번역 · 카드 하나가 업무 하나예요.
 
 ### column
 
-- 발음 (미국식 IPA) · /ˈkɑː.ləm/
+- 발음 (미국식 IPA) · /ˈkɑ.ləm/
 - 뜻 · 보드에서 같은 상태의 카드를 세로로 모아 둔 줄
 - 예문 · Move it to the "In progress" column.
 - 번역 · "In progress" 열로 옮기세요.
@@ -157,7 +157,7 @@ A는 같은 팀 동료 Alex이고 B는 새로 합류한 Jisoo입니다. Jisoo가
 
 ### keyword
 
-- 발음 (미국식 IPA) · /ˈkiː.wɝːd/
+- 발음 (미국식 IPA) · /ˈki.wɝd/
 - 뜻 · 검색창에 넣어 항목을 찾는 핵심 단어
 - 예문 · You can search by keyword.
 - 번역 · 키워드로 검색할 수 있어요.
@@ -168,6 +168,13 @@ A는 같은 팀 동료 Alex이고 B는 새로 합류한 Jisoo입니다. Jisoo가
 - 뜻 · 브라우저나 앱에서 화면을 나눠 여는 탭
 - 예문 · Close the tab when you're done.
 - 번역 · 끝나면 탭을 닫으세요.
+
+### workspace
+
+- 발음 (미국식 IPA) · /ˈwɝk.speɪs/
+- 뜻 · 팀이 함께 쓰는 작업 공간이나 계정 영역
+- 예문 · The files are in our shared workspace.
+- 번역 · 파일은 저희 공유 작업 공간에 있어요.
 
 ## 발음 포인트
 

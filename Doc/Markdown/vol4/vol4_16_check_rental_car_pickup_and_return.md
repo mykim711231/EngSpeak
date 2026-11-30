@@ -56,6 +56,9 @@ B가 예약한 차를 인수합니다. A는 렌터카 업체 직원입니다.
 - Use the key drop by the door.
   - 문 옆 열쇠 반납함에 넣으세요.
 - Could you show me the return instructions?
+  - 반납 안내를 보여 주시겠어요?
+- Please note any damage on the form.
+  - 차량에 흠이 있으면 신고서에 적어 주세요.
   - 차량 반납 안내를 보여 주실래요?
 
 ## 문장 구조와 바꿔 말하기
@@ -76,7 +79,7 @@ B가 예약한 차를 인수합니다. A는 렌터카 업체 직원입니다.
 
 ### rental car
 
-- 발음 (미국식 IPA) · /ˈren.t̬əl kɑːr/
+- 발음 (미국식 IPA) · /ˈɹen.t̬əl kɑɹ/
 - 뜻 · 일정 기간 빌린 자동차
 - 예문 · Are you here to pick up a rental car?
 - 번역 · 렌터카를 받으러 오셨나요?
@@ -90,14 +93,14 @@ B가 예약한 차를 인수합니다. A는 렌터카 업체 직원입니다.
 
 ### parking garage
 
-- 발음 (미국식 IPA) · /ˈpɑːr.kɪŋ ɡəˈrɑːʒ/
+- 발음 (미국식 IPA) · /ˈpɑɹ.kɪŋ ɡəˈɹɑʒ/
 - 뜻 · 차를 세우는 건물형 주차장
 - 예문 · It's in space twelve in the parking garage.
 - 번역 · 주차장 십이 번 자리에 있어요.
 
 ### return
 
-- 발음 (미국식 IPA) · /rɪˈtɝːn/
+- 발음 (미국식 IPA) · /ɹɪˈtɝn/
 - 뜻 · 빌린 차를 돌려주다
 - 예문 · Yes, please return it here.
 - 번역 · 네, 여기로 반납해 주세요.
@@ -118,31 +121,59 @@ B가 예약한 차를 인수합니다. A는 렌터카 업체 직원입니다.
 
 ### after hours
 
-- 발음 (미국식 IPA) · /ˈæf.tɚ aʊrz/
+- 발음 (미국식 IPA) · /ˈæf.tɚ aʊɹz/
 - 뜻 · 영업시간이 지난 뒤에
 - 예문 · Can I return it after hours?
 - 번역 · 영업시간이 지난 뒤에 반납할 수 있나요?
 
 ### keys
 
-- 발음 (미국식 IPA) · /kiːz/
+- 발음 (미국식 IPA) · /kiz/
 - 뜻 · 여기서는 차량 열쇠
 - 예문 · Where do I leave the keys?
 - 번역 · 열쇠를 어디에 두나요?
 
 ### key drop
 
-- 발음 (미국식 IPA) · /kiː drɑːp/
+- 발음 (미국식 IPA) · /ki dɹɑp/
 - 뜻 · 직원에게 직접 주지 않을 때 차량 열쇠를 넣는 함
 - 예문 · Use the key drop by the door.
 - 번역 · 문 옆 열쇠 반납함에 넣으세요.
 
 ### return instructions
 
-- 발음 (미국식 IPA) · /rɪˈtɝːn ɪnˈstrʌk.ʃənz/
+- 발음 (미국식 IPA) · /ɹɪˈtɝn ɪnˈstɹʌk.ʃənz/
 - 뜻 · 차량을 어디에 어떻게 반납하는지 알려 주는 안내
 - 예문 · Could you show me the return instructions?
 - 번역 · 차량 반납 안내를 보여 주실래요?
+
+### gas station
+
+- 발음 (미국식 IPA) · /ˈɡæs ˌsteɪ.ʃən/
+- 뜻 · 차에 연료를 넣는 주유소
+- 예문 · Is there a gas station nearby?
+- 번역 · 근처에 주유소가 있나요?
+
+### damage
+
+- 발음 (미국식 IPA) · /ˈdæm.ɪdʒ/
+- 뜻 · 차량에 생긴 흠이나 손상
+- 예문 · Please note any damage on the form.
+- 번역 · 차량에 흠이 있으면 신고서에 적어 주세요.
+
+### form
+
+- 발음 (미국식 IPA) · /fɔɹm/
+- 뜻 · 내용을 적는 신고서나 양식
+- 예문 · Please note any damage on the form.
+- 번역 · 차량에 흠이 있으면 신고서에 적어 주세요.
+
+### nearby
+
+- 발음 (미국식 IPA) · /ˌnɪɹˈbaɪ/
+- 뜻 · 가까운 곳에
+- 예문 · Is there a gas station nearby?
+- 번역 · 근처에 주유소가 있나요?
 
 ## 발음 포인트
 
@@ -162,6 +193,10 @@ B의 일정이 늦어져 업체가 문을 닫은 뒤 차를 반납할 수 있는
   - 열쇠는 어디에 두나요?
 - **A** Use the key drop by the door. Follow the signs first.
   - 문 옆 열쇠 반납함에 넣으세요. 먼저 안내 표지판을 따라가세요.
+- **B** Is there a gas station nearby?
+  - 근처에 주유소가 있나요?
+- **A** Yes, there's one just before the airport.
+  - 네, 공항 바로 전에 하나 있어요.
 - **B** Okay. Could you show me the return instructions?
   - 알겠습니다. 차량 반납 안내를 보여 주실래요?
 

@@ -57,6 +57,8 @@ A는 건물 정비 사무실 직원이고 B는 밤사이 난방이 멈춘 세입
   - 전기 히터는 커튼에서 떨어뜨려 두세요.
 - Could you text me when the technician is on the way?
   - 기사님이 오시는 중에 문자를 보내 주시겠어요?
+- How long will the repair take?
+  - 수리는 얼마나 걸리나요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -69,28 +71,28 @@ A는 건물 정비 사무실 직원이고 B는 밤사이 난방이 멈춘 세입
 
 ### heating
 
-- 발음 (미국식 IPA) · /ˈhiː.t̬ɪŋ/
+- 발음 (미국식 IPA) · /ˈhi.t̬ɪŋ/
 - 뜻 · 집 안을 따뜻하게 유지하는 난방
 - 예문 · The heat comes on at six in the morning.
 - 번역 · 난방은 아침 여섯 시에 켜져요.
 
 ### thermostat
 
-- 발음 (미국식 IPA) · /ˈθɝː.mə.stæt/
+- 발음 (미국식 IPA) · /ˈθɝ.mə.stæt/
 - 뜻 · 실내 온도를 맞추는 온도 조절기
 - 예문 · I turned the thermostat up to seventy-five.
 - 번역 · 온도 조절기를 화씨 75도로 올렸어요.
 
 ### radiator
 
-- 발음 (미국식 IPA) · /ˈreɪ.di.eɪ.t̬ɚ/
+- 발음 (미국식 IPA) · /ˈɹeɪ.di.eɪ.t̬ɚ/
 - 뜻 · 온수가 돌며 방을 데우는 난방기
 - 예문 · The radiator in the living room stays cold.
 - 번역 · 거실 라디에이터는 계속 차가워요.
 
 ### furnace
 
-- 발음 (미국식 IPA) · /ˈfɝː.nɪs/
+- 발음 (미국식 IPA) · /ˈfɝ.nɪs/
 - 뜻 · 건물이나 집 전체에 열을 보내는 보일러
 - 예문 · The furnace is in the basement.
 - 번역 · 보일러는 지하실에 있어요.
@@ -104,14 +106,14 @@ A는 건물 정비 사무실 직원이고 B는 밤사이 난방이 멈춘 세입
 
 ### breaker panel
 
-- 발음 (미국식 IPA) · /ˈbreɪ.kɚ ˈpæn.əl/
+- 발음 (미국식 IPA) · /ˈbɹeɪ.kɚ ˈpæn.əl/
 - 뜻 · 집 안 전원을 나눠 주는 차단기함
 - 예문 · The breaker panel is in the hallway closet.
 - 번역 · 차단기는 복도 수납장에 있어요.
 
 ### space heater
 
-- 발음 (미국식 IPA) · /ˈspeɪs ˌhiː.t̬ɚ/
+- 발음 (미국식 IPA) · /ˈspeɪs ˌhi.t̬ɚ/
 - 뜻 · 한 방을 임시로 데우는 전기 히터
 - 예문 · A space heater can dry out the air.
 - 번역 · 전기 히터를 쓰면 공기가 건조해질 수 있어요.
@@ -125,7 +127,7 @@ A는 건물 정비 사무실 직원이고 B는 밤사이 난방이 멈춘 세입
 
 ### on the way
 
-- 발음 (미국식 IPA) · /ɑːn ðə weɪ/
+- 발음 (미국식 IPA) · /ɑn ðə weɪ/
 - 뜻 · 목적지로 이동 중인
 - 예문 · The repair person is on the way.
 - 번역 · 수리 기사가 오고 있어요.
@@ -139,17 +141,38 @@ A는 건물 정비 사무실 직원이고 B는 밤사이 난방이 멈춘 세입
 
 ### drafty
 
-- 발음 (미국식 IPA) · /ˈdræf.t̬i/
+- 발음 (미국식 IPA) · /ˈdɹæf.t̬i/
 - 뜻 · 틈으로 찬 바람이 들어오는
 - 예문 · The bedroom window is drafty.
 - 번역 · 침실 창문으로 바람이 들어와요.
 
 ### vacant unit
 
-- 발음 (미국식 IPA) · /ˈveɪ.kənt ˈjuː.nɪt/
+- 발음 (미국식 IPA) · /ˈveɪ.kənt ˈju.nɪt/
 - 뜻 · 지금 비어 있어 임시로 쓸 수 있는 집
 - 예문 · The building has one vacant unit on the first floor.
 - 번역 · 건물 1층에 빈집이 하나 있어요.
+
+### on-call
+
+- 발음 (미국식 IPA) · /ˌɑn ˈkɔl/
+- 뜻 · 근무 시간 밖에도 긴급 연락을 받는
+- 예문 · We'll send the on-call technician tonight.
+- 번역 · 오늘 밤 당직 기사를 보내 드릴게요.
+
+### portable heater
+
+- 발음 (미국식 IPA) · /ˈpɔɹ.t̬ə.bəl ˈhi.t̬ɚ/
+- 뜻 · 필요할 때 옮겨 쓰는 이동식 히터
+- 예문 · We'll bring two portable heaters.
+- 번역 · 이동식 히터 두 대를 가져다 드리겠습니다.
+
+### trip
+
+- 발음 (미국식 IPA) · /tɹɪp/
+- 뜻 · 차단기가 안전을 위해 저절로 내려가다
+- 예문 · A breaker tripped overnight.
+- 번역 · 밤사이 차단기가 내려갔어요.
 
 ## 발음 포인트
 

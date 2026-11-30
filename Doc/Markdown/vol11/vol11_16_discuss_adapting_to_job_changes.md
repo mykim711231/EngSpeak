@@ -47,8 +47,8 @@ A는 Leila, B는 Tom입니다. 두 사람은 물류 창고 자동화에 관한 �
   - 조율해야 할 입장이 세 개 있습니다.
 - Retraining is the answer, according to the employers.
   - 고용주에 따르면 재훈련이 답입니다.
-- The union doesn't buy that.
-  - 노조는 그걸 받아들이지 않습니다.
+- The union isn't convinced by that argument.
+  - 노조는 그 주장에 설득되지 않습니다.
 - They want rules on how fast companies can automate.
   - 기업이 얼마나 빨리 자동화할 수 있는지 규칙을 원합니다.
 - Some jobs shrink, others grow.
@@ -73,21 +73,21 @@ A는 Leila, B는 Tom입니다. 두 사람은 물류 창고 자동화에 관한 �
 
 ### automation
 
-- 발음 (미국식 IPA) · /ˌɔː.təˈmeɪ.ʃən/
+- 발음 (미국식 IPA) · /ˌɔ.təˈmeɪ.ʃən/
 - 뜻 · 기계나 소프트웨어로 일을 자동 처리하는 것
 - 예문 · The briefing is on automation in warehousing.
 - 번역 · 브리핑 주제는 물류 창고 자동화입니다.
 
 ### reconcile
 
-- 발음 (미국식 IPA) · /ˈrek.ən.saɪl/
+- 발음 (미국식 IPA) · /ˈɹek.ən.saɪl/
 - 뜻 · 서로 다른 주장을 조화롭게 정리하다
 - 예문 · I have three views to reconcile.
 - 번역 · 조율해야 할 입장이 세 개 있습니다.
 
 ### retraining
 
-- 발음 (미국식 IPA) · /ˌriːˈtreɪ.nɪŋ/
+- 발음 (미국식 IPA) · /ˌɹiˈtɹeɪ.nɪŋ/
 - 뜻 · 새 직무를 위해 다시 교육받는 것
 - 예문 · Retraining is the answer, according to the employers.
 - 번역 · 고용주에 따르면 재훈련이 답입니다.
@@ -108,14 +108,14 @@ A는 Leila, B는 Tom입니다. 두 사람은 물류 창고 자동화에 관한 �
 
 ### researcher
 
-- 발음 (미국식 IPA) · /ˈriː.sɝː.tʃɚ/
+- 발음 (미국식 IPA) · /ˈɹi.sɝ.tʃɚ/
 - 뜻 · 연구를 하는 사람
 - 예문 · The researchers say the effect depends on the task.
 - 번역 · 연구자들은 효과가 과업에 따라 다르다고 합니다.
 
 ### automate
 
-- 발음 (미국식 IPA) · /ˈɑː.t̬ə.meɪt/
+- 발음 (미국식 IPA) · /ˈɑ.t̬ə.meɪt/
 - 뜻 · 사람이 하던 일을 기계가 하게 만들다
 - 예문 · They want rules on how fast companies can automate.
 - 번역 · 기업이 얼마나 빨리 자동화할 수 있는지 규칙을 원합니다.
@@ -129,21 +129,21 @@ A는 Leila, B는 Tom입니다. 두 사람은 물류 창고 자동화에 관한 �
 
 ### shrink
 
-- 발음 (미국식 IPA) · /ʃrɪŋk/
+- 발음 (미국식 IPA) · /ʃɹɪŋk/
 - 뜻 · 규모가 줄어들다
 - 예문 · Some jobs shrink, others grow.
 - 번역 · 줄어드는 일도 있고 늘어나는 일도 있습니다.
 
 ### uncertainty
 
-- 발음 (미국식 IPA) · /ʌnˈsɝː.tə.n̩.t̬i/
+- 발음 (미국식 IPA) · /ʌnˈsɝ.tə.n̩.t̬i/
 - 뜻 · 앞일을 확실히 알 수 없는 상태
 - 예문 · Given the uncertainty, I'd recommend a mix of both.
 - 번역 · 불확실성을 고려하면 두 가지를 섞은 접근을 권합니다.
 
 ### prediction
 
-- 발음 (미국식 IPA) · /prɪˈdɪk.ʃən/
+- 발음 (미국식 IPA) · /pɹɪˈdɪk.ʃən/
 - 뜻 · 앞으로 일어날 일에 대한 예측
 - 예문 · I'd avoid firm predictions about job numbers.
 - 번역 · 일자리 수치에 대한 단정적인 예측은 피하겠습니다.
@@ -164,14 +164,14 @@ A는 Leila, B는 Tom입니다. 두 사람은 물류 창고 자동화에 관한 �
 
 ### transition
 
-- 발음 (미국식 IPA) · /trænˈzɪʃ.ən/
+- 발음 (미국식 IPA) · /tɹænˈzɪʃ.ən/
 - 뜻 · 한 상태에서 다른 상태로 옮겨 가는 과정
 - 예문 · Wage insurance could help workers through the transition.
 - 번역 · 임금 보험이 근로자의 전환을 도울 수 있습니다.
 
 ## 발음 포인트
 
-`Given the uncertainty, I'd recommend a mix of both.`에서 `Given the`는 `GIV-ən-thə`, `I'd recommend`는 `IDE-rek-ə-MEND`처럼 붙여 말합니다. `uncertainty`는 /ʌnˈsɝː.tə.n̩.t̬i/로 둘째 음절 `SUR`에 강세를 두고, `mix of`는 `MIK-səv`로 이어 말하세요. 강조는 `unCERtainty`, `reCOMMEND`, `MIX`, `BOTH`에 두면 근거와 절제된 결론이 함께 들립니다. `They say the jobs will CHANGE, not disapPEAR.`에서는 `CHANGE`와 `disapPEAR`를 맞세워, 사라짐과 변화를 구분하는 핵심을 살리세요.
+`Given the uncertainty, I'd recommend a mix of both.`에서 `Given the`는 `GIV-ən-thə`, `I'd recommend`는 `IDE-rek-ə-MEND`처럼 붙여 말합니다. `uncertainty`는 /ʌnˈsɝ.tə.n̩.t̬i/로 둘째 음절 `SUR`에 강세를 두고, `mix of`는 `MIK-səv`로 이어 말하세요. 강조는 `unCERtainty`, `reCOMMEND`, `MIX`, `BOTH`에 두면 근거와 절제된 결론이 함께 들립니다. `They say the jobs will CHANGE, not disapPEAR.`에서는 `CHANGE`와 `disapPEAR`를 맞세워, 사라짐과 변화를 구분하는 핵심을 살리세요.
 
 ## 응용 대화
 

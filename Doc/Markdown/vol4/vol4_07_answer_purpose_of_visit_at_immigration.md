@@ -54,6 +54,11 @@ A는 입국 심사 직원이고 B는 시애틀에서 일주일 동안 관광할 
 - This is my return ticket.
   - 여기 돌아가는 항공권이 있어요.
 - Could you repeat the question, please?
+  - 질문을 다시 한번 말씀해 주시겠어요?
+- I'm traveling with my family.
+  - 가족과 함께 여행하고 있어요.
+- My flight back is already booked.
+  - 돌아가는 항공편은 이미 예약했어요.
   - 질문을 다시 말씀해 주실래요?
 
 ## 문장 구조와 바꿔 말하기
@@ -67,7 +72,7 @@ A는 입국 심사 직원이고 B는 시애틀에서 일주일 동안 관광할 
 
 ### purpose
 
-- 발음 (미국식 IPA) · /ˈpɝː.pəs/
+- 발음 (미국식 IPA) · /ˈpɝ.pəs/
 - 뜻 · 방문하거나 행동하는 목적
 - 예문 · What is the purpose of your visit?
 - 번역 · 방문 목적이 무엇인가요?
@@ -81,14 +86,14 @@ A는 입국 심사 직원이고 B는 시애틀에서 일주일 동안 관광할 
 
 ### on vacation
 
-- 발음 (미국식 IPA) · /ɑːn veɪˈkeɪ.ʃən/
+- 발음 (미국식 IPA) · /ɑn veɪˈkeɪ.ʃən/
 - 뜻 · 휴가 중에, 관광이나 휴가로
 - 예문 · I'm here on vacation.
 - 번역 · 휴가로 왔어요.
 
 ### how long
 
-- 발음 (미국식 IPA) · /haʊ lɑːŋ/
+- 발음 (미국식 IPA) · /haʊ lɑŋ/
 - 뜻 · 얼마나 오랫동안
 - 예문 · How long are you staying?
 - 번역 · 얼마나 머무르나요?
@@ -102,7 +107,7 @@ A는 입국 심사 직원이고 B는 시애틀에서 일주일 동안 관광할 
 
 ### one week
 
-- 발음 (미국식 IPA) · /wʌn wiːk/
+- 발음 (미국식 IPA) · /wʌn wik/
 - 뜻 · 일주일
 - 예문 · I'm staying for one week.
 - 번역 · 일주일 머무를 예정이에요.
@@ -130,10 +135,45 @@ A는 입국 심사 직원이고 B는 시애틀에서 일주일 동안 관광할 
 
 ### return ticket
 
-- 발음 (미국식 IPA) · /rɪˈtɝːn ˈtɪk.ɪt/
+- 발음 (미국식 IPA) · /ɹɪˈtɝn ˈtɪk.ɪt/
 - 뜻 · 여행을 마치고 돌아가는 항공권
 - 예문 · This is my return ticket.
 - 번역 · 여기 돌아가는 항공권이 있어요.
+
+### hotel booking
+
+- 발음 (미국식 IPA) · /hoʊˈtel ˈbʊk.ɪŋ/
+- 뜻 · 호텔 예약
+- 예문 · Do you have a hotel booking?
+- 번역 · 호텔 예약이 있나요?
+
+### show
+
+- 발음 (미국식 IPA) · /ʃoʊ/
+- 뜻 · 상대에게 보여 주다
+- 예문 · I can show it on my phone.
+- 번역 · 휴대전화로 보여 드릴 수 있어요.
+
+### family
+
+- 발음 (미국식 IPA) · /ˈfæm.ə.li/
+- 뜻 · 가족
+- 예문 · I'm traveling with my family.
+- 번역 · 가족과 함께 여행하고 있어요.
+
+### travel
+
+- 발음 (미국식 IPA) · /ˈtɹæv.əl/
+- 뜻 · 여행하다
+- 예문 · I'm traveling with my family.
+- 번역 · 가족과 함께 여행하고 있어요.
+
+### booked
+
+- 발음 (미국식 IPA) · /bʊkt/
+- 뜻 · 예약이 완료된
+- 예문 · My flight back is already booked.
+- 번역 · 돌아가는 항공편은 이미 예약했어요.
 
 ## 발음 포인트
 
@@ -155,6 +195,10 @@ A는 입국 심사 직원이고 B는 시애틀에서 일주일 동안 관광할 
   - 얼마나 머무를 예정인가요?
 - **B** Ten days. This is my return ticket.
   - 열흘입니다. 여기 돌아가는 항공권이 있어요.
+- **A** Do you have a hotel booking?
+  - 호텔 예약이 있나요?
+- **B** Yes, I can show it on my phone.
+  - 네, 휴대전화로 보여 드릴 수 있어요.
 
 방문 목적과 기간은 실제 계획에 맞게 답합니다. 질문을 놓치면 `Could you repeat the question, please?`라고 요청하세요.
 

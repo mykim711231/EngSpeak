@@ -55,6 +55,10 @@ A는 샌드위치 가게 직원이고 B는 단품과 세트 중 하나를 고릅
   - 기본 크기로 할게요.
 - I'd like to add avocado.
   - 아보카도를 추가하고 싶어요.
+- Can I get that with no onions?
+  - 양파를 빼고 주실 수 있나요?
+- Does the combo come with a drink?
+  - 세트에 음료가 포함되나요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -67,14 +71,14 @@ A는 샌드위치 가게 직원이고 B는 단품과 세트 중 하나를 고릅
 
 ### combo
 
-- 발음 (미국식 IPA) · /ˈkɑːm.boʊ/
+- 발음 (미국식 IPA) · /ˈkɑm.boʊ/
 - 뜻 · 메인과 곁들임 또는 음료를 묶은 세트
 - 예문 · Just the combo, please.
 - 번역 · 세트만 주세요.
 
 ### turkey sandwich
 
-- 발음 (미국식 IPA) · /ˈtɝː.ki ˈsænd.wɪtʃ/
+- 발음 (미국식 IPA) · /ˈtɝ.ki ˈsænd.wɪtʃ/
 - 뜻 · 칠면조 고기가 들어간 샌드위치
 - 예문 · A turkey sandwich, please. Can I make that a combo?
 - 번역 · 칠면조 샌드위치 주세요. 세트로 할 수 있나요?
@@ -88,7 +92,7 @@ A는 샌드위치 가게 직원이고 B는 단품과 세트 중 하나를 고릅
 
 ### side options
 
-- 발음 (미국식 IPA) · /saɪd ˈɑːp.ʃənz/
+- 발음 (미국식 IPA) · /saɪd ˈɑp.ʃənz/
 - 뜻 · 곁들임으로 고를 수 있는 것들
 - 예문 · What are the side options?
 - 번역 · 곁들임은 어떤 게 있나요?
@@ -109,38 +113,66 @@ A는 샌드위치 가게 직원이고 B는 단품과 세트 중 하나를 고릅
 
 ### included
 
-- 발음 (미국식 IPA) · /ɪnˈkluː.dɪd/
+- 발음 (미국식 IPA) · /ɪnˈklu.dɪd/
 - 뜻 · 가격이나 구성에 포함된
 - 예문 · Is that included?
 - 번역 · 그건 가격에 포함돼 있나요?
 
 ### extra
 
-- 발음 (미국식 IPA) · /ˈek.strə/
+- 발음 (미국식 IPA) · /ˈek.stɹə/
 - 뜻 · 비용이 추가되는
 - 예문 · It's a dollar extra.
 - 번역 · 일 달러가 더 붙어요.
 
 ### large drink
 
-- 발음 (미국식 IPA) · /lɑːrdʒ drɪŋk/
+- 발음 (미국식 IPA) · /lɑɹdʒ dɹɪŋk/
 - 뜻 · 큰 사이즈의 음료
 - 예문 · How much is a large drink?
 - 번역 · 큰 음료로 바꾸면 얼마인가요?
 
 ### regular size
 
-- 발음 (미국식 IPA) · /ˈreɡ.jə.lɚ saɪz/
+- 발음 (미국식 IPA) · /ˈɹeɡ.jə.lɚ saɪz/
 - 뜻 · 기본 크기
 - 예문 · I'll stick with the regular size.
 - 번역 · 기본 크기로 할게요.
 
 ### avocado
 
-- 발음 (미국식 IPA) · /ˌæv.əˈkɑː.doʊ/
+- 발음 (미국식 IPA) · /ˌæv.əˈkɑ.doʊ/
 - 뜻 · 음식에 곁들이는 아보카도
 - 예문 · I'd like to add avocado.
 - 번역 · 아보카도를 추가하고 싶어요.
+
+### upgrade
+
+- 발음 (미국식 IPA) · /ˈʌp.ɡɹeɪd/
+- 뜻 · 더 큰 사이즈 등으로 올리다
+- 예문 · You can upgrade to a large for a dollar.
+- 번역 · 일 달러로 큰 사이즈로 올릴 수 있어요.
+
+### substitute
+
+- 발음 (미국식 IPA) · /ˈsʌb.stɪ.tut/
+- 뜻 · 대체하다, 대신 넣다
+- 예문 · Can I substitute fruit for chips?
+- 번역 · 감자칩 대신 과일로 바꿀 수 있나요?
+
+### total
+
+- 발음 (미국식 IPA) · /ˈtoʊ.təl/
+- 뜻 · 총액, 합계
+- 예문 · What's the total?
+- 번역 · 총액이 얼마예요?
+
+### add-on
+
+- 발음 (미국식 IPA) · /ˈæd.ɑn/
+- 뜻 · 추가 옵션, 추가 메뉴
+- 예문 · Is avocado a free add-on?
+- 번역 · 아보카도는 무료 추가인가요?
 
 ## 발음 포인트
 

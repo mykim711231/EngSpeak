@@ -57,6 +57,8 @@ A는 임대 담당자이고 B는 계약 조건을 확인하는 예비 세입자�
   - 계약 조건을 보내 주시겠어요?
 - What's the earliest move-in date?
   - 가장 빠른 입주일은 언제인가요?
+- Can we sign the lease online?
+  - 계약서를 온라인으로 서명할 수 있나요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -69,7 +71,7 @@ A는 임대 담당자이고 B는 계약 조건을 확인하는 예비 세입자�
 
 ### lease
 
-- 발음 (미국식 IPA) · /liːs/
+- 발음 (미국식 IPA) · /lis/
 - 뜻 · 집을 빌리는 기간과 조건을 정한 계약
 - 예문 · We can offer a twelve-month lease.
 - 번역 · 12개월 계약을 제안할 수 있어요.
@@ -83,7 +85,7 @@ A는 임대 담당자이고 B는 계약 조건을 확인하는 예비 세입자�
 
 ### start date
 
-- 발음 (미국식 IPA) · /stɑːrt deɪt/
+- 발음 (미국식 IPA) · /stɑɹt deɪt/
 - 뜻 · 계약이나 입주가 시작되는 날
 - 예문 · The start date is June first.
 - 번역 · 시작일은 6월 1일입니다.
@@ -111,28 +113,28 @@ A는 임대 담당자이고 B는 계약 조건을 확인하는 예비 세입자�
 
 ### renew
 
-- 발음 (미국식 IPA) · /rɪˈnuː/
+- 발음 (미국식 IPA) · /ɹɪˈnu/
 - 뜻 · 계약 기간이 끝난 뒤 다시 이어 가다
 - 예문 · The lease renews automatically.
 - 번역 · 계약은 자동으로 갱신됩니다.
 
 ### prorate
 
-- 발음 (미국식 IPA) · /ˈproʊ.reɪt/
+- 발음 (미국식 IPA) · /ˈpɹoʊ.ɹeɪt/
 - 뜻 · 실제 사용한 날짜에 맞춰 요금을 계산하다
 - 예문 · We can prorate those few days.
 - 번역 · 며칠은 일할 계산할 수 있어요.
 
 ### move-in date
 
-- 발음 (미국식 IPA) · /ˈmuːv.ɪn deɪt/
+- 발음 (미국식 IPA) · /ˈmuv.ɪn deɪt/
 - 뜻 · 새집으로 들어가는 날
 - 예문 · What's the earliest move-in date?
 - 번역 · 가장 빠른 입주일은 언제인가요?
 
 ### lease terms
 
-- 발음 (미국식 IPA) · /liːs tɝːmz/
+- 발음 (미국식 IPA) · /lis tɝmz/
 - 뜻 · 계약 기간, 요금, 갱신 조건 같은 계약 내용
 - 예문 · Could you send me the lease terms?
 - 번역 · 계약 조건을 보내 주시겠어요?
@@ -146,10 +148,31 @@ A는 임대 담당자이고 B는 계약 조건을 확인하는 예비 세입자�
 
 ### automatic renewal
 
-- 발음 (미국식 IPA) · /ˌɔː.t̬əˈmæt̬.ɪk rɪˈnuː.əl/
+- 발음 (미국식 IPA) · /ˌɔ.t̬əˈmæt̬.ɪk ɹɪˈnu.əl/
 - 뜻 · 따로 말하지 않아도 계약이 다시 이어지는 것
 - 예문 · Does the lease have automatic renewal?
 - 번역 · 계약에 자동 갱신 조항이 있나요?
+
+### sign
+
+- 발음 (미국식 IPA) · /saɪn/
+- 뜻 · 계약서에 이름을 써서 동의를 표시하다
+- 예문 · We'll sign the lease on Friday.
+- 번역 · 금요일에 계약서에 서명할 거예요.
+
+### expire
+
+- 발음 (미국식 IPA) · /ɪkˈspaɪɹ/
+- 뜻 · 정해진 기간이 끝나 효력이 없어지다
+- 예문 · The lease expires next May.
+- 번역 · 계약은 내년 5월에 만료됩니다.
+
+### term
+
+- 발음 (미국식 IPA) · /tɝm/
+- 뜻 · 계약이 유지되는 기간
+- 예문 · The term is twelve months.
+- 번역 · 계약 기간은 열두 달입니다.
 
 ## 발음 포인트
 

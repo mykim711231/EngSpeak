@@ -73,14 +73,14 @@ A는 Noor, B는 Chris입니다. 시 교통위원회에서 네 가지 제안 중 
 
 ### ranked
 
-- 발음 (미국식 IPA) · /ræŋkt/
+- 발음 (미국식 IPA) · /ɹæŋkt/
 - 뜻 · 순위가 매겨진
 - 예문 · We need a ranked list.
 - 번역 · 순위가 매겨진 목록이 필요합니다.
 
 ### criteria
 
-- 발음 (미국식 IPA) · /kraɪˈtɪr.i.ə/
+- 발음 (미국식 IPA) · /kɹaɪˈtɪɹ.i.ə/
 - 뜻 · 판단의 기준이 되는 항목들
 - 예문 · What criteria are we using?
 - 번역 · 무슨 기준을 쓰나요?
@@ -108,7 +108,7 @@ A는 Noor, B는 Chris입니다. 시 교통위원회에서 네 가지 제안 중 
 
 ### ranking
 
-- 발음 (미국식 IPA) · /ˈræŋ.kɪŋ/
+- 발음 (미국식 IPA) · /ˈɹæŋ.kɪŋ/
 - 뜻 · 우선순위를 매긴 결과
 - 예문 · That ranking could change with a bigger budget.
 - 번역 · 예산이 더 크면 그 순위는 달라질 수 있습니다.
@@ -122,7 +122,7 @@ A는 Noor, B는 Chris입니다. 시 교통위원회에서 네 가지 제안 중 
 
 ### per
 
-- 발음 (미국식 IPA) · /pɝː/
+- 발음 (미국식 IPA) · /pɝ/
 - 뜻 · ~당, ~마다
 - 예문 · They're weaker on cost per rider.
 - 번역 · 승객 한 명당 비용에서는 약합니다.
@@ -136,14 +136,14 @@ A는 Noor, B는 Chris입니다. 시 교통위원회에서 네 가지 제안 중 
 
 ### score
 
-- 발음 (미국식 IPA) · /skɔːr/
+- 발음 (미국식 IPA) · /skɔɹ/
 - 뜻 · 기준에 따라 점수를 얻다
 - 예문 · Bus lanes score well on access.
 - 번역 · 버스 전용차로는 접근성에서 점수가 좋습니다.
 
 ### prioritize
 
-- 발음 (미국식 IPA) · /praɪˈɔːr.ə.taɪz/
+- 발음 (미국식 IPA) · /pɹaɪˈɔɹ.ə.taɪz/
 - 뜻 · 여러 일 중 먼저 할 것을 정하다
 - 예문 · We should prioritize bus lanes this year.
 - 번역 · 올해는 버스 전용차로를 우선해야 합니다.

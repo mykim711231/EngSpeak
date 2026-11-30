@@ -55,6 +55,10 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 친한 친구입니다. Jisoo가 
   - 어떻게 지내?
 - No more job jokes today.
   - 오늘은 직장 농담은 더 안 할게.
+- Just a two-week trip.
+  - 그냥 2주 여행이야.
+- I'm not quitting anything.
+  - 그만두는 건 아니야.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -90,7 +94,7 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 친한 친구입니다. Jisoo가 
 
 ### serious
 
-- 발음 (미국식 IPA) · /ˈsɪr.i.əs/
+- 발음 (미국식 IPA) · /ˈsɪɹ.i.əs/
 - 뜻 · 진지한, 진담인
 - 예문 · Are you serious?
 - 번역 · 진짜야?
@@ -139,14 +143,14 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 친한 친구입니다. Jisoo가 
 
 ### appreciate
 
-- 발음 (미국식 IPA) · /əˈpriː.ʃi.eɪt/
+- 발음 (미국식 IPA) · /əˈpɹi.ʃi.eɪt/
 - 뜻 · 고마워하다
 - 예문 · I appreciate that.
 - 번역 · 그렇게 해 줘서 고마워.
 
 ### talk about
 
-- 발음 (미국식 IPA) · /ˈtɔːk əˌbaʊt/
+- 발음 (미국식 IPA) · /ˈtɔk əˌbaʊt/
 - 뜻 · ~에 대해 이야기하다
 - 예문 · Do you want to talk about it?
 - 번역 · 그 얘기 하고 싶어?
@@ -157,6 +161,20 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 친한 친구입니다. Jisoo가 
 - 뜻 · 다른 것, 다른 주제
 - 예문 · Something else would help.
 - 번역 · 다른 얘기가 도움이 될 것 같아.
+
+### had me
+
+- 발음 (미국식 IPA) · /ˈhæd mi/
+- 뜻 · 잠깐 진짜라고 믿게 하다
+- 예문 · You had me for a second.
+- 번역 · 잠깐 진짜인 줄 알았어.
+
+### trip
+
+- 발음 (미국식 IPA) · /tɹɪp/
+- 뜻 · 여행
+- 예문 · Just a two-week trip.
+- 번역 · 그냥 2주 여행이야.
 
 ## 발음 포인트
 

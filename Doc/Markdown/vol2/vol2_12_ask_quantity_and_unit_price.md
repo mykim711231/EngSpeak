@@ -55,6 +55,10 @@ A는 시장의 과일 판매자이고 B는 무게로 파는 사과를 삽니다.
   - 그럼 세 개 살게요.
 - Could you weigh these for me?
   - 이거 무게를 재 주실래요?
+- How much is a half pound?
+  - 반 파운드는 얼마예요?
+- I'll take one pound.
+  - 1파운드로 할게요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -88,7 +92,7 @@ A는 시장의 과일 판매자이고 B는 무게로 파는 사과를 삽니다.
 
 ### two pounds
 
-- 발음 (미국식 IPA) · /tuː paʊndz/
+- 발음 (미국식 IPA) · /tu paʊndz/
 - 뜻 · 2파운드
 - 예문 · I'd like two pounds, please.
 - 번역 · 2파운드 주세요.
@@ -109,7 +113,7 @@ A는 시장의 과일 판매자이고 B는 무게로 파는 사과를 삽니다.
 
 ### altogether
 
-- 발음 (미국식 IPA) · /ˌɑːl.təˈɡeð.ɚ/
+- 발음 (미국식 IPA) · /ˌɑl.təˈɡeð.ɚ/
 - 뜻 · 다 합해서
 - 예문 · How much is it altogether?
 - 번역 · 모두 얼마예요?
@@ -130,7 +134,7 @@ A는 시장의 과일 판매자이고 B는 무게로 파는 사과를 삽니다.
 
 ### each
 
-- 발음 (미국식 IPA) · /iːtʃ/
+- 발음 (미국식 IPA) · /itʃ/
 - 뜻 · 가격 뒤에서 ‘개당’
 - 예문 · It's two dollars each.
 - 번역 · 한 개에 이 달러예요.
@@ -141,6 +145,34 @@ A는 시장의 과일 판매자이고 B는 무게로 파는 사과를 삽니다.
 - 뜻 · 물건의 무게를 재다
 - 예문 · Could you weigh these for me?
 - 번역 · 이거 무게를 재 주실래요?
+
+### price
+
+- 발음 (미국식 IPA) · /pɹaɪs/
+- 뜻 · 가격
+- 예문 · The price is on the sign.
+- 번역 · 가격은 표지판에 있어요.
+
+### dozen
+
+- 발음 (미국식 IPA) · /ˈdʌz.ən/
+- 뜻 · 열두 개, 다스
+- 예문 · I'd like a dozen eggs.
+- 번역 · 달걀 한 다스 주세요.
+
+### kilo
+
+- 발음 (미국식 IPA) · /ˈki.loʊ/
+- 뜻 · 킬로그램
+- 예문 · How much is a kilo of grapes?
+- 번역 · 포도 1킬로는 얼마예요?
+
+### fresh
+
+- 발음 (미국식 IPA) · /fɹeʃ/
+- 뜻 · 신선한
+- 예문 · Are these tomatoes fresh?
+- 번역 · 이 토마토는 신선한가요?
 
 ## 발음 포인트
 
@@ -162,6 +194,10 @@ A가 진열대의 가격 표시가 봉투 전체 가격인지 개당 가격인�
   - 알겠어요. 그럼 세 개 살게요.
 - **B** Sure. That's six dollars.
   - 네. 모두 육 달러입니다.
+- **A** Great. / Could I also get a bag?
+  - 좋아요. 봉투도 하나 주실래요?
+- **B** Sure. / Here you go.
+  - 네. 여기요.
 
 가격 숫자만 보이면 `Is that per pound?`나 `Is that the price for the whole bag?`으로 가격의 기준을 확인할 수 있습니다.
 

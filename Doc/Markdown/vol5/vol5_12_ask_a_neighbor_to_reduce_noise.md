@@ -57,6 +57,8 @@ A는 음악을 크게 듣던 이웃이고 B는 벽이 얇은 옆집 세입자입
   - 그건 괜찮아요.
 - Thanks for understanding.
   - 이해해 주셔서 감사합니다.
+- Would you mind turning it down?
+  - 소리를 줄여 주시겠어요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -76,7 +78,7 @@ A는 음악을 크게 듣던 이웃이고 B는 벽이 얇은 옆집 세입자입
 
 ### volume
 
-- 발음 (미국식 IPA) · /ˈvɑːl.juːm/
+- 발음 (미국식 IPA) · /ˈvɑl.jum/
 - 뜻 · 소리의 크기
 - 예문 · Could you lower the volume a little?
 - 번역 · 소리를 조금 낮춰 주시겠어요?
@@ -90,28 +92,28 @@ A는 음악을 크게 듣던 이웃이고 B는 벽이 얇은 옆집 세입자입
 
 ### come through
 
-- 발음 (미국식 IPA) · /kʌm θruː/
+- 발음 (미국식 IPA) · /kʌm θɹu/
 - 뜻 · 벽이나 문을 지나 소리가 들려오다
 - 예문 · The TV sound comes through the wall.
 - 번역 · TV 소리가 벽을 통해 들려요.
 
 ### carry
 
-- 발음 (미국식 IPA) · /ˈkær.i/
+- 발음 (미국식 IPA) · /ˈkæɹ.i/
 - 뜻 · 소리가 멀리까지 퍼지다
 - 예문 · Voices carry in this hallway.
 - 번역 · 이 복도에서는 목소리가 잘 울려요.
 
 ### thin walls
 
-- 발음 (미국식 IPA) · /θɪn wɔːlz/
+- 발음 (미국식 IPA) · /θɪn wɔlz/
 - 뜻 · 소리가 쉽게 새는 얇은 벽
 - 예문 · Thin walls make every sound louder.
 - 번역 · 벽이 얇아서 모든 소리가 더 크게 들려요.
 
 ### knock
 
-- 발음 (미국식 IPA) · /nɑːk/
+- 발음 (미국식 IPA) · /nɑk/
 - 뜻 · 문을 두드리다
 - 예문 · I knocked on the door twice.
 - 번역 · 문을 두 번 두드렸어요.
@@ -132,7 +134,7 @@ A는 음악을 크게 듣던 이웃이고 B는 벽이 얇은 옆집 세입자입
 
 ### compromise
 
-- 발음 (미국식 IPA) · /ˈkɑːm.prə.maɪz/
+- 발음 (미국식 IPA) · /ˈkɑm.pɹə.maɪz/
 - 뜻 · 서로 조금씩 양보해 만든 합의
 - 예문 · We reached a compromise on the music.
 - 번역 · 우리는 음악에 대해 타협점을 찾았어요.
@@ -150,6 +152,27 @@ A는 음악을 크게 듣던 이웃이고 B는 벽이 얇은 옆집 세입자입
 - 뜻 · 상대의 사정을 헤아려 주는 태도
 - 예문 · Thanks for your understanding.
 - 번역 · 이해해 주셔서 감사합니다.
+
+### turn down
+
+- 발음 (미국식 IPA) · /tɝn daʊn/
+- 뜻 · 소리나 온도를 낮추다
+- 예문 · Could you turn the music down a little?
+- 번역 · 음악 소리를 조금 낮춰 주시겠어요?
+
+### bother
+
+- 발음 (미국식 IPA) · /ˈbɑ.ðɚ/
+- 뜻 · 소리나 행동이 신경을 거슬리게 하다
+- 예문 · Is the music bothering you again?
+- 번역 · 음악이 또 신경 쓰이나요?
+
+### agree on
+
+- 발음 (미국식 IPA) · /əˈɡɹi ɑn/
+- 뜻 · 여러 사람이 같은 기준에 합의하다
+- 예문 · Could we agree on quiet hours after ten?
+- 번역 · 열 시 이후를 조용한 시간으로 정하는 데 합의할 수 있을까요?
 
 ## 발음 포인트
 

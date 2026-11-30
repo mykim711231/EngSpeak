@@ -54,6 +54,11 @@ B가 예약한 보트 투어가 강풍으로 취소됐습니다. A는 일정 변
 - Can I apply what I paid to the indoor tour?
   - 이미 낸 금액을 실내 투어에 쓸 수 있나요?
 - Could you explain the refund policy?
+  - 환불 규정을 설명해 주시겠어요?
+- Can I get a full refund?
+  - 전액 환불받을 수 있나요?
+- Is the museum tour still available?
+  - 박물관 투어에 아직 자리가 있나요?
   - 환불 조건을 설명해 주실래요?
 
 ## 문장 구조와 바꿔 말하기
@@ -68,7 +73,7 @@ B가 예약한 보트 투어가 강풍으로 취소됐습니다. A는 일정 변
 
 ### boat tour
 
-- 발음 (미국식 IPA) · /boʊt tʊr/
+- 발음 (미국식 IPA) · /boʊt tʊɹ/
 - 뜻 · 배를 타고 안내를 받는 관광 일정
 - 예문 · Today's boat tour is canceled because of strong winds.
 - 번역 · 강풍 때문에 오늘 보트 투어가 취소됐어요.
@@ -82,59 +87,94 @@ B가 예약한 보트 투어가 강풍으로 취소됐습니다. A는 일정 변
 
 ### strong winds
 
-- 발음 (미국식 IPA) · /strɔːŋ wɪndz/
+- 발음 (미국식 IPA) · /stɹɔŋ wɪndz/
 - 뜻 · 세게 부는 바람, 강풍
 - 예문 · Today's boat tour is canceled because of strong winds.
 - 번역 · 강풍 때문에 오늘 보트 투어가 취소됐어요.
 
 ### reschedule
 
-- 발음 (미국식 IPA) · /ˌriːˈskedʒ.uːl/
+- 발음 (미국식 IPA) · /ˌɹiˈskedʒ.ul/
 - 뜻 · 일정을 다른 날이나 시간으로 바꾸다
 - 예문 · Can I reschedule for tomorrow?
 - 번역 · 내일로 바꿀 수 있나요?
 
 ### original booking
 
-- 발음 (미국식 IPA) · /əˈrɪdʒ.ə.nəl ˈbʊk.ɪŋ/
+- 발음 (미국식 IPA) · /əˈɹɪdʒ.ə.nəl ˈbʊk.ɪŋ/
 - 뜻 · 처음에 잡았던 예약
 - 예문 · Does my original booking carry over?
 - 번역 · 기존 예약이 그대로 넘어가나요?
 
 ### carry over
 
-- 발음 (미국식 IPA) · /ˈker.i ˈoʊ.vɚ/
+- 발음 (미국식 IPA) · /ˈkeɹ.i ˈoʊ.vɚ/
 - 뜻 · 이전 예약이나 금액이 새 일정에 이어지다
 - 예문 · Does my original booking carry over?
 - 번역 · 기존 예약이 그대로 넘어가나요?
 
 ### transfer
 
-- 발음 (미국식 IPA) · /trænsˈfɝː/
+- 발음 (미국식 IPA) · /tɹænsˈfɝ/
 - 뜻 · 이 과에서는 예약을 다른 시간이나 상품으로 옮기다
 - 예문 · I can transfer it once you confirm the new time.
 - 번역 · 새 시각을 확정해 주시면 예약을 옮겨 드릴 수 있어요.
 
 ### confirmation
 
-- 발음 (미국식 IPA) · /ˌkɑːn.fɚˈmeɪ.ʃən/
+- 발음 (미국식 IPA) · /ˌkɑn.fɚˈmeɪ.ʃən/
 - 뜻 · 예약이 확정됐음을 알려 주는 확인서
 - 예문 · I'll send a new confirmation.
 - 번역 · 새 예약 확인서를 보낼게요.
 
 ### indoor option
 
-- 발음 (미국식 IPA) · /ˈɪn.dɔːr ˈɑːp.ʃən/
+- 발음 (미국식 IPA) · /ˈɪn.dɔɹ ˈɑp.ʃən/
 - 뜻 · 실내 활동으로 가능한 선택지
 - 예문 · Do you have an indoor option?
 - 번역 · 실내에서 할 수 있는 선택지가 있나요?
 
 ### refund policy
 
-- 발음 (미국식 IPA) · /ˈriː.fʌnd ˈpɑː.lə.si/
+- 발음 (미국식 IPA) · /ˈɹi.fʌnd ˈpɑ.lə.si/
 - 뜻 · 언제 어떤 조건으로 금액을 돌려받을 수 있는지 정한 규칙
 - 예문 · Could you explain the refund policy?
 - 번역 · 환불 조건을 설명해 주실래요?
+
+### full refund
+
+- 발음 (미국식 IPA) · /fʊl ˈɹi.fʌnd/
+- 뜻 · 낸 금액 전부를 돌려받는 것
+- 예문 · Can I get a full refund?
+- 번역 · 전액 환불받을 수 있나요?
+
+### ninety minutes
+
+- 발음 (미국식 IPA) · /ˈnaɪn.ti ˈmɪn.ɪts/
+- 뜻 · 구십 분
+- 예문 · It starts at two, and it lasts about ninety minutes.
+- 번역 · 두 시에 시작하고 구십 분 정도 걸려요.
+
+### start
+
+- 발음 (미국식 IPA) · /stɑɹt/
+- 뜻 · 일정이 시작하다
+- 예문 · It starts at two.
+- 번역 · 두 시에 시작해요.
+
+### still available
+
+- 발음 (미국식 IPA) · /stɪl əˈveɪ.lə.bəl/
+- 뜻 · 아직 예약할 수 있는
+- 예문 · Is the museum tour still available?
+- 번역 · 박물관 투어에 아직 자리가 있나요?
+
+### museum tour
+
+- 발음 (미국식 IPA) · /mjuˈzi.əm tʊɹ/
+- 뜻 · 박물관에서 진행하는 관람 투어
+- 예문 · Is the museum tour still available?
+- 번역 · 박물관 투어에 아직 자리가 있나요?
 
 ## 발음 포인트
 
@@ -154,6 +194,10 @@ B는 다음 날 떠나야 해서 내일 일정으로 바꿀 수 없습니다. �
   - 이미 낸 금액을 실내 투어에 쓸 수 있나요?
 - **A** Let me check the terms for your booking.
   - 그 예약 조건을 확인해 볼게요.
+- **B** When is the museum tour?
+  - 박물관 투어는 몇 시예요?
+- **A** It starts at two, and it lasts about ninety minutes.
+  - 두 시에 시작하고 구십 분 정도 걸려요.
 - **B** Thank you. Could you explain the refund policy, too?
   - 감사합니다. 환불 조건도 설명해 주실래요?
 

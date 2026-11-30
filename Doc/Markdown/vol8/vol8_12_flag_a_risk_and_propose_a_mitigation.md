@@ -73,7 +73,7 @@ A는 보안 리드 Maya이고 B는 책임자 Daniel입니다. 두 사람은 공�
 
 ### risk
 
-- 발음 (미국식 IPA) · /rɪsk/
+- 발음 (미국식 IPA) · /ɹɪsk/
 - 뜻 · 일이 계획대로 되지 않을 가능성
 - 예문 · I want to flag a risk with the vendor launch.
 - 번역 · 공급업체 출시에 위험이 있어 알리고 싶습니다.
@@ -87,7 +87,7 @@ A는 보안 리드 Maya이고 B는 책임자 Daniel입니다. 두 사람은 공�
 
 ### vendor launch
 
-- 발음 (미국식 IPA) · /ˈven.dɚ lɔːntʃ/
+- 발음 (미국식 IPA) · /ˈven.dɚ lɔntʃ/
 - 뜻 · 외부 업체와 함께 진행하는 출시
 - 예문 · I want to flag a risk with the vendor launch.
 - 번역 · 공급업체 출시에 위험이 있어 알리고 싶습니다.
@@ -108,28 +108,28 @@ A는 보안 리드 Maya이고 B는 책임자 Daniel입니다. 두 사람은 공�
 
 ### data migration
 
-- 발음 (미국식 IPA) · /ˈdeɪ.t̬ə maɪˈɡreɪ.ʃən/
+- 발음 (미국식 IPA) · /ˈdeɪ.t̬ə maɪˈɡɹeɪ.ʃən/
 - 뜻 · 데이터를 새 시스템으로 옮기는 작업
 - 예문 · We'd have to delay the data migration by a week.
 - 번역 · 데이터 마이그레이션을 1주 늦춰야 합니다.
 
 ### phased launch
 
-- 발음 (미국식 IPA) · /feɪzd lɔːntʃ/
+- 발음 (미국식 IPA) · /feɪzd lɔntʃ/
 - 뜻 · 단계를 나누어 출시하는 방식
 - 예문 · I recommend a phased launch.
 - 번역 · 단계 출시를 추천합니다.
 
 ### internal users
 
-- 발음 (미국식 IPA) · /ɪnˈtɝː.nəl ˈjuː.zɚz/
+- 발음 (미국식 IPA) · /ɪnˈtɝ.nəl ˈju.zɚz/
 - 뜻 · 회사 내부 사용자
 - 예문 · We can start with internal users.
 - 번역 · 내부 사용자부터 시작할 수 있습니다.
 
 ### external access
 
-- 발음 (미국식 IPA) · /ɪkˈstɝː.nəl ˈæk.ses/
+- 발음 (미국식 IPA) · /ɪkˈstɝ.nəl ˈæk.ses/
 - 뜻 · 외부 사용자에게 열어 주는 접근 권한
 - 예문 · We'll add external access after the review.
 - 번역 · 검토가 끝난 뒤 외부 접근을 추가하겠습니다.
@@ -143,14 +143,14 @@ A는 보안 리드 Maya이고 B는 책임자 Daniel입니다. 두 사람은 공�
 
 ### exceed
 
-- 발음 (미국식 IPA) · /ɪkˈsiːd/
+- 발음 (미국식 IPA) · /ɪkˈsid/
 - 뜻 · 정한 한도를 넘다
 - 예문 · We may exceed the budget by about fifteen percent.
 - 번역 · 예산을 약 15퍼센트 초과할 수 있습니다.
 
 ### media costs
 
-- 발음 (미국식 IPA) · /ˈmiː.di.ə kɔːsts/
+- 발음 (미국식 IPA) · /ˈmi.di.ə kɔsts/
 - 뜻 · 광고 매체에 쓰는 비용
 - 예문 · Based on the current media costs, we may exceed the budget.
 - 번역 · 현재 매체 비용을 보면 예산을 초과할 수 있습니다.
@@ -168,6 +168,13 @@ A는 보안 리드 Maya이고 B는 책임자 Daniel입니다. 두 사람은 공�
 - 뜻 · 지출하다, 쓰는 돈
 - 예문 · Move half the spend to lower-cost channels.
 - 번역 · 지출의 절반을 더 저렴한 채널로 옮기세요.
+
+### contingency plan
+
+- 발음 (미국식 IPA) · /kənˈtɪn.dʒən.si plæn/
+- 뜻 · 문제가 생겼을 때를 대비한 대체 계획
+- 예문 · We need a contingency plan for the vendor.
+- 번역 · 업체를 위한 비상 계획이 필요해요.
 
 ## 발음 포인트
 

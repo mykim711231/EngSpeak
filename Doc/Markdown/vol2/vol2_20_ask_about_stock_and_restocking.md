@@ -55,6 +55,10 @@ B는 매장에 전시된 조명을 사고 싶습니다. 직원 A가 포장된 �
   - 가기 전에 전화해 볼까요?
 - Yes, just to make sure.
   - 네, 확실히 확인하려면 그렇게 하세요.
+- Can you order it for me?
+  - 제품을 주문해 주실 수 있나요?
+- Do you know when it'll be back?
+  - 언제 다시 들어오는지 아세요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -74,42 +78,42 @@ B는 매장에 전시된 조명을 사고 싶습니다. 직원 A가 포장된 �
 
 ### in stock
 
-- 발음 (미국식 IPA) · /ɪn stɑːk/
+- 발음 (미국식 IPA) · /ɪn stɑk/
 - 뜻 · 현재 팔 수 있는 재고가 있는
 - 예문 · When will it be back in stock?
 - 번역 · 언제 다시 입고되나요?
 
 ### on display
 
-- 발음 (미국식 IPA) · /ɑːn dɪˈspleɪ/
+- 발음 (미국식 IPA) · /ɑn dɪˈspleɪ/
 - 뜻 · 제품을 보여 주기 위해 진열된
 - 예문 · Is that the one on display?
 - 번역 · 진열된 그 제품인가요?
 
 ### near the door
 
-- 발음 (미국식 IPA) · /nɪr ðə dɔːr/
+- 발음 (미국식 IPA) · /nɪɹ ðə dɔɹ/
 - 뜻 · 문 근처에
 - 예문 · Is that the one on display near the door?
 - 번역 · 문 근처에 진열된 제품인가요?
 
 ### boxed one
 
-- 발음 (미국식 IPA) · /bɑːkst wʌn/
+- 발음 (미국식 IPA) · /bɑkst wʌn/
 - 뜻 · 상자에 포장된 제품
 - 예문 · Yes. I'll get a boxed one from the back.
 - 번역 · 네. 뒤쪽에서 상자에 든 제품을 가져올게요.
 
 ### back in stock
 
-- 발음 (미국식 IPA) · /bæk ɪn stɑːk/
+- 발음 (미국식 IPA) · /bæk ɪn stɑk/
 - 뜻 · 품절됐던 상품이 다시 입고된
 - 예문 · When will it be back in stock?
 - 번역 · 언제 다시 입고되나요?
 
 ### out of stock
 
-- 발음 (미국식 IPA) · /aʊt əv stɑːk/
+- 발음 (미국식 IPA) · /aʊt əv stɑk/
 - 뜻 · 지금 팔 수 있는 재고가 없는
 - 예문 · We're out of stock at this location.
 - 번역 · 이 매장에는 재고가 없어요.
@@ -137,10 +141,38 @@ B는 매장에 전시된 조명을 사고 싶습니다. 직원 A가 포장된 �
 
 ### make sure
 
-- 발음 (미국식 IPA) · /meɪk ʃʊr/
+- 발음 (미국식 IPA) · /meɪk ʃʊɹ/
 - 뜻 · 확실히 확인하다
 - 예문 · Yes, just to make sure.
 - 번역 · 네, 확실히 확인하려면 그렇게 하세요.
+
+### reserve
+
+- 발음 (미국식 IPA) · /ɹɪˈzɝv/
+- 뜻 · 예약하다, 따로 잡아 두다
+- 예문 · Can I reserve one for pickup?
+- 번역 · 하나를 픽업용으로 잡아 둘 수 있나요?
+
+### inventory
+
+- 발음 (미국식 IPA) · /ˈɪn.vən.tɔɹ.i/
+- 뜻 · 재고, 재고 목록
+- 예문 · Let me check our inventory.
+- 번역 · 저희 재고를 확인해 볼게요.
+
+### restock
+
+- 발음 (미국식 IPA) · /ˌɹiˈstɑk/
+- 뜻 · 재입고하다
+- 예문 · They restock every Monday.
+- 번역 · 매주 월요일에 재입고해요.
+
+### available
+
+- 발음 (미국식 IPA) · /əˈveɪ.lə.bəl/
+- 뜻 · 이용 가능한, 있는
+- 예문 · Is this size available?
+- 번역 · 이 사이즈 있나요?
 
 ## 발음 포인트
 

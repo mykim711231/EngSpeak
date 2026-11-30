@@ -54,6 +54,11 @@ A는 보안 검색 직원이고 B는 가방 속 노트북을 어떻게 해야 �
 - Should I leave my bag here?
   - 가방은 여기에 두면 되나요?
 - An officer will be with you shortly.
+  - 직원이 곧 갈 거예요.
+- Take off your belt, too.
+  - 벨트도 벗어 주세요.
+- Place all electronics in a separate bin.
+  - 모든 전자기기는 별도 바구니에 넣으세요.
   - 곧 담당 직원이 올 거예요.
 
 ## 문장 구조와 바꿔 말하기
@@ -74,7 +79,7 @@ A는 보안 검색 직원이고 B는 가방 속 노트북을 어떻게 해야 �
 
 ### take my laptop out
 
-- 발음 (미국식 IPA) · /teɪk maɪ ˈlæp.tɑːp aʊt/
+- 발음 (미국식 IPA) · /teɪk maɪ ˈlæp.tɑp aʊt/
 - 뜻 · 가방에서 내 노트북을 꺼내다
 - 예문 · Do I need to take my laptop out?
 - 번역 · 노트북을 꺼내야 하나요?
@@ -88,7 +93,7 @@ A는 보안 검색 직원이고 B는 가방 속 노트북을 어떻게 해야 �
 
 ### leave it in
 
-- 발음 (미국식 IPA) · /liːv ɪt ɪn/
+- 발음 (미국식 IPA) · /liv ɪt ɪn/
 - 뜻 · 안에 들어 있는 물건을 그대로 두다
 - 예문 · Leave it in your bag.
 - 번역 · 가방 안에 두세요.
@@ -102,21 +107,21 @@ A는 보안 검색 직원이고 B는 가방 속 노트북을 어떻게 해야 �
 
 ### go through
 
-- 발음 (미국식 IPA) · /ɡoʊ θruː/
+- 발음 (미국식 IPA) · /ɡoʊ θɹu/
 - 뜻 · 검색 지점을 통과하다
 - 예문 · Do I go through now?
 - 번역 · 이제 통과해도 되나요?
 
 ### wave you through
 
-- 발음 (미국식 IPA) · /weɪv juː θruː/
+- 발음 (미국식 IPA) · /weɪv ju θɹu/
 - 뜻 · 통과하라고 손짓으로 알려 주다
 - 예문 · Please wait until I wave you through.
 - 번역 · 제가 지나가라는 손짓을 할 때까지 기다리세요.
 
 ### repeat
 
-- 발음 (미국식 IPA) · /rɪˈpiːt/
+- 발음 (미국식 IPA) · /ɹɪˈpit/
 - 뜻 · 했던 말을 다시 말하다
 - 예문 · Could you repeat that, please?
 - 번역 · 다시 말씀해 주실래요?
@@ -130,17 +135,45 @@ A는 보안 검색 직원이고 B는 가방 속 노트북을 어떻게 해야 �
 
 ### officer
 
-- 발음 (미국식 IPA) · /ˈɑː.fə.sɚ/
+- 발음 (미국식 IPA) · /ˈɑ.fə.sɚ/
 - 뜻 · 보안 검색 업무를 담당하는 직원
 - 예문 · An officer will be with you shortly.
 - 번역 · 곧 담당 직원이 올 거예요.
 
 ### shortly
 
-- 발음 (미국식 IPA) · /ˈʃɔːrt.li/
+- 발음 (미국식 IPA) · /ˈʃɔɹt.li/
 - 뜻 · 오래 걸리지 않아 곧
 - 예문 · An officer will be with you shortly.
 - 번역 · 곧 담당 직원이 올 거예요.
+
+### belt
+
+- 발음 (미국식 IPA) · /belt/
+- 뜻 · 허리에 차는 벨트
+- 예문 · Take off your belt, too.
+- 번역 · 벨트도 벗어 주세요.
+
+### electronics
+
+- 발음 (미국식 IPA) · /ɪˌlekˈtɹɑn.ɪks/
+- 뜻 · 노트북이나 휴대전화 같은 전자기기
+- 예문 · Place all electronics in a separate bin.
+- 번역 · 모든 전자기기는 별도 바구니에 넣으세요.
+
+### separate
+
+- 발음 (미국식 IPA) · /ˈsep.ɚ.ət/
+- 뜻 · 따로 떨어진
+- 예문 · Place all electronics in a separate bin.
+- 번역 · 모든 전자기기는 별도 바구니에 넣으세요.
+
+### sign
+
+- 발음 (미국식 IPA) · /saɪn/
+- 뜻 · 안내를 보여 주는 표지판
+- 예문 · Should I wait here or by the sign?
+- 번역 · 여기서 기다려야 하나요, 표지판 옆에서 기다려야 하나요?
 
 ## 발음 포인트
 
@@ -160,6 +193,10 @@ A는 보안 검색 직원이고 B는 가방 속 노트북을 어떻게 해야 �
   - 알겠습니다. 가방은 여기에 두면 되나요?
 - **A** Yes. An officer will be with you shortly.
   - 네. 곧 담당 직원이 올 거예요.
+- **B** Should I wait here or by the sign?
+  - 여기서 기다려야 하나요, 표지판 옆에서 기다려야 하나요?
+- **A** By the sign, please.
+  - 표지판 옆에서 기다려 주세요.
 - **B** Got it. I'll wait by the sign.
   - 알겠습니다. 표지판 옆에서 기다릴게요.
 

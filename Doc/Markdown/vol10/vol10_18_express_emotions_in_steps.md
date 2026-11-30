@@ -55,6 +55,10 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 오늘 아침 본 면접에서 긴장�
   - 스트레스 받았겠다.
 - I was exhausted, but at least I got there.
   - 지쳤지만 적어도 도착은 했어.
+- I'd been waiting for hours.
+  - 몇 시간이나 기다렸거든.
+- They put me in a hotel and rebooked me for 6 a.m.
+  - 호텔에 넣어 주고 오전 6시로 다시 예약해 줬어.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -69,14 +73,14 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 오늘 아침 본 면접에서 긴장�
 
 ### interview
 
-- 발음 (미국식 IPA) · /ˈɪn.tɚ.vjuː/
+- 발음 (미국식 IPA) · /ˈɪn.tɚ.vju/
 - 뜻 · 면접
 - 예문 · I had my interview this morning.
 - 번역 · 오늘 아침에 면접 봤어.
 
 ### nervous
 
-- 발음 (미국식 IPA) · /ˈnɝː.vəs/
+- 발음 (미국식 IPA) · /ˈnɝ.vəs/
 - 뜻 · 긴장한
 - 예문 · I was so nervous before it started.
 - 번역 · 시작 전에는 너무 긴장됐어.
@@ -90,14 +94,14 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 오늘 아침 본 면접에서 긴장�
 
 ### relieved
 
-- 발음 (미국식 IPA) · /rɪˈliːvd/
+- 발음 (미국식 IPA) · /ɹɪˈlivd/
 - 뜻 · 안도한
 - 예문 · I felt relieved after we started talking.
 - 번역 · 이야기하기 시작하니까 안심됐어.
 
 ### fair
 
-- 발음 (미국식 IPA) · /fer/
+- 발음 (미국식 IPA) · /feɹ/
 - 뜻 · 공정한, 합리적인
 - 예문 · The questions were pretty fair.
 - 번역 · 질문도 꽤 공정했어.
@@ -111,7 +115,7 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 오늘 아침 본 면접에서 긴장�
 
 ### fingers crossed
 
-- 발음 (미국식 IPA) · /ˌfɪŋ.ɡɚz ˈkrɔːst/
+- 발음 (미국식 IPA) · /ˌfɪŋ.ɡɚz ˈkɹɔst/
 - 뜻 · 잘 되길 바라는
 - 예문 · Fingers crossed. You deserve it.
 - 번역 · 잘 되길 바라. 넌 충분히 자격 있어.
@@ -139,24 +143,38 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 오늘 아침 본 면접에서 긴장�
 
 ### worried
 
-- 발음 (미국식 IPA) · /ˈwɝː.id/
+- 발음 (미국식 IPA) · /ˈwɝ.id/
 - 뜻 · 걱정되는
 - 예문 · Then I got worried.
 - 번역 · 그다음엔 걱정됐어.
 
 ### rebook
 
-- 발음 (미국식 IPA) · /ˌriːˈbʊk/
+- 발음 (미국식 IPA) · /ˌɹiˈbʊk/
 - 뜻 · 예약을 다시 잡다
 - 예문 · They rebooked me for 6 a.m.
 - 번역 · 오전 6시로 다시 예약해 줬어.
 
 ### exhausted
 
-- 발음 (미국식 IPA) · /ɪɡˈzɔː.stɪd/
+- 발음 (미국식 IPA) · /ɪɡˈzɔ.stɪd/
 - 뜻 · 지친, 녹초가 된
 - 예문 · I was exhausted, but at least I got there.
 - 번역 · 지쳤지만 적어도 도착은 했어.
+
+### deserve
+
+- 발음 (미국식 IPA) · /dɪˈzɝv/
+- 뜻 · ~을 받을 자격이 있다
+- 예문 · You deserve it.
+- 번역 · 잘 되길 바라. 넌 충분히 자격 있어.
+
+### relief
+
+- 발음 (미국식 IPA) · /ɹɪˈlif/
+- 뜻 · 안도감, 다행스러움
+- 예문 · That's a relief.
+- 번역 · 다행이다.
 
 ## 발음 포인트
 

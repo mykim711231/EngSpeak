@@ -80,14 +80,14 @@ A는 제품 매니저 Maya이고 B는 고객 Daniel입니다. Maya가 승인 흐
 
 ### approval flow
 
-- 발음 (미국식 IPA) · /əˈpruː.vəl floʊ/
+- 발음 (미국식 IPA) · /əˈpɹu.vəl floʊ/
 - 뜻 · 결재가 처리되는 절차
 - 예문 · I'll show you the new approval flow.
 - 번역 · 새 승인 흐름을 보여 드리겠습니다.
 
 ### request screen
 
-- 발음 (미국식 IPA) · /rɪˈkwest skriːn/
+- 발음 (미국식 IPA) · /ɹɪˈkwest skɹin/
 - 뜻 · 요청을 입력하는 화면
 - 예문 · Can you start with the request screen?
 - 번역 · 요청 화면부터 보여 주시겠어요?
@@ -101,21 +101,21 @@ A는 제품 매니저 Maya이고 B는 고객 Daniel입니다. Maya가 승인 흐
 
 ### approval step
 
-- 발음 (미국식 IPA) · /əˈpruː.vəl step/
+- 발음 (미국식 IPA) · /əˈpɹu.vəl step/
 - 뜻 · 결재를 처리하는 단계
 - 예문 · I'll move to the approval step.
 - 번역 · 승인 단계로 넘어가겠습니다.
 
 ### approval time
 
-- 발음 (미국식 IPA) · /əˈpruː.vəl taɪm/
+- 발음 (미국식 IPA) · /əˈpɹu.vəl taɪm/
 - 뜻 · 결재에 걸리는 시간
 - 예문 · It cut approval time by about thirty percent.
 - 번역 · 승인 시간이 약 30퍼센트 줄었습니다.
 
 ### value
 
-- 발음 (미국식 IPA) · /ˈvæl.juː/
+- 발음 (미국식 IPA) · /ˈvæl.ju/
 - 뜻 · 제품이 주는 핵심 가치
 - 예문 · The value comes from saving time on every approval.
 - 번역 · 승인할 때마다 시간을 절약할 수 있다는 점이 핵심 가치입니다.
@@ -129,7 +129,7 @@ A는 제품 매니저 Maya이고 B는 고객 Daniel입니다. Maya가 승인 흐
 
 ### order summary
 
-- 발음 (미국식 IPA) · /ˈɔːr.dɚ ˈsʌm.ɚ.i/
+- 발음 (미국식 IPA) · /ˈɔɹ.dɚ ˈsʌm.ɚ.i/
 - 뜻 · 주문 내용을 정리한 화면
 - 예문 · We've already seen the order summary.
 - 번역 · 주문 요약은 이미 봤습니다.
@@ -143,31 +143,38 @@ A는 제품 매니저 Maya이고 B는 고객 Daniel입니다. Maya가 승인 흐
 
 ### improvement
 
-- 발음 (미국식 IPA) · /ɪmˈpruːv.mənt/
+- 발음 (미국식 IPA) · /ɪmˈpɹuv.mənt/
 - 뜻 · 이전보다 나아진 정도
 - 예문 · That's a fifteen percent improvement.
 - 번역 · 15퍼센트 개선된 것입니다.
 
 ### mobile version
 
-- 발음 (미국식 IPA) · /ˈmoʊ.bəl ˈvɝː.ʒən/
+- 발음 (미국식 IPA) · /ˈmoʊ.bəl ˈvɝ.ʒən/
 - 뜻 · 모바일 기기용으로 만든 버전
 - 예문 · The mobile version is already live.
 - 번역 · 모바일 버전은 이미 공개됐습니다.
 
 ### error
 
-- 발음 (미국식 IPA) · /ˈer.ɚ/
+- 발음 (미국식 IPA) · /ˈeɹ.ɚ/
 - 뜻 · 처리 중 생기는 오류
 - 예문 · The value is speed without extra errors.
 - 번역 · 핵심 가치는 오류 없이 빨라지는 것입니다.
 
 ### summarize
 
-- 발음 (미국식 IPA) · /ˈsʌm.ə.raɪz/
+- 발음 (미국식 IPA) · /ˈsʌm.ə.ɹaɪz/
 - 뜻 · 핵심만 간추려 말하다
 - 예문 · To summarize, I've shown the request screen and the approval step.
 - 번역 · 정리하면 요청 화면과 승인 단계를 보여 드렸습니다.
+
+### walkthrough
+
+- 발음 (미국식 IPA) · /ˈwɔk.θɹu/
+- 뜻 · 단계별로 보여 주며 설명하는 시연
+- 예문 · I'll start with a short walkthrough.
+- 번역 · 짧은 단계별 시연으로 시작할게요.
 
 ## 발음 포인트
 

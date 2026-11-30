@@ -80,14 +80,14 @@ A는 Amina, B는 Greg입니다. 동네 적응 예산 한 줄로 폭염 쉼터, �
 
 ### shortlist
 
-- 발음 (미국식 IPA) · /ˈʃɔːrt.lɪst/
+- 발음 (미국식 IPA) · /ˈʃɔɹt.lɪst/
 - 뜻 · 여럿 중 추려 놓은 후보 목록
 - 예문 · The shortlist is shelters, barriers, and insurance.
 - 번역 · 후보는 쉼터, 방벽, 보험입니다.
 
 ### barrier
 
-- 발음 (미국식 IPA) · /ˈber.i.ɚ/
+- 발음 (미국식 IPA) · /ˈbæɹ.i.ɚ/
 - 뜻 · 물이나 피해를 막는 구조물
 - 예문 · The business group wants barriers on the low street.
 - 번역 · 상인회는 저지대 도로의 방벽을 원합니다.
@@ -101,7 +101,7 @@ A는 Amina, B는 Greg입니다. 동네 적응 예산 한 줄로 폭염 쉼터, �
 
 ### insurance
 
-- 발음 (미국식 IPA) · /ɪnˈʃʊr.əns/
+- 발음 (미국식 IPA) · /ɪnˈʃʊɹ.əns/
 - 뜻 · 사고나 재난의 손실을 보상받는 계약
 - 예문 · Insurance is the cheapest per household.
 - 번역 · 보험은 가구당 비용이 가장 적습니다.
@@ -122,28 +122,28 @@ A는 Amina, B는 Greg입니다. 동네 적응 예산 한 줄로 폭염 쉼터, �
 
 ### affordable
 
-- 발음 (미국식 IPA) · /əˈfɔːr.də.bəl/
+- 발음 (미국식 IPA) · /əˈfɔɹ.də.bəl/
 - 뜻 · 부담 없이 낼 수 있는
 - 예문 · Not every household can afford coverage.
 - 번역 · 모든 가구가 보장을 감당할 수 있는 것은 아닙니다.
 
 ### property
 
-- 발음 (미국식 IPA) · /ˈprɑː.pɚ.t̬i/
+- 발음 (미국식 IPA) · /ˈpɹɑ.pɚ.t̬i/
 - 뜻 · 건물이나 땅 같은 재산
 - 예문 · Barriers protect property.
 - 번역 · 방벽은 재산을 보호합니다.
 
 ### reach
 
-- 발음 (미국식 IPA) · /riːtʃ/
+- 발음 (미국식 IPA) · /ɹitʃ/
 - 뜻 · 정책이나 서비스가 닿는 범위
 - 예문 · Shelters reach the people with no cool place.
 - 번역 · 쉼터는 시원한 곳이 없는 사람들에게 닿습니다.
 
 ### renter
 
-- 발음 (미국식 IPA) · /ˈren.t̚ɚ/
+- 발음 (미국식 IPA) · /ˈɹen.tɚ/
 - 뜻 · 집을 빌려 사는 사람
 - 예문 · Renters benefit most from shelters.
 - 번역 · 세입자는 쉼터에서 가장 큰 도움을 받습니다.
@@ -171,7 +171,7 @@ A는 Amina, B는 Greg입니다. 동네 적응 예산 한 줄로 폭염 쉼터, �
 
 ## 발음 포인트
 
-`Given the budget, I'd start with shelters, even though barriers are popular.`에서 `Given the`는 `GIV-ən-thə`로 붙이고, `I'd start`는 `IDE-start`처럼 한 덩어리로 말합니다. 쉼표에서 잠깐 멈춘 뒤 `even though`를 `EE-vən-THO`로 이어 말하세요. 강조는 `BUDGet`, `SHELters`, `BARriers`, `POPular`에 두면 근거와 양보가 균형을 이룹니다. `withstand`는 /wɪðˈstænd/로 둘째 음절 `STAND`을 세게, `affordable`은 /əˈfɔːr.də.bəl/로 `FOR`를 살려 말하세요.
+`Given the budget, I'd start with shelters, even though barriers are popular.`에서 `Given the`는 `GIV-ən-thə`로 붙이고, `I'd start`는 `IDE-start`처럼 한 덩어리로 말합니다. 쉼표에서 잠깐 멈춘 뒤 `even though`를 `EE-vən-THO`로 이어 말하세요. 강조는 `BUDGet`, `SHELters`, `BARriers`, `POPular`에 두면 근거와 양보가 균형을 이룹니다. `withstand`는 /wɪðˈstænd/로 둘째 음절 `STAND`을 세게, `affordable`은 /əˈfɔr.də.bəl/로 `FOR`를 살려 말하세요.
 
 ## 응용 대화
 

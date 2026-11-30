@@ -54,6 +54,11 @@ A와 B는 공원에서 만나기로 했습니다. A가 전화하고, B는 보이
 - I'm standing under a clock.
   - 시계 아래에 서 있어요.
 - Stay there. I'll come to you.
+  - 거기 있어요. 제가 갈게요.
+- There's a bus stop right behind me.
+  - 바로 제 뒤에 버스 정류장이 있어요.
+- I'm near the east gate of the market.
+  - 시장 동쪽 문 근처에 있어요.
   - 거기 계세요. 제가 갈게요.
 
 ## 문장 구조와 바꿔 말하기
@@ -67,7 +72,7 @@ A와 B는 공원에서 만나기로 했습니다. A가 전화하고, B는 보이
 
 ### lost
 
-- 발음 (미국식 IPA) · /lɑːst/
+- 발음 (미국식 IPA) · /lɑst/
 - 뜻 · 어디로 가야 하는지 몰라 길을 잃은
 - 예문 · I think I'm lost.
 - 번역 · 길을 잃은 것 같아요.
@@ -88,21 +93,21 @@ A와 B는 공원에서 만나기로 했습니다. A가 전화하고, B는 보이
 
 ### statue
 
-- 발음 (미국식 IPA) · /ˈstætʃ.uː/
+- 발음 (미국식 IPA) · /ˈstætʃ.u/
 - 뜻 · 기념물처럼 세워진 동상
 - 예문 · Can you see a statue?
 - 번역 · 동상이 보여요?
 
 ### across from
 
-- 발음 (미국식 IPA) · /əˈkrɑːs frəm/
+- 발음 (미국식 IPA) · /əˈkɹɑs fɹəm/
 - 뜻 · ~의 맞은편에
 - 예문 · Is there a flower shop across from you?
 - 번역 · 맞은편에 꽃집이 있어요?
 
 ### north end
 
-- 발음 (미국식 IPA) · /nɔːrθ end/
+- 발음 (미국식 IPA) · /nɔɹθ end/
 - 뜻 · 북쪽 끝부분
 - 예문 · You're at the north end of the park.
 - 번역 · 공원 북쪽 끝에 있어요.
@@ -116,24 +121,59 @@ A와 B는 공원에서 만나기로 했습니다. A가 전화하고, B는 보이
 
 ### bridge
 
-- 발음 (미국식 IPA) · /brɪdʒ/
+- 발음 (미국식 IPA) · /bɹɪdʒ/
 - 뜻 · 물이나 길을 건너는 다리
 - 예문 · I'll meet you by the bridge.
 - 번역 · 다리 옆에서 만나요.
 
 ### head toward
 
-- 발음 (미국식 IPA) · /hed tɔːrd/
+- 발음 (미국식 IPA) · /hed tɔɹd/
 - 뜻 · 특정한 곳을 향해 가다
 - 예문 · Okay. I'll head toward the lake.
 - 번역 · 알겠습니다. 호수 쪽으로 갈게요.
 
 ### under a clock
 
-- 발음 (미국식 IPA) · /ˈʌn.dɚ ə klɑːk/
+- 발음 (미국식 IPA) · /ˈʌn.dɚ ə klɑk/
 - 뜻 · 시계 아래에
 - 예문 · I'm standing under a clock.
 - 번역 · 시계 아래에 서 있어요.
+
+### landmark
+
+- 발음 (미국식 IPA) · /ˈlænd.mɑɹk/
+- 뜻 · 길을 찾을 때 기준이 되는 눈에 띄는 것
+- 예문 · Is there a landmark I should look for?
+- 번역 · 제가 찾아야 할 기준점이 있나요?
+
+### clock tower
+
+- 발음 (미국식 IPA) · /ˈklɑk ˌtaʊ.ɚ/
+- 뜻 · 시계가 달린 높은 탑
+- 예문 · Look for the tall clock tower by the river.
+- 번역 · 강가의 높은 시계탑을 찾으세요.
+
+### bus stop
+
+- 발음 (미국식 IPA) · /ˈbʌs stɑp/
+- 뜻 · 버스가 서는 정류장
+- 예문 · There's a bus stop right behind me.
+- 번역 · 바로 제 뒤에 버스 정류장이 있어요.
+
+### east gate
+
+- 발음 (미국식 IPA) · /ist ɡeɪt/
+- 뜻 · 동쪽에 있는 출입문
+- 예문 · I'm near the east gate of the market.
+- 번역 · 시장 동쪽 문 근처에 있어요.
+
+### stay on the line
+
+- 발음 (미국식 IPA) · /steɪ ɑn ðə laɪn/
+- 뜻 · 전화를 끊지 않고 기다리다
+- 예문 · About ten minutes. Stay on the line.
+- 번역 · 십 분 정도요. 전화 끊지 마세요.
 
 ## 발음 포인트
 
@@ -153,6 +193,10 @@ B는 시장에 왔지만 입구가 여러 개라 어느 쪽인지 모릅니다. 
   - 네. 시계 맞은편에 하나 있어요.
 - **A** I know where you are. Stay there. I'll come to you.
   - 어디인지 알겠어요. 거기 계세요. 제가 갈게요.
+- **B** How long will you take to get here?
+  - 오시는 데 얼마나 걸려요?
+- **A** About ten minutes. Stay on the line.
+  - 십 분 정도요. 전화 끊지 마세요.
 - **B** Okay. I'll wait under the clock.
   - 알겠습니다. 시계 아래에서 기다릴게요.
 

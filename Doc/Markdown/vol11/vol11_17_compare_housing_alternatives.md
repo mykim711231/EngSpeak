@@ -80,14 +80,14 @@ A는 Iris, B는 Cole입니다. 시 주거위원회에서 정해진 예산으로 
 
 ### unit
 
-- 발음 (미국식 IPA) · /ˈjuː.nɪt/
+- 발음 (미국식 IPA) · /ˈju.nɪt/
 - 뜻 · 주택 한 세대
 - 예문 · Public housing adds units.
 - 번역 · 공공주택은 세대를 늘립니다.
 
 ### rent support
 
-- 발음 (미국식 IPA) · /ˈrent səˌpɔːrt/
+- 발음 (미국식 IPA) · /ˈɹent səˌpɔɹt/
 - 뜻 · 임대료 일부를 지원하는 제도
 - 예문 · Rent support is fastest.
 - 번역 · 임대료 지원이 가장 빠릅니다.
@@ -157,7 +157,7 @@ A는 Iris, B는 Cole입니다. 시 주거위원회에서 정해진 예산으로 
 
 ### scarce
 
-- 발음 (미국식 IPA) · /skers/
+- 발음 (미국식 IPA) · /skeɹs/
 - 뜻 · 수요에 비해 부족한
 - 예문 · Vacancies are scarce in popular neighborhoods.
 - 번역 · 인기 있는 동네에는 빈집이 부족합니다.

@@ -54,6 +54,11 @@ B의 여행 가방이 수하물 벨트에 나오지 않았습니다. A는 항공
 - What's the best number to reach you?
   - 연락받기 좋은 전화번호가 어떻게 되나요?
 - How can I check the status?
+  - 상태는 어떻게 확인할 수 있나요?
+- Please call me as soon as it arrives.
+  - 짐이 도착하는 대로 전화해 주세요.
+- Can I claim expenses for essentials?
+  - 생필품 비용을 청구할 수 있나요?
   - 진행 상태를 어떻게 확인하나요?
 
 ## 문장 구조와 바꿔 말하기
@@ -74,28 +79,28 @@ B의 여행 가방이 수하물 벨트에 나오지 않았습니다. A는 항공
 
 ### arrived
 
-- 발음 (미국식 IPA) · /əˈraɪvd/
+- 발음 (미국식 IPA) · /əˈɹaɪvd/
 - 뜻 · 도착했다
 - 예문 · My checked bag hasn't arrived.
 - 번역 · 제가 부친 짐이 나오지 않았어요.
 
 ### baggage tag receipt
 
-- 발음 (미국식 IPA) · /ˈbæɡ.ɪdʒ tæɡ rɪˈsiːt/
+- 발음 (미국식 IPA) · /ˈbæɡ.ɪdʒ tæɡ ɹɪˈsit/
 - 뜻 · 부친 짐의 표 번호가 적힌 접수증
 - 예문 · Here's my baggage tag receipt.
 - 번역 · 수하물표 접수증 여기 있어요.
 
 ### suitcase
 
-- 발음 (미국식 IPA) · /ˈsuːt.keɪs/
+- 발음 (미국식 IPA) · /ˈsut.keɪs/
 - 뜻 · 여행 가방
 - 예문 · It's a black suitcase with a yellow strap.
 - 번역 · 노란 띠가 둘러진 검은 여행 가방이에요.
 
 ### strap
 
-- 발음 (미국식 IPA) · /stræp/
+- 발음 (미국식 IPA) · /stɹæp/
 - 뜻 · 가방에 두른 띠나 끈
 - 예문 · It's a black suitcase with a yellow strap.
 - 번역 · 노란 띠가 둘러진 검은 여행 가방이에요.
@@ -109,28 +114,28 @@ B의 여행 가방이 수하물 벨트에 나오지 않았습니다. A는 항공
 
 ### baggage report
 
-- 발음 (미국식 IPA) · /ˈbæɡ.ɪdʒ rɪˈpɔːrt/
+- 발음 (미국식 IPA) · /ˈbæɡ.ɪdʒ ɹɪˈpɔɹt/
 - 뜻 · 짐을 받지 못했다는 내용을 접수한 기록
 - 예문 · We can file a baggage report.
 - 번역 · 수하물 신고를 접수할 수 있어요.
 
 ### reference number
 
-- 발음 (미국식 IPA) · /ˈref.ɚ.əns ˈnʌm.bɚ/
+- 발음 (미국식 IPA) · /ˈɹef.ɚ.əns ˈnʌm.bɚ/
 - 뜻 · 다시 문의할 때 찾기 위한 접수 번호
 - 예문 · Could I get a reference number?
 - 번역 · 접수 번호를 받을 수 있나요?
 
 ### carousel
 
-- 발음 (미국식 IPA) · /ˌker.əˈsel/
+- 발음 (미국식 IPA) · /ˌkeɹ.əˈsel/
 - 뜻 · 짐이 돌아 나오는 수하물 벨트
 - 예문 · The carousel has stopped.
 - 번역 · 수하물 벨트가 멈췄어요.
 
 ### reach you
 
-- 발음 (미국식 IPA) · /riːtʃ juː/
+- 발음 (미국식 IPA) · /ɹitʃ ju/
 - 뜻 · 연락을 상대에게 닿게 하다
 - 예문 · What's the best number to reach you?
 - 번역 · 연락받기 좋은 전화번호가 어떻게 되나요?
@@ -141,6 +146,34 @@ B의 여행 가방이 수하물 벨트에 나오지 않았습니다. A는 항공
 - 뜻 · 처리의 진행 상태
 - 예문 · How can I check the status?
 - 번역 · 진행 상태를 어떻게 확인하나요?
+
+### turn up
+
+- 발음 (미국식 IPA) · /tɝn ʌp/
+- 뜻 · 잃어버린 물건이 나타나다
+- 예문 · Most bags turn up within a day.
+- 번역 · 대부분의 짐은 하루 안에 나와요.
+
+### within a day
+
+- 발음 (미국식 IPA) · /wɪˈðɪn ə deɪ/
+- 뜻 · 하루가 지나기 전에
+- 예문 · Most bags turn up within a day.
+- 번역 · 대부분의 짐은 하루 안에 나와요.
+
+### claim expenses
+
+- 발음 (미국식 IPA) · /kleɪm ɪkˈspen.sɪz/
+- 뜻 · 지출한 비용을 청구하다
+- 예문 · Can I claim expenses for essentials?
+- 번역 · 생필품 비용을 청구할 수 있나요?
+
+### essentials
+
+- 발음 (미국식 IPA) · /ɪˈsen.ʃəlz/
+- 뜻 · 생활에 꼭 필요한 물품
+- 예문 · Can I claim expenses for essentials?
+- 번역 · 생필품 비용을 청구할 수 있나요?
 
 ## 발음 포인트
 
@@ -160,6 +193,10 @@ B는 신고한 뒤 짐을 찾으면 어디로 보내는지와 진행 확인 방�
   - 주소를 적을게요. 진행 상태를 어떻게 확인하나요?
 - **A** Use the reference number when you contact us.
   - 문의할 때 접수 번호를 사용하세요.
+- **B** How soon will you find it?
+  - 언제쯤 찾을 수 있나요?
+- **A** Most bags turn up within a day.
+  - 대부분의 짐은 하루 안에 나와요.
 - **B** Great. I'll keep it with my baggage tag receipt.
   - 좋습니다. 수하물표 접수증과 같이 보관할게요.
 

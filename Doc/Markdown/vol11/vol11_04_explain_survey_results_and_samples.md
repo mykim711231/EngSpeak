@@ -73,35 +73,35 @@ A는 Jihoon, B는 Elena입니다. 지역 교통 단체 소식지를 준비하는
 
 ### survey
 
-- 발음 (미국식 IPA) · /ˈsɝː.veɪ/
+- 발음 (미국식 IPA) · /ˈsɝ.veɪ/
 - 뜻 · 여러 사람에게 물어 결과를 모은 조사
 - 예문 · The survey says seven in ten riders want later trains.
 - 번역 · 조사에서 승객 10명 중 7명이 심야 운행 연장을 원한다고 합니다.
 
 ### rider
 
-- 발음 (미국식 IPA) · /ˈraɪ.dɚ/
+- 발음 (미국식 IPA) · /ˈɹaɪ.dɚ/
 - 뜻 · 버스나 기차를 이용하는 승객
 - 예문 · It was a poll of 480 riders.
 - 번역 · 승객 480명을 대상으로 한 조사였습니다.
 
 ### margin of error
 
-- 발음 (미국식 IPA) · /ˈmɑːr.dʒɪn əv ˈer.ɚ/
+- 발음 (미국식 IPA) · /ˈmɑɹ.dʒɪn əv ˈeɹ.ɚ/
 - 뜻 · 표본 조사 결과가 실제 값과 얼마나 다를 수 있는지 나타내는 범위
 - 예문 · The margin of error was about four points.
 - 번역 · 오차범위는 약 4포인트였습니다.
 
 ### precise
 
-- 발음 (미국식 IPA) · /prɪˈsaɪs/
+- 발음 (미국식 IPA) · /pɹɪˈsaɪs/
 - 뜻 · 정확하고 분명한
 - 예문 · Let's be precise about who was asked.
 - 번역 · 누구에게 물었는지 정확히 합시다.
 
 ### respondent
 
-- 발음 (미국식 IPA) · /rɪˈspɑːn.dənt/
+- 발음 (미국식 IPA) · /ɹɪˈspɑn.dənt/
 - 뜻 · 조사에 응답한 사람
 - 예문 · About half of the respondents skipped the fare question.
 - 번역 · 응답자의 절반가량이 요금 질문을 건너뛰었습니다.
@@ -115,21 +115,21 @@ A는 Jihoon, B는 Elena입니다. 지역 교통 단체 소식지를 준비하는
 
 ### skew
 
-- 발음 (미국식 IPA) · /skjuː/
+- 발음 (미국식 IPA) · /skju/
 - 뜻 · 한쪽으로 치우치게 하다
 - 예문 · A self-selected poll may skew toward people who care most.
 - 번역 · 자발적 참여 조사는 관심이 많은 사람 쪽으로 치우칠 수 있습니다.
 
 ### wording
 
-- 발음 (미국식 IPA) · /ˈwɝː.dɪŋ/
+- 발음 (미국식 IPA) · /ˈwɝ.dɪŋ/
 - 뜻 · 질문이나 문장을 표현한 방식
 - 예문 · The wording of the question matters.
 - 번역 · 질문의 문구가 중요합니다.
 
 ### fare
 
-- 발음 (미국식 IPA) · /fer/
+- 발음 (미국식 IPA) · /feɹ/
 - 뜻 · 교통수단 이용 요금
 - 예문 · Support dropped when the fare was mentioned.
 - 번역 · 요금을 언급하자 지지가 떨어졌습니다.
@@ -143,7 +143,7 @@ A는 Jihoon, B는 Elena입니다. 지역 교통 단체 소식지를 준비하는
 
 ### roughly
 
-- 발음 (미국식 IPA) · /ˈrʌf.li/
+- 발음 (미국식 IPA) · /ˈɹʌf.li/
 - 뜻 · 대략
 - 예문 · That's roughly 66 to 74 percent.
 - 번역 · 대략 66에서 74퍼센트입니다.
@@ -157,10 +157,24 @@ A는 Jihoon, B는 Elena입니다. 지역 교통 단체 소식지를 준비하는
 
 ### conclude
 
-- 발음 (미국식 IPA) · /kənˈkluːd/
+- 발음 (미국식 IPA) · /kənˈklud/
 - 뜻 · 자료를 바탕으로 결론을 내리다
 - 예문 · We can't conclude that riders support higher fares.
 - 번역 · 승객이 요금 인상을 지지한다고 결론 내릴 수 없습니다.
+
+### representative
+
+- 발음 (미국식 IPA) · /ˌɹep.ɹɪˈzen.tə.t̬ɪv/
+- 뜻 · 표본이 전체 집단의 특징을 제대로 반영하는
+- 예문 · A self-selected online poll isn't representative of all riders.
+- 번역 · 자발적 참여 온라인 조사는 전체 승객을 대표하지 못합니다.
+
+### response rate
+
+- 발음 (미국식 IPA) · /ɹɪˈspɑns ˌɹeɪt/
+- 뜻 · 조사 대상 가운데 실제로 응답한 사람의 비율
+- 예문 · The response rate was low, so the results may not hold.
+- 번역 · 응답률이 낮아서 결과가 그대로 들어맞지 않을 수 있습니다.
 
 ## 발음 포인트
 

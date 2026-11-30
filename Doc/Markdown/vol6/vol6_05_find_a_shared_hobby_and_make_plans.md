@@ -57,6 +57,8 @@ A와 B는 사진 워크숍에서 만난 사이입니다. 수업이 끝난 뒤 �
   - 도착하면 문자할게요.
 - I'm bringing an umbrella anyway.
   - 어쨌든 우산은 가져갈게요.
+- What time does the market close?
+  - 시장은 몇 시에 닫나요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -69,21 +71,21 @@ A와 B는 사진 워크숍에서 만난 사이입니다. 수업이 끝난 뒤 �
 
 ### workshop
 
-- 발음 (미국식 IPA) · /ˈwɝːk.ʃɑːp/
+- 발음 (미국식 IPA) · /ˈwɝk.ʃɑp/
 - 뜻 · 특정 기술을 배우는 짧은 수업
 - 예문 · You were at the photography workshop too, right?
 - 번역 · 사진 워크숍에 같이 계셨죠?
 
 ### night market
 
-- 발음 (미국식 IPA) · /ˈnaɪt ˌmɑːr.kɪt/
+- 발음 (미국식 IPA) · /ˈnaɪt ˌmɑɹ.kɪt/
 - 뜻 · 밤에 열리는 시장
 - 예문 · I'm going to check out the night market this weekend.
 - 번역 · 이번 주말에 야시장에 가 볼 생각이에요.
 
 ### street shot
 
-- 발음 (미국식 IPA) · /ˈstriːt ˌʃɑːt/
+- 발음 (미국식 IPA) · /ˈstɹit ˌʃɑt/
 - 뜻 · 길거리에서 찍는 사진
 - 예문 · I want to get some street shots.
 - 번역 · 거리 사진을 몇 장 찍고 싶어요.
@@ -104,7 +106,7 @@ A와 B는 사진 워크숍에서 만난 사이입니다. 수업이 끝난 뒤 �
 
 ### charge
 
-- 발음 (미국식 IPA) · /tʃɑːrdʒ/
+- 발음 (미국식 IPA) · /tʃɑɹdʒ/
 - 뜻 · 배터리에 전기를 채우다
 - 예문 · I'm going to charge my battery tonight.
 - 번역 · 오늘 밤에 배터리를 충전할 거예요.
@@ -118,28 +120,28 @@ A와 B는 사진 워크숍에서 만난 사이입니다. 수업이 끝난 뒤 �
 
 ### forecast
 
-- 발음 (미국식 IPA) · /ˈfɔːr.kæst/
+- 발음 (미국식 IPA) · /ˈfɔɹ.kæst/
 - 뜻 · 앞으로의 날씨 예보
 - 예문 · The forecast says rain all day Saturday.
 - 번역 · 예보에 토요일 내내 비가 온대요.
 
 ### indoor
 
-- 발음 (미국식 IPA) · /ˈɪn.dɔːr/
+- 발음 (미국식 IPA) · /ˈɪn.dɔɹ/
 - 뜻 · 건물 안에서 하는
 - 예문 · I'm going to check if the indoor market is open.
 - 번역 · 실내 시장이 여는지 확인해 볼게요.
 
 ### ticket machine
 
-- 발음 (미국식 IPA) · /ˈtɪk.ɪt məˌʃiːn/
+- 발음 (미국식 IPA) · /ˈtɪk.ɪt məˌʃin/
 - 뜻 · 표나 교통카드를 사는 기계
 - 예문 · Meet me by the ticket machines at exit four.
 - 번역 · 4번 출구 티켓 기계 옆에서 만나요.
 
 ### umbrella
 
-- 발음 (미국식 IPA) · /ʌmˈbrel.ə/
+- 발음 (미국식 IPA) · /ʌmˈbɹel.ə/
 - 뜻 · 비를 막는 우산
 - 예문 · I'm bringing an umbrella anyway.
 - 번역 · 어쨌든 우산은 가져갈게요.
@@ -157,6 +159,20 @@ A와 B는 사진 워크숍에서 만난 사이입니다. 수업이 끝난 뒤 �
 - 뜻 · 약속 시간을 특정 시각으로 정하다
 - 예문 · Let's make it five.
 - 번역 · 다섯 시로 하죠.
+
+### exit
+
+- 발음 (미국식 IPA) · /ˈek.sɪt/
+- 뜻 · 지하철역이나 건물에서 나가는 출구
+- 예문 · Meet me at exit four.
+- 번역 · 4번 출구에서 만나요.
+
+### photography
+
+- 발음 (미국식 IPA) · /fəˈtɑ.ɡɹə.fi/
+- 뜻 · 카메라로 사진을 찍는 일
+- 예문 · She teaches a photography workshop.
+- 번역 · 그분은 사진 워크숍을 가르쳐요.
 
 ## 발음 포인트
 

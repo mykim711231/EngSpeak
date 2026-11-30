@@ -87,7 +87,7 @@ A는 분석가, B는 운영 관리자입니다. A가 한 리테일 고객의 반
 
 ### interpretation
 
-- 발음 (미국식 IPA) · /ɪnˌtɝː.prəˈteɪ.ʃən/
+- 발음 (미국식 IPA) · /ɪnˌtɝ.pɹəˈteɪ.ʃən/
 - 뜻 · 증거에 의미를 부여한 해석
 - 예문 · The interpretation goes beyond the data.
 - 번역 · 그 해석은 자료를 넘어섭니다.
@@ -101,7 +101,7 @@ A는 분석가, B는 운영 관리자입니다. A가 한 리테일 고객의 반
 
 ### category
 
-- 발음 (미국식 IPA) · /ˈkæt̬.ə.ɡɔːr.i/
+- 발음 (미국식 IPA) · /ˈkæt̬.ə.ɡɔɹ.i/
 - 뜻 · 상품이나 업무의 분류
 - 예문 · The result is limited to one category.
 - 번역 · 결과는 한 카테고리에 국한됩니다.
@@ -129,7 +129,7 @@ A는 분석가, B는 운영 관리자입니다. A가 한 리테일 고객의 반
 
 ### readout
 
-- 발음 (미국식 IPA) · /ˈriː.daʊt/
+- 발음 (미국식 IPA) · /ˈɹi.daʊt/
 - 뜻 · 결과를 정리해 공유하는 보고
 - 예문 · I'd own the overall readout.
 - 번역 · 전체 결과 보고는 제가 맡겠습니다.
@@ -150,10 +150,31 @@ A는 분석가, B는 운영 관리자입니다. A가 한 리테일 고객의 반
 
 ### promising
 
-- 발음 (미국식 IPA) · /ˈprɑː.mɪ.sɪŋ/
+- 발음 (미국식 IPA) · /ˈpɹɑ.mɪ.sɪŋ/
 - 뜻 · 앞으로 좋아질 가능성이 있는
 - 예문 · The result is promising but limited.
 - 번역 · 결과는 유망하지만 제한적입니다.
+
+### causal
+
+- 발음 (미국식 IPA) · /ˈkɔ.zəl/
+- 뜻 · 원인과 결과의 관계를 주장하는
+- 예문 · The eighteen percent is not a causal claim.
+- 번역 · 18퍼센트는 인과 주장이 아닙니다.
+
+### store-level
+
+- 발음 (미국식 IPA) · /ˈstɔɹ ˌlev.əl/
+- 뜻 · 매장 하나하나를 단위로 하는
+- 예문 · A store-level test would isolate the effect.
+- 번역 · 매장 단위 테스트라면 효과를 분리할 수 있습니다.
+
+### isolate
+
+- 발음 (미국식 IPA) · /ˈaɪ.sə.leɪt/
+- 뜻 · 다른 요인과 분리해 확인하다
+- 예문 · A controlled test isolates one change.
+- 번역 · 통제된 테스트는 변화 하나를 분리합니다.
 
 ## 발음 포인트
 

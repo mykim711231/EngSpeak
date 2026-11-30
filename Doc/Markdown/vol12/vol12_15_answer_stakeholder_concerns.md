@@ -81,28 +81,28 @@ A는 CFO Maya, B는 Sam(고객 환불 정책 책임자)입니다. Sam이 200달�
 
 ### concern
 
-- 발음 (미국식 IPA) · /kənˈsɝːn/
+- 발음 (미국식 IPA) · /kənˈsɝn/
 - 뜻 · 걱정하거나 우려하는 점
 - 예문 · That's a fair concern.
 - 번역 · 타당한 우려입니다.
 
 ### leakage
 
-- 발음 (미국식 IPA) · /ˈliː.kɪdʒ/
+- 발음 (미국식 IPA) · /ˈli.kɪdʒ/
 - 뜻 · 새어 나가는 비용이나 손실
 - 예문 · About two percent of refund value leaked.
 - 번역 · 환불액의 약 2퍼센트가 누수됐습니다.
 
 ### threshold
 
-- 발음 (미국식 IPA) · /ˈθreʃ.hoʊld/
+- 발음 (미국식 IPA) · /ˈθɹeʃ.hoʊld/
 - 뜻 · 자동 처리 여부를 가르는 기준액
 - 예문 · The threshold is published.
 - 번역 · 기준액은 공개됩니다.
 
 ### abuse
 
-- 발음 (미국식 IPA) · /əˈbjuːz/
+- 발음 (미국식 IPA) · /əˈbjuz/
 - 뜻 · 제도를 부당하게 이용하다
 - 예문 · What stops people from abusing it?
 - 번역 · 사람들이 악용하지 못하게 무엇이 막나요?
@@ -123,7 +123,7 @@ A는 CFO Maya, B는 Sam(고객 환불 정책 책임자)입니다. Sam이 200달�
 
 ### workload
 
-- 발음 (미국식 IPA) · /ˈwɝːk.loʊd/
+- 발음 (미국식 IPA) · /ˈwɝk.loʊd/
 - 뜻 · 한 사람이나 팀이 처리해야 하는 업무량
 - 예문 · Operations worries about workload.
 - 번역 · 운영은 업무 부담을 걱정합니다.
@@ -137,7 +137,7 @@ A는 CFO Maya, B는 Sam(고객 환불 정책 책임자)입니다. Sam이 200달�
 
 ### framing
 
-- 발음 (미국식 IPA) · /ˈfreɪ.mɪŋ/
+- 발음 (미국식 IPA) · /ˈfɹeɪ.mɪŋ/
 - 뜻 · 같은 사실을 어떤 관점으로 표현하는지
 - 예문 · The framing changes, but the answer doesn't.
 - 번역 · 표현은 달라져도 답은 같습니다.
@@ -155,6 +155,27 @@ A는 CFO Maya, B는 Sam(고객 환불 정책 책임자)입니다. Sam이 200달�
 - 뜻 · 같은 기준으로 계속 같은
 - 예문 · We need a consistent answer for every stakeholder.
 - 번역 · 모든 이해관계자에게 일관된 답이 필요합니다.
+
+### override
+
+- 발음 (미국식 IPA) · /ˌoʊ.vɚˈɹaɪd/
+- 뜻 · 규칙을 넘어 예외적으로 결정하다
+- 예문 · Agents can override only with a logged reason.
+- 번역 · 상담원은 기록된 사유가 있을 때만 예외를 적용할 수 있습니다.
+
+### curve
+
+- 발음 (미국식 IPA) · /kɝv/
+- 뜻 · 값의 변화를 보여 주는 곡선
+- 예문 · I show both the leakage curve and the workload curve.
+- 번역 · 누수 곡선과 업무량 곡선을 함께 보여 줍니다.
+
+### appeal
+
+- 발음 (미국식 IPA) · /əˈpil/
+- 뜻 · 결정에 이의를 제기하다
+- 예문 · They get a link to appeal.
+- 번역 · 이의를 제기할 링크를 받습니다.
 
 ## 발음 포인트
 

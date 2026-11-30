@@ -57,6 +57,8 @@ A는 아파트 관리사무소 직원이고 B는 이달 말에 이사하는 세�
   - 보증금은 언제 돌려받나요?
 - Could you tell me where I should leave the keys?
   - 열쇠를 어디에 두어야 하는지 알려 주시겠어요?
+- Can I get a copy of the move-out checklist?
+  - 이사 점검 체크리스트 사본을 받을 수 있나요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -69,14 +71,14 @@ A는 아파트 관리사무소 직원이고 B는 이달 말에 이사하는 세�
 
 ### move out
 
-- 발음 (미국식 IPA) · /ˌmuːv ˈaʊt/
+- 발음 (미국식 IPA) · /ˌmuv ˈaʊt/
 - 뜻 · 살던 집에서 짐을 빼고 나가다
 - 예문 · I'm moving out on the thirtieth.
 - 번역 · 삼십 일에 이사해요.
 
 ### lease
 
-- 발음 (미국식 IPA) · /liːs/
+- 발음 (미국식 IPA) · /lis/
 - 뜻 · 집을 빌려 쓰는 기간과 조건을 정한 계약
 - 예문 · My lease ends at the end of this month.
 - 번역 · 제 계약은 이달 말에 끝나요.
@@ -90,21 +92,21 @@ A는 아파트 관리사무소 직원이고 B는 이달 말에 이사하는 세�
 
 ### reserve
 
-- 발음 (미국식 IPA) · /rɪˈzɝːv/
+- 발음 (미국식 IPA) · /ɹɪˈzɝv/
 - 뜻 · 특정 시간이나 공간을 미리 잡아 두다
 - 예문 · Could you tell me how I reserve the elevator?
 - 번역 · 엘리베이터를 어떻게 예약하는지 알려 주시겠어요?
 
 ### mover
 
-- 발음 (미국식 IPA) · /ˈmuː.vɚ/
+- 발음 (미국식 IPA) · /ˈmu.vɚ/
 - 뜻 · 이사할 때 짐을 옮겨 주는 사람이나 업체
 - 예문 · The movers arrive at nine.
 - 번역 · 이사업체가 아홉 시에 와요.
 
 ### walkthrough
 
-- 발음 (미국식 IPA) · /ˈwɑːk.θruː/
+- 발음 (미국식 IPA) · /ˈwɑk.θɹu/
 - 뜻 · 이사 전후로 집 상태를 함께 확인하는 점검
 - 예문 · The walkthrough takes about twenty minutes.
 - 번역 · 최종 점검은 이십 분 정도 걸려요.
@@ -118,38 +120,59 @@ A는 아파트 관리사무소 직원이고 B는 이달 말에 이사하는 세�
 
 ### utility
 
-- 발음 (미국식 IPA) · /juːˈtɪl.ə.t̬i/
+- 발음 (미국식 IPA) · /juˈtɪl.ə.t̬i/
 - 뜻 · 전기, 수도, 가스 같은 공과금 서비스
 - 예문 · Please close your utility accounts that afternoon.
 - 번역 · 그날 오후에 공과금을 마감해 주세요.
 
 ### deposit
 
-- 발음 (미국식 IPA) · /dɪˈpɑː.zɪt/
+- 발음 (미국식 IPA) · /dɪˈpɑ.zɪt/
 - 뜻 · 집을 빌릴 때 맡겨 두는 보증금
 - 예문 · When will the deposit be returned?
 - 번역 · 보증금은 언제 돌려받나요?
 
 ### ideal
 
-- 발음 (미국식 IPA) · /aɪˈdiː.əl/
+- 발음 (미국식 IPA) · /aɪˈdi.əl/
 - 뜻 · 조건에 가장 알맞은
 - 예문 · Ten to twelve would be ideal.
 - 번역 · 열 시부터 열두 시까지가 좋겠어요.
 
 ### return
 
-- 발음 (미국식 IPA) · /rɪˈtɝːn/
+- 발음 (미국식 IPA) · /ɹɪˈtɝn/
 - 뜻 · 맡긴 것을 원래 주인에게 돌려주다
 - 예문 · The keys should be returned by five.
 - 번역 · 열쇠는 다섯 시까지 반납해야 해요.
 
 ### management office
 
-- 발음 (미국식 IPA) · /ˈmæn.ɪdʒ.mənt ˈɑː.fɪs/
+- 발음 (미국식 IPA) · /ˈmæn.ɪdʒ.mənt ˈɑ.fɪs/
 - 뜻 · 건물 운영과 세입자 업무를 맡은 사무실
 - 예문 · The management office handles elevator reservations.
 - 번역 · 관리사무소에서 엘리베이터 예약을 처리해요.
+
+### freight elevator
+
+- 발음 (미국식 IPA) · /fɹeɪt ˈel.ə.veɪ.t̬ɚ/
+- 뜻 · 짐을 나르는 데 쓰는 화물용 엘리베이터
+- 예문 · We can use the freight elevator for boxes.
+- 번역 · 상자들은 화물용 엘리베이터를 쓸 수 있어요.
+
+### loading zone
+
+- 발음 (미국식 IPA) · /ˈloʊ.dɪŋ zoʊn/
+- 뜻 · 차에서 짐을 싣고 내리도록 정한 구역
+- 예문 · The truck can park in the loading zone.
+- 번역 · 트럭은 상하차 구역에 세울 수 있어요.
+
+### lobby
+
+- 발음 (미국식 IPA) · /ˈlɑ.bi/
+- 뜻 · 건물에 들어서면 있는 넓은 공용 공간
+- 예문 · I'll meet you in the lobby at four.
+- 번역 · 네 시에 로비에서 만나요.
 
 ## 발음 포인트
 
@@ -167,7 +190,7 @@ B는 이사업체가 늦어져 엘리베이터 예약 시간을 오후로 옮기
   - 확인해 볼게요. 한 시부터 네 시까지 비어 있어요. 괜찮으세요?
 - **B** One to four is perfect. / Could we do the walkthrough right after?
   - 한 시부터 네 시까지 딱 좋아요. 바로 이어서 최종 점검을 할 수 있을까요?
-- **A** It can. / I'll meet you in the lobby at four. / Do you know how long you'll need?
+- **A** We can. / I'll meet you in the lobby at four. / Do you know how long you'll need?
   - 가능합니다. 네 시에 로비에서 만나요. 시간이 얼마나 필요하신지 아세요?
 - **B** About twenty minutes. / Where can the moving truck park?
   - 이십 분 정도요. 이사 트럭은 어디에 세울 수 있나요?

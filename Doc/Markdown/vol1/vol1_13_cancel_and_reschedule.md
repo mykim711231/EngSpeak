@@ -55,6 +55,10 @@ A는 이미 잡아 둔 금요일 저녁 약속에 갈 수 없게 되어 친구 B
   - 화요일 오전에는 가능해요.
 - I'll send you an updated invite.
   - 수정한 초대장을 보낼게요.
+- I need to cancel for today.
+  - 오늘 약속은 취소해야 할 것 같아요.
+- Let's pick another day.
+  - 다른 날로 정해요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -74,7 +78,7 @@ A는 이미 잡아 둔 금요일 저녁 약속에 갈 수 없게 되어 친구 B
 
 ### Friday
 
-- 발음 (미국식 IPA) · /ˈfraɪ.deɪ/
+- 발음 (미국식 IPA) · /ˈfɹaɪ.deɪ/
 - 뜻 · 금요일
 - 예문 · I can't make it on Friday.
 - 번역 · 금요일에는 못 갈 것 같아요.
@@ -88,35 +92,35 @@ A는 이미 잡아 둔 금요일 저녁 약속에 갈 수 없게 되어 친구 B
 
 ### reschedule
 
-- 발음 (미국식 IPA) · /riːˈskedʒ.uːl/
+- 발음 (미국식 IPA) · /ɹiˈskedʒ.ul/
 - 뜻 · 약속이나 일정의 날짜 또는 시간을 새로 잡다
 - 예문 · Do you want to reschedule?
 - 번역 · 일정을 다시 잡을까요?
 
 ### no worries
 
-- 발음 (미국식 IPA) · /noʊ ˈwɝː.iz/
+- 발음 (미국식 IPA) · /noʊ ˈwɝ.iz/
 - 뜻 · 상대의 사과를 받아주는 ‘괜찮아요’
 - 예문 · No worries.
 - 번역 · 괜찮아요.
 
 ### move it
 
-- 발음 (미국식 IPA) · /muːv ɪt/
+- 발음 (미국식 IPA) · /muv ɪt/
 - 뜻 · 여기서는 예약한 일정의 시간을 옮기다
 - 예문 · Could we move it to Saturday?
 - 번역 · 토요일로 옮길 수 있을까요?
 
 ### works for me
 
-- 발음 (미국식 IPA) · /wɝːks fɚ miː/
+- 발음 (미국식 IPA) · /wɝks fɚ mi/
 - 뜻 · 그 일정이 나에게 괜찮다
 - 예문 · Saturday works for me.
 - 번역 · 토요일 괜찮아요.
 
 ### next week
 
-- 발음 (미국식 IPA) · /nekst wiːk/
+- 발음 (미국식 IPA) · /nekst wik/
 - 뜻 · 다음 주
 - 예문 · Are you free next week?
 - 번역 · 다음 주에 시간 있어요?
@@ -130,7 +134,7 @@ A는 이미 잡아 둔 금요일 저녁 약속에 갈 수 없게 되어 친구 B
 
 ### Tuesday morning
 
-- 발음 (미국식 IPA) · /ˈtuːz.deɪ ˈmɔːr.nɪŋ/
+- 발음 (미국식 IPA) · /ˈtuz.deɪ ˈmɔɹ.nɪŋ/
 - 뜻 · 화요일 오전
 - 예문 · I can do Tuesday morning.
 - 번역 · 화요일 오전에는 가능해요.
@@ -141,6 +145,34 @@ A는 이미 잡아 둔 금요일 저녁 약속에 갈 수 없게 되어 친구 B
 - 뜻 · 바뀐 시간이나 날짜를 반영한 일정 초대장
 - 예문 · I'll send you an updated invite.
 - 번역 · 수정한 초대장을 보낼게요.
+
+### cancel
+
+- 발음 (미국식 IPA) · /ˈkæn.səl/
+- 뜻 · 취소하다
+- 예문 · I have to cancel my appointment.
+- 번역 · 예약을 취소해야 해요.
+
+### postpone
+
+- 발음 (미국식 IPA) · /poʊstˈpoʊn/
+- 뜻 · 연기하다, 미루다
+- 예문 · We can postpone the meeting.
+- 번역 · 회의를 연기해도 돼요.
+
+### available
+
+- 발음 (미국식 IPA) · /əˈveɪ.lə.bəl/
+- 뜻 · 시간이 되는, 가능한
+- 예문 · Are you available tomorrow?
+- 번역 · 내일 시간 되세요?
+
+### conflict
+
+- 발음 (미국식 IPA) · /ˈkɑn.flɪkt/
+- 뜻 · 일정이 겹침
+- 예문 · I have a schedule conflict.
+- 번역 · 일정이 겹쳐요.
 
 ## 발음 포인트
 

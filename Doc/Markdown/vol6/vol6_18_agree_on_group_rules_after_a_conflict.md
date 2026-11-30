@@ -73,7 +73,7 @@ A와 B는 함께 사는 룸메이트이고, 최근 부엌 청소 문제로 서�
 
 ### frustrated
 
-- 발음 (미국식 IPA) · /ˈfrʌs.treɪ.t̬ɪd/
+- 발음 (미국식 IPA) · /ˈfɹʌs.tɹeɪ.t̬ɪd/
 - 뜻 · 뜻대로 되지 않아 답답하고 불편한
 - 예문 · I've been a little frustrated.
 - 번역 · 요즘 좀 불편했어.
@@ -101,7 +101,7 @@ A와 B는 함께 사는 룸메이트이고, 최근 부엌 청소 문제로 서�
 
 ### stressed
 
-- 발음 (미국식 IPA) · /strest/
+- 발음 (미국식 IPA) · /stɹest/
 - 뜻 · 압박과 긴장으로 마음이 편치 않은
 - 예문 · I get stressed when the kitchen is messy.
 - 번역 · 부엌이 어지러우면 스트레스를 받아.
@@ -122,7 +122,7 @@ A와 B는 함께 사는 룸메이트이고, 최근 부엌 청소 문제로 서�
 
 ### rule
 
-- 발음 (미국식 IPA) · /ruːl/
+- 발음 (미국식 IPA) · /ɹul/
 - 뜻 · 함께 지키기로 정한 규칙
 - 예문 · We need a few clear rules.
 - 번역 · 명확한 규칙이 몇 개 필요해.
@@ -136,14 +136,14 @@ A와 B는 함께 사는 룸메이트이고, 최근 부엌 청소 문제로 서�
 
 ### clear
 
-- 발음 (미국식 IPA) · /klɪr/
+- 발음 (미국식 IPA) · /klɪɹ/
 - 뜻 · 물건이 없이 비어 있는
 - 예문 · Let's keep the counters clear.
 - 번역 · 조리대를 비워 두자.
 
 ### prep
 
-- 발음 (미국식 IPA) · /prep/
+- 발음 (미국식 IPA) · /pɹep/
 - 뜻 · 요리나 작업을 하기 위해 준비하다
 - 예문 · I need space to prep.
 - 번역 · 준비할 공간이 필요해.
@@ -157,21 +157,21 @@ A와 B는 함께 사는 룸메이트이고, 최근 부엌 청소 문제로 서�
 
 ### group chat
 
-- 발음 (미국식 IPA) · /ˈɡruːp ˌtʃæt/
+- 발음 (미국식 IPA) · /ˈɡɹup ˌtʃæt/
 - 뜻 · 여러 사람이 함께 쓰는 메시지 대화방
 - 예문 · Let's post it in the group chat.
 - 번역 · 단체 채팅에 올리자.
 
 ### confirm
 
-- 발음 (미국식 IPA) · /kənˈfɝːm/
+- 발음 (미국식 IPA) · /kənˈfɝm/
 - 뜻 · 모두가 맞는지 다시 확인하다
 - 예문 · We can confirm with everyone by Friday.
 - 번역 · 금요일까지 다들 확인받을 수 있어.
 
 ### chore
 
-- 발음 (미국식 IPA) · /tʃɔːr/
+- 발음 (미국식 IPA) · /tʃɔɹ/
 - 뜻 · 집안에서 나누어 하는 잡일
 - 예문 · We can make the watering chart a shared chore.
 - 번역 · 물 주기 표를 공동 당번으로 할 수 있어.

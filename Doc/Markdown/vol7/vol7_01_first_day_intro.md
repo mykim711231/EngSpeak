@@ -71,21 +71,21 @@ A는 기존 팀원 Alex이고 B는 처음 출근한 Mina입니다. 두 사람은
 
 ### welcome to the team
 
-- 발음 (미국식 IPA) · /ˈwel.kəm tə ðə tiːm/
+- 발음 (미국식 IPA) · /ˈwel.kəm tə ðə tim/
 - 뜻 · 새 팀원을 맞이하는 말인 ‘팀에 오신 걸 환영해요’
 - 예문 · Welcome to the team, Mina!
 - 번역 · 미나, 팀에 오신 걸 환영해요!
 
 ### support team
 
-- 발음 (미국식 IPA) · /səˈpɔːrt tiːm/
+- 발음 (미국식 IPA) · /səˈpɔɹt tim/
 - 뜻 · 이 과에서는 고객 문의를 돕는 고객 지원 팀
 - 예문 · I work on the support team.
 - 번역 · 저는 고객 지원 팀에서 일해요.
 
 ### role
 
-- 발음 (미국식 IPA) · /roʊl/
+- 발음 (미국식 IPA) · /ɹoʊl/
 - 뜻 · 팀에서 맡는 역할이나 업무
 - 예문 · What's your role on the team?
 - 번역 · 팀에서 어떤 업무를 맡으세요?
@@ -99,14 +99,14 @@ A는 기존 팀원 Alex이고 B는 처음 출근한 Mina입니다. 두 사람은
 
 ### support requests
 
-- 발음 (미국식 IPA) · /səˈpɔːrt rɪˈkwests/
+- 발음 (미국식 IPA) · /səˈpɔɹt ɹɪˈkwests/
 - 뜻 · 지원을 요청하는 문의
 - 예문 · We get new support requests every day.
 - 번역 · 매일 새로운 지원 요청이 들어와요.
 
 ### show you around
 
-- 발음 (미국식 IPA) · /ʃoʊ juː əˈraʊnd/
+- 발음 (미국식 IPA) · /ʃoʊ ju əˈɹaʊnd/
 - 뜻 · 처음 온 사람이 둘러볼 수 있게 안내하다
 - 예문 · I can show you around after lunch.
 - 번역 · 점심 먹고 나서 둘러볼 수 있게 안내해 드릴게요.
@@ -127,38 +127,52 @@ A는 기존 팀원 Alex이고 B는 처음 출근한 Mina입니다. 두 사람은
 
 ### introduce
 
-- 발음 (미국식 IPA) · /ˌɪn.trəˈduːs/
+- 발음 (미국식 IPA) · /ˌɪn.tɹəˈdus/
 - 뜻 · 사람을 소개하다
 - 예문 · Can I introduce you to Maya?
 - 번역 · 마야에게 소개해 드려도 될까요?
 
 ### looking forward to
 
-- 발음 (미국식 IPA) · /ˈlʊk.ɪŋ ˈfɔːr.wɚd tə/
+- 발음 (미국식 IPA) · /ˈlʊk.ɪŋ ˈfɔɹ.wɚd tə/
 - 뜻 · 앞으로 할 일을 기대하다
 - 예문 · I'm looking forward to working with you.
 - 번역 · 함께 일하게 되어 기대됩니다.
 
 ### muted
 
-- 발음 (미국식 IPA) · /ˈmjuː.tɪd/
+- 발음 (미국식 IPA) · /ˈmju.tɪd/
 - 뜻 · 화상회의에서 마이크가 음소거된
 - 예문 · I think you're muted.
 - 번역 · 마이크가 음소거된 것 같아요.
 
 ### get started
 
-- 발음 (미국식 IPA) · /ɡet ˈstɑːr.tɪd/
+- 발음 (미국식 IPA) · /ɡet ˈstɑɹ.tɪd/
 - 뜻 · 처음 할 일을 시작하다
 - 예문 · Maya can help you get started.
 - 번역 · 마야가 처음 일을 시작할 때 도와줄 수 있어요.
 
 ### will do
 
-- 발음 (미국식 IPA) · /wɪl duː/
+- 발음 (미국식 IPA) · /wɪl du/
 - 뜻 · 부탁이나 지시를 듣고 ‘그렇게 할게요’
 - 예문 · Please send me a message after the call. — Will do.
 - 번역 · 통화 끝나고 메시지 주세요. — 그렇게 할게요.
+
+### team meeting
+
+- 발음 (미국식 IPA) · /ˈtim ˌmi.tɪŋ/
+- 뜻 · 팀이 함께 모여 진행 상황을 공유하는 회의
+- 예문 · Our team meeting starts at nine.
+- 번역 · 저희 팀 회의는 9시에 시작해요.
+
+### settle in
+
+- 발음 (미국식 IPA) · /ˈset.əl ɪn/
+- 뜻 · 새 환경이나 일에 서서히 적응하다
+- 예문 · It took me a week to settle in.
+- 번역 · 적응하는 데 일주일이 걸렸어요.
 
 ## 발음 포인트
 

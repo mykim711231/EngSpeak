@@ -54,6 +54,11 @@ B의 지도에는 길 반대쪽이 표시됩니다. B는 A와 실제 주소를 �
 - The front door faces Oak Street.
   - 정문은 오크 스트리트 쪽으로 나 있어요.
 - I'll walk around to the front.
+  - 앞쪽으로 돌아서 걸어갈게요.
+- My location is a little off.
+  - 제 위치가 조금 어긋나 있어요.
+- Drop a pin where you're standing.
+  - 서 있는 곳에 핀을 찍어 주세요.
   - 정문 쪽으로 돌아갈게요.
 
 ## 문장 구조와 바꿔 말하기
@@ -67,49 +72,49 @@ B의 지도에는 길 반대쪽이 표시됩니다. B는 A와 실제 주소를 �
 
 ### blue dot
 
-- 발음 (미국식 IPA) · /bluː dɑːt/
+- 발음 (미국식 IPA) · /blu dɑt/
 - 뜻 · 지도에서 내 위치를 가리키는 파란 점
 - 예문 · Can you see the blue dot on the map?
 - 번역 · 지도에 파란 점이 보여요?
 
 ### across the street
 
-- 발음 (미국식 IPA) · /əˈkrɑːs ðə striːt/
+- 발음 (미국식 IPA) · /əˈkɹɑs ðə stɹit/
 - 뜻 · 길 맞은편에
 - 예문 · The map puts me across the street.
 - 번역 · 지도에는 제가 길 건너편에 있다고 나와요.
 
 ### street sign
 
-- 발음 (미국식 IPA) · /striːt saɪn/
+- 발음 (미국식 IPA) · /stɹit saɪn/
 - 뜻 · 길 이름을 알려 주는 표지판
 - 예문 · What street sign can you see?
 - 번역 · 어떤 길 이름 표지판이 보여요?
 
 ### corner
 
-- 발음 (미국식 IPA) · /ˈkɔːr.nɚ/
+- 발음 (미국식 IPA) · /ˈkɔɹ.nɚ/
 - 뜻 · 두 길이 만나는 모퉁이
 - 예문 · I'm at the corner of Pine and Oak.
 - 번역 · 파인 스트리트와 오크 스트리트 모퉁이에 있어요.
 
 ### number on the building
 
-- 발음 (미국식 IPA) · /ˈnʌm.bɚ ɑːn ðə ˈbɪl.dɪŋ/
+- 발음 (미국식 IPA) · /ˈnʌm.bɚ ɑn ðə ˈbɪl.dɪŋ/
 - 뜻 · 건물 밖에 적힌 번지
 - 예문 · Check the number on the building.
 - 번역 · 건물 번호를 확인하세요.
 
 ### right building
 
-- 발음 (미국식 IPA) · /raɪt ˈbɪl.dɪŋ/
+- 발음 (미국식 IPA) · /ɹaɪt ˈbɪl.dɪŋ/
 - 뜻 · 찾는 곳이 맞는 건물
 - 예문 · Is this the right building?
 - 번역 · 이 건물이 맞나요?
 
 ### entrance
 
-- 발음 (미국식 IPA) · /ˈen.trəns/
+- 발음 (미국식 IPA) · /ˈen.tɹəns/
 - 뜻 · 건물에 들어가는 입구
 - 예문 · The entrance is on Pine.
 - 번역 · 입구는 파인 스트리트 쪽에 있어요.
@@ -123,14 +128,14 @@ B의 지도에는 길 반대쪽이 표시됩니다. B는 A와 실제 주소를 �
 
 ### street address
 
-- 발음 (미국식 IPA) · /striːt ˈæd.res/
+- 발음 (미국식 IPA) · /stɹit ˈæd.ɹes/
 - 뜻 · 건물 번호와 길 이름을 포함한 주소
 - 예문 · Could you send me the street address?
 - 번역 · 도로명 주소를 보내 주실래요?
 
 ### front door
 
-- 발음 (미국식 IPA) · /frʌnt dɔːr/
+- 발음 (미국식 IPA) · /fɹʌnt dɔɹ/
 - 뜻 · 건물 앞쪽 문
 - 예문 · The front door faces Oak Street.
 - 번역 · 정문은 오크 스트리트 쪽으로 나 있어요.
@@ -141,6 +146,34 @@ B의 지도에는 길 반대쪽이 표시됩니다. B는 A와 실제 주소를 �
 - 뜻 · 건물이나 문이 특정 방향을 향한다
 - 예문 · The front door faces Oak Street.
 - 번역 · 정문은 오크 스트리트 쪽으로 나 있어요.
+
+### side entrance
+
+- 발음 (미국식 IPA) · /ˈsaɪd ˈen.tɹəns/
+- 뜻 · 건물 옆쪽에 있는 출입구
+- 예문 · Should I use the front or the side entrance?
+- 번역 · 정문과 옆 출입구 중 어느 쪽을 쓰면 되나요?
+
+### location
+
+- 발음 (미국식 IPA) · /loʊˈkeɪ.ʃən/
+- 뜻 · 현재 있는 위치
+- 예문 · My location is a little off.
+- 번역 · 제 위치가 조금 어긋나 있어요.
+
+### drop a pin
+
+- 발음 (미국식 IPA) · /dɹɑp ə pɪn/
+- 뜻 · 지도에 지점을 핀으로 표시하다
+- 예문 · Drop a pin where you're standing.
+- 번역 · 서 있는 곳에 핀을 찍어 주세요.
+
+### map
+
+- 발음 (미국식 IPA) · /mæp/
+- 뜻 · 지도
+- 예문 · Can you see the blue dot on the map?
+- 번역 · 지도에 파란 점이 보여요?
 
 ## 발음 포인트
 
@@ -162,6 +195,10 @@ B의 지도에는 길 반대쪽이 표시됩니다. B는 A와 실제 주소를 �
   - 감사합니다. 입구가 오크 스트리트 쪽에 있나요?
 - **A** Yes, the front door faces Oak Street.
   - 네, 정문은 오크 스트리트 쪽으로 나 있어요.
+- **B** Should I use the front or the side entrance?
+  - 정문과 옆 출입구 중 어느 쪽을 쓰면 되나요?
+- **A** Use the front door on Oak.
+  - 오크 스트리트 쪽 정문을 쓰세요.
 - **B** Okay. I'll walk around to the front.
   - 알겠습니다. 정문 쪽으로 돌아갈게요.
 

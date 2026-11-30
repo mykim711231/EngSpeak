@@ -73,14 +73,14 @@ A는 매니저 Daniel이고 B는 직원 Jisoo입니다. Jisoo의 마감 세 개�
 
 ### workload
 
-- 발음 (미국식 IPA) · /ˈwɝːk.loʊd/
+- 발음 (미국식 IPA) · /ˈwɝk.loʊd/
 - 뜻 · 한 사람이 맡고 있는 업무의 양
 - 예문 · How's your workload this week?
 - 번역 · 이번 주 업무량은 어때요?
 
 ### competing
 
-- 발음 (미국식 IPA) · /kəmˈpiː.t̬ɪŋ/
+- 발음 (미국식 IPA) · /kəmˈpi.t̬ɪŋ/
 - 뜻 · 같은 시간과 자원을 두고 서로 겹치는
 - 예문 · I have three competing deadlines.
 - 번역 · 마감이 세 개 겹쳐요.
@@ -94,28 +94,28 @@ A는 매니저 Daniel이고 B는 직원 Jisoo입니다. Jisoo의 마감 세 개�
 
 ### put off
 
-- 발음 (미국식 IPA) · /pʊt ɔːf/
+- 발음 (미국식 IPA) · /pʊt ɔf/
 - 뜻 · 하던 일을 나중으로 미루다
 - 예문 · Should I put off the training prep?
 - 번역 · 교육 준비를 미뤄야 할까요?
 
 ### training prep
 
-- 발음 (미국식 IPA) · /ˈtreɪ.nɪŋ prep/
+- 발음 (미국식 IPA) · /ˈtɹeɪ.nɪŋ pɹep/
 - 뜻 · 교육을 진행하기 위해 미리 준비하는 일
 - 예문 · The training prep can wait until Monday.
 - 번역 · 교육 준비는 월요일까지 미뤄도 돼요.
 
 ### take care of
 
-- 발음 (미국식 IPA) · /ˌteɪk ˈker əv/
+- 발음 (미국식 IPA) · /ˌteɪk ˈkeɹ əv/
 - 뜻 · 문제나 업무를 맡아 처리하다
 - 예문 · I'll take care of it this afternoon.
 - 번역 · 오늘 오후에 제가 처리할게요.
 
 ### defer
 
-- 발음 (미국식 IPA) · /dɪˈfɝː/
+- 발음 (미국식 IPA) · /dɪˈfɝ/
 - 뜻 · 정해진 일을 뒤로 미루다
 - 예문 · We can defer the training.
 - 번역 · 교육은 미뤄도 돼요.
@@ -129,7 +129,7 @@ A는 매니저 Daniel이고 B는 직원 Jisoo입니다. Jisoo의 마감 세 개�
 
 ### serious
 
-- 발음 (미국식 IPA) · /ˈsɪr.i.əs/
+- 발음 (미국식 IPA) · /ˈsɪɹ.i.əs/
 - 뜻 · 걱정할 만큼 크거나 중대한
 - 예문 · Nothing serious.
 - 번역 · 별일 아니에요.
@@ -143,7 +143,7 @@ A는 매니저 Daniel이고 B는 직원 Jisoo입니다. Jisoo의 마감 세 개�
 
 ### focus on
 
-- 발음 (미국식 IPA) · /ˈfoʊ.kəs ɑːn/
+- 발음 (미국식 IPA) · /ˈfoʊ.kəs ɑn/
 - 뜻 · 한 가지 일에 집중하다
 - 예문 · I'll focus on the escalation now.
 - 번역 · 지금 에스컬레이션에 집중할게요.
@@ -157,10 +157,24 @@ A는 매니저 Daniel이고 B는 직원 Jisoo입니다. Jisoo의 마감 세 개�
 
 ### reprioritize
 
-- 발음 (미국식 IPA) · /ˌriː.praɪˈɔːr.ə.taɪz/
+- 발음 (미국식 IPA) · /ˌɹi.pɹaɪˈɔɹ.ə.taɪz/
 - 뜻 · 일의 순서와 우선순위를 다시 정하다
 - 예문 · Let's reprioritize the rest of the week.
 - 번역 · 이번 주 남은 일의 우선순위를 다시 정해요.
+
+### triage
+
+- 발음 (미국식 IPA) · /ˈtɹi.ɑʒ/
+- 뜻 · 급한 순서대로 일을 분류하다
+- 예문 · We need to triage these requests first.
+- 번역 · 이 요청들을 먼저 긴급도순으로 분류해야 해요.
+
+### backlog
+
+- 발음 (미국식 IPA) · /ˈbæk.lɔɡ/
+- 뜻 · 아직 처리하지 못해 쌓여 있는 업무
+- 예문 · The backlog is growing every week.
+- 번역 · 밀린 업무가 매주 늘고 있어요.
 
 ## 발음 포인트
 

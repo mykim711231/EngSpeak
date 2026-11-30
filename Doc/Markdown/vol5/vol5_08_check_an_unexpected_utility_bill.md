@@ -57,6 +57,8 @@ A는 통신사 청구 상담원이고 B는 이번 달 요금이 예상보다 많
   - 다음 청구서에서 조정해 주실 수 있나요?
 - Is there a late fee on this account?
   - 이 계정에 연체료가 있나요?
+- Can you explain this charge on my bill?
+  - 청구서에 있는 이 요금을 설명해 주시겠어요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -76,35 +78,35 @@ A는 통신사 청구 상담원이고 B는 이번 달 요금이 예상보다 많
 
 ### charge
 
-- 발음 (미국식 IPA) · /tʃɑːrdʒ/
+- 발음 (미국식 IPA) · /tʃɑɹdʒ/
 - 뜻 · 서비스 이용 대금으로 청구하는 금액
 - 예문 · There's an extra charge on my bill.
 - 번역 · 청구서에 추가 요금이 있어요.
 
 ### charged twice
 
-- 발음 (미국식 IPA) · /tʃɑːrdʒd twaɪs/
+- 발음 (미국식 IPA) · /tʃɑɹdʒd twaɪs/
 - 뜻 · 같은 요금이 두 번 청구된
 - 예문 · I was charged twice for the same service.
 - 번역 · 같은 서비스 요금이 두 번 청구됐어요.
 
 ### refund
 
-- 발음 (미국식 IPA) · /ˈriː.fʌnd/
+- 발음 (미국식 IPA) · /ˈɹi.fʌnd/
 - 뜻 · 잘못 낸 돈을 돌려받는 것
 - 예문 · I'd like to request a refund.
 - 번역 · 환불을 요청하고 싶어요.
 
 ### refund request
 
-- 발음 (미국식 IPA) · /ˈriː.fʌnd rɪˈkwest/
+- 발음 (미국식 IPA) · /ˈɹi.fʌnd ɹɪˈkwest/
 - 뜻 · 환불을 처리해 달라는 공식 요청
 - 예문 · I'll submit a refund request today.
 - 번역 · 오늘 환불 요청을 접수할게요.
 
 ### process
 
-- 발음 (미국식 IPA) · /ˈprɑː.ses/
+- 발음 (미국식 IPA) · /ˈpɹɑ.ses/
 - 뜻 · 결제나 신청을 실제로 처리하다
 - 예문 · The payment was processed twice.
 - 번역 · 결제가 두 번 처리됐어요.
@@ -118,14 +120,14 @@ A는 통신사 청구 상담원이고 B는 이번 달 요금이 예상보다 많
 
 ### confirmation
 
-- 발음 (미국식 IPA) · /ˌkɑːn.fɚˈmeɪ.ʃən/
+- 발음 (미국식 IPA) · /ˌkɑn.fɚˈmeɪ.ʃən/
 - 뜻 · 요청이 접수됐거나 처리됐음을 알려 주는 확인서
 - 예문 · Could you send me a confirmation?
 - 번역 · 확인서를 보내 주시겠어요?
 
 ### activation fee
 
-- 발음 (미국식 IPA) · /ˌæk.təˈveɪ.ʃən fiː/
+- 발음 (미국식 IPA) · /ˌæk.təˈveɪ.ʃən fi/
 - 뜻 · 서비스를 처음 시작할 때 부과되는 비용
 - 예문 · Why was I charged an activation fee?
 - 번역 · 개통비는 왜 청구됐나요?
@@ -139,7 +141,7 @@ A는 통신사 청구 상담원이고 B는 이번 달 요금이 예상보다 많
 
 ### late fee
 
-- 발음 (미국식 IPA) · /leɪt fiː/
+- 발음 (미국식 IPA) · /leɪt fi/
 - 뜻 · 납부 기한을 넘겨 추가로 내는 돈
 - 예문 · Is there a late fee on this account?
 - 번역 · 이 계정에 연체료가 있나요?
@@ -150,6 +152,27 @@ A는 통신사 청구 상담원이고 B는 이번 달 요금이 예상보다 많
 - 뜻 · 통신사에 등록된 이용자 계정
 - 예문 · I'd like to review my account.
 - 번역 · 제 계정을 확인하고 싶어요.
+
+### duplicate
+
+- 발음 (미국식 IPA) · /ˈdu.plɪ.kət/
+- 뜻 · 같은 것이 겹쳐 중복된
+- 예문 · I found the duplicate charge.
+- 번역 · 중복 청구를 찾았습니다.
+
+### overage
+
+- 발음 (미국식 IPA) · /ˈoʊ.vɚ.ɪdʒ/
+- 뜻 · 정해진 사용량을 넘겨서 생긴 추가 요금
+- 예문 · There's a data overage charge.
+- 번역 · 데이터 초과 요금이 있어요.
+
+### waive
+
+- 발음 (미국식 IPA) · /weɪv/
+- 뜻 · 마땅히 내야 할 요금을 받지 않기로 하다
+- 예문 · Can you waive the overage fee this time?
+- 번역 · 이번에는 초과 요금을 면제해 주실 수 있나요?
 
 ## 발음 포인트
 

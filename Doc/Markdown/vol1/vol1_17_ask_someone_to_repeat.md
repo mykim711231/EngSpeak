@@ -55,6 +55,10 @@ A는 B에게 길을 안내합니다. B가 길 이름을 놓쳐서 다시 듣고 
   - 알겠어요.
 - That's right.
   - 맞아요.
+- Sorry, I missed that.
+  - 죄송한데, 그 부분을 놓쳤어요.
+- Could you repeat that, please?
+  - 다시 말씀해 주시겠어요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -67,21 +71,21 @@ A는 B에게 길을 안내합니다. B가 길 이름을 놓쳐서 다시 듣고 
 
 ### blocks
 
-- 발음 (미국식 IPA) · /blɑːks/
+- 발음 (미국식 IPA) · /blɑks/
 - 뜻 · 거리 사이에 있는 구획의 수, 블록
 - 예문 · Walk two blocks and turn left on Birch Street.
 - 번역 · 두 블록 걸어가서 버치 스트리트에서 왼쪽으로 도세요.
 
 ### turn left
 
-- 발음 (미국식 IPA) · /tɝːn left/
+- 발음 (미국식 IPA) · /tɝn left/
 - 뜻 · 왼쪽으로 돌다
 - 예문 · Walk two blocks and turn left on Birch Street.
 - 번역 · 두 블록 걸어가서 버치 스트리트에서 왼쪽으로 도세요.
 
 ### street name
 
-- 발음 (미국식 IPA) · /striːt neɪm/
+- 발음 (미국식 IPA) · /stɹit neɪm/
 - 뜻 · 길 이름
 - 예문 · Sorry, could you say the street name again?
 - 번역 · 죄송한데, 길 이름을 다시 말해 주실래요?
@@ -116,7 +120,7 @@ A는 B에게 길을 안내합니다. B가 길 이름을 놓쳐서 다시 듣고 
 
 ### last part
 
-- 발음 (미국식 IPA) · /læst pɑːrt/
+- 발음 (미국식 IPA) · /læst pɑɹt/
 - 뜻 · 들은 말의 마지막 부분
 - 예문 · I didn't catch the last part.
 - 번역 · 마지막 부분을 못 들었어요.
@@ -130,17 +134,45 @@ A는 B에게 길을 안내합니다. B가 길 이름을 놓쳐서 다시 듣고 
 
 ### address
 
-- 발음 (미국식 IPA) · /ˈæd.res/
+- 발음 (미국식 IPA) · /ˈæd.ɹes/
 - 뜻 · 장소나 집의 주소
 - 예문 · Could you text me the address?
 - 번역 · 주소를 문자로 보내 주실래요?
 
 ### got it
 
-- 발음 (미국식 IPA) · /ɡɑːt ɪt/
+- 발음 (미국식 IPA) · /ɡɑt ɪt/
 - 뜻 · 이해했을 때 ‘알겠어요’
 - 예문 · Got it.
 - 번역 · 알겠어요.
+
+### repeat
+
+- 발음 (미국식 IPA) · /ɹɪˈpit/
+- 뜻 · 반복하다, 다시 말하다
+- 예문 · Could you repeat the number?
+- 번역 · 번호를 다시 말해 주실래요?
+
+### clarify
+
+- 발음 (미국식 IPA) · /ˈkleɹ.ə.faɪ/
+- 뜻 · 분명히 하다, 명확히 설명하다
+- 예문 · Let me clarify that point.
+- 번역 · 그 부분을 분명히 해 볼게요.
+
+### loud
+
+- 발음 (미국식 IPA) · /laʊd/
+- 뜻 · 소리가 큰
+- 예문 · Your voice is a little loud.
+- 번역 · 목소리가 조금 커요.
+
+### pause
+
+- 발음 (미국식 IPA) · /pɔz/
+- 뜻 · 잠깐 멈추다, 멈춤
+- 예문 · Please pause for a second.
+- 번역 · 잠깐 멈춰 주세요.
 
 ## 발음 포인트
 

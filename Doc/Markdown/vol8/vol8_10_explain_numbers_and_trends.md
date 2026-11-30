@@ -73,7 +73,7 @@ A는 데이터 분석가 Jisoo이고 B는 매니저 Daniel입니다. Jisoo가 �
 
 ### metric
 
-- 발음 (미국식 IPA) · /ˈme.trɪk/
+- 발음 (미국식 IPA) · /ˈme.tɹɪk/
 - 뜻 · 성과를 측정하는 수치
 - 예문 · I'll walk you through the key metrics for last month.
 - 번역 · 지난달 핵심 수치를 하나씩 설명드릴게요.
@@ -87,14 +87,14 @@ A는 데이터 분석가 Jisoo이고 B는 매니저 Daniel입니다. Jisoo가 �
 
 ### rise
 
-- 발음 (미국식 IPA) · /raɪz/
+- 발음 (미국식 IPA) · /ɹaɪz/
 - 뜻 · 수치가 오르다
 - 예문 · Sign-ups rose twelve percent.
 - 번역 · 가입 건수가 12퍼센트 늘었습니다.
 
 ### conversion
 
-- 발음 (미국식 IPA) · /kənˈvɝː.ʒən/
+- 발음 (미국식 IPA) · /kənˈvɝ.ʒən/
 - 뜻 · 방문자가 구매나 가입으로 이어지는 비율
 - 예문 · Conversion stayed flat at about three percent.
 - 번역 · 전환율은 약 3퍼센트로 유지됐습니다.
@@ -108,28 +108,28 @@ A는 데이터 분석가 Jisoo이고 B는 매니저 Daniel입니다. Jisoo가 �
 
 ### drop
 
-- 발음 (미국식 IPA) · /drɑːp/
+- 발음 (미국식 IPA) · /dɹɑp/
 - 뜻 · 수치가 떨어지다
 - 예문 · We've seen a small drop in mobile conversion.
 - 번역 · 모바일 전환율이 소폭 하락했습니다.
 
 ### trend
 
-- 발음 (미국식 IPA) · /trend/
+- 발음 (미국식 IPA) · /tɹend/
 - 뜻 · 일정 기간 동안 이어지는 변화 방향, 추세
 - 예문 · We'll need more data to tell if it's a trend.
 - 번역 · 추세인지 판단하려면 데이터가 더 필요합니다.
 
 ### cause
 
-- 발음 (미국식 IPA) · /kɔːz/
+- 발음 (미국식 IPA) · /kɔz/
 - 뜻 · 어떤 결과를 일으킨 원인
 - 예문 · That may be the cause.
 - 번역 · 그것이 원인일 수 있습니다.
 
 ### volume
 
-- 발음 (미국식 IPA) · /ˈvɑːl.juːm/
+- 발음 (미국식 IPA) · /ˈvɑl.jum/
 - 뜻 · 일정 기간에 들어온 양
 - 예문 · Ticket volume went up twenty percent.
 - 번역 · 문의량이 20퍼센트 올랐습니다.
@@ -143,7 +143,7 @@ A는 데이터 분석가 Jisoo이고 B는 매니저 Daniel입니다. Jisoo가 �
 
 ### confuse
 
-- 발음 (미국식 IPA) · /kənˈfjuːz/
+- 발음 (미국식 IPA) · /kənˈfjuz/
 - 뜻 · 이해하기 어렵게 만들다
 - 예문 · It may have confused customers.
 - 번역 · 고객을 혼란스럽게 했을 수 있습니다.
@@ -157,7 +157,7 @@ A는 데이터 분석가 Jisoo이고 B는 매니저 Daniel입니다. Jisoo가 �
 
 ### monitor
 
-- 발음 (미국식 IPA) · /ˈmɑː.nə.tɚ/
+- 발음 (미국식 IPA) · /ˈmɑ.nə.tɚ/
 - 뜻 · 상황을 계속 지켜보다
 - 예문 · I'd keep monitoring for another month.
 - 번역 · 한 달 더 지켜보는 게 좋겠습니다.
