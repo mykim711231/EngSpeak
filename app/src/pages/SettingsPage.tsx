@@ -34,6 +34,7 @@ export default function SettingsPage() {
   const savedEnMissing = !!s.voiceUri && !voices.some((v) => v.voiceURI === s.voiceUri);
   const savedKoMissing = !!s.koreanVoiceUri && !koreanVoices.some((v) => v.voiceURI === s.koreanVoiceUri);
   const refreshVoices = () => setDeviceVoiceList(window.speechSynthesis.getVoices());
+  const externalUrl = openInChromeUrl(window.location.href);
   const [previewNotice, setPreviewNotice] = useState('');
   const [storage, setStorage] = useState<{ usage: string; quota: string; percent: number } | null>(null);
   const previewRequest = useRef(0);
@@ -206,10 +207,10 @@ export default function SettingsPage() {
             </button>
           </Row>
         </Card>
-        <div className="mt-2"><VoiceSetupCard voices={allVoices} locale="en-US" languageLabel="영어" onRefresh={refreshVoices} /></div>
+        <div className="mt-2"><VoiceSetupCard voices={allVoices} locale="en-US" languageLabel="영어" externalUrl={externalUrl} onRefresh={refreshVoices} /></div>
       </section>
 
-      <VoiceHelp />
+      <VoiceHelp externalUrl={externalUrl} />
 
       <section id="korean-voice-settings" aria-labelledby="korean-voice-title" ref={koreanSection} tabIndex={-1} className="scroll-mt-20">
         <SectionHeader title="한국어 뜻 읽기" subtitle="영어를 읽은 뒤 한국어 뜻을 이어서 읽어요." />
@@ -249,7 +250,7 @@ export default function SettingsPage() {
             </button>
           </Row>
         </Card>
-        <div className="mt-2"><VoiceSetupCard voices={allKoreanVoices} locale="ko-KR" languageLabel="한국어" onRefresh={refreshVoices} /></div>
+        <div className="mt-2"><VoiceSetupCard voices={allKoreanVoices} locale="ko-KR" languageLabel="한국어" externalUrl={externalUrl} onRefresh={refreshVoices} /></div>
         {previewNotice && <p role="status" className="mt-2 text-sm text-slate-600">{previewNotice}</p>}
       </section>
 
