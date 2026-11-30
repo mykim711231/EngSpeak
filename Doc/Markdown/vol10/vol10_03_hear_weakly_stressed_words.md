@@ -161,8 +161,8 @@ A는 Yuna, B는 Owen입니다. Yuna가 친구 파티에 가는 길을 Owen에게
 
 - **A** Okay, there's construction on Pine, / so take the 8 bus instead.
   - 알겠어, 파인에 공사가 있으니까 대신 8번 버스를 타.
-- **B** Sorry, the 8? / I thought you said 12.
-  - 미안, 8번? 12번이라고 한 줄 알았어.
+- **B** Sorry, the 8? / I thought it was 12.
+  - 미안, 8번? 12번인 줄 알았어.
 - **A** No, 8. / It goes to the library, and then you walk for two blocks.
   - 아니, 8번. 도서관까지 가고, 그다음 두 블록 걸어.
 - **B** Got it—8 to the library, then two blocks.
