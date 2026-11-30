@@ -44,7 +44,6 @@ export function deviceVoices(locale: VoiceLocale): SpeechSynthesisVoice[] {
 function speakOnDevice(text: string, locale: VoiceLocale, rate: number, voiceUri: string | null, done: (played: boolean) => void) {
   if (!ttsSupported()) return done(false);
   const voice = pickVoice(window.speechSynthesis.getVoices(), locale, voiceUri) ?? undefined;
-  if (locale === 'ko-KR' && !voice) return done(false);
   const u = new SpeechSynthesisUtterance(text);
   u.lang = voice?.lang.replace('_', '-') ?? locale;
   u.rate = rate;
