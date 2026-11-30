@@ -9,7 +9,7 @@ import { LEVEL_NAMES } from '../lib/contentLoader';
 import { isBasicMode } from '../lib/compatibility';
 import { openInChromeUrl } from '../lib/inapp';
 import { isIOS } from '../lib/inapp';
-import { cleanVoices, findVoice, recommendVoices, voiceLabel, watchVoices } from '../lib/voiceList';
+import { cleanVoices, findVoice, voiceLabel, watchVoices } from '../lib/voiceList';
 import VoiceSetupCard from '../components/VoiceSetupCard';
 import Icon from '../components/Icon';
 import { Card, Row, SectionHeader, Segmented, Toggle } from '../components/ui';
@@ -25,18 +25,12 @@ export default function SettingsPage() {
   const s = useSettingsStore();
   const basic = isBasicMode();
   const [deviceVoiceList, setDeviceVoiceList] = useState<SpeechSynthesisVoice[]>([]);
-  const [showAllVoices, setShowAllVoices] = useState(false);
-  const [showAllKo, setShowAllKo] = useState(false);
-  const voices = recommendVoices(deviceVoiceList, 'en-US');
-  const allVoices = cleanVoices(deviceVoiceList, 'en-US');
-  const koreanVoices = recommendVoices(deviceVoiceList, 'ko-KR');
-  const allKoreanVoices = cleanVoices(deviceVoiceList, 'ko-KR');
-  const savedEnVoice = findVoice(allVoices, s.voiceUri);
-  const savedKoVoice = findVoice(allKoreanVoices, s.koreanVoiceUri);
+  const voices = cleanVoices(deviceVoiceList, 'en-US');
+  const koreanVoices = cleanVoices(deviceVoiceList, 'ko-KR');
+  const savedEnVoice = findVoice(voices, s.voiceUri);
+  const savedKoVoice = findVoice(koreanVoices, s.koreanVoiceUri);
   const savedEnMissing = !!s.voiceUri && !savedEnVoice;
   const savedKoMissing = !!s.koreanVoiceUri && !savedKoVoice;
-  const savedEnExtra = !!savedEnVoice && !voices.some((v) => v.voiceURI === savedEnVoice.voiceURI);
-  const savedKoExtra = !!savedKoVoice && !koreanVoices.some((v) => v.voiceURI === savedKoVoice.voiceURI);
   const refreshVoices = () => setDeviceVoiceList(window.speechSynthesis.getVoices());
   const externalUrl = openInChromeUrl(window.location.href);
   const [previewNotice, setPreviewNotice] = useState('');
@@ -217,24 +211,13 @@ export default function SettingsPage() {
             <select aria-label="영어 음성 선택" value={s.voiceUri ?? ''} disabled={s.voiceMode !== 'device'}
               onChange={(event) => { clearPreview(); s.setVoiceUri(event.target.value || null); }}
               className="w-full max-w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm disabled:opacity-40 sm:max-w-64">
-              <option value="">자동 (추천 음성)</option>
+              <option value="">자동</option>
               {savedEnMissing && <option value={s.voiceUri ?? ''}>선택한 음성(기기에서 감지 안 됨)</option>}
-              {savedEnExtra && savedEnVoice && <option value={savedEnVoice.voiceURI}>{voiceLabel(savedEnVoice)} · 현재 선택</option>}
-              <optgroup label="추천 음성">
-                {voices.map((voice) => <option key={`rec-${voice.voiceURI}`} value={voice.voiceURI}>{voiceLabel(voice)}</option>)}
-              </optgroup>
-              {showAllVoices && (
-                <optgroup label="전체 음성">
-                  {allVoices.map((voice) => <option key={`all-${voice.voiceURI}`} value={voice.voiceURI}>{voiceLabel(voice)}</option>)}
-                </optgroup>
-              )}
+              {voices.map((voice) => <option key={voice.voiceURI} value={voice.voiceURI}>{voiceLabel(voice)}</option>)}
             </select>
-            <button type="button" onClick={() => setShowAllVoices((v) => !v)} className="text-xs font-semibold text-brand underline">
-              {showAllVoices ? '추천 음성만 보기' : '전체 음성 보기'}
-            </button>
           </Row>
         </Card>
-        <div className="mt-2"><VoiceSetupCard voices={allVoices} locale="en-US" languageLabel="영어" externalUrl={externalUrl} onRefresh={refreshVoices} /></div>
+        <div className="mt-2"><VoiceSetupCard voices={voices} locale="en-US" languageLabel="영어" externalUrl={externalUrl} onRefresh={refreshVoices} /></div>
       </section>
 
       <VoiceHelp externalUrl={externalUrl} />
@@ -256,21 +239,10 @@ export default function SettingsPage() {
             <select aria-label="한국어 음성 선택" value={s.koreanVoiceUri ?? ''}
               onChange={(event) => { clearPreview(); s.setKoreanVoiceUri(event.target.value || null); }}
               className="w-full max-w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm sm:max-w-64">
-              <option value="">자동 (추천 음성)</option>
+              <option value="">자동</option>
               {savedKoMissing && <option value={s.koreanVoiceUri ?? ''}>선택한 음성(기기에서 감지 안 됨)</option>}
-              {savedKoExtra && savedKoVoice && <option value={savedKoVoice.voiceURI}>{voiceLabel(savedKoVoice)} · 현재 선택</option>}
-              <optgroup label="추천 음성">
-                {koreanVoices.map((voice) => <option key={`rec-${voice.voiceURI}`} value={voice.voiceURI}>{voiceLabel(voice)}</option>)}
-              </optgroup>
-              {showAllKo && (
-                <optgroup label="전체 음성">
-                  {allKoreanVoices.map((voice) => <option key={`all-${voice.voiceURI}`} value={voice.voiceURI}>{voiceLabel(voice)}</option>)}
-                </optgroup>
-              )}
+              {koreanVoices.map((voice) => <option key={voice.voiceURI} value={voice.voiceURI}>{voiceLabel(voice)}</option>)}
             </select>
-            <button type="button" onClick={() => setShowAllKo((v) => !v)} className="text-xs font-semibold text-brand underline">
-              {showAllKo ? '추천 음성만 보기' : '전체 음성 보기'}
-            </button>
           </Row>
           <Row label="음성 미리 듣기">
             <button type="button" className={pill} onClick={() => void previewKorean()}>
@@ -278,7 +250,7 @@ export default function SettingsPage() {
             </button>
           </Row>
         </Card>
-        <div className="mt-2"><VoiceSetupCard voices={allKoreanVoices} locale="ko-KR" languageLabel="한국어" externalUrl={externalUrl} onRefresh={refreshVoices} /></div>
+        <div className="mt-2"><VoiceSetupCard voices={koreanVoices} locale="ko-KR" languageLabel="한국어" externalUrl={externalUrl} onRefresh={refreshVoices} /></div>
         {previewNotice && <p role="status" className="mt-2 text-sm text-slate-600">{previewNotice}</p>}
       </section>
 
