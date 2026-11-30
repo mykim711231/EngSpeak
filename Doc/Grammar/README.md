@@ -16,7 +16,7 @@
 
 | ID | 문법 | 바꿔 말하기 |
 |---|---|---|
-| G01 | 주어·동사·목적어·보어 | `I work.` → `I work with Mina.` · `I handle calls.` |
+| G01 | 주어·동사·목적어·보어 | `I handle requests.` → `I handle calls.` · `I am new.` |
 | G02 | be동사와 축약형, be동사 질문 | `I'm Mina.` → `I'm Daniel.` · `Are you Daniel?` |
 | G03 | 일반동사 현재형, do/does 질문과 부정 | `I work on Fridays.` → `Do you work on Fridays?` · `I don't work on Fridays.` |
 | G04 | 조동사로 정중하게 요청하기 | `Could I get a latte?` → `Could I get an iced tea?` |
