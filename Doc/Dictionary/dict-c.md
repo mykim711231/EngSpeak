@@ -75,7 +75,7 @@
 - 어원: 라틴어 congratulari(함께 기뻐하다) 파생
 1. 축하하는
 
-### comforting | ˈkʌmfəɹtɪŋ
+### comforting | ˈkʌmfɚtɪŋ
 - 어원: comfort(라틴어 confortare 강하게)+-ing
 1. 위로하는, 위안이 되는
 
@@ -1252,9 +1252,9 @@
 - 어원: create(라틴 creare 창조하다)+-ing
 1. 만들어 내는, 초래하는
 
-### cuh-nai | ˈkʌnaɪ
-- 어원: 발음 표기, 인명 'Chen'의 음역.
-1. ‘cup of’의 발음 표기 (커피 한 잔)
+### cuh-nai | kənaɪ
+- 어원: 발음 표기, 'Can I'가 빠르게 이어질 때의 소리.
+1. 'Can I'의 발음 표기 (캔 아이)
 
 ### correctly | kəˈɹɛktli
 - 어원: correct(라틴어 corrigere 바로잡다)+-ly 결합

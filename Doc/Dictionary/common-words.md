@@ -87,7 +87,7 @@
 | help | hɛlp | 돕다, 도움 | Can you help me? | 도와주시겠어요? |
 | good | ɡʊd | 좋은, 괜찮은 | That sounds good. | 좋네요. |
 | three | θɹi | 셋, 세 개 | We need three chairs. | 의자 세 개가 필요해요. |
-| percent | pəɹˈsɛnt | 퍼센트, 백분율 단위 | Sales rose by five percent. | 매출이 5퍼센트 올랐어요. |
+| percent | pɚˈsɛnt | 퍼센트, 백분율 단위 | Sales rose by five percent. | 매출이 5퍼센트 올랐어요. |
 | when | wɛn | 언제, ~할 때 | When does the store open? | 가게는 언제 열어요? |
 | know | noʊ | 알다 | I don't know the address. | 그 주소를 몰라요. |
 | our | aʊɚ | 우리의 | This is our first meeting. | 이번이 우리의 첫 회의예요. |

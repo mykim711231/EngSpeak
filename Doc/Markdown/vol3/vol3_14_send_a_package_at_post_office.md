@@ -51,7 +51,7 @@ B는 책을 담은 소포를 국내 다른 도시로 보냅니다. A는 우체�
   - 어떤 방법이 있나요?
 - I'll take the cheaper option.
   - 더 저렴한 방법으로 할게요.
-- Please check the ZIP Code.
+- Please check the ZIP code.
   - 우편번호를 확인해 주세요.
 - The tracking number is on the receipt.
   - 배송 추적 번호는 영수증에 있습니다.
@@ -133,7 +133,7 @@ B는 책을 담은 소포를 국내 다른 도시로 보냅니다. A는 우체�
 
 - 발음 (미국식 IPA) · /zɪp koʊd/
 - 뜻 · 미국 주소에서 사용하는 우편번호
-- 예문 · Please check the ZIP Code.
+- 예문 · Please check the ZIP code.
 - 번역 · 우편번호를 확인해 주세요.
 
 ### receipt
@@ -155,7 +155,7 @@ B에게는 빠른 배송이 필요하지 않습니다. 주소와 배송 추적 �
   - 더 빠른 방법은 비용이 더 들어요. 금요일까지 도착해야 하나요?
 - **B** No, next week is fine. I'll take the cheaper option.
   - 아니요, 다음 주에 도착해도 괜찮아요. 더 저렴한 방법으로 할게요.
-- **A** Okay. Please check the ZIP Code on the label.
+- **A** Okay. Please check the ZIP code on the label.
   - 알겠습니다. 라벨에 적힌 우편번호를 확인해 주세요.
 - **B** It's correct. Where can I find the tracking number?
   - 맞아요. 배송 추적 번호는 어디에서 찾을 수 있나요?

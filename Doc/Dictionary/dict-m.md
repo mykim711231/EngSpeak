@@ -64,11 +64,11 @@
 - 출처: common-words
 1. ~해야 한다, ~임이 틀림없다
 
-### misunderstanding | ˌmɪsʌndəɹˈstændɪŋ
+### misunderstanding | ˌmɪsʌndɚˈstændɪŋ
 - 어원: mis-(고대영어 '잘못')+understand(고대영어)+-ing 결합
 1. 오해
 
-### misunderstand | ˌmɪsʌndəɹˈstænd
+### misunderstand | ˌmɪsʌndɚˈstænd
 - 어원: mis-(잘못)+understand(이해하다)의 결합
 1. 오해하다
 

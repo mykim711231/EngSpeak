@@ -526,8 +526,8 @@
 1. 무효화하다, 덮어쓰다
 2. 예외 처리, 재정의
 
-### objects | ˈɑbdʒɪkts
-- 어원: object(라틴 obicere 던지다)+-s 복수형
+### objects | əbˈdʒɛkts
+- 어원: object(라틴 obicere 던지다)+-s 3인칭 단수
 1. 반대하다, 이의를 제기하다
 
 ### one-hour | ˈwʌnˌaʊɚ

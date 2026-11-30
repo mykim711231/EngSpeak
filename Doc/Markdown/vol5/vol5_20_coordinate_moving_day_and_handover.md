@@ -20,7 +20,7 @@ A는 아파트 관리사무소 직원이고 B는 이달 말에 이사하는 세�
 - **B** The movers arrive at nine, / so ten to twelve would be ideal.
   - 이사업체가 아홉 시에 와서 열 시부터 열두 시까지가 좋겠어요.
 - **A** I'll put you down for ten to twelve. / Will you need a final walkthrough?
-  - 열 시부터 열두 시로 잡아 둘게요. 최종 점검이 필요한지 아세요?
+  - 열 시부터 열두 시로 잡아 둘게요. 최종 점검이 필요하신가요?
 - **B** Yes, I'd like to be there for it. / How do I return the keys?
   - 네, 점검에 직접 있고 싶어요. 열쇠는 어떻게 반납하면 되나요?
 - **A** At the walkthrough, or by five that day. / Please also close your utility accounts that afternoon.

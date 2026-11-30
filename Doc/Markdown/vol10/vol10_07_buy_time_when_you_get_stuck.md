@@ -59,7 +59,7 @@ A는 Jisoo, B는 Owen입니다. 점심을 먹으며 Jisoo가 어젯밤에 있던
 ## 문장 구조와 바꿔 말하기
 
 - 대화 문장 · Could you remind me what it's called?
-- 문장 구조 · `Could you remind me`(정중한 도입) + `what`(의문사) + `it's called`(간접 질문 어순) + `in the system`(부사구)
+- 문장 구조 · `Could you remind me`(정중한 도입) + `what`(의문사) + `it's called`(간접 질문 어순)
 - 뜻과 어순 · G11에서 직접 질문 `What is it called?`는 의문사 뒤에 동사가 옵니다. 하지만 `Could you remind me` 뒤에서는 `what it's called`처럼 주어와 동사 순서를 유지합니다. `what is it called`가 아니라 `what it's called`인 점이 핵심입니다. 단어가 기억나지 않을 때는 침묵을 채우는 표현을 씁니다. `What's the word ...`, `It's like ...`, `the thing that ...`, `you know ...`로 시간을 벌고, 상대에게는 `What's it called again?`이나 `Could you remind me what it's called?`로 물어봅니다. 중요한 것은 문장을 끝까지 내려 말하지 않고, 이어 말할 것처럼 억양을 살짝 열어 두는 것입니다.
 - 바꿔 말하기 · 서류 이름이 기억나지 않을 때는 `Could you remind me what the form is called?`, 물건을 설명할 때는 `It's like a small oven, but for bread.`, 영수증을 모를 때는 `You know, the paper that proves I paid.`라고 해 보세요.
 

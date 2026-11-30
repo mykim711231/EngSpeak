@@ -130,7 +130,7 @@ A는 기존 팀원 Alex이고 B는 처음 출근한 Mina입니다. 두 사람은
 - 발음 (미국식 IPA) · /ˌɪn.trəˈduːs/
 - 뜻 · 사람을 소개하다
 - 예문 · Can I introduce you to Maya?
-- 번역 · 마야를 소개해 드려도 될까요?
+- 번역 · 마야에게 소개해 드려도 될까요?
 
 ### looking forward to
 

@@ -215,6 +215,6 @@ B는 입주일을 한 달 미루고 싶어 합니다. A는 새 시작일과 종�
 ### 3. 갱신 조건 확인하기
 
 - 상대 음성 · After the first year, a month-to-month option is available.
-- 힌트 · 자동 갱신인지, 나갈 때 몇 일 전에 알려야 하는지 확인하세요.
+- 힌트 · 자동 갱신인지, 나갈 때 며칠 전에 알려야 하는지 확인하세요.
 - 예시 답변 · Does the lease renew automatically, and how much notice do I need?
 - 확인 · 갱신과 통지 기간을 모두 확인했나요?

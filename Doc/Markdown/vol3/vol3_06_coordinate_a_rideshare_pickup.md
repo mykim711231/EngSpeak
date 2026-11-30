@@ -25,7 +25,7 @@ A는 차량 호출 기사이고 B는 호텔 입구에서 기다리는 승객입�
   - 감사합니다. 차는 무슨 색인가요?
 - **A** It's gray. The license plate ends in four-two.
   - 회색이에요. 차량 번호판 끝 두 자리가 42예요.
-- **B** Got it—the plate ends in four-two. / I'll make sure it matches the one in the app.
+- **B** Got it—the plate ends in four-two. I'll make sure it matches the one in the app.
   - 알겠습니다. 번호판 끝 두 자리가 42라는 거죠. 앱의 번호판 정보와 같은지 확인할게요.
 
 ## 핵심 문장

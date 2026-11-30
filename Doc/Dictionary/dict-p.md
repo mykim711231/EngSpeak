@@ -7,7 +7,7 @@
 - 출처: common-words
 1. 부탁합니다, 부디
 
-### percent | pəɹˈsɛnt
+### percent | pɚˈsɛnt
 - 어원: 라틴어 per centum(100당)에서 유래
 - 출처: common-words
 1. 퍼센트, 백분율 단위
@@ -63,7 +63,7 @@
 - 어원: private(라틴어 privatus '개인') + -cy.
 1. 사생활, 프라이버시
 
-### persuading | pəɹˈsweɪdɪŋ
+### persuading | pɚˈsweɪdɪŋ
 - 어원: persuade(라틴어 persuadere 권하다)+-ing 결합
 1. 설득하는
 

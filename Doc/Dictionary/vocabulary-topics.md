@@ -12,7 +12,7 @@
 | 표제어 | 발음 | 품사 | 뜻 |
 | --- | --- | --- | --- |
 | house blend | haʊs blɛnd | 명사구 | 매장 자체 블렌드 |
-| decaf | ˈdiːkæf | 명사·형용사 | 디카페인 커피, 디카페인의 |
+| decaf | ˈdikæf | 명사·형용사 | 디카페인 커피, 디카페인의 |
 | whole milk | hoʊl mɪlk | 명사구 | 전지우유 |
 | oat milk | oʊt mɪlk | 명사구 | 귀리 우유 |
 
@@ -20,10 +20,10 @@
 
 | 표제어 | 발음 | 품사 | 뜻 |
 | --- | --- | --- | --- |
-| unsweetened | ʌnˈswiːtənd | 형용사 | 무가당의 |
-| an extra shot | ən ˈɛkstrə ʃɑt | 명사구 | 에스프레소 샷 추가 |
+| unsweetened | ʌnˈswitənd | 형용사 | 무가당의 |
+| an extra shot | ən ˈɛkstɹə ʃɑt | 명사구 | 에스프레소 샷 추가 |
 | a lid | ə lɪd | 명사구 | 뚜껑 |
-| a cup sleeve | ə kʌp sliːv | 명사구 | 컵 홀더 |
+| a cup sleeve | ə kʌp sliv | 명사구 | 컵 홀더 |
 
 ### 보충 표현
 
@@ -39,19 +39,19 @@
 
 | 표제어 | 발음 | 품사 | 뜻 |
 | --- | --- | --- | --- |
-| proof of purchase | pruːf əv ˈpɝtʃəs | 명사구 | 구매 증빙 |
-| order confirmation | ˈɔrdɚ ˌkɑnfɚˈmeɪʃən | 명사구 | 주문 확인서 |
-| original packaging | əˈrɪdʒənəl ˈpækɪdʒɪŋ | 명사구 | 원래 포장 |
-| unworn | ʌnˈwɔrn | 형용사 | 착용하지 않은 |
+| proof of purchase | pɹuf əv ˈpɝtʃəs | 명사구 | 구매 증빙 |
+| order confirmation | ˈɔɹdɚ ˌkɑnfɚˈmeɪʃən | 명사구 | 주문 확인서 |
+| original packaging | əˈɹɪdʒənəl ˈpækɪdʒɪŋ | 명사구 | 원래 포장 |
+| unworn | ʌnˈwɔɹn | 형용사 | 착용하지 않은 |
 
 ### 환불 방식과 기한
 
 | 표제어 | 발음 | 품사 | 뜻 |
 | --- | --- | --- | --- |
-| original payment method | əˈrɪdʒənəl ˈpeɪmənt ˈmɛθəd | 명사구 | 원래 결제 수단 |
-| store credit | stɔr ˈkrɛdɪt | 명사구 | 매장에서 쓸 수 있는 크레딧(금액) |
-| return window | rɪˈtɝn ˈwɪndoʊ | 명사구 | 반품 가능 기간 |
-| processing time | ˈprɑsɛsɪŋ taɪm | 명사구 | 처리 소요 시간 |
+| original payment method | əˈɹɪdʒənəl ˈpeɪmənt ˈmɛθəd | 명사구 | 원래 결제 수단 |
+| store credit | stɔɹ ˈkɹɛdɪt | 명사구 | 매장에서 쓸 수 있는 크레딧(금액) |
+| return window | ɹɪˈtɝn ˈwɪndoʊ | 명사구 | 반품 가능 기간 |
+| processing time | ˈpɹɑsɛsɪŋ taɪm | 명사구 | 처리 소요 시간 |
 
 ### 보충 표현
 
@@ -68,16 +68,16 @@
 | 표제어 | 발음 | 품사 | 뜻 |
 | --- | --- | --- | --- |
 | sales channels | seɪlz ˈtʃænəlz | 명사구 | 판매 채널 |
-| distribution network | ˌdɪstrəˈbjuːʃən ˈnɛtˌwɝk | 명사구 | 유통망 |
-| company-owned stores | ˈkʌmpəni oʊnd stɔrz | 명사구 | 직영점 |
+| distribution network | ˌdɪstɹəˈbjuʃən ˈnɛtˌwɝk | 명사구 | 유통망 |
+| company-owned stores | ˈkʌmpəni oʊnd stɔɹz | 명사구 | 직영점 |
 | fulfillment center | fʊlˈfɪlmənt ˈsɛntɚ | 명사구 | 주문 처리 물류센터 |
-| rough estimate | rʌf ˈɛstəmət | 명사구 | 대략적인 견적 |
+| rough estimate | ɹʌf ˈɛstəmət | 명사구 | 대략적인 견적 |
 
 ### 요구 청취와 현황 파악
 
 | 표제어 | 발음 | 품사 | 뜻 |
 | --- | --- | --- | --- |
-| discovery call | dɪˈskʌvəri kɔl | 명사구 | 고객의 상황과 요구를 파악하는 통화 |
+| discovery call | dɪˈskʌvɚi kɔl | 명사구 | 고객의 상황과 요구를 파악하는 통화 |
 | current setup | ˈkɝənt ˈsɛtʌp | 명사구 | 현재 운영 방식 또는 구성 |
 | workflow bottleneck | ˈwɝkfloʊ ˈbɑtəlˌnɛk | 명사구 | 업무 흐름의 병목 |
 | uncover | ʌnˈkʌvɚ | 동사 | 미처 드러나지 않은 사실을 찾아내다 |
@@ -86,10 +86,10 @@
 
 | 표제어 | 발음 | 품사 | 뜻 |
 | --- | --- | --- | --- |
-| root cause | ruːt kɔz | 명사구 | 근본 원인 |
-| must-have requirement | ˈmʌst hæv rɪˈkwaɪrmənt | 명사구 | 반드시 충족해야 하는 요건 |
-| trade-off | ˈtreɪdˌɔf | 명사 | 한 가지를 얻기 위해 다른 것을 양보하는 선택 |
-| prioritize | praɪˈɔrəˌtaɪz | 동사 | 우선순위를 정하다 |
+| root cause | ɹut kɔz | 명사구 | 근본 원인 |
+| must-have requirement | ˈmʌst hæv ɹɪˈkwaɪɹmənt | 명사구 | 반드시 충족해야 하는 요건 |
+| trade-off | ˈtɹeɪdˌɔf | 명사 | 한 가지를 얻기 위해 다른 것을 양보하는 선택 |
+| prioritize | pɹaɪˈɔɹəˌtaɪz | 동사 | 우선순위를 정하다 |
 
 ### 보충 표현
 
@@ -106,26 +106,26 @@
 | 표제어 | 발음 | 품사 | 뜻 |
 | --- | --- | --- | --- |
 | itemized quote | ˈaɪtəˌmaɪzd kwoʊt | 명사구 | 항목별 견적 |
-| unit price | ˈjuːnət praɪs | 명사구 | 단가 |
-| minimum order quantity | ˈmɪnəməm ˈɔrdɚ ˈkwɑntəti | 명사구 | 최소 주문 수량 |
-| excluding tax | ɪkˈskluːdɪŋ tæks | 표현구 | 세금 별도 |
+| unit price | ˈjunət pɹaɪs | 명사구 | 단가 |
+| minimum order quantity | ˈmɪnəməm ˈɔɹdɚ ˈkwɑntəti | 명사구 | 최소 주문 수량 |
+| excluding tax | ɪkˈskludɪŋ tæks | 표현구 | 세금 별도 |
 
 ### 단가에 포함된 비용
 
 | 표제어 | 발음 | 품사 | 뜻 |
 | --- | --- | --- | --- |
 | labor cost | ˈleɪbɚ kɔst | 명사구 | 인건비 |
-| materials cost | məˈtɪriəlz kɔst | 명사구 | 재료비 |
-| handling fee | ˈhændlɪŋ fiː | 명사구 | 취급 수수료 |
-| volume discount | ˈvɑljuːm ˈdɪsˌkaʊnt | 명사구 | 주문량에 따른 할인 |
+| materials cost | məˈtɪɹiəlz kɔst | 명사구 | 재료비 |
+| handling fee | ˈhændlɪŋ fi | 명사구 | 취급 수수료 |
+| volume discount | ˈvɑljum ˈdɪsˌkaʊnt | 명사구 | 주문량에 따른 할인 |
 
 ### 발주와 납기 조건
 
 | 표제어 | 발음 | 품사 | 뜻 |
 | --- | --- | --- | --- |
-| purchase order | ˈpɝtʃəs ˈɔrdɚ | 명사구 | 발주서 |
-| lead time | liːd taɪm | 명사구 | 주문에서 납품까지 걸리는 기간 |
-| delivery date | dɪˈlɪvəri deɪt | 명사구 | 납품 예정일 |
+| purchase order | ˈpɝtʃəs ˈɔɹdɚ | 명사구 | 발주서 |
+| lead time | lid taɪm | 명사구 | 주문에서 납품까지 걸리는 기간 |
+| delivery date | dɪˈlɪvɚi deɪt | 명사구 | 납품 예정일 |
 | payment terms | ˈpeɪmənt tɝmz | 명사구 | 결제 조건 |
 
 ### 보충 표현

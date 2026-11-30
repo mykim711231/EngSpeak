@@ -16,7 +16,7 @@
 | 6권 관계와 사회생활 | 상대를 초대하거나 정중히 거절하고, 이유를 말하고 대안을 제안합니다. | G04 정중한 요청, G08 계획, G09 이유 |
 | 7권 직장 기본 | 담당 업무를 소개하고, 해야 할 일과 마감일을 다시 확인합니다. | G01 문장 뼈대 복습, G10 진행과 완료, G11 간접 질문 |
 | 8권 회의·보고·발표 | 진행 상황과 지연 이유를 알리고, 담당자와 다음 행동을 요약합니다. | G10 진행과 결과, G12 상태와 처리 결과, G17 근거와 결론 |
-| 9권 고객·협상·프로젝트 | 고객의 요구를 확인하고, 일정이나 범위가 바뀔 때 가능한 조건을 협의합니다. | G11 확인 질문, G12 상태 변화, G13 조건과 합의 |
+| 9권 고객·협상·프로젝트 | 고객의 요구를 확인하고, 일정이나 범위가 바뀔 때 가능한 조건을 협의합니다. | G11 확인 질문, G12 상태와 처리 결과, G13 조건과 합의 |
 | 10권 자연스러운 구어체 | 놓친 말을 확인하고, 어색하게 꺼낸 말을 고치고, 같은 요청의 정중함을 조절합니다. | G02 축약형 복습, G04 요청 표현, G11 확인 질문 |
 | 11권 토론·시사 | 다른 주장을 정확히 요약하고, 일부를 인정하면서 자신의 근거를 설명합니다. | G14 전달, G15 양보와 대조, G17 근거와 결론 |
 | 12권 인터뷰·설득·발표 | 후속 질문을 하고, 대안의 결과를 설명하고, 청중에게 다음 행동을 제안합니다. | G11 간접 질문, G16 가정과 대안, G17 결론 |
@@ -50,7 +50,7 @@
 
 | 과 | 4권 해외여행 | 5권 생활 정착과 서비스 | 6권 관계와 사회생활 |
 |---|---|---|---|
-| 01 | [항공권의 여정과 조건 확인하기](Markdown/vol4/vol4_01_check_flight_itinerary_and_fare_terms.md) | [집을 보러 갈 시간 잡기](Markdown/vol5/vol5_01_schedule_an_apartment_viewing.md) | [파티에서 서로 소개하기](Markdown/vol6/vol6_01_introduce_each_other_at_a_party.md) |
+| 01 | [항공권의 여정과 조건 확인하기](Markdown/vol4/vol4_01_check_flight_itinerary_and_fare_terms.md) | [집 보러 갈 시간 잡기](Markdown/vol5/vol5_01_schedule_an_apartment_viewing.md) | [파티에서 서로 소개하기](Markdown/vol6/vol6_01_introduce_each_other_at_a_party.md) |
 | 02 | [공항에서 짐을 부치기](Markdown/vol4/vol4_02_check_a_bag_at_the_airport.md) | [임대료와 포함 비용 확인하기](Markdown/vol5/vol5_02_ask_about_rent_and_included_costs.md) | [직장 밖 모임에서 잡담하기](Markdown/vol6/vol6_02_make_small_talk_at_a_work_gathering.md) |
 | 03 | [보안 검색대에서 안내 확인하기](Markdown/vol4/vol4_03_clarify_airport_security_instructions.md) | [입주일과 계약 기간 조율하기](Markdown/vol5/vol5_03_coordinate_move_in_date_and_lease_term.md) | [이웃에게 먼저 인사하기](Markdown/vol6/vol6_03_greet_a_neighbor_first.md) |
 | 04 | [탑승구 변경 방송 확인하기](Markdown/vol4/vol4_04_confirm_gate_change_announcement.md) | [입주 전 수리가 필요한 곳 말하기](Markdown/vol5/vol5_04_point_out_repairs_before_move_in.md) | [새 모임에 가입하고 활동 묻기](Markdown/vol6/vol6_04_join_a_new_group_and_ask_about_activities.md) |
@@ -119,4 +119,4 @@
 | 17 | [일화를 순서 있게 들려주기](Markdown/vol10/vol10_17_tell_a_story_in_order.md) | [주거 문제의 대안을 비교하기](Markdown/vol11/vol11_17_compare_housing_alternatives.md) | [사회자로 질의응답 진행하기](Markdown/vol12/vol12_17_host_a_q_and_a_session.md) |
 | 18 | [감정을 단계별로 표현하기](Markdown/vol10/vol10_18_express_emotions_in_steps.md) | [소셜미디어의 정보 확산을 평가하기](Markdown/vol11/vol11_18_evaluate_information_spread_on_social_media.md) | [준비 없이 한 주제로 1분 말하기](Markdown/vol12/vol12_18_speak_for_one_minute_without_preparation.md) |
 | 19 | [긴 이야기에서 핵심을 짚어 답하기](Markdown/vol10/vol10_19_give_the_key_point_in_a_long_story.md) | [문화적 관점의 차이 존중하기](Markdown/vol11/vol11_19_respect_cultural_differences.md) | [사례 연구를 요약하고 향후 조치 제안하기](Markdown/vol12/vol12_19_summarize_a_case_study_and_propose_actions.md) |
-| 20 | [정중하게 대화를 끝맺기](Markdown/vol10/vol10_20_end_a_conversation_politely.md) | [찬반 토론을 종합하고 결론 내기](Markdown/vol11/vol11_20_synthesize_a_debate_and_conclude.md) | [회의·인터뷰·발표 어휘를 활용해 최종 발표하기](Markdown/vol12/vol12_20_deliver_a_final_presentation.md) |
+| 20 | [정중하게 대화를 끝맺기](Markdown/vol10/vol10_20_end_a_conversation_politely.md) | [찬반 토론을 종합하고 결론 내리기](Markdown/vol11/vol11_20_synthesize_a_debate_and_conclude.md) | [회의·인터뷰·발표 어휘를 활용해 최종 발표하기](Markdown/vol12/vol12_20_deliver_a_final_presentation.md) |

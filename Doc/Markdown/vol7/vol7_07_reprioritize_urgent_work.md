@@ -63,7 +63,7 @@ A는 매니저 Daniel이고 B는 직원 Jisoo입니다. Jisoo의 마감 세 개�
 ## 문장 구조와 바꿔 말하기
 
 - 대화 문장 · Could you tell me if I should put off the training prep to take care of it?
-- 문장 구조 · `Could you tell me`(정중한 요청) + `if`(예·아니오 질문 연결) + `I`(주어) + `should drop`(조동사 + 동사) + `the training prep`(목적어)
+- 문장 구조 · `Could you tell me`(정중한 요청) + `if`(예·아니오 질문 연결) + `I`(주어) + `should put off`(조동사 + 동사) + `the training prep`(목적어)
 - 뜻과 어순 · G11에서 예·아니오로 답하는 질문은 `if`나 `whether`로 이어 붙입니다. 직접 질문 `Should I put off the training prep?`에서 `Should`가 주어 뒤로 이동해 `if I should put off the training prep`이 됩니다. `do`, `does`, `did`는 넣지 않습니다.
 - 바꿔 말하기 · 교육을 미뤄도 되는지 물으려면 `Do you know if we can defer the training?`이라고 합니다. 가장 급한 일을 물을 때는 `Could you tell me which task is the most urgent?`처럼 의문사 뒤에 평서문 어순을 씁니다.
 

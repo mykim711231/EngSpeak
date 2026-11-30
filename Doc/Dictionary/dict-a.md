@@ -78,7 +78,7 @@
 - 출처: common-words
 1. 또 하나의, 다른
 
-### allergens | ˈæləɹdʒənz
+### allergens | ˈælɚdʒənz
 - 어원: allergen: 그리스 allos(다른)+ergon(작용)+-gen(생성), 복수 -s
 1. 알레르기 유발 물질
 

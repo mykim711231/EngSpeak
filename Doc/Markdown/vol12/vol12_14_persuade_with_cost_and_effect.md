@@ -20,7 +20,7 @@ A는 운영 책임자, B는 재무 분석가 Ms. Rivera입니다. 배송 차량 
 - **B** What's the cost difference, and the risk?
   - 비용 차이와 위험은 어떻게 되나요?
 - **A** Hybrids run about eighty thousand a year; electric is a hundred twenty thousand in year one, then ninety after that. / Hybrids are proven and can be resold, but electric depends on a charger build we haven't approved.
-  - 하이브리드는 연간 약 8만 달러이고, 전기차는 첫해 12만 달러, 이후에는 4만 달러입니다. 하이브리드는 검증됐고 재판매도 가능하지만, 전기차는 아직 승인되지 않은 충전 설비에 의존합니다.
+  - 하이브리드는 연간 약 8만 달러이고, 전기차는 첫해 12만 달러, 이후에는 9만 달러입니다. 하이브리드는 검증됐고 재판매도 가능하지만, 전기차는 아직 승인되지 않은 충전 설비에 의존합니다.
 - **B** What are you asking for today?
   - 오늘 무엇을 요청하시나요?
 - **A** Approval for the two-year lease, with a review in twelve months. / If charging is approved, we revisit electric.

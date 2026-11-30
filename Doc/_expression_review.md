@@ -2,11 +2,11 @@
 
 검수일 2026-11-28 · 기준은 미국 영어 회화 · [표현별 빈도 CSV](_expression_frequency.csv)
 
-240과의 핵심 문장 2,648건, 대화 3,721발화, 단어장 2,950건, 역할 연습 641건을 전수 집계했다. 12권에서 3과씩 총 36과의 기본·응용 대화와 연습 답변을 문맥과 함께 읽고, 전수 검색에서 드러난 추가 후보의 원고를 확인했다. 외부 기준으로 미국 영어 자연 발화 전사와 Cambridge 영어 문법·사전을 사용했다. 별도 원어민 강사의 검수는 진행되지 않았다.
+240과의 핵심 문장 2,648건, 대화 3,721발화, 단어장 2,950건, 역할 연습 641건을 전수 집계했다. 12권에서 3개 과씩 총 36개 과의 기본·응용 대화와 연습 답변을 문맥과 함께 읽고, 전수 검색에서 드러난 추가 후보의 원고를 확인했다. 외부 기준으로 미국 영어 자연 발화 전사와 Cambridge 영어 문법·사전을 사용했다. 별도 원어민 강사의 검수는 진행되지 않았다.
 
 ## 원고 반영 결과
 
-수정안 19건과 후속 보완을 적용해 25과를 고쳤다. 5권 17·18·20과와 8권 3과는 정중한 첫 질문을 살리고 후속 질문을 짧게 다듬었다. 6권 5과는 취미 약속에서 `gonna`와 `wanna`를, 6권 11·16과와 10권 14과는 `I mean`, `kind of`, `well`을 문맥 속에서 듣게 했다. 10권 11과에는 친구·동료·외부 고객에게 같은 부탁을 하는 표현을 추가했다.
+수정안 19건과 후속 보완을 적용해 25개 과를 고쳤다. 5권 17·18·20과와 8권 3과는 정중한 첫 질문을 살리고 후속 질문을 짧게 다듬었다. 6권 5과는 취미 약속에서 `gonna`와 `wanna`를, 6권 11·16과와 10권 14과는 `I mean`, `kind of`, `well`을 문맥 속에서 듣게 했다. 10권 11과에는 친구·동료·외부 고객에게 같은 부탁을 하는 표현을 추가했다.
 
 | 대화 내 표현 | 검수 시점 | 원고 반영 후 |
 |---|---:|---:|
@@ -37,10 +37,10 @@
 | 역할 연습 상대 대사 | 641 | 633 | 8 |
 | 역할 연습 예시 답변 | 641 | 641 | 0 |
 
-- 핵심 문장에서 `That makes sense.`는 5과에 나온다. 위로, 피드백, 권고처럼 상대 말을 받아들이는 여러 상황에서 쓰인다. 수용의 이유를 덧붙이거나 구체적인 말로 바꾸는 장면을 일부 함께 둔다.
+- 핵심 문장에서 `That makes sense.`는 5개 과에 나온다. 위로, 피드백, 권고처럼 상대 말을 받아들이는 여러 상황에서 쓰인다. 수용의 이유를 덧붙이거나 구체적인 말로 바꾸는 장면을 일부 함께 둔다.
 - 필수 표현의 반복은 5종이다. `What's the best way to reach you?`처럼 연락처 교환과 관계 유지에서 다시 쓰는 문장은 학습상 유용하다. `How often does it run?`은 버스와 공항 이동편에서 같은 질문을 재사용한다.
 - 단어장 반복 상위는 `confirm` 13건, `follow up` 8건, `check in` 7건이다. `check in`은 병원·숙소의 접수와 업무의 짧은 진행 확인처럼 문맥에 따라 달라진다. 이후 단어장 팝업이나 통합 검색을 만들 때 예문과 상황을 뜻과 함께 보일 표현이다.
-- 문장 자체의 중복보다 **문형 반복**의 영향이 크다. `Could you …`는 84과에서 152회다. `Could you tell me …`는 34과에 나오며 5권 17·18·20과에서 각각 4회다. 첫 질문에는 정중한 도입을 두고, 후속에는 `Where should I hand these in?`, `Do you know when I’ll hear back?`, `Which form do I need?`처럼 짧은 형태도 넣을 수 있다. [5권 17과](Markdown/vol5/vol5_17_ask_about_insurance_and_forms_at_reception.md), [5권 18과](Markdown/vol5/vol5_18_check_the_status_of_a_government_application.md), [5권 20과](Markdown/vol5/vol5_20_coordinate_moving_day_and_handover.md)
+- 문장 자체의 중복보다 **문형 반복**의 영향이 크다. `Could you …`는 84개 과에서 152회다. `Could you tell me …`는 34개 과에 나오며 5권 17·18·20과에서 각각 4회다. 첫 질문에는 정중한 도입을 두고, 후속에는 `Where should I hand these in?`, `Do you know when I’ll hear back?`, `Which form do I need?`처럼 짧은 형태도 넣을 수 있다. [5권 17과](Markdown/vol5/vol5_17_ask_about_insurance_and_forms_at_reception.md), [5권 18과](Markdown/vol5/vol5_18_check_the_status_of_a_government_application.md), [5권 20과](Markdown/vol5/vol5_20_coordinate_moving_day_and_handover.md)
 
 ## 자연 발화 전사와 비교
 
@@ -79,17 +79,17 @@
 - 교재에서는 `Could you`가 `Can you`의 4배다. 고객 응대에 적절한 요청 형태이므로 중요한 장면에 남긴다. 면식 있는 동료에게 하는 작은 부탁, 낯선 사람에게 부탁하기, 공식 이메일 문의를 같은 요청으로 만들어 학습자가 선택 이유를 비교하게 한다. [Cambridge Requests](https://dictionary.cambridge.org/grammar/british-grammar/requests), [Cambridge Politeness](https://dictionary.cambridge.org/us/grammar/british-grammar/politeness)
 - `I mean`은 10권 14과의 문법 설명에 있고 대화와 핵심 문장에는 없다. 자기 정정 대사에서 `I borrowed it—I mean, I lent it to him.`처럼 한 번 듣게 하고, 6권 친구 대화에서는 덧붙이는 기능도 보여 줄 수 있다. `Well, let me think.`처럼 생각할 시간을 버는 구어체와 함께 익힌다. [10권 14과](Markdown/vol10/vol10_14_repair_and_keep_going.md), [Cambridge I mean](https://dictionary.cambridge.org/grammar/british-grammar/i-mean), [Cambridge Discourse markers](https://dictionary.cambridge.org/uk/grammar/british-grammar/discourse-markers-so-right)
 - `Gonna`와 `wanna`의 대화 출현은 모두 10권 2과다. 1~6권의 친구 간 응용 대화에서 표준 표기와 듣기용 구어 형태를 한 쌍으로 소개하고, 10권에서 본격적으로 연습할 수 있다. `Kinda`도 `kind of nervous`의 편한 발음을 알아듣는 예가 적절하다. 외부 고객 이메일의 기본 문장은 `going to`, `want to`, `kind of` 또는 뜻을 직접 밝히는 표현으로 제시한다. [10권 2과](Markdown/vol10/vol10_02_notice_contractions_in_speech.md), [Cambridge gonna](https://dictionary.cambridge.org/us/dictionary/english/gonna), [Cambridge kinda](https://dictionary.cambridge.org/dictionary/english/kinda)
-- `Got it`은 59과에 나온다. 응대에서 알아들었다는 표시로 쓰기 좋다. 날짜·주소·요금이 중요한 상황에서는 `Got it—Friday, right?`처럼 숫자와 조건을 되짚는 말을 우선한다. `I see`는 설명을 들었을 때, `That works for me`는 제안을 받아들일 때 맞는다. [Cambridge Discourse markers](https://dictionary.cambridge.org/uk/grammar/british-grammar/discourse-markers-so-right)
+- `Got it`은 59개 과에 나온다. 응대에서 알아들었다는 표시로 쓰기 좋다. 날짜·주소·요금이 중요한 상황에서는 `Got it—Friday, right?`처럼 숫자와 조건을 되짚는 말을 우선한다. `I see`는 설명을 들었을 때, `That works for me`는 제안을 받아들일 때 맞는다. [Cambridge Discourse markers](https://dictionary.cambridge.org/uk/grammar/british-grammar/discourse-markers-so-right)
 
 ## 먼저 고칠 장면
 
 | 과 | 확인한 문제 | 제안 |
 |---|---|---|
-| [5권 17과 · 보험과 서류](Markdown/vol5/vol5_17_ask_about_insurance_and_forms_at_reception.md#기본-대화) | 보험을 받는다는 설명 뒤 `It should.`로 이번 방문 보장을 추측한다. 학습자가 네트워크 가입과 개별 방문 보장을 같은 질문으로 이해할 수 있다. | 접수원은 `Let me check whether we’re in network for your specific plan.` 방문 보장을 확인할 때 환자는 `Who can confirm whether today’s visit is covered?` [HealthCare.gov](https://www.healthcare.gov/using-marketplace-coverage/getting-medical-care/) |
+| [5권 17과 · 보험과 서류](Markdown/vol5/vol5_17_ask_about_insurance_and_forms_at_reception.md#기본-대화) | 보험을 받는다는 설명 뒤 `It should.`로 이번 방문 보장을 추측한다. 학습자가 네트워크 가입과 개별 방문 보장을 같은 질문으로 이해할 수 있다. | 접수원은 `Let me check whether we’re in network with your specific plan.` 방문 보장을 확인할 때 환자는 `Who can confirm whether today’s visit is covered?` [HealthCare.gov](https://www.healthcare.gov/using-marketplace-coverage/getting-medical-care/) |
 | [7권 14과 · 초안 피드백](Markdown/vol7/vol7_14_give_specific_feedback_on_a_draft.md#듣고-답하기) | 제안서를 쓴 사람이 `What did you think of my proposal?`이라고 묻는다. 피드백을 주는 역할의 예시 답변 말미에 작성자 대사 `Is there anything you’d change?`가 들어간다. | 피드백 역할의 답변을 `The opening is clear. I’d add a short cost table on page two so the client can find the numbers quickly.`로 맞춘다. |
 | [9권 6과 · 조건부 양보](Markdown/vol9/vol9_06_make_a_conditional_concession.md#기본-대화) | `sign the twenty-four-month option by Friday`를 ‘금요일까지 24개월 안에 서명’으로 번역해 서명 기한과 계약 기간을 섞었다. | ‘재무팀에서 분기 결제 일정을 승인하면 금요일까지 24개월 계약안에 서명하겠습니다.’ |
 | [11권 3과 · 출처 비교](Markdown/vol11/vol11_03_compare_claims_from_different_sources.md#기본-대화) | 가상 자료라는 표시는 이미 있다. 두 자료의 표본과 측정값이 다른데 `the effect depends on the job`이라고 말한다. 대화에 제시된 자료로는 직무가 결과 차이의 이유인지 분리할 수 없다. | `They measure different things, so we can’t draw one overall conclusion about productivity.` 기본 대화와 핵심 문장, 역할 답변을 함께 맞춘다. |
-| [11권 9과 · 반대 의견 인정](Markdown/vol11/vol11_09_acknowledge_valid_points_in_opposition.md#기본-대화) | `You’d lose an hour of daylight in the fall.`이 ‘해 지는 시간이 한 시간 빨라진다’로 번역됐다. 등교와 방과 후 일정이 밀려 밝을 때 연습할 시간이 줄어드는 장면이다. | `You’d have an hour less of daylight for practice in the fall.`과 ‘가을에는 해가 떠 있을 때 연습할 수 있는 시간이 한 시간 줄겠네요.’로 명확히 한다. 핵심 문장과 단어장 예문에도 같은 뜻을 쓴다. |
+| [11권 9과 · 반대 의견 인정](Markdown/vol11/vol11_09_acknowledge_valid_points_in_opposition.md#기본-대화) | `You’d lose an hour of daylight in the fall.`이 ‘해 지는 시간이 한 시간 빨라진다’로 번역됐다. 방과 후 연습할 때 해가 떠 있는 시간이 한 시간 줄어드는 장면이다. | `You’d have an hour less of daylight for practice in the fall.`과 ‘가을에는 해가 떠 있을 때 연습할 수 있는 시간이 한 시간 줄겠네요.’로 명확히 한다. 핵심 문장과 단어장 예문에도 같은 뜻을 쓴다. |
 | [12권 5과 · 민감한 인터뷰](Markdown/vol12/vol12_05_ask_permission_for_a_sensitive_question.md#기본-대화) | 사건 이야기를 시작한 뒤 `Nothing you say has to be on the record.`라고 말한다. 공개 여부를 언제 합의하는지가 모호하다. | 민감한 질문 전에 `Before we go on, let’s agree on what I can quote. If you’d rather skip this question, that’s fine.`이라고 말한다. 역할 연습도 말하기 전에 공개 범위를 합의하는 구조로 맞춘다. [AP 취재 기준](https://www.ap.org/about/news-values-and-principles/telling-the-story/) |
 
 ## 자연스러움과 격식을 보완할 장면
@@ -121,14 +121,14 @@
 | 결제 장애 대응 | `Please send us an update every thirty minutes.` | 직접적인 말이 적절한 상황이다. 급한 이유와 다음 업데이트 시각을 함께 알려 준다. |
 | 공개 발표·질의응답 | `We’ll follow up in writing.` | 청중이 이후에 어떤 방식으로 답을 받을지 알려 준다. |
 
-10권 11과는 친구와 낯선 사람에게 같은 부탁을 다르게 표현하는 구성이 적절하다. 9권 6과의 `Can you do better on the price?`는 이미 견적을 놓고 협상하는 장면에서 자연스럽다. 이메일이나 처음 하는 협상에는 `Is there any flexibility on the price?`도 예시로 줄 수 있다. `That’s on us` 역시 9권 14과처럼 협력업체 간 통화에서 책임을 인정하는 구어체다. 짧은 구어체에 격식 등급을 고정하기보다 관계, 요청 부담, 긴급성, 대면·통화·이메일 여부를 함께 적는다. [10권 11과](Markdown/vol10/vol10_11_match_request_strength_to_relationship.md), [9권 6과](Markdown/vol9/vol9_06_make_a_conditional_concession.md), [Cambridge Formal and informal language](https://dictionary.cambridge.org/grammar/british-grammar/formal-language)
+10권 11과는 친구·동료·낯선 사람에게 같은 부탁을 다르게 표현하는 구성이 적절하다. 9권 6과의 `Can you do better on the price?`는 이미 견적을 놓고 협상하는 장면에서 자연스럽다. 이메일이나 처음 하는 협상에는 `Is there any flexibility on the price?`도 예시로 줄 수 있다. `That’s on us` 역시 9권 14과처럼 협력업체 간 통화에서 책임을 인정하는 구어체다. 짧은 구어체에 격식 등급을 고정하기보다 관계, 요청 부담, 긴급성, 대면·통화·이메일 여부를 함께 적는다. [10권 11과](Markdown/vol10/vol10_11_match_request_strength_to_relationship.md), [9권 6과](Markdown/vol9/vol9_06_make_a_conditional_concession.md), [Cambridge Formal and informal language](https://dictionary.cambridge.org/grammar/british-grammar/formal-language)
 
 ## 적용 순서
 
-1. 먼저 고칠 6과에서 대사, 번역, 핵심 표현, 예시 답변을 함께 맞춘다.
+1. 먼저 고칠 6개 과에서 대사, 번역, 핵심 표현, 예시 답변을 함께 맞춘다.
 2. 5권 17·18·20과와 8권 3과의 후속 질문을 보완한다. 6권과 10권에서는 `I mean`, `well`, `kind of`의 문맥별 쓰임을 조금씩 들려준다.
 3. 중요한 요청에는 학습자가 바로 쓸 기본 문장과 관계가 달라졌을 때 쓸 문장을 함께 둔다. 드문 업계 표현은 발화 빈도보다 그 상황의 전달력을 기준으로 판단한다.
-4. 사람 검수에서는 미국 영어 강사가 전체 대사와 음성을 읽고, 한국어 번역 검수자가 말투·화자·상황을 확인한다. 우선 수정 6과와 편한 구어체를 가르치는 10권을 먼저 검수할 수 있다.
+4. 사람 검수에서는 미국 영어 강사가 전체 대사와 음성을 읽고, 한국어 번역 검수자가 말투·화자·상황을 확인한다. 우선 수정 6개 과와 편한 구어체를 가르치는 10권을 먼저 검수할 수 있다.
 
 ## 집계 기준과 표본
 

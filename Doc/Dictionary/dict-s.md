@@ -1260,7 +1260,7 @@
 1. 전문의, 전문가
 
 ### staggering | ˈstæɡɚɪŋ
-- 어원: stagger(비틀거리다)+-ing, '엄청난'의 뜻
+- 어원: stagger(비틀거리다)+-ing, '시차를 두다'의 뜻
 1. 시차를 두기, 엇갈리게 하기
 
 ### stockouts | ˈstɑkaʊts
@@ -1399,7 +1399,7 @@
 1. 어딘가에, 어느 정도
 
 ### stalls | stɔlz
-- 어원: stall(좌판)의 복수형, 고대 영어 steall에서
+- 어원: stall(멈추다)+-s 3인칭 단수, 고대 영어 steall에서
 1. (진행이) 멈추다, 지체되다
 
 ### sites | saɪts

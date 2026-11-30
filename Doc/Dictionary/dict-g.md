@@ -44,7 +44,7 @@
 - 어원: 고대 프랑스어 garnement, garnir(갖추다)에서
 1. 의복, 옷
 
-### government | ˈɡʌvəɹnmənt
+### government | ˈɡʌvɚnmənt
 - 어원: govern(통치하다)+-ment(명사형)의 결합
 1. 정부
 
@@ -324,7 +324,7 @@
 2. 가스
 
 ### geh-duh | ˈɡɛɾə
-- 어원: 'get to'의 구어 발음 표기, 어원 아님
+- 어원: 'get a'의 구어 발음 표기, 어원 아님
 1. 'get a'의 연결 발음 (게러)
 
 ### grows | ɡɹoʊz

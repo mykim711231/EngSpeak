@@ -69,8 +69,8 @@ A는 항공사 체크인 직원이고 B는 여행 가방 한 개를 부칩니다
 
 - 발음 (미국식 IPA) · /tʃek/
 - 뜻 · 공항에서 짐을 항공사에 부치다
-- 예문 · Let me check your itinerary.
-- 번역 · 여정을 확인해 볼게요.
+- 예문 · Are you checking any bags today?
+- 번역 · 오늘 부치실 짐이 있나요?
 
 ### suitcase
 

@@ -50,7 +50,7 @@ A는 Harbor Market의 매장 운영 관리자 Karen이고, B는 Pinecrest의 담
 - My staff had to call customers one by one.
   - 직원들이 고객에게 하나하나 전화해야 했습니다.
 - How many orders were affected?
-  - 주문은 몇 건이나 영향을 받았는가요?
+  - 주문은 몇 건이나 영향을 받았나요?
 - Two customers canceled.
   - 고객 두 명이 취소했습니다.
 - We can turn on SMS backup alerts right away for a one-time fee of twenty-four hundred dollars.
