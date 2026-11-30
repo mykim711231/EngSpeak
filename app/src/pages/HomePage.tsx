@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import Icon from '../components/Icon';
 import InviteQrModal from '../components/InviteQrModal';
+import VoiceSetupBanner from '../components/VoiceSetupBanner';
 import { isInAppBrowser, isIOS, isStandalone } from '../lib/inapp';
 import { LEVEL_NAMES, loadMeta } from '../lib/contentLoader';
 import { streak, today, useProgressStore } from '../stores/useProgressStore';
@@ -53,7 +54,7 @@ export default function HomePage() {
 
   return (
     <main className="space-y-4 p-4 pb-28">
-      {inApp.kind && (
+      <VoiceSetupBanner locale="en-US" languageLabel="영어" settingsTo="/settings" />      {inApp.kind && (
         <div role="alert" className="space-y-2 rounded-2xl border border-amber-300 bg-amber-50 p-3 text-sm">
           <p className="inline-flex items-center gap-1.5 font-bold"><Icon name="help" size={16} /> {inApp.label} 안의 브라우저로 열렸어요</p>
           <p className="text-slate-700">음성 재생과 설치가 제한될 수 있어요. 주소를 복사해 Chrome 또는 Safari에서 열어 주세요.</p>
