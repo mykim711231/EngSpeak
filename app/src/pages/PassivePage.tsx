@@ -98,9 +98,16 @@ export default function PassivePage() {
         const line = lines[index];
         checkpoint.current = { id, selection: target, index };
         if (signal.aborted) return;
+        const koFirst = readKorean && useSettingsStore.getState().koOrder === 'before';
+        if (koFirst) {
+          await speakKorean(line.ko);
+          if (signal.aborted) return;
+          await playbackDelay(250, signal);
+          if (signal.aborted) return;
+        }
         await speakAsync(line.en, rate, voiceUri);
         if (signal.aborted) return;
-        if (readKorean) {
+        if (readKorean && !koFirst) {
           await playbackDelay(250, signal);
           if (signal.aborted) return;
           await speakKorean(line.ko);

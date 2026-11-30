@@ -152,9 +152,17 @@ export default function LessonPage() {
             setPlaying({ ...current, sequence: { ...sequence, recalling: false } });
           }
           const started = Date.now();
+          const koFirst = !!readKorean && !!line.translation && settings.koOrder === 'before';
+          if (koFirst) {
+            const played = await speakKorean(line.translation);
+            if (signal.aborted) return;
+            setKoreanUnavailable(!played);
+            await playbackDelay(250, signal);
+            if (signal.aborted) return;
+          }
           await speakAsync(line.text, settings.rate, settings.voiceUri);
           if (signal.aborted) return;
-          if (readKorean && line.translation) {
+          if (readKorean && line.translation && !koFirst) {
             await playbackDelay(250, signal);
             if (signal.aborted) return;
             const played = await speakKorean(line.translation);

@@ -21,6 +21,42 @@ const shuffle = <T,>(a: T[]) => {
   return b;
 };
 
+/** 선택한 대화의 모든 문장을 순서대로 재생한다. 순서 설정(원문→한국어/한국어→원문)을 따른다. */
+function usePlayAll(turns: ListeningItem[]) {
+  const [playing, setPlaying] = useState(-1);
+  const token = useRef(0);
+  const stop = useCallback(() => { token.current++; stopSpeak(); setPlaying(-1); }, []);
+  const play = useCallback(async () => {
+    if (!turns.length) return;
+    const my = ++token.current;
+    const { koOrder, readKoreanInPractice } = useSettingsStore.getState();
+    for (let i = 0; i < turns.length; i++) {
+      if (token.current !== my) return;
+      setPlaying(i);
+      const t = turns[i];
+      const doKo = readKoreanInPractice && !!t.ko;
+      if (doKo && koOrder === 'before') {
+        await speakKorean(t.ko);
+        if (token.current !== my) return;
+        await new Promise((r) => setTimeout(r, 300));
+        if (token.current !== my) return;
+      }
+      await speakAsync(t.en);
+      if (token.current !== my) return;
+      if (doKo && koOrder === 'after') {
+        await new Promise((r) => setTimeout(r, 300));
+        if (token.current !== my) return;
+        await speakKorean(t.ko);
+        if (token.current !== my) return;
+      }
+      await new Promise((r) => setTimeout(r, 400));
+    }
+    if (token.current === my) setPlaying(-1);
+  }, [turns]);
+  useEffect(() => () => { token.current++; stopSpeak(); }, []);
+  return { playing, play, stop };
+}
+
 export default function MasteryPage() {
   const [params, setParams] = useSearchParams();
   const [meta, setMeta] = useState<Awaited<ReturnType<typeof loadMeta>>>([]);
@@ -55,6 +91,9 @@ export default function MasteryPage() {
 
   const turns = useMemo(() => lesson ? targetLines(lesson, target) : [], [lesson, target]);
   const targetLabel = LISTENING_TARGETS.find(([value]) => value === target)?.[1];
+  const all = usePlayAll(turns);
+  const showChunks = useSettingsStore((s) => s.showChunks);
+  const toggle = useSettingsStore((s) => s.toggle);
 
   const changeTarget = (next: ListeningTarget) => {
     if (next === target) return;
@@ -101,10 +140,27 @@ export default function MasteryPage() {
 
       <ol className="grid grid-cols-3 gap-1" aria-label="진행 단계">
         {STAGES.map((s, i) => (
-          <li key={s}><button type="button" onClick={() => { if (stage !== i) { stopSpeak(); setStage(i as Stage); } }} aria-current={stage === i ? 'step' : undefined}
+          <li key={s}><button type="button" onClick={() => { if (stage !== i) { all.stop(); stopSpeak(); setStage(i as Stage); } }} aria-current={stage === i ? 'step' : undefined}
             className={`w-full rounded-lg border py-2 text-xs font-semibold ${stage === i ? 'border-brand bg-brand text-white' : i < stage ? 'border-brand-200 bg-brand-50 text-brand' : 'border-slate-200 bg-white text-slate-500'}`}>{i + 1}. {s}</button></li>
         ))}
       </ol>
+
+      {stage === 2 && (
+        <div className="flex flex-wrap items-center gap-3">
+          <button type="button" disabled={!turns.length} onClick={() => { if (all.playing >= 0) all.stop(); else void all.play(); }}
+            className="inline-flex items-center gap-1.5 rounded-full bg-brand px-4 py-2 text-sm font-semibold text-white disabled:opacity-40">
+            <Icon name={all.playing >= 0 ? 'stop' : 'play'} size={16} /> {all.playing >= 0 ? '전체 듣기 멈추기' : `${targetLabel} 전체 듣기`}
+          </button>
+          <div className="flex items-center gap-2 text-sm">
+            <span>의미단위 표시</span>
+            <button type="button" role="switch" aria-checked={showChunks} onClick={() => toggle('showChunks')}
+              className={`relative h-6 w-11 shrink-0 rounded-full transition-colors ${showChunks ? 'bg-brand' : 'bg-slate-300'}`}>
+              <span className={`absolute top-0.5 h-5 w-5 rounded-full bg-white transition-all ${showChunks ? 'right-0.5' : 'left-0.5'}`} />
+            </button>
+          </div>
+          {all.playing >= 0 && <span role="status" className="text-xs text-slate-500">재생 중 {all.playing + 1}/{turns.length}문장</span>}
+        </div>
+      )}
 
       {stage === 0 && <Quiz key={`${lesson.id}:${target}:quiz`} turns={turns}
         onWrong={(t) => review.add({ lessonId: lesson.id, en: t.en, ko: t.ko })} onDone={(r) => setQuiz(r)} />}
@@ -198,7 +254,6 @@ function Recall({ turns, onWrong, onDone }: { turns: ListeningItem[]; onWrong: (
     const run = new AbortController();
     playback.current = run;
     await speakAsync(t.en);
-    if (!run.signal.aborted && useSettingsStore.getState().readKoreanInPractice) await speakKorean(t.ko);
     if (playback.current === run) playback.current = null;
   };
   const grade = (ok: boolean) => {
