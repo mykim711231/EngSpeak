@@ -9,7 +9,7 @@ import { LEVEL_NAMES } from '../lib/contentLoader';
 import { isBasicMode } from '../lib/compatibility';
 import { openInChromeUrl } from '../lib/inapp';
 import { isIOS } from '../lib/inapp';
-import { cleanVoices, recommendVoices, voiceLabel, watchVoices } from '../lib/voiceList';
+import { cleanVoices, findVoice, recommendVoices, voiceLabel, watchVoices } from '../lib/voiceList';
 import VoiceSetupCard from '../components/VoiceSetupCard';
 import Icon from '../components/Icon';
 import { Card, Row, SectionHeader, Segmented, Toggle } from '../components/ui';
@@ -31,8 +31,12 @@ export default function SettingsPage() {
   const allVoices = cleanVoices(deviceVoiceList, 'en-US');
   const koreanVoices = recommendVoices(deviceVoiceList, 'ko-KR');
   const allKoreanVoices = cleanVoices(deviceVoiceList, 'ko-KR');
-  const savedEnMissing = !!s.voiceUri && !voices.some((v) => v.voiceURI === s.voiceUri);
-  const savedKoMissing = !!s.koreanVoiceUri && !koreanVoices.some((v) => v.voiceURI === s.koreanVoiceUri);
+  const savedEnVoice = findVoice(allVoices, s.voiceUri);
+  const savedKoVoice = findVoice(allKoreanVoices, s.koreanVoiceUri);
+  const savedEnMissing = !!s.voiceUri && !savedEnVoice;
+  const savedKoMissing = !!s.koreanVoiceUri && !savedKoVoice;
+  const savedEnExtra = !!savedEnVoice && !voices.some((v) => v.voiceURI === savedEnVoice.voiceURI);
+  const savedKoExtra = !!savedKoVoice && !koreanVoices.some((v) => v.voiceURI === savedKoVoice.voiceURI);
   const refreshVoices = () => setDeviceVoiceList(window.speechSynthesis.getVoices());
   const externalUrl = openInChromeUrl(window.location.href);
   const [previewNotice, setPreviewNotice] = useState('');
@@ -50,6 +54,28 @@ export default function SettingsPage() {
       stopSpeak();
     };
   }, []);
+
+  useEffect(() => {
+    if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
+    const refresh = () => setDeviceVoiceList(window.speechSynthesis.getVoices());
+    const onVisible = () => {
+      if (document.visibilityState === 'visible') refresh();
+    };
+    document.addEventListener('visibilitychange', onVisible);
+    window.addEventListener('focus', refresh);
+    return () => {
+      document.removeEventListener('visibilitychange', onVisible);
+      window.removeEventListener('focus', refresh);
+    };
+  }, []);
+
+  useEffect(() => {
+    if (!deviceVoiceList.length) return;
+    const en = findVoice(cleanVoices(deviceVoiceList, 'en-US'), s.voiceUri);
+    if (en && s.voiceUri && en.voiceURI !== s.voiceUri) s.setVoiceUri(en.voiceURI);
+    const ko = findVoice(cleanVoices(deviceVoiceList, 'ko-KR'), s.koreanVoiceUri);
+    if (ko && s.koreanVoiceUri && ko.voiceURI !== s.koreanVoiceUri) s.setKoreanVoiceUri(ko.voiceURI);
+  }, [deviceVoiceList, s.voiceUri, s.koreanVoiceUri]);
 
   useEffect(() => {
     if (!navigator.storage?.estimate) return;
@@ -192,7 +218,8 @@ export default function SettingsPage() {
               onChange={(event) => { clearPreview(); s.setVoiceUri(event.target.value || null); }}
               className="w-full max-w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm disabled:opacity-40 sm:max-w-64">
               <option value="">자동 (추천 음성)</option>
-              {savedEnMissing && <option value={s.voiceUri ?? ''}>선택한 음성(현재 감지 안 됨)</option>}
+              {savedEnMissing && <option value={s.voiceUri ?? ''}>선택한 음성(기기에서 감지 안 됨)</option>}
+              {savedEnExtra && savedEnVoice && <option value={savedEnVoice.voiceURI}>{voiceLabel(savedEnVoice)} · 현재 선택</option>}
               <optgroup label="추천 음성">
                 {voices.map((voice) => <option key={`rec-${voice.voiceURI}`} value={voice.voiceURI}>{voiceLabel(voice)}</option>)}
               </optgroup>
@@ -230,7 +257,8 @@ export default function SettingsPage() {
               onChange={(event) => { clearPreview(); s.setKoreanVoiceUri(event.target.value || null); }}
               className="w-full max-w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm sm:max-w-64">
               <option value="">자동 (추천 음성)</option>
-              {savedKoMissing && <option value={s.koreanVoiceUri ?? ''}>선택한 음성(현재 감지 안 됨)</option>}
+              {savedKoMissing && <option value={s.koreanVoiceUri ?? ''}>선택한 음성(기기에서 감지 안 됨)</option>}
+              {savedKoExtra && savedKoVoice && <option value={savedKoVoice.voiceURI}>{voiceLabel(savedKoVoice)} · 현재 선택</option>}
               <optgroup label="추천 음성">
                 {koreanVoices.map((voice) => <option key={`rec-${voice.voiceURI}`} value={voice.voiceURI}>{voiceLabel(voice)}</option>)}
               </optgroup>
