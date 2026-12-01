@@ -28,6 +28,21 @@ A와 B는 아침에 건물 앞에서 만난 이웃입니다. 평소보다 따뜻
 - **B** Thanks. You too!
   - 고마워요. 그쪽도요!
 
+### 2. 버스 정류장에서 만난 이웃
+
+- **A** It's really hot today, isn't it?
+  - 오늘 정말 덥죠?
+- **B** Yeah, I didn't expect this.
+  - 네, 이럴 줄 몰랐어요.
+- **A** Did you check the forecast?
+  - 일기 예보 확인했어요?
+- **B** It says it'll be cooler tomorrow.
+  - 내일은 더 시원하대요.
+- **A** Good. / I'm going to the beach this weekend.
+  - 다행이네요. 이번 주말에 해변에 갈 거예요.
+- **B** Nice. / Have fun!
+  - 좋겠네요. 재미있게 보내요!
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A와 B는 야외 테이블에서 잠깐 이야기하려 했습니다. 비가 오
   - 좋겠네요. 정말 고마워요.
 
 날씨 이야기로 말을 열고 싶으면 `Nice day, isn't it?`처럼 짧게 시작할 수 있습니다. 상대가 대화를 이어 갈 분위기라면 `Do you have plans for today?`처럼 가벼운 질문을 하나 덧붙입니다.
+
+### 2. 눈이 많이 와서 일찍 떠날 때
+
+- **A** Look at all that snow.
+  - 저 눈 좀 봐요.
+- **B** Yeah, the roads are getting bad.
+  - 네, 도로 사정이 나빠지고 있어요.
+- **A** Should we leave early?
+  - 일찍 출발할까요?
+- **B** I think so. / Before it gets worse.
+  - 그런 것 같아요. 더 나빠지기 전에요.
+- **A** Let me call a taxi.
+  - 제가 택시를 부를게요.
+- **B** Please do. / I'll wait inside.
+  - 그래 주세요. 저는 안에서 기다릴게요.
 
 ## 복습
 

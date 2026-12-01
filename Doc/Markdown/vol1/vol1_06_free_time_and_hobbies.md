@@ -28,6 +28,21 @@ A와 B는 수업을 마친 뒤 주말에 즐겨 하는 일을 이야기합니다
 - **B** Sounds fun. I'll give one a try.
   - 재미있겠네요. 하나 들어볼게요.
 
+### 2. 동네 요가 수업에서 만난 사람
+
+- **A** Do you come to this yoga class often?
+  - 이 요가 수업에 자주 오세요?
+- **B** Twice a week. / It helps me relax.
+  - 일주일에 두 번 와요. 긴장을 푸는 데 도움이 돼요.
+- **A** Me too. / What else do you like to do?
+  - 저도요. 그 밖에 뭘 하는 걸 좋아하세요?
+- **B** I paint on weekends.
+  - 주말에는 그림을 그려요.
+- **A** That's cool. / Do you take classes?
+  - 멋지네요. 수업을 들어요?
+- **B** No, I just watch videos online.
+  - 아니요, 그냥 온라인으로 영상을 봐요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A와 B는 이번 토요일에 함께 하이킹할 계획입니다. 비가 올 �
   - 좋아요. 토요일에 봐요.
 
 상대가 활동을 추천하면 `I'll give it a try.`로 가볍게 한번 해 보겠다는 뜻을 전할 수 있습니다. 같이 하고 싶은 활동을 제안하려면 `We could …` 뒤에 행동을 넣습니다.
+
+### 2. 더위로 하이킹을 취소할 때
+
+- **A** It's going to be really hot on Saturday.
+  - 토요일에 정말 더울 거래요.
+- **B** Yeah, maybe we should skip hiking.
+  - 그래요, 하이킹은 건너뛰는 게 좋겠어요.
+- **A** We could see a movie instead.
+  - 대신 영화를 봐도 좋겠어요.
+- **B** Sounds good. / What time works for you?
+  - 좋아요. 몇 시가 괜찮으세요?
+- **A** How about two o'clock?
+  - 두 시 어때요?
+- **B** Perfect. / See you then.
+  - 좋아요. 그때 봐요.
 
 ## 복습
 

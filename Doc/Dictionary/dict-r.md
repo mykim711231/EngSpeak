@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — R
 
-단어 수: 270
+단어 수: 272
 
 ### rabies | ˈɹeɪ.biz
 - 어원: 라틴어 rabies(미침) ← rabere(미치다)
@@ -673,6 +673,9 @@
 - 어원: research(프랑스어 recercher)+-er
 1. 연구를 하는 사람
 
+### resend | ˌɹiˈsɛnd
+1. [동사] 다시 보내다
+
 ### reservation | ˌɹɛz.ɚˈveɪ.ʃən
 - 어원: 라틴어 reservare(남겨두다)에서 파생
 1. 미리 잡아 둔 예약
@@ -957,6 +960,9 @@
 ### Riverton | ˈɹɪvɚtən
 - 어원: river(강)+ton(고대영어 tun 마을) 결합 지명
 1. 리버턴 (지명)
+
+### road | ɹoʊd
+1. [명사] 도로, 길
 
 ### roadmap | ˈɹoʊd.mæp
 - 어원: road(길)+map(라틴어 mappa 지도)

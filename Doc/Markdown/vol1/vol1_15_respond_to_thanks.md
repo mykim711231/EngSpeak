@@ -28,6 +28,21 @@ A가 이사를 마치며 상자를 함께 옮겨 준 이웃 B에게 감사 인�
 - **B** That sounds great. Take care!
   - 좋아요. 잘 지내요!
 
+### 2. 회의 자료를 고쳐 준 동료에게
+
+- **A** Thanks for fixing the slides before the meeting.
+  - 회의 전에 슬라이드를 고쳐 줘서 고마워요.
+- **B** You're welcome. It didn't take long.
+  - 별말씀을요. 오래 걸리지 않았어요.
+- **A** You saved me. I really appreciate it.
+  - 큰 도움이 됐어요. 정말 감사해요.
+- **B** Anytime. Let me know if you need more help.
+  - 언제든지요. 더 도움이 필요하면 알려 주세요.
+- **A** Actually, could you check one more slide?
+  - 사실, 슬라이드 하나만 더 봐 줄 수 있어요?
+- **B** Sure. Send it over and I'll take a look.
+  - 네. 보내 주세요. 한번 볼게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 카페에 두고 간 가방을 찾고 있습니다. 직원 B가 확인하�
   - 별말씀을요. 잘 가요!
 
 친구나 이웃이 작은 도움에 고마워할 때는 `No problem.`이나 `Anytime.`도 자연스럽습니다. 처음 만난 사람이나 손님에게는 `You're welcome.`이 무난합니다.
+
+### 2. 택배를 받아 준 이웃에게 감사할 때
+
+- **A** Thanks for bringing in my package while I was away.
+  - 제가 없는 동안 택배를 받아 줘서 고마워요.
+- **B** My pleasure. It was sitting by the door.
+  - 천만에요. 문 옆에 놓여 있었어요.
+- **A** I'm grateful. Can I do something for you?
+  - 정말 감사해요. 뭐 좀 해 드릴까요?
+- **B** Don't worry about it. It was nothing.
+  - 신경 쓰지 마세요. 별일 아니었어요.
+- **A** At least let me buy you coffee.
+  - 그럼 적어도 커피는 제가 살게요.
+- **B** Okay, I won't say no to that.
+  - 좋아요. 그건 사양하지 않을게요.
 
 ## 복습
 

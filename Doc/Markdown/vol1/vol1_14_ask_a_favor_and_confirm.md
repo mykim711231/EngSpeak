@@ -28,6 +28,21 @@ A의 휴대전화 배터리가 거의 다 닳았습니다. 수업 전에 B에게
 - **B** Sounds good. Here you go.
   - 좋아요. 여기요.
 
+### 2. 이웃에게 베이킹 재료를 빌릴 때
+
+- **A** Could I borrow a cup of sugar? I'm baking a cake.
+  - 설탕 한 컵 빌려도 될까요? 케이크를 굽고 있어요.
+- **B** Of course. Do you need anything else?
+  - 그럼요. 더 필요한 거 있어요?
+- **A** Actually, could you spare two eggs?
+  - 사실, 달걀 두 개도 나눠 주실 수 있나요?
+- **B** Sure. I'll bring them over now.
+  - 네. 지금 가져다드릴게요.
+- **A** Thanks so much. I'll return them tomorrow.
+  - 정말 고마워요. 내일 돌려드릴게요.
+- **B** No rush. Good luck with the cake!
+  - 천천히 하세요. 케이크 잘 만들어요!
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 수업 과제의 첫 문단을 검토해 달라고 합니다. B는 정오�
   - 기꺼이 도와드릴게요.
 
 부탁을 받은 사람이 다른 조건을 제안하면 날짜나 범위를 되짚어 답하는 것이 좋습니다. `Just the first paragraph.`처럼 필요한 부분을 작게 정해 줄 수도 있습니다.
+
+### 2. 대신 근무를 부탁하고 시간을 맞출 때
+
+- **A** Could you cover my shift on Thursday evening?
+  - 목요일 저녁 근무를 대신해 줄 수 있어요?
+- **B** I can, but I have a class that ends at six.
+  - 그래요, 그런데 여섯 시에 끝나는 수업이 있어요.
+- **A** That's fine. The shift starts at seven.
+  - 괜찮아요. 근무는 일곱 시에 시작해요.
+- **B** Okay. Could you send me the details?
+  - 알겠어요. 자세한 내용을 보내 줄 수 있어요?
+- **A** Sure. I'll email you everything tonight.
+  - 네. 오늘 밤에 다 이메일로 보낼게요.
+- **B** Perfect. Thanks for thinking of me.
+  - 좋아요. 저를 생각해 줘서 고마워요.
 
 ## 복습
 

@@ -28,6 +28,21 @@ A와 B는 동네 모임에서 처음 만났습니다. A는 현재 어디에 사�
 - **B** Small world!
   - 세상 참 좁네요!
 
+### 2. 회사 동료와 점심시간
+
+- **A** Are you from around here?
+  - 이 근처 출신이세요?
+- **B** No, I'm from Daegu.
+  - 아니요, 대구 출신이에요.
+- **A** Oh, nice. / Do you live in Seoul now?
+  - 아, 그렇군요. 지금은 서울에 사세요?
+- **B** Yes, I moved here two years ago.
+  - 네, 이 년 전에 이사 왔어요.
+- **A** Do you like the neighborhood?
+  - 동네는 마음에 드세요?
+- **B** I do. / It's quiet and close to the park.
+  - 네. 조용하고 공원에서 가까워요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 B가 제주에서 자랐다는 말과 지금 제주에 산다는 말을 혼
   - 꽤 편해요. 지하철이 가까워요.
 
 처음 만난 사람이 사는 곳을 물으면 도시나 동네 정도만 말해도 충분합니다. 출신지와 현재 거주지가 다르면 `but`으로 둘을 연결할 수 있습니다.
+
+### 2. 관광객으로 오해받은 사람
+
+- **A** Are you just visiting Seoul?
+  - 서울에 잠깐 방문하신 거예요?
+- **B** No, I live here now.
+  - 아니요, 지금은 여기 살아요.
+- **A** Oh, I thought you were a tourist.
+  - 아, 관광객인 줄 알았어요.
+- **B** People ask me that a lot.
+  - 사람들이 그런 말을 자주 해요.
+- **A** Where are you from originally?
+  - 원래 어디 출신이세요?
+- **B** I'm from Chicago. / I moved here last spring.
+  - 시카고 출신이에요. 지난봄에 이사 왔어요.
 
 ## 복습
 

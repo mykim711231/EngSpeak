@@ -28,6 +28,21 @@ A와 B는 동네 모임에서 처음 이야기했습니다. A는 먼저 자리�
 - **B** See you!
   - 또 봐요!
 
+### 2. 수업 마지막 날 선생님과 인사할 때
+
+- **A** Thanks for a great class today.
+  - 오늘 좋은 수업 감사했어요.
+- **B** You did well. Are you taking the next course?
+  - 잘했어요. 다음 과정도 들을 거예요?
+- **A** Yes, I signed up already.
+  - 네, 이미 신청했어요.
+- **B** Great. It was nice having you in class.
+  - 좋아요. 수업에서 만나서 좋았어요.
+- **A** Thank you. I'll see you next term.
+  - 감사합니다. 다음 학기에 봬요.
+- **B** Enjoy your break!
+  - 방학 잘 보내세요!
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -201,6 +216,21 @@ A와 B는 동네 모임에서 처음 이야기했습니다. A는 먼저 자리�
   - 잘 지내요!
 
 먼저 가야 한다는 말 뒤에 `It was nice meeting you.`를 덧붙이면 대화를 부드럽게 끝낼 수 있습니다. 다시 대화하고 싶다면 다음 연락을 한마디로 확인하세요.
+
+### 2. 네트워킹 행사에서 일찍 나가야 할 때
+
+- **A** I have to head out. It was great meeting you.
+  - 이제 가 봐야 해요. 만나서 정말 반가웠어요.
+- **B** You too. Let's connect on LinkedIn.
+  - 저도요. 링크드인에서 연락해요.
+- **A** Will do. I'll send you a request.
+  - 그럴게요. 요청을 보낼게요.
+- **B** Perfect. I'd love to hear more about your work.
+  - 좋아요. 하시는 일에 대해 더 듣고 싶어요.
+- **A** Same here. Talk soon.
+  - 저도요. 곧 얘기해요.
+- **B** Hope to see you again.
+  - 또 만나면 좋겠어요.
 
 ## 복습
 

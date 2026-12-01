@@ -80,6 +80,32 @@ function dialogue(lines) {
   return { turns, context: context.join(' '), usage: usage.join(' ') };
 }
 
+function dialogueSection(lines, kind) {
+  const blocks = [];
+  const preamble = [];
+  let current = null;
+  for (const line of lines) {
+    const h = line.match(/^###\s+(.+?)\s*$/);
+    if (h) {
+      current = { title: h[1].trim(), lines: [] };
+      blocks.push(current);
+    } else if (current) {
+      current.lines.push(line);
+    } else {
+      preamble.push(line);
+    }
+  }
+  if (!blocks.length) return [{ kind, ...dialogue(lines) }];
+  const out = [];
+  const pre = dialogue(preamble);
+  if (pre.turns.length) out.push({ kind, title: kind === 'basic' ? '기본 대화' : '응용 대화', ...pre });
+  for (const block of blocks) {
+    const parsed = dialogue(block.lines);
+    if (parsed.turns.length) out.push({ kind, title: block.title, ...parsed });
+  }
+  return out;
+}
+
 function goals(lines) {
   const out = {};
   for (const line of lines) {
@@ -204,8 +230,8 @@ function parseLesson(vol, file) {
   if (!id) throw new Error(`missing 과 ID: ${file}`);
   const expected = `vol${vol}-${String(parsed.no).padStart(2, '0')}`;
   if (id !== expected) throw new Error(`ID mismatch: ${id} != ${expected} (${file})`);
-  const basic = dialogue(requireSection(parsed.out, '기본 대화'));
-  const applied = dialogue(requireSection(parsed.out, '응용 대화'));
+  const basic = dialogueSection(requireSection(parsed.out, '기본 대화'), 'basic');
+  const applied = dialogueSection(requireSection(parsed.out, '응용 대화'), 'applied');
   const c = core(requireSection(parsed.out, '핵심 문장'));
   const pronunciationLines = requireSection(parsed.out, '발음 포인트');
   const explicitPronunciation = pronunciationLines.filter((line) => /^- 연습 음성 · /.test(line)).map((line) => value(line)).join(' ');
@@ -217,10 +243,7 @@ function parseLesson(vol, file) {
     titleKo: parsed.titleKo,
     titleEn: parsed.titleEn,
     goals: g,
-    dialogs: [
-      { kind: 'basic', ...basic },
-      { kind: 'applied', ...applied },
-    ],
+    dialogs: [...basic, ...applied],
     core: c,
     structure: structure(requireSection(parsed.out, '문장 구조와 바꿔 말하기')),
     vocab: vocab(requireSection(parsed.out, '주요 단어와 표현')),

@@ -28,6 +28,21 @@ A는 수업 시간 때문에 담당자 Maya에게 전화했습니다. 전화를 
 - **B** Thanks. I'll give her the message.
   - 감사합니다. 마야에게 메시지를 전할게요.
 
+### 2. 병원 예약을 확인하고 시간을 바꿀 때
+
+- **A** Hi, this is Daniel Cho. I'm calling to confirm my appointment.
+  - 안녕하세요, 대니얼 조입니다. 예약 확인하려고 전화했어요.
+- **B** Let me check. Is it for tomorrow at nine?
+  - 확인해 볼게요. 내일 아홉 시 예약인가요?
+- **A** Yes, that's right. Could I change it to eleven?
+  - 네, 맞아요. 열한 시로 바꿀 수 있을까요?
+- **B** Eleven is open. I've changed it for you.
+  - 열한 시는 비어 있어요. 바꿔 드렸습니다.
+- **A** Great. Thanks for your help.
+  - 좋아요. 도와주셔서 고마워요.
+- **B** You're welcome. See you tomorrow.
+  - 별말씀을요. 내일 봬요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A가 메시지를 받아 적다가 마지막 두 자리와 통화 가능 시간�
   - 감사합니다. 안녕히 계세요.
 
 음성사서함에서도 이름, 연락한 이유, 다시 전화할 번호 순으로 남길 수 있습니다. 통화하기 어려운 시간대가 있다면 `after three`처럼 가능한 때를 덧붙입니다.
+
+### 2. 담당자가 회의 중일 때 급한 메시지 남기기
+
+- **A** May I speak to Mr. Lee? It's about the delivery.
+  - 이 씨와 통화할 수 있을까요? 배송 건 때문이에요.
+- **B** He's in a meeting. Can I take a message?
+  - 회의 중이세요. 전할 말씀 있으세요?
+- **A** Yes. Please tell him the truck will be here at two.
+  - 네. 트럭이 두 시에 도착한다고 전해 주세요.
+- **B** Sorry, did you say two or noon?
+  - 죄송한데, 두 시인가요, 정오인가요?
+- **A** Two o'clock. And could he call me back after that?
+  - 두 시요. 그리고 그 뒤에 제게 다시 전화해 주실 수 있을까요?
+- **B** Of course. I'll pass it on.
+  - 그럼요. 전해 드릴게요.
 
 ## 복습
 

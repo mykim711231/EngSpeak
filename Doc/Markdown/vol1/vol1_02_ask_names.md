@@ -28,6 +28,21 @@ A는 첫 수업을 기다리는 Daniel이고 B는 같은 수업에 온 Mina입�
 - **B** See you.
   - 나중에 봐요.
 
+### 2. 동아리에서 처음 만난 사이
+
+- **A** Hey, are you here for the photo club?
+  - 안녕하세요, 사진 동아리 때문에 오셨어요?
+- **B** That's right. / I'm Mina.
+  - 맞아요. 저는 미나예요.
+- **A** Good to meet you, Mina. / Is that M-I-N-A?
+  - 만나서 반가워요, 미나. 철자가 M-I-N-A 맞나요?
+- **B** Exactly. / M-I-N-A.
+  - 네, 맞아요. M-I-N-A예요.
+- **A** Great. / I'll add you to the group chat.
+  - 좋아요. 단체 채팅방에 추가할게요.
+- **B** Thanks. / See you at the first meeting.
+  - 고마워요. 첫 모임에서 봬요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 수업 접수를 돕는 직원이고 B는 이름이 잘못 들린 수강생
   - 철자는 P-A-R-K예요.
 
 처음 만나 편하게 소개할 때는 `I'm Mina.`라고 말합니다. 명단에서 확인해야 할 때는 등록한 이름을 말하고, 필요한 경우 철자를 한 글자씩 알려주세요.
+
+### 2. 명단의 이름이 틀렸을 때
+
+- **A** Excuse me, are you Ms. Park?
+  - 실례합니다, 박 씨 맞으세요?
+- **B** Yes, that's me. / Please call me Mina.
+  - 네, 저예요. 저는 미나라고 불러 주세요.
+- **A** Sure. / How do you spell that?
+  - 네. 철자가 어떻게 되나요?
+- **B** M-I-N-A. / My full name is Mina Park.
+  - M-I-N-A예요. 제 이름은 박미나예요.
+- **A** Thanks. / I had it as Nina on the list.
+  - 감사합니다. 명단에는 니나로 되어 있었어요.
+- **B** No worries. / It happens a lot.
+  - 괜찮아요. 자주 있는 일이에요.
 
 ## 복습
 

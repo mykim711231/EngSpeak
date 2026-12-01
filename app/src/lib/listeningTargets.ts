@@ -33,12 +33,10 @@ export function parseListeningTarget(value: string | null): ListeningTarget {
 
 export function targetLines(lesson: Lesson, target: ListeningTarget): ListeningItem[] {
   const dialogues = lessonDialogues(lesson);
-  const applied = dialogues.applied?.turns ?? [];
+  const flatten = (dialogs: typeof dialogues.basic) => dialogs.flatMap((dialog) => dialog.turns);
+  const applied = flatten(dialogues.applied);
   if (target === 'applied') return applied;
 
-  const basic = [
-    ...(dialogues.basic?.turns ?? []),
-    ...dialogues.extra.map((line) => ({ en: line.text, ko: line.ko, chunks: line.chunks })),
-  ];
+  const basic = flatten(dialogues.basic);
   return target === 'combined' ? [...basic, ...applied] : basic;
 }

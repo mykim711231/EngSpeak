@@ -28,6 +28,21 @@ A와 B는 회사 점심시간에 아침 일과와 퇴근 시간을 비교합니�
 - **B** I usually get home around six.
   - 보통 여섯 시쯤 집에 와요.
 
+### 2. 새로 입사한 동료와 저녁 일과
+
+- **A** What time do you finish work?
+  - 몇 시에 퇴근하세요?
+- **B** Around five. / Then I go to the gym.
+  - 다섯 시쯤요. 그리고 헬스장에 가요.
+- **A** Do you eat dinner before that?
+  - 그전에 저녁을 먹어요?
+- **B** No, I usually eat after.
+  - 아니요, 보통 그다음에 먹어요.
+- **A** What time do you go to bed?
+  - 몇 시에 자러 가세요?
+- **B** Usually around eleven.
+  - 보통 열한 시쯤이요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -201,6 +216,21 @@ B는 주중 하루는 재택근무를 합니다. A가 출근하지 않는 날의
   - 여섯 시쯤 저녁을 만들어요.
 
 `usually`로 평소 일과를 말한 뒤 `but`으로 예외를 덧붙일 수 있습니다. 바뀌지 않는 시간은 `I still start work at nine.`처럼 `still`을 넣어 짚어 줍니다.
+
+### 2. 알람이 울리지 않아 늦은 아침
+
+- **A** You're late today. / Did you oversleep?
+  - 오늘 늦었네요. 늦잠 잤어요?
+- **B** Yeah, my alarm didn't go off.
+  - 네, 알람이 울리지 않았어요.
+- **A** Did you miss the bus?
+  - 버스 놓쳤어요?
+- **B** No, I drove instead.
+  - 아니요, 대신 운전해서 왔어요.
+- **A** Do you still have time for breakfast?
+  - 아침 먹을 시간은 있어요?
+- **B** I'll just grab a coffee.
+  - 그냥 커피 한 잔 사 갈게요.
 
 ## 복습
 

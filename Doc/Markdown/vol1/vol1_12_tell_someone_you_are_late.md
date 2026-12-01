@@ -28,6 +28,21 @@ A는 카페로 가는 중에 늦을 것 같아 먼저 도착한 B에게 전화�
 - **B** Sure. See you soon.
   - 그럼요. 곧 봐요.
 
+### 2. 영화관에서 기다리는 친구에게
+
+- **A** Hey, I'm running a little late. The subway is delayed.
+  - 저 조금 늦고 있어요. 지하철이 지연되고 있어요.
+- **B** That's fine. Will you be here by seven?
+  - 괜찮아요. 일곱 시까지 올 수 있어요?
+- **A** I should be there by seven fifteen.
+  - 일곱 시 십오 분까지는 도착할 거예요.
+- **B** The movie starts at seven twenty. I'll get the tickets now.
+  - 영화가 일곱 시 이십 분에 시작해요. 제가 표를 미리 살게요.
+- **A** Thanks. I'll meet you inside.
+  - 고마워요. 안에서 만나요.
+- **B** Okay. I'll wait near the entrance.
+  - 알겠어요. 입구 근처에서 기다릴게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -201,6 +216,21 @@ A가 탄 열차가 멈춰 언제 도착할지 모릅니다. B는 식당에 먼�
   - 도착하면 봐요.
 
 정확한 도착 시각을 모르겠다면 이를 분명히 말하고, 얼마나 가까워졌을 때 다시 연락할지 알려 주세요.
+
+### 2. 차가 막혀 도착 시각이 불확실할 때
+
+- **A** I'm stuck in traffic. I'll be late for the meeting.
+  - 차가 막혀서 회의에 늦을 것 같아요.
+- **B** How late do you think you'll be?
+  - 얼마나 늦을 것 같아요?
+- **A** Hard to say. Maybe twenty minutes.
+  - 어림잡기 어려워요. 이십 분쯤일 것 같아요.
+- **B** Okay. I'll tell the team you're coming.
+  - 알겠어요. 팀에 오고 있다고 전할게요.
+- **A** Thanks. I'll call you when I park.
+  - 고마워요. 주차하면 전화할게요.
+- **B** Sounds good. Drive safely.
+  - 좋아요. 안전 운전하세요.
 
 ## 복습
 

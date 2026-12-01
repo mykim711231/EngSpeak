@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — S
 
-단어 수: 481
+단어 수: 485
 
 ### safe | seɪf
 - 어원: 라틴어 salvus(온전한)에서
@@ -1063,6 +1063,9 @@
 - 어원: Short Message Service의 약자
 1. 문자 메시지
 
+### snow | snoʊ
+1. [명사] 눈
+
 ### so | soʊ
 - 어원: 고대 영어 swā에서 유래, 게르만어 *swa와 관련
 - 출처: common-words
@@ -1072,6 +1075,9 @@
 ### so far | ˌsoʊ ˈfɑɹ
 - 어원: so(그만큼)+far(멀리): 지금까지
 1. 지금까지
+
+### soccer | ˈsɑ.kɚ
+1. [명사] 축구
 
 ### social | ˈsoʊʃəl
 - 어원: 라틴어 socialis, socius(동료)에서
@@ -1641,6 +1647,9 @@
 - 어원: 그리스 stratēgia, stratos(군대)+agein(이끌다)
 1. 전략, 방책
 
+### strawberry | ˈstɹɔˌbɛɹ.i
+1. [명사] 딸기
+
 ### straws | stɹɔz
 - 어원: 고대 영어 strēaw(짚)의 복수
 1. 빨대
@@ -1812,6 +1821,9 @@
 ### suffer | ˈsʌfɚ
 - 어원: 라틴어 sufferre(참다, 겪다)에서
 1. 나빠지다, 손해를 입다
+
+### sugar | ˈʃʊɡ.ɚ
+1. [명사] 설탕
 
 ### suggest | səɡˈdʒɛst
 - 어원: 라틴어 suggerere(아래에서 가져오다)에서 유래

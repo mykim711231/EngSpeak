@@ -28,6 +28,21 @@ A는 토요일 저녁에 B를 집으로 초대하고, B는 무엇을 가져갈�
 - **B** Thanks. See you Saturday!
   - 고마워요. 토요일에 봐요!
 
+### 2. 주말 점심에 친구를 초대할 때
+
+- **A** Would you like to come over for lunch on Sunday?
+  - 일요일에 저희 집에 점심 먹으러 오실래요?
+- **B** That sounds nice. What should I bring?
+  - 좋네요. 뭘 가져가면 될까요?
+- **A** Maybe some fruit. I'm making pancakes.
+  - 과일 좀 가져오면 좋겠어요. 팬케이크를 만들 거예요.
+- **B** I can bring strawberries.
+  - 딸기를 가져갈 수 있어요.
+- **A** Perfect. Come around ten.
+  - 좋아요. 열 시쯤 와요.
+- **B** Great. I'll be there at ten.
+  - 좋아요. 열 시에 갈게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 초대를 받아들이면서 고기를 먹지 않는다고 알립니다. B�
   - 기대할게요!
 
 손님은 `What can I bring?`으로 먼저 물을 수 있습니다. 주인이 가져올 것이 없다고 하면 `Thanks. See you at six.`처럼 인사와 시간을 확인하며 마무리합니다.
+
+### 2. 손님에게 음식 알레르기가 있을 때
+
+- **A** I'd love to come, but I'm allergic to nuts.
+  - 가고 싶어요. 그런데 견과류 알레르기가 있어요.
+- **B** Thanks for telling me. I'll skip the peanut sauce.
+  - 알려 줘서 고마워요. 땅콩 소스는 빼겠어요.
+- **A** Are you sure? I don't want to change your menu.
+  - 괜찮으세요? 메뉴를 바꾸게 하고 싶지 않아요.
+- **B** It's no problem. I'll make it without nuts.
+  - 괜찮아요. 견과류 없이 만들게요.
+- **A** That's really kind of you.
+  - 정말 친절하시네요.
+- **B** Of course. See you Saturday at six.
+  - 그럼요. 토요일 여섯 시에 봐요.
 
 ## 복습
 

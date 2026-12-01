@@ -1,1 +1,1 @@
-{ "version": 1, "note": "EngSpeak 게이트 제외: 고유명사/파편. 계약·소유격·복합어는 규칙으로 제외.", "exclude": { "dan": "proper noun", "caf": "artifact", "th": "artifact" } }
+{ "version": 1, "note": "EngSpeak 게이트 제외: 고유명사/파편. 계약·소유격·복합어는 규칙으로 제외.", "exclude": { "caf": "artifact", "daegu": "proper noun (city name)", "dan": "proper noun", "linkedin": "proper noun (brand)", "mr": "title (honorific)", "novak": "proper noun (surname)", "th": "artifact" } }

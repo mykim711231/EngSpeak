@@ -28,6 +28,21 @@ A가 같은 모양이라서 B의 공책을 자기 것인 줄 알고 가져갔습
 - **B** No worries. It happens.
   - 괜찮아요. 그럴 수 있죠.
 
+### 2. 답장이 늦어 친구가 오해했을 때
+
+- **A** Sorry I didn't reply to your message last night.
+  - 어젯밤에 문자에 답장을 못 해서 미안해요.
+- **B** It's fine. I thought I did something wrong.
+  - 괜찮아요. 제가 뭔가 잘못했나 싶었어요.
+- **A** Not at all. I fell asleep early.
+  - 아니에요. 일찍 잠들었어요.
+- **B** I see. I'm glad it was nothing.
+  - 그렇군요. 아무 일 아니라 다행이네요.
+- **A** I'll answer faster next time.
+  - 다음에는 더 빨리 답할게요.
+- **B** All good. Really.
+  - 괜찮아요. 정말로요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B의 채팅 메시지를 보고 A는 B가 화났다고 생각했습니다. B는 
   - 그래요. 내일 얘기해요.
 
 사과한 뒤에는 `I thought …`로 내가 왜 그렇게 행동했는지 짧게 설명합니다. 글에서 뜻이 다르게 전해졌다면 `I meant …` 뒤에 실제 뜻을 말합니다.
+
+### 2. 카페에서 음료 주문이 잘못 나왔을 때
+
+- **A** Excuse me, I think this is the wrong drink.
+  - 실례합니다, 이 음료가 잘못 나온 것 같아요.
+- **B** Oh, I'm sorry. I mixed up your order.
+  - 아, 죄송해요. 주문을 헷갈렸어요.
+- **A** No problem. I meant to order it hot.
+  - 괜찮아요. 따뜻한 걸로 주문하려던 거였어요.
+- **B** Let me fix that right away.
+  - 바로 바꿔 드릴게요.
+- **A** Thanks. I appreciate it.
+  - 고마워요. 감사합니다.
+- **B** Here's your hot latte. Sorry again.
+  - 따뜻한 라테 나왔습니다. 다시 한번 죄송해요.
 
 ## 복습
 

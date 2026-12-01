@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — O
 
-단어 수: 168
+단어 수: 169
 
 ### o'clock | əˈklɑk
 - 어원: of the clock의 축약, '시계의'
@@ -671,6 +671,9 @@
 - 출처: vol7-16
 1. [명사 (n.)] 감독, 관리
 2. [명사 (n.)] 부주의로 인한 실수
+
+### oversleep | ˌoʊ.vɚˈslip
+1. [동사] 늦잠을 자다
 
 ### overtime | ˈoʊ.vɚ.taɪm
 - 어원: over(고대 영어 ofer) + time(고대 영어 tīma).

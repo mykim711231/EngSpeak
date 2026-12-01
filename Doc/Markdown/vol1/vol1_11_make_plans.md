@@ -28,6 +28,21 @@ A와 B는 주말에 커피를 마시기로 일정을 잡는 친구입니다.
 - **B** See you then!
   - 그때 봐요!
 
+### 2. 대학 친구와 시험 공부 약속
+
+- **A** Do you want to study together on Friday?
+  - 금요일에 같이 공부할래요?
+- **B** I'd like that. What time works for you?
+  - 좋아요. 몇 시가 편하세요?
+- **A** How about four in the afternoon?
+  - 오후 네 시는 어때요?
+- **B** Four works for me. Where should we meet?
+  - 네 시 괜찮아요. 어디서 만날까요?
+- **A** How about the library on Main Street?
+  - 메인 스트리트에 있는 도서관은 어때요?
+- **B** All right. See you there at four.
+  - 좋아요. 네 시에 거기서 봐요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A가 오후를 제안하지만 B는 이미 일정이 있습니다. 두 사람은
   - 그때 봐요.
 
 상대가 제안한 시간에 만날 수 없다면 가능한 시각을 하나 제안하세요. 마지막에 요일과 시각을 함께 말하면 서로 같은 일정으로 이해했는지 확인할 수 있습니다.
+
+### 2. 주말 일정이 겹칠 때
+
+- **A** Are you free on Saturday afternoon?
+  - 토요일 오후에 시간 있어요?
+- **B** I have a soccer game until two. How about three?
+  - 두 시까지 축구 경기가 있어요. 세 시는 어때요?
+- **A** I'm still at work at three. Does four work for you?
+  - 세 시에는 아직 회사에 있어요. 네 시 괜찮아요?
+- **B** Four is fine. Do you know a good place?
+  - 네 시 괜찮아요. 좋은 장소 알아요?
+- **A** How about the park near my place?
+  - 우리 집 근처 공원은 어때요?
+- **B** Perfect. See you at four on Saturday.
+  - 좋아요. 토요일 네 시에 봐요.
 
 ## 복습
 

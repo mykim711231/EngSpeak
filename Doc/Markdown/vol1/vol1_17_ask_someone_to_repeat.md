@@ -28,6 +28,21 @@ A는 B에게 길을 안내합니다. B가 길 이름을 놓쳐서 다시 듣고 
 - **B** Thanks for your help.
   - 도와주셔서 고마워요.
 
+### 2. 식당 예약 이름을 확인할 때
+
+- **A** I'd like a table for two at seven.
+  - 일곱 시에 두 명 자리로 예약하고 싶어요.
+- **B** What name should I put it under?
+  - 어떤 이름으로 할까요?
+- **A** It's under Novak.
+  - 노박으로 해 주세요.
+- **B** Sorry, could you spell that?
+  - 죄송한데, 철자를 말해 주실래요?
+- **A** N-O-V-A-K.
+  - N-O-V-A-K입니다.
+- **B** Thanks. I've got you down for two at seven.
+  - 감사합니다. 일곱 시에 두 명으로 받아 두었어요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 전화로 방문 장소를 안내받지만 중간에 소리가 끊겨 마�
   - 감사합니다. 오면 확인할게요.
 
 짧게 놓쳤다면 `Sorry?`라고 되물을 수 있습니다. 일부만 놓쳤다면 그 부분을 말해 주면 상대도 어디부터 반복할지 알 수 있습니다.
+
+### 2. 시끄러운 카페에서 계산할 때
+
+- **A** The total is forty-eight fifty.
+  - 총액은 사십팔 달러 오십 센트예요.
+- **B** Sorry, I missed the total. Could you repeat it?
+  - 죄송한데 총액을 못 들었어요. 다시 말해 주실래요?
+- **A** Forty-eight fifty.
+  - 사십팔 달러 오십 센트요.
+- **B** And did you say cash or card?
+  - 그리고 현금이라고 하셨나요, 카드라고 하셨나요?
+- **A** Card is fine. Just tap here.
+  - 카드 괜찮아요. 여기 대 주세요.
+- **B** Thanks for being patient.
+  - 기다려 주셔서 감사합니다.
 
 ## 복습
 

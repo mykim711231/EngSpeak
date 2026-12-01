@@ -28,6 +28,21 @@ A와 B는 친구가 연 저녁 모임에서 만났습니다. A는 디자이너�
 - **B** Web design. It's fun.
   - 웹 디자인이요. 재미있어요.
 
+### 2. 같은 건물에서 일하는 사람들
+
+- **A** So, what's your job?
+  - 그래서 무슨 일 하세요?
+- **B** I'm a nurse. / I work at a hospital downtown.
+  - 간호사예요. 시내 병원에서 일해요.
+- **A** That's a busy job. / Do you work nights?
+  - 바쁜 일이네요. 밤에 일하세요?
+- **B** Sometimes. / I usually work day shifts.
+  - 가끔요. 보통은 낮 근무를 해요.
+- **A** My sister is a nurse, too.
+  - 제 여동생도 간호사예요.
+- **B** Really? / It's a small world.
+  - 정말요? 세상 참 좁네요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -201,6 +216,21 @@ B는 아르바이트하는 곳에서 새 동료 A를 만났습니다. A가 근�
   - 그때 봬요.
 
 일과 공부를 둘 다 하면 `I'm also a student.`를 덧붙입니다. 상황에 따라 `What do you do?`에는 직업이나 학생이라는 소개로 답하고, 전공을 묻는 `What are you studying?`에는 분야를 답합니다.
+
+### 2. 직장을 옮긴 친구
+
+- **A** Are you still working at the bookstore?
+  - 아직 서점에서 일해요?
+- **B** No, I quit last month.
+  - 아니요, 지난달에 그만뒀어요.
+- **A** Oh, what do you do now?
+  - 아, 지금은 뭐 하세요?
+- **B** I work from home as a writer.
+  - 작가로 집에서 일해요.
+- **A** That sounds great. / Is it full-time?
+  - 좋겠네요. 정규직인가요?
+- **B** Part-time for now, / but I'm also taking classes.
+  - 지금은 시간제인데, 수업도 듣고 있어요.
 
 ## 복습
 

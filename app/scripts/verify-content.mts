@@ -101,10 +101,15 @@ for (const l of lessons) {
   for (const k of requiredGoals) if (!l.goals?.[k]) errors.push(`${at}: goal ${k} missing`);
   const referencedGrammar = (l.goals?.['핵심 문법'] ?? '').match(/\bG\d{2}\b/g);
   if (!referencedGrammar?.length || referencedGrammar.some((id) => !grammarIds.has(id))) errors.push(`${at}: invalid grammar ID`);
-  if (!Array.isArray(l.dialogs) || l.dialogs.length !== 2) { errors.push(`${at}: dialogs != 2`); continue; }
-  if (l.dialogs[0].kind !== 'basic' || l.dialogs[1].kind !== 'applied') errors.push(`${at}: invalid dialogue order`);
+  if (!Array.isArray(l.dialogs) || l.dialogs.length < 2 || l.dialogs.length > 6) { errors.push(`${at}: dialogs ${l.dialogs?.length}`); continue; }
+  const basicDialogs = l.dialogs.filter((d) => d.kind === 'basic');
+  const appliedDialogs = l.dialogs.filter((d) => d.kind === 'applied');
+  if (basicDialogs.length < 1 || appliedDialogs.length < 1) errors.push(`${at}: need basic and applied dialogues`);
+  const firstApplied = l.dialogs.findIndex((d) => d.kind === 'applied');
+  const lastBasic = l.dialogs.map((d) => d.kind).lastIndexOf('basic');
+  if (firstApplied >= 0 && lastBasic > firstApplied) errors.push(`${at}: invalid dialogue order`);
   for (const d of l.dialogs) {
-    if (!d.context) errors.push(`${at}: ${d.kind} context missing`);
+    if (!d.context && !d.title) errors.push(`${at}: ${d.kind} context missing`);
     if (d.turns.length < 6 || d.turns.length > 8) errors.push(`${at}: ${d.kind} turns ${d.turns.length}`);
     d.turns.forEach((t, i) => {
       const first = d.turns[0].speaker;

@@ -28,6 +28,21 @@ A와 B는 새로 알게 된 이웃입니다. 반려견 사진을 보며 대화�
 - **B** No, he lives in another city.
   - 아니요, 남동생은 다른 도시에 살아요.
 
+### 2. 가족 사진을 보여 주는 동료
+
+- **A** Is this a photo of your family?
+  - 이거 가족 사진이에요?
+- **B** Yes. / That's my husband and our two kids.
+  - 네. 제 남편과 두 아이예요.
+- **A** Cute! / Do you all live in this area?
+  - 귀엽네요! 다 이 근처에 사세요?
+- **B** We live with my parents.
+  - 부모님과 함께 살아요.
+- **A** That must be nice. / Is it a big house?
+  - 좋겠네요. 집이 큰가요?
+- **B** It's small, / but there's a nice garden.
+  - 작은데, 정원이 멋져요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 전화에서 함께 사는 사람과 따로 사는 가족을 헷갈렸습�
   - 가끔요, 명절에요.
 
 `sister`만 말하면 손위인지 손아래인지 알 수 없습니다. 나이 차이를 말해야 할 때는 `older sister`나 `younger sister`라고 합니다. 개인적인 질문에는 편하게 말할 수 있는 정도만 답해도 됩니다.
+
+### 2. 룸메이트가 이사 간 뒤
+
+- **A** Do you still live with your roommate?
+  - 아직 룸메이트와 같이 살아요?
+- **B** No, she moved out last week.
+  - 아니요, 지난주에 이사 나갔어요.
+- **A** Oh, are you living alone now?
+  - 아, 지금은 혼자 사세요?
+- **B** For now. / My cousin is moving in next month.
+  - 일단은요. 다음 달에 사촌이 들어와요.
+- **A** That's good. / Do you get along well?
+  - 다행이네요. 사이가 좋으세요?
+- **B** Yeah. / We grew up together.
+  - 네. 같이 자랐어요.
 
 ## 복습
 

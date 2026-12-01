@@ -28,6 +28,21 @@ A와 B는 같은 수업을 듣는 사람들입니다. 다음 모임 장소를 �
 - **B** Yes, I got it. Thanks!
   - 네, 받았어요. 감사합니다!
 
+### 2. 동네 러닝 모임에서 만난 사람
+
+- **A** Do you want to join our running group?
+  - 저희 러닝 모임에 들어올래요?
+- **B** Sure. / How can I reach you?
+  - 좋아요. 어떻게 연락하면 돼요?
+- **A** I can send you the schedule by email.
+  - 일정을 이메일로 보내 드릴 수 있어요.
+- **B** Great. / Can you text me the details instead?
+  - 좋네요. 대신 자세한 내용을 문자로 보내 주실 수 있나요?
+- **A** Of course. / Let me get your number.
+  - 물론이죠. 번호를 알려 주세요.
+- **B** It's five-five-five, oh-one-eight-six.
+  - 555-0186이에요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 문자를 보냈지만 상대가 받지 못했습니다. B의 번호를 다
   - mina@example.com이에요.
 
 연락 방법을 물을 때 `What's the best way to reach you?`라고 하면 상대가 문자나 이메일 중 편한 수단을 답할 수 있습니다. 새 번호를 저장하면 짧은 확인 메시지를 받아 제대로 입력했는지 확인할 수 있습니다.
+
+### 2. 번호가 바뀐 뒤 연락이 안 될 때
+
+- **A** I texted you, but the number didn't work.
+  - 문자를 보냈는데 번호가 안 되더라고요.
+- **B** Sorry, I gave you my old number.
+  - 죄송해요, 예전 번호를 알려 드렸네요.
+- **A** Oh, what's the new one?
+  - 아, 새 번호가 뭐예요?
+- **B** It ends in eight-six now.
+  - 이제 끝 두 자리가 86이에요.
+- **A** Okay. / Let me try again.
+  - 알겠어요. 다시 해 볼게요.
+- **B** Thanks. / Sorry for the trouble.
+  - 고마워요. 번거롭게 해서 죄송해요.
 
 ## 복습
 

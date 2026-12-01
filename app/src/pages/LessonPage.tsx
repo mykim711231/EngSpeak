@@ -26,15 +26,19 @@ const LISTENING_STAGES: { label: string; showEn: boolean; showKo: boolean; shado
   { label: '영어를 보며 따라 말하기', showEn: true, showKo: false, shadow: true },
   { label: '한국어를 보고 영어 떠올리기', showEn: true, showKo: true, recall: true },
 ];
-type ListeningLine = { kind: 'basic' | 'applied' | 'required' | 'expanded' | 'vocab' | 'memory'; idx: number; text: string; translation: string };
+type ListeningLine = { kind: 'basic' | 'applied' | 'vocab' | 'memory'; idx: number; text: string; translation: string };
 type Playback =
   | { kind: ListeningLine['kind']; idx: number; sequence: { group: Tab; stage: number | null; recalling: boolean; position: number; total: number } }
   | { kind: string; idx: number; text: string; sequence?: undefined };
 
 function listeningLines(dialogues: ReturnType<typeof lessonDialogues>, group: Tab, vocabulary: Vocab[]): ListeningLine[] {
   if (group === 'vocab' || group === 'memory') return vocabulary.map((word, idx) => ({ kind: group, idx, text: word.term, translation: word.meaning }));
-  const lines: ListeningLine[] = (dialogues[group]?.turns ?? []).map((turn, idx) => ({ kind: group, idx, text: turn.en, translation: turn.ko }));
-  if (group === 'basic') lines.push(...dialogues.extra.map((line) => ({ kind: line.kind, idx: line.index, text: line.text, translation: line.ko })));
+  const lines: ListeningLine[] = [];
+  let offset = 0;
+  for (const dialog of dialogues[group] ?? []) {
+    dialog.turns.forEach((turn, index) => lines.push({ kind: group, idx: offset + index, text: turn.en, translation: turn.ko }));
+    offset += dialog.turns.length;
+  }
   return lines;
 }
 
@@ -199,8 +203,7 @@ export default function LessonPage() {
   if (lesson === undefined) return <main className="p-4">불러오는 중…</main>;
   if (lesson === null) return <main className="p-4">과를 찾을 수 없습니다. <Link to="/path" className="text-brand">목록으로</Link></main>;
 
-  const dialog = tab === 'basic' || tab === 'applied' ? dialogues?.[tab] : undefined;
-  const extra = tab === 'basic' ? dialogues?.extra ?? [] : [];
+  const tabDialogs = tab === 'basic' || tab === 'applied' ? dialogues?.[tab] ?? [] : [];
   const isVocabulary = tab === 'vocab' || tab === 'memory';
   const vocabulary = tab === 'memory' ? memoryGroups.flatMap((group) => group.words) : lesson.vocab;
   const lines = dialogues ? listeningLines(dialogues, tab, vocabulary) : [];
@@ -322,7 +325,7 @@ export default function LessonPage() {
       {!stage && settings.showEn && (
         <p className="text-xs text-slate-600">영어 단어를 누르면 뜻과 발음을 볼 수 있어요.</p>
       )}
-      {!stage && (dialog || extra.length > 0) && (
+      {!stage && tabDialogs.length > 0 && (
         <p className="text-xs text-slate-600">이해도 표시를 누르면 ✓ 이해했어요, ? 헷갈려요, ! 다시 볼래요 순서로 바뀌어요. !에서 한 번 더 누르면 표시가 지워져요. <Link to="/review#sentence-marks-heading" className="font-semibold text-brand underline">표시한 문장 보기</Link></p>
       )}
 
@@ -334,74 +337,27 @@ export default function LessonPage() {
             {lesson.goals['상황 검색어'] && <p className="mt-1 text-xs text-slate-500">상황 · {lesson.goals['상황 검색어']}</p>}
             <p className="mt-1 text-xs text-slate-500">{lesson.goals['핵심 문법']}</p>
           </section>
-          <div key={tab} className="space-y-2">
-            {!stage && dialog?.context && <p className="rounded-lg bg-brand-50 p-2 text-sm text-slate-700"><DialogText text={dialog.context} /></p>}
-            {dialog?.turns.map((t, i) => {
-              const current = playing?.kind === dialog.kind && playing.idx === i;
-              const showEn = showEnglish && (!stage?.recall || current);
+          <div key={tab} className="space-y-4">
+            {tabDialogs.map((dialog, dialogIndex) => {
+              const offset = tabDialogs.slice(0, dialogIndex).reduce((count, previous) => count + previous.turns.length, 0);
               return (
-                <DialogueLine key={i} turn={t} markId={sentenceMarkId(lesson.id, dialog.kind, t.en)} playing={current} showEn={showEn} showKo={showKorean} showChunks={settings.showChunks} onPlay={() => void playText(dialog.kind, i, t.en)} onWord={openWord} location={location(dialog.kind, i)} />
+                <section key={dialogIndex} className="space-y-2">
+                  {dialog.title && <h3 className="text-sm font-semibold text-brand">{dialog.title}</h3>}
+                  {!stage && dialog.context && <p className="rounded-lg bg-brand-50 p-2 text-sm text-slate-700"><DialogText text={dialog.context} /></p>}
+                  {dialog.turns.map((t, i) => {
+                    const index = offset + i;
+                    const current = playing?.kind === dialog.kind && playing.idx === index;
+                    const showEn = showEnglish && (!stage?.recall || current);
+                    return (
+                      <DialogueLine key={i} turn={t} markId={sentenceMarkId(lesson.id, dialog.kind, t.en)} playing={current} showEn={showEn} showKo={showKorean} showChunks={settings.showChunks} onPlay={() => void playText(dialog.kind, index, t.en)} onWord={openWord} location={location(dialog.kind, index)} />
+                    );
+                  })}
+                </section>
               );
             })}
-            {!stage && dialog?.usage && (
-              <details className="card text-sm text-slate-700">
-                <summary className="cursor-pointer font-semibold text-brand">대화에서 표현 쓰는 법</summary>
-                <p className="mt-2 leading-relaxed"><DialogText text={dialog.usage} /></p>
-              </details>
-            )}
           </div>
-          {!dialog && !extra.length && <p className="text-sm text-slate-500">대화가 아직 없어요.</p>}
-          {extra.length > 0 && (
-            <section className="space-y-2">
-              <h2 className="text-sm font-bold text-brand">기본 대화 추가 표현</h2>
-              {extra.map((c) => {
-                const { kind, index: i } = c;
-                const current = playing?.kind === kind && playing.idx === i;
-                return (
-                  <div key={i} {...location(kind, i)} aria-current={current || undefined} className={`card !p-3 ${current ? 'ring-2 ring-brand' : ''}`}>
-                    <div className="flex items-start gap-2">
-                      <div className="flex flex-col gap-1">
-                        <button type="button" aria-label="듣기" onClick={() => void playText(kind, i, c.text)} className="grid h-8 w-8 place-items-center rounded-full bg-brand text-white"><Icon name="speaker" size={14} /></button>
-                        <SentenceMarkButton markId={sentenceMarkId(lesson.id, kind, c.text)} />
-                      </div>
-                      <div>
-                        {showEnglish && (!stage?.recall || current) && <WordText text={settings.showChunks ? c.chunks.join(' / ') : c.text} className="font-en text-lg leading-snug" onSelect={openWord} />}
-                        {showKorean && <p className="text-sm text-slate-600">{c.ko}</p>}
-                      </div>
-                    </div>
-                  </div>
-                );
-              })}
-            </section>
-          )}
+          {!tabDialogs.length && <p className="text-sm text-slate-500">대화가 아직 없어요.</p>}
         </div>
-      )}
-
-      {!isVocabulary && tab === 'basic' && lesson.studyPractice && (
-        <details className="card text-sm text-slate-700">
-          <summary className="cursor-pointer font-semibold text-brand">추가 연습 · 문장 구조와 발음</summary>
-          <div className="mt-2 space-y-1">
-            <p>모범 · {lesson.studyPractice.model}</p>
-            {lesson.studyPractice.answers.map((a, i) => <p key={i} className="text-slate-700">· {a}</p>)}
-            <p className="text-xs text-slate-500">발음 대상 · {lesson.studyPractice.pronunciationTargets.join(' · ')}</p>
-          </div>
-        </details>
-      )}
-      {!isVocabulary && tab === 'applied' && lesson.roleplays.length > 0 && (
-        <section className="space-y-2">
-          <h2 className="text-sm font-bold text-brand">미니 역할극</h2>
-          {lesson.roleplays.map((r, i) => (
-            <details key={i} className="card text-sm">
-              <summary className="cursor-pointer font-semibold text-brand">{r.title}</summary>
-              <div className="mt-2 space-y-1 text-slate-700">
-                <p><b>상대</b> · {r.partner}</p>
-                <p><b>힌트</b> · {r.hint}</p>
-                <p><b>예시 답변</b> · {r.example}</p>
-                <p className="text-xs text-slate-500"><b>확인</b> · {r.check}</p>
-              </div>
-            </details>
-          ))}
-        </section>
       )}
 
       {tab === 'vocab' && <div {...panelProps}>{renderVocabulary(lesson.vocab, 0, '주요 단어')}</div>}

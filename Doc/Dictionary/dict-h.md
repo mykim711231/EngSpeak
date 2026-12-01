@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — H
 
-단어 수: 143
+단어 수: 144
 
 ### ha | hɑ
 - 어원: 감탄사; 웃음소리를 흉내 낸 말
@@ -498,6 +498,9 @@
 ### horizontal | ˌhɔɹ.əˈzɑn.t̬əl
 - 어원: 그리스어 horizon(지평선) ← horos(경계)
 1. 가로의
+
+### hospital | ˈhɑs.pɪ.t̬əl
+1. [명사] 병원
 
 ### hospitals | ˈhɑspɪtəlz
 - 어원: 라틴어 hospes(손님)→hospitalis에서

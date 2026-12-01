@@ -1,5 +1,5 @@
 export type Turn = { speaker: 'A' | 'B'; en: string; ko: string; chunks: string[] };
-export type Dialog = { kind: 'basic' | 'applied'; turns: Turn[]; context?: string; usage?: string };
+export type Dialog = { kind: 'basic' | 'applied'; title?: string; turns: Turn[]; context?: string; usage?: string };
 export type CoreLine = { en: string; text: string; ko: string; chunks: string[] };
 export type RelatedWord = { entryId: string; relation: string; note?: string };
 export type Vocab = {

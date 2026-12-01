@@ -28,6 +28,21 @@ A와 B는 이미 잡은 모임의 시작 날짜와 시간을 확인합니다.
 - **B** Right. I'll send you a calendar invite.
   - 맞아요. 캘린더 초대장을 보낼게요.
 
+### 2. 치과 예약 시간 확인
+
+- **A** Hi. / I'm calling about my appointment.
+  - 안녕하세요. 예약 때문에 전화했어요.
+- **B** Sure. / Can I have your name?
+  - 네. 성함이 어떻게 되세요?
+- **A** It's Daniel Kim.
+  - 대니얼 김입니다.
+- **B** Okay. / Your appointment is on Monday the fifth.
+  - 네. 예약은 5일 월요일이에요.
+- **A** What time is it?
+  - 몇 시예요?
+- **B** It's at ten thirty.
+  - 10시 30분이에요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A와 B는 이미 잡은 모임의 시작 날짜와 시간을 확인합니다.
   - 좋아요. 두 시간 다 캘린더에 넣을게요.
 
 시각이 헷갈릴 때는 대충 맞다고 하기보다 `Did you say …?`로 다시 확인하세요. 오전과 오후도 중요하면 `six fifteen p.m.`처럼 함께 말할 수 있습니다.
+
+### 2. 날짜를 착각한 약속
+
+- **A** Is the workshop on the tenth?
+  - 워크숍이 10일이에요?
+- **B** No, it's on the third.
+  - 아니요, 3일이에요.
+- **A** Wait, isn't the third this Thursday?
+  - 잠깐, 3일이 이번 주 목요일 아니에요?
+- **B** Yes, that's tomorrow.
+  - 네, 내일이에요.
+- **A** Oh, I thought it was next week.
+  - 아, 다음 주인 줄 알았어요.
+- **B** No problem. / I'll resend the invite.
+  - 괜찮아요. 초대장을 다시 보낼게요.
 
 ## 복습
 

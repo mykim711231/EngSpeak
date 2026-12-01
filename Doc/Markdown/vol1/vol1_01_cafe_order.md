@@ -28,6 +28,21 @@ A는 카페 직원이고 B는 음료를 포장하려는 손님입니다.
 - **B** That's all, thanks.
   - 더 필요한 건 없어요. 감사합니다.
 
+### 2. 친구와 함께 온 손님
+
+- **A** Welcome in. / What can I do for you today?
+  - 어서 오세요. 오늘 뭐 도와드릴까요?
+- **B** Could I get two lattes, please?
+  - 라떼 두 잔 주실 수 있을까요?
+- **A** Sure. / Hot or iced?
+  - 네. 따뜻한 걸로 드릴까요, 아이스로 드릴까요?
+- **B** One hot, one iced, both medium.
+  - 하나는 따뜻하게, 하나는 아이스로, 둘 다 중간 사이즈로 주세요.
+- **A** Got it. / Is that everything?
+  - 알겠습니다. 그게 전부인가요?
+- **B** Could I get a cup carrier, too?
+  - 컵 받침대도 하나 주실 수 있을까요?
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 카페 직원이고 B는 결제 전에 주문을 바꾸려는 손님입니�
   - 좋아요. 감사합니다.
 
 `Could you make that a large?`는 방금 주문한 음료의 크기를 바꿀 때 씁니다. 음료 자체를 바꿀 때는 `Could I get a cold brew instead?`처럼 새로 원하는 음료를 말합니다.
+
+### 2. 카드 결제가 안 될 때
+
+- **A** Ready to check out?
+  - 계산하실 준비 되셨어요?
+- **B** Yes, but my card isn't going through.
+  - 네, 그런데 카드가 계속 안 되네요.
+- **A** No problem. / Do you have another card?
+  - 괜찮아요. 다른 카드 있으세요?
+- **B** Could I pay with my phone instead?
+  - 대신 휴대폰으로 결제해도 될까요?
+- **A** Of course. / Just tap right here.
+  - 물론이죠. 여기에 대 주세요.
+- **B** Great. / Thanks for your help.
+  - 좋네요. 도와주셔서 감사합니다.
 
 ## 복습
 

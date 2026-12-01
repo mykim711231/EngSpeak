@@ -28,6 +28,21 @@ A는 이미 잡아 둔 금요일 저녁 약속에 갈 수 없게 되어 친구 B
 - **B** Sounds good. Saturday at six.
   - 좋아요. 토요일 여섯 시로 해요.
 
+### 2. 치과 예약을 바꾸는 환자
+
+- **A** Hi, I need to change my dentist appointment on Monday.
+  - 안녕하세요, 월요일 치과 예약을 바꾸고 싶어요.
+- **B** Sure. What day would you prefer?
+  - 네. 어느 요일이 좋으세요?
+- **A** Could we move it to Wednesday afternoon?
+  - 수요일 오후로 옮길 수 있을까요?
+- **B** I have two thirty or four. Which works better?
+  - 두 시 반이나 네 시가 있어요. 어느 쪽이 더 좋으세요?
+- **A** Two thirty would be better.
+  - 두 시 반이 더 좋아요.
+- **B** Okay. I've moved you to Wednesday at two thirty.
+  - 알겠습니다. 수요일 두 시 반으로 바꿔 드렸어요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A와 B는 온라인으로 만나기로 했지만 시간이 겹칩니다. 캘린�
   - 고마워요. 오면 확인할게요.
 
 변경 이유는 필요할 때 한 문장이면 충분합니다. 둘이 동의한 새 요일과 시각은 문자나 캘린더 초대로 다시 확인할 수 있습니다.
+
+### 2. 여러 명 일정이 안 맞을 때
+
+- **A** I can't make it to dinner on Friday. I have a family thing.
+  - 금요일 저녁 약속에 못 갈 것 같아요. 가족 일이 있어요.
+- **B** That's too bad. Should we try next weekend?
+  - 아쉽네요. 다음 주말로 해 볼까요?
+- **A** I'm free on Sunday. Could we do Sunday evening?
+  - 일요일은 괜찮아요. 일요일 저녁은 될까요?
+- **B** Let me ask the others and check.
+  - 다른 사람들에게 물어보고 확인해 볼게요.
+- **A** Thanks. I hope Sunday works for everyone.
+  - 고마워요. 일요일이 모두에게 괜찮으면 좋겠어요.
+- **B** Me too. I'll text you tonight.
+  - 저도요. 오늘 밤에 문자할게요.
 
 ## 복습
 
