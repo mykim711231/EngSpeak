@@ -191,11 +191,15 @@ export default function SettingsPage() {
             />
           </Row>
           {s.voiceMode === 'recorded' ? (
-            <Row label="A/B 화자 음성" description="녹음 음성은 준비된 A/B 음원을 사용해요.">
-              <span className="text-sm text-slate-500">녹음 음원</span>
+            <Row label="화자 분리" description="B 대사를 준비된 B 음원으로 재생해요. 단일 음성을 고르면 B도 A 음원으로 재생해요." stack>
+              <Segmented<'split' | 'single'>
+                value={s.deviceAB ? 'split' : 'single'}
+                options={[{ v: 'split', l: '화자 분리(권장)' }, { v: 'single', l: '단일 음성' }]}
+                onChange={(value) => { clearPreview(); s.setDeviceAB(value === 'split'); }}
+              />
             </Row>
           ) : voices.length > 1 ? (
-            <Row label="A/B 화자 음성" description="B 대사를 A와 다른 목소리로 재생해요. 단일 음성을 고르면 B도 A 음성으로 재생해요." stack>
+            <Row label="화자 분리" description="B 대사를 A와 다른 목소리로 재생해요. 단일 음성을 고르면 B도 A 음성으로 재생해요." stack>
               <Segmented<'split' | 'single'>
                 value={s.deviceAB ? 'split' : 'single'}
                 options={[{ v: 'split', l: '화자 분리(권장)' }, { v: 'single', l: '단일 음성' }]}
@@ -203,12 +207,12 @@ export default function SettingsPage() {
               />
             </Row>
           ) : (
-            <Row label="A/B 화자 음성" description="이 기기에서는 영어 음성이 1개뿐이라 B도 A와 같은 음성으로 재생해요.">
+            <Row label="화자 분리" description="이 기기에서는 영어 음성이 1개뿐이라 B도 A와 같은 음성으로 재생해요.">
               <span className="text-sm text-slate-500">A 음성으로 재생</span>
             </Row>
           )}
         </Card>
-        <p className="mt-2 px-1 text-xs text-slate-500">기기 음성은 화자 분리를 고르면 A와 다른 영어 음성을 B에 자동 배정하고, 다른 음성이 없으면 A로 재생해요. 단일 음성을 고르면 B도 A 음성으로 재생합니다. 녹음 음성은 준비된 A/B 음원을 사용합니다.</p>
+        <p className="mt-2 px-1 text-xs text-slate-500">기기 음성은 화자 분리를 고르면 A와 다른 영어 음성을 B에 자동 배정하고, 다른 음성이 없으면 A로 재생해요. 단일 음성을 고르면 B도 A 음성으로 재생합니다. 녹음 음성도 화자 분리를 고르면 준비된 B 음원으로, 단일 음성을 고르면 A 음원으로 재생합니다.</p>
       </section>
 
       <section>
@@ -236,7 +240,11 @@ export default function SettingsPage() {
               {voices.map((voice) => <option key={voice.voiceURI} value={voice.voiceURI}>{voiceLabel(voice)}</option>)}
             </select>
           </Row>
-          {s.voiceMode === 'device' && (!s.deviceAB || voices.length <= 1 ? (
+          {s.voiceMode === 'recorded' ? (
+            <Row label="대화 B 화자 음성" description={s.deviceAB ? '화자 분리 모드라 B 대사를 준비된 B 음원으로 재생해요.' : '단일 음성 모드라 B 대사도 A 음원으로 재생해요.'}>
+              <span className="text-sm text-slate-500">{s.deviceAB ? 'B 음원으로 재생' : 'A 음원으로 재생'}</span>
+            </Row>
+          ) : (!s.deviceAB || voices.length <= 1 ? (
             <Row label="대화 B 화자 음성" description={voices.length <= 1 ? '이 기기에서는 영어 음성이 1개뿐이라 B도 A와 같은 음성으로 재생해요.' : '단일 음성 모드라 B 대사도 A와 같은 영어 음성으로 재생해요.'}>
               <span className="text-sm text-slate-500">A 음성으로 재생</span>
             </Row>
