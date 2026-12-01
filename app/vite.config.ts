@@ -48,12 +48,17 @@ export default defineConfig({
         ],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,svg,png,webmanifest}', 'data/*.json'],
+        globPatterns: ['**/*.{js,css,html,svg,png,webmanifest}', 'data/lessons-meta.json'],
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
         cleanupOutdatedCaches: true,
         skipWaiting: true,
         clientsClaim: true,
         runtimeCaching: [{
+          // 교재 본문·사전·검색 인덱스는 설치 때 받지 않고, 처음 열 때 캐시한다.
+          urlPattern: /\/data\/[^/]+\.json$/,
+          handler: 'StaleWhileRevalidate',
+          options: { cacheName: 'engspeak-data', expiration: { maxEntries: 100 } },
+        }, {
           urlPattern: /\/tts\/[0-9a-f]+\.mp3$/,
           handler: 'CacheFirst',
           options: { cacheName: 'engspeak-tts-audio', rangeRequests: true, cacheableResponse: { statuses: [0, 200] }, expiration: { maxEntries: 1200 } },
