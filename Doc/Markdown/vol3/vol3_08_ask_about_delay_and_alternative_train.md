@@ -28,6 +28,21 @@ B는 전광판에 지연 표시가 떠서 역 직원 A에게 물어봅니다.
 - **B** I'll do that. Thanks.
   - 그렇게 할게요. 감사합니다.
 
+### 2. 승객과 역 직원 / 상황: 지연 이유와 도착 예정 시각 확인
+
+- **A** Your train is delayed. Sorry about the wait.
+  - 열차가 지연되고 있어요. 기다리시게 해서 죄송합니다.
+- **B** Do you know why?
+  - 이유를 아시나요?
+- **A** There's a signal problem ahead. About fifteen more minutes.
+  - 앞쪽에 신호 문제가 있어요. 15분 정도 더 걸려요.
+- **B** Will I still make my connection?
+  - 그래도 환승을 할 수 있을까요?
+- **A** Yes, you should have time.
+  - 네, 시간은 충분할 거예요.
+- **B** Okay, I'll wait here.
+  - 알겠습니다. 여기서 기다릴게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -201,6 +216,21 @@ B는 연결 열차가 취소됐다는 안내를 받았습니다. 같은 표로 �
   - 좋아요. 지금 올라갈게요.
 
 대체편의 경로를 들은 다음 가지고 있는 표가 유효한지도 물으세요. 답은 실제 서비스와 상황에 따라 달라질 수 있습니다.
+
+### 2. 승객과 역 직원 / 문제: 대체 열차 만석으로 버스 대안 확인
+
+- **A** I'm sorry, the next train is full.
+  - 죄송합니다, 다음 열차는 만석이에요.
+- **B** What are my options?
+  - 선택지가 뭐가 있나요?
+- **A** There's a bus that leaves in ten minutes.
+  - 10분 뒤에 출발하는 버스가 있어요.
+- **B** Does it take the same ticket?
+  - 같은 표로 탈 수 있나요?
+- **A** Yes, your ticket is valid on the bus. It's a bit slower—about an hour and a half.
+  - 네, 버스에서도 표가 유효해요. 조금 느려서 한 시간 반 정도 걸려요.
+- **B** That works. I'll take the bus.
+  - 괜찮습니다. 버스를 탈게요.
 
 ## 복습
 

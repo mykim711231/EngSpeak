@@ -28,6 +28,21 @@ B는 박물관에서 가방을 잃어버려 안내 데스크의 A에게 문의�
 - **B** Around two this afternoon.
   - 오늘 오후 2시쯤이었어요.
 
+### 2. 휴대폰 분실 신고하기
+
+- **A** What did you lose?
+  - 무엇을 잃어버리셨어요?
+- **B** My phone. It has a cracked screen.
+  - 휴대폰이요. 화면이 금이 갔어요.
+- **A** When did you notice it was missing?
+  - 언제 없어진 걸 알아채셨어요?
+- **B** About an hour ago, after lunch.
+  - 점심 먹고 나서 한 시간쯤 전이요.
+- **A** I'll check the drawer for phones.
+  - 휴대폰 보관 서랍을 확인해 볼게요.
+- **B** Thank you. The case is bright yellow.
+  - 감사합니다. 케이스가 밝은 노란색이에요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 박물관에서 가방을 잃어버려 안내 데스크의 A에게 문의�
   - 감사합니다. 이메일 주소를 적을게요.
 
 색이나 크기만으로 구별하기 어렵다면 달려 있는 물건이나 눈에 띄는 표시를 한 가지 더 말합니다.
+
+### 2. 우산 찾기
+
+- **A** What can I do for you?
+  - 무엇을 도와드릴까요?
+- **B** Yes, did anyone find a black umbrella?
+  - 검은색 우산을 찾은 사람이 있나요?
+- **A** Let me check the bin by the door.
+  - 문 옆 수거함을 확인해 볼게요.
+- **B** It has a wooden handle and a small tag.
+  - 나무 손잡이와 작은 꼬리표가 있어요.
+- **A** Here's one with a name inside.
+  - 안에 이름이 적힌 게 여기 있어요.
+- **B** That's mine. Thank you so much.
+  - 제 거예요. 정말 감사합니다.
 
 ## 복습
 

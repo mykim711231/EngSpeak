@@ -28,6 +28,21 @@ B는 매표소의 직원 A에게 리버턴까지 가는 기차표를 구매합�
 - **B** Perfect. I'll take it.
   - 좋아요. 그걸로 할게요.
 
+### 2. 승객과 매표원 / 상황: 왕복표와 돌아오는 날짜 지정
+
+- **A** Are you coming back?
+  - 돌아오시나요?
+- **B** Yes, on Sunday. Round trip, please.
+  - 네, 일요일에요. 왕복으로 주세요.
+- **A** Morning or evening train?
+  - 아침 열차인가요, 저녁 열차인가요?
+- **B** Evening, around six.
+  - 저녁, 6시쯤이요.
+- **A** That'll be forty dollars total.
+  - 총 40달러입니다.
+- **B** Can I pay with a debit card?
+  - 체크카드로 결제할 수 있나요?
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 일행과 붙어 앉고 싶습니다. 가까운 시각의 열차에는 통�
   - 더 늦은 열차로 할게요.
 
 가까운 자리라도 통로를 사이에 두면 옆자리와 다릅니다. 붙어 앉고 싶다면 `seats together`를 분명히 말합니다.
+
+### 2. 승객과 매표원 / 문제: 창가 좌석 매진으로 대안 확인
+
+- **A** The window seats are sold out on that train.
+  - 그 열차는 창가 좌석이 매진이에요.
+- **B** What about first class?
+  - 일등석은 어떤가요?
+- **A** First class has a few left, but it's twenty dollars more.
+  - 일등석은 몇 자리 남았는데 20달러 더 비싸요.
+- **B** Is there any discount for students?
+  - 학생 할인이 있나요?
+- **A** Yes, ten percent off with a student ID.
+  - 네, 학생증이 있으면 10퍼센트 할인돼요.
+- **B** Great. I'll take a first-class window seat, then.
+  - 좋아요. 그럼 일등석 창가 자리로 할게요.
 
 ## 복습
 

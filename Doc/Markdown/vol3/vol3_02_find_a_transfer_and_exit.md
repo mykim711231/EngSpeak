@@ -28,6 +28,21 @@ B는 박물관에 가려고 역 직원 A에게 갈아타는 곳과 나올 출구
 - **B** Green Line toward River Park, then Exit Two. Got it.
   - 리버 파크 방향 그린 라인을 타고 2번 출구로 나가는 거군요. 알겠습니다.
 
+### 2. 여행자와 역 직원 / 상황: 같은 노선의 반대 방향 승강장 확인
+
+- **A** This is the northbound platform. You want the other side.
+  - 여기는 북행 승강장이에요. 반대쪽을 이용하셔야 해요.
+- **B** So I need the southbound train?
+  - 그럼 남행 열차를 타야 하나요?
+- **A** Right. Take the stairs, cross over, and wait on Platform Two.
+  - 맞아요. 계단으로 올라가 건너편으로 가서 2번 승강장에서 기다리세요.
+- **B** How many stops is it to the museum?
+  - 박물관까지 몇 정거장인가요?
+- **A** Three stops. The museum is at the rear of the train.
+  - 세 정거장이에요. 박물관은 열차 뒤쪽에 있어요.
+- **B** Rear of the train—got it.
+  - 열차 뒤쪽이군요. 알겠습니다.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -201,6 +216,21 @@ B는 박물관에 가려고 역 직원 A에게 갈아타는 곳과 나올 출구
   - 표 발매기를 지나 4번 출구로 가는 거군요. 감사합니다.
 
 노선 이름을 들은 뒤 방향까지 물으면 같은 노선의 반대편 열차를 구별할 수 있습니다.
+
+### 2. 여행자와 역 직원 / 문제: 환승 통로 폐쇄로 지상 우회
+
+- **A** The transfer tunnel is closed for cleaning.
+  - 환승 통로가 청소 때문에 닫혀 있어요.
+- **B** Then how do I get to the Green Line?
+  - 그럼 그린 라인에는 어떻게 가나요?
+- **A** Exit the station, walk one block, and use the entrance on Fifth Street.
+  - 역 밖으로 나와 한 블록 걸은 뒤 파이프스 스트리트 입구를 이용하세요.
+- **B** Will I have to pay again?
+  - 다시 요금을 내야 하나요?
+- **A** No, just show your ticket at the gate.
+  - 아니요, 개찰구에서 표만 보여 주세요.
+- **B** Okay, I'll go around that way.
+  - 알겠습니다. 그쪽으로 돌아갈게요.
 
 ## 복습
 

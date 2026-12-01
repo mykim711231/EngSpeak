@@ -28,6 +28,21 @@ B는 소매에 얼룩이 생긴 재킷을 가져와 A에게 보여 줍니다.
 - **B** Thursday after three. Thank you.
   - 목요일 3시 이후군요. 감사합니다.
 
+### 2. 셔츠 다림질 맡기기
+
+- **A** Do you have anything else for us?
+  - 더 맡기실 것이 있나요?
+- **B** Yes, these two shirts need ironing.
+  - 네, 이 셔츠 두 벌은 다림질이 필요해요.
+- **A** Would you like them folded or on hangers?
+  - 접어 드릴까요, 옷걸이에 걸어 드릴까요?
+- **B** Folded, please.
+  - 접어 주세요.
+- **A** We can have them ready tomorrow.
+  - 내일 준비해 드릴 수 있어요.
+- **B** Perfect. I'll pay when I come back.
+  - 좋아요. 다시 올 때 계산할게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 금요일에 재킷이 필요해 목요일까지 가능한지 확인합니�
   - 알겠습니다. 퇴근 후에 들를게요.
 
 얼룩이 보이는 위치를 보여 주면 확인이 쉬워집니다. 아직 예상 단계라면 언제 연락을 받을지 확인합니다.
+
+### 2. 코트 계절 보관 문의하기
+
+- **A** Can I help you with that coat?
+  - 그 코트를 도와드릴까요?
+- **B** Yes, I'd like to store it until spring.
+  - 네, 봄까지 보관하고 싶어요.
+- **A** We offer seasonal storage.
+  - 계절 보관 서비스를 제공해요.
+- **B** How much does it cost per month?
+  - 한 달에 얼마인가요?
+- **A** It's fifteen dollars a month for storage.
+  - 보관료는 한 달에 15달러예요.
+- **B** Good. Please set it aside for me.
+  - 좋네요. 제 것을 따로 보관해 주세요.
 
 ## 복습
 

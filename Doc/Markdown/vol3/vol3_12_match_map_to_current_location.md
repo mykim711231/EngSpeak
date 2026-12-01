@@ -28,6 +28,21 @@ B의 지도에는 길 반대쪽이 표시됩니다. B는 A와 실제 주소를 �
 - **B** Got it. I'm on the Oak Street side now.
   - 알겠습니다. 지금은 오크 스트리트 쪽에 있어요.
 
+### 2. 지하철 입구와 지도 대조하기
+
+- **A** What does your map show right now?
+  - 지도에 지금 뭐라고 나와요?
+- **B** It puts me on the wrong side of the plaza.
+  - 광장 반대편에 있다고 나와요.
+- **A** Look for a subway entrance with a green sign.
+  - 초록색 표지가 있는 지하철 입구를 찾아보세요.
+- **B** I see two entrances side by side.
+  - 나란히 붙은 입구 두 개가 보여요.
+- **A** Take the one closer to the bakery.
+  - 빵집에 더 가까운 쪽으로 가세요.
+- **B** Okay, the map matches that spot.
+  - 알겠어요. 지도와 그 지점이 맞아요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ B의 지도에는 길 반대쪽이 표시됩니다. B는 A와 실제 주소를 �
   - 알겠습니다. 정문 쪽으로 돌아갈게요.
 
 지도상의 내 위치, 목적지 핀, 실제 입구가 서로 다른 정보일 수 있습니다. 주소와 정문 방향을 따로 확인하세요.
+
+### 2. 호텔 입구 방향 다시 확인하기
+
+- **A** Did you find the hotel?
+  - 호텔을 찾으셨어요?
+- **B** The pin lands behind the hotel, not at the main hall.
+  - 핀이 메인 홀이 아니라 호텔 뒤편을 가리켜요.
+- **A** Walk toward the flagpoles at the front.
+  - 앞쪽 깃대 쪽으로 걸어오세요.
+- **B** I see them. Is the main hall past the flagpoles?
+  - 보여요. 메인 홀은 깃대를 지나면 있나요?
+- **A** Yes, turn left at the revolving door.
+  - 네, 회전문에서 왼쪽으로 도세요.
+- **B** Found it. Thanks for the help.
+  - 찾았어요. 도와주셔서 감사합니다.
 
 ## 복습
 

@@ -6,28 +6,28 @@ const B = import.meta.env.BASE_URL;
 const normalize = (s: string) => s.replace(/\s+/g, ' ').trim();
 
 let manifestP: Promise<Record<string, string>> | null = null;
-const loadManifest = (): Promise<Record<string, string>> =>
-  (manifestP ??= fetch(`${B}data/en-tts-manifest.json`)
-    .then((r) => {
-      if (!r.ok) throw new Error('Could not load the audio manifest.');
-      return r.json() as Promise<Record<string, string>>;
-    })
-    .catch(() => {
-      manifestP = null;
+const MANIFEST_VERSION = '2026-12-02-1';
+async function fetchManifest(file: string): Promise<Record<string, string>> {
+  try {
+    const res = await fetch(`${B}data/${file}?v=${MANIFEST_VERSION}`, { cache: 'no-store' });
+    if (!res.ok) throw new Error('manifest');
+    return await res.json() as Record<string, string>;
+  } catch {
+    try {
+      const res = await fetch(`${B}data/${file}`);
+      if (!res.ok) throw new Error('manifest');
+      return await res.json() as Record<string, string>;
+    } catch {
       return {};
-    }));
+    }
+  }
+}
+const loadManifest = (): Promise<Record<string, string>> =>
+  (manifestP ??= fetchManifest('en-tts-manifest.json'));
 
 let bManifestP: Promise<Record<string, string>> | null = null;
 const loadBManifest = (): Promise<Record<string, string>> =>
-  (bManifestP ??= fetch(`${B}data/en-b-tts-manifest.json`)
-    .then((r) => {
-      if (!r.ok) throw new Error('Could not load the B audio manifest.');
-      return r.json() as Promise<Record<string, string>>;
-    })
-    .catch(() => {
-      bManifestP = null;
-      return {};
-    }));
+  (bManifestP ??= fetchManifest('en-b-tts-manifest.json'));
 
 export async function enMp3Url(text: string): Promise<string | null> {
   const f = (await loadManifest())[normalize(text)];

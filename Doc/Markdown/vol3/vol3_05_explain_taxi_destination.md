@@ -28,6 +28,21 @@ A는 택시 기사이고 B는 호텔로 갑니다. 같은 이름을 쓰는 호�
 - **B** Thanks. That works.
   - 감사합니다. 거기면 돼요.
 
+### 2. 관광객과 택시 기사 / 상황: 공항 터미널과 항공사 카운터 지정
+
+- **A** Which airline are you flying?
+  - 어느 항공사 편이세요?
+- **B** Delta. Can you drop me at the departures curb?
+  - 델타요. 출발층 차도 쪽에 내려 주실 수 있나요?
+- **A** Sure. That's Terminal Two.
+  - 네. 2터미널이에요.
+- **B** How long will it take with traffic?
+  - 차가 막히면 얼마나 걸리나요?
+- **A** About thirty minutes at this hour.
+  - 이 시간대에는 30분 정도예요.
+- **B** Good. I have plenty of time.
+  - 좋아요. 시간은 충분해요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 택시 기사이고 B는 호텔로 갑니다. 같은 이름을 쓰는 호�
   - 좋습니다. 감사합니다.
 
 장소 이름만 먼저 말해도 되지만 같은 이름이 있으면 주소를 보여 주고 확인합니다. 내리는 지점은 `the main entrance`나 `the corner`로 구체적으로 말합니다.
+
+### 2. 관광객과 택시 기사 / 문제: 다리 공사로 우회, 요금 인상 우려
+
+- **A** The bridge is closed for repairs. We'll have to go around.
+  - 다리가 수리 때문에 닫혀서 돌아가야 해요.
+- **B** Will that make the fare higher?
+  - 그러면 요금이 더 나오나요?
+- **A** A little, but I'll take the shortest way.
+  - 조금요, 그래도 가장 짧은 길로 갈게요.
+- **B** Okay. Can you stop at the side gate instead?
+  - 알겠습니다. 대신 옆문에 세워 주실 수 있나요?
+- **A** No problem. I'll drop you by the security booth.
+  - 문제없어요. 경비실 옆에 내려 드릴게요.
+- **B** Thanks. Here's the fare.
+  - 감사합니다. 요금 여기요.
 
 ## 복습
 

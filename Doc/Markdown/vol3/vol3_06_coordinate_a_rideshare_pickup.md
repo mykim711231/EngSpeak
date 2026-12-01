@@ -28,6 +28,21 @@ A는 차량 호출 기사이고 B는 호텔 입구에서 기다리는 승객입�
 - **B** Got it—the plate ends in four-two. I'll make sure it matches the one in the app.
   - 알겠습니다. 번호판 끝 두 자리가 42라는 거죠. 앱의 번호판 정보와 같은지 확인할게요.
 
+### 2. 승객과 기사 / 상황: 기사 지연으로 도착 예정 시간 확인
+
+- **A** Sorry, I'm stuck in traffic. I'll be there in five minutes.
+  - 죄송해요, 차가 막혀서 5분 뒤에 도착할게요.
+- **B** No worries. Are you still coming to the main entrance?
+  - 괜찮아요. 그래도 정문으로 오시나요?
+- **A** Yes, but the road is one-way, so I'll come from the north.
+  - 네, 그런데 일방통행이라 북쪽에서 올게요.
+- **B** Okay. I'll stand near the flagpole so you can spot me.
+  - 알겠습니다. 잘 보이시라고 깃대 근처에 서 있을게요.
+- **A** Great. Wave when you see a silver sedan.
+  - 좋아요. 은색 세단이 보이면 손 흔들어 주세요.
+- **B** Will do.
+  - 그럴게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -201,6 +216,21 @@ A는 차량 호출 기사이고 B는 호텔 입구에서 기다리는 승객입�
   - 알겠습니다. 2분 뒤에 도착할게요.
 
 앱 위치와 실제 서 있는 곳이 다르면 표지나 입구 이름을 함께 말하세요. 탈 차량의 색만으로 판단하기보다 번호판도 앱과 대조해 확인합니다.
+
+### 2. 승객과 기사 / 문제: 앱 위치와 실제 위치 불일치
+
+- **A** I'm at the north lot, but the pin seems off.
+  - 저는 북쪽 주차장에 있는데 핀이 좀 어긋나 있네요.
+- **B** I'm actually by the coffee kiosk across from it.
+  - 사실 그 맞은편 커피 키오스크 옆에 있어요.
+- **A** Okay, I'll drive over. Are you in a black jacket?
+  - 알겠습니다. 차로 갈게요. 검은 재킷 입으셨어요?
+- **B** Yes, with a red suitcase.
+  - 네, 빨간 여행 가방도 있고요.
+- **A** Got it. I'll flash my lights when I pull in.
+  - 알겠습니다. 들어가면서 전조등을 깜박일게요.
+- **B** Perfect. I'll keep an eye out.
+  - 좋아요. 잘 살펴볼게요.
 
 ## 복습
 

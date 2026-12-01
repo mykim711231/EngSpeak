@@ -28,6 +28,21 @@ B는 공유 자전거를 처음 이용하며 도움을 주는 직원 A에게 질
 - **B** Great. I'll check the app first.
   - 좋네요. 앱을 먼저 확인할게요.
 
+### 2. 이용자와 직원 / 상황: 요금제와 이용 시간 확인
+
+- **A** How long do you need the bike for?
+  - 자전거를 얼마나 빌리실 건가요?
+- **B** Just a couple of hours. How much is it?
+  - 두어 시간만요. 요금은 얼마예요?
+- **A** It's free for the first thirty minutes.
+  - 처음 30분은 무료예요.
+- **B** And after that?
+  - 그다음에는요?
+- **A** Then it's two dollars for each additional half hour. No deposit needed, but your card has to be on file.
+  - 그다음부터는 30분마다 2달러예요. 보증금은 필요 없지만 카드가 등록되어 있어야 해요.
+- **B** Sounds good. I'm ready to rent.
+  - 좋네요. 빌릴 준비됐어요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B가 반납하려는 곳에 자리가 없어 직원 A에게 빈 거치대가 있
   - 반납할 때 둘 다 확인할게요.
 
 `station`은 대여소 전체이고 `dock`은 자전거 한 대가 들어가는 자리입니다. 공유 자전거 서비스마다 반납 표시는 다를 수 있어 안내를 확인합니다.
+
+### 2. 이용자와 직원 / 문제: 자전거 고장으로 교체 요청
+
+- **A** Is everything okay with the bike?
+  - 자전거에 문제가 있나요?
+- **B** Not really. It keeps slipping out of gear.
+  - 그게요, 자꾸 기어가 빠져요.
+- **A** Sorry about that. Swap it for another one at the next station.
+  - 죄송합니다. 다음 대여소에서 다른 자전거로 바꾸세요.
+- **B** Does the clock keep running while I switch?
+  - 바꾸는 동안 시간이 계속 가나요?
+- **A** No, the ride pauses when you dock it.
+  - 아니요, 거치하면 이용이 잠시 멈춰요.
+- **B** Got it. I'll report the chain too, just in case.
+  - 알겠습니다. 혹시 모르니 체인도 신고할게요.
 
 ## 복습
 

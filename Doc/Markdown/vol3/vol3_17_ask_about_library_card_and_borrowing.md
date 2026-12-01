@@ -28,6 +28,21 @@ B는 처음으로 동네 도서관에서 책을 빌리려고 합니다.
 - **B** Great. I'd like to apply.
   - 좋습니다. 신청할게요.
 
+### 2. 영화와 오디오북 대출 기간 묻기
+
+- **A** We also lend movies and audiobooks.
+  - 영화와 오디오북도 빌려 드려요.
+- **B** Good. Do they have a shorter loan period?
+  - 좋네요. 대출 기간이 더 짧나요?
+- **A** Yes. You can keep a DVD for one week.
+  - 네. DVD는 일주일 동안 빌릴 수 있어요.
+- **B** Can I extend it once?
+  - 한 번 연장할 수 있나요?
+- **A** Yes, just bring it back here.
+  - 네, 여기로 다시 가져오시면 돼요.
+- **B** Got it. I'll check one out today.
+  - 알겠습니다. 오늘 하나 빌릴게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -201,6 +216,21 @@ B가 반납하기 전에 연장할 수 있는지 확인합니다. 다른 이용�
   - 감사합니다. 지금 반납할게요.
 
 대출 기한과 연장 조건은 도서관에 따라 다를 수 있습니다. 반납함 위치도 함께 확인하면 데스크를 찾아 헤매지 않아도 됩니다.
+
+### 2. 예약한 책 수령하기
+
+- **A** Are you picking up a book today?
+  - 오늘 책을 찾으러 오셨어요?
+- **B** Yes, I reserved one online.
+  - 네, 온라인으로 예약했어요.
+- **A** May I see your card?
+  - 회원증을 보여 주시겠어요?
+- **B** Here it is. Is the book on the hold shelf?
+  - 여기요. 책이 예약 서가에 있나요?
+- **A** Yes. You can scan it at the machine.
+  - 네. 기계에서 스캔하시면 돼요.
+- **B** Great. I'll take it to the counter instead.
+  - 좋아요. 그럼 카운터로 가져갈게요.
 
 ## 복습
 

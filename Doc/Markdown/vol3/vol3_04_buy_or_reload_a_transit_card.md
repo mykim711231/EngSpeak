@@ -28,6 +28,21 @@ B는 가까운 지하철역에서 처음 교통카드를 삽니다.
 - **B** Got it. Thanks.
   - 알겠습니다. 감사합니다.
 
+### 2. 승객과 역무원 / 상황: 카드 구매 후 영수증과 환불 규정 확인
+
+- **A** Do you want a receipt for that card?
+  - 그 카드 영수증 필요하세요?
+- **B** Yes, please. Can I get a refund if I don't use it?
+  - 네, 주세요. 안 쓰면 환불받을 수 있나요?
+- **A** You can, but there's a small fee.
+  - 가능하지만 약간의 수수료가 있어요.
+- **B** How much is the fee?
+  - 수수료는 얼마예요?
+- **A** Two dollars, and you'll need the receipt.
+  - 2달러이고, 영수증이 필요해요.
+- **B** Then I'll keep it somewhere safe.
+  - 그럼 안전한 곳에 잘 보관할게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 가까운 지하철역에서 처음 교통카드를 삽니다.
   - 알겠습니다. 충전한 뒤 확인할게요.
 
 카드 구매와 충전은 다른 작업입니다. 이미 카드를 갖고 있으면 `I'd like to reload this card.`로 시작합니다.
+
+### 2. 승객과 역무원 / 문제: 카드가 단말기에서 인식되지 않음
+
+- **A** Is there a problem at the gate?
+  - 개찰구에서 문제가 있나요?
+- **B** Yeah, it keeps saying "card not read."
+  - 네, 계속 "카드를 읽을 수 없음"이라고 나와요.
+- **A** Is the card damaged?
+  - 카드가 손상됐나요?
+- **B** Maybe. It's pretty worn.
+  - 아마도요. 꽤 닳았어요.
+- **A** You can swap it for a new one at the window.
+  - 창구에서 새 카드로 교환할 수 있어요.
+- **B** Great. Does that cost anything?
+  - 좋아요. 비용이 드나요?
 
 ## 복습
 

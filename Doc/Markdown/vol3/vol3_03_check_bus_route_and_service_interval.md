@@ -28,6 +28,21 @@ B는 버스를 타고 도서관에 가려고 정류장에서 A에게 묻습니�
 - **B** Thanks. I'll cross at the light.
   - 감사합니다. 신호등에서 건너갈게요.
 
+### 2. 승객과 버스 기사 / 상황: 탑승 후 하차 정류장 알림 요청
+
+- **A** This one goes by the library. Hop on.
+  - 이 버스가 도서관을 지나가요. 타세요.
+- **B** Great. Could you tell me when to get off?
+  - 좋아요. 언제 내려야 하는지 알려 주실 수 있나요?
+- **A** Sure. It's about six stops from here.
+  - 그럼요. 여기서 여섯 정거장쯤이에요.
+- **B** Do I need exact change?
+  - 잔돈을 정확히 준비해야 하나요?
+- **A** No, the fare box takes bills and coins.
+  - 아니요, 요금함이 지폐와 동전을 받아요.
+- **B** Perfect. Thanks a lot.
+  - 완벽해요. 정말 고마워요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B가 서 있는 정류장의 전광판에 다음 차가 취소됐다고 나옵�
   - 좋네요. 8번 버스를 타 볼게요.
 
 대안을 들으면 노선 번호와 그 버스를 탈 정류장을 함께 확인하세요.
+
+### 2. 승객과 버스 기사 / 문제: 퍼레이드로 우회 운행
+
+- **A** Heads up—we're detouring around a parade today.
+  - 미리 알려 드리면, 오늘 퍼레이드 때문에 우회해요.
+- **B** Will you still stop near the library?
+  - 그래도 도서관 근처에 서나요?
+- **A** The closest stop will be two blocks past it.
+  - 가장 가까운 정류장은 도서관을 두 블록 지난 곳이에요.
+- **B** How long is the detour?
+  - 우회 구간은 얼마나 길어요?
+- **A** Maybe ten extra minutes.
+  - 아마 10분쯤 더 걸릴 거예요.
+- **B** That's fine. I'll walk back from there.
+  - 괜찮아요. 거기서 걸어 돌아갈게요.
 
 ## 복습
 

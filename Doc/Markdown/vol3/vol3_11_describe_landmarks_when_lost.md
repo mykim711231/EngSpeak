@@ -28,6 +28,21 @@ A와 B는 공원에서 만나기로 했습니다. A가 전화하고, B는 보이
 - **B** Okay. I'll head toward the lake.
   - 알겠습니다. 호수 쪽으로 갈게요.
 
+### 2. 쇼핑몰에서 만날 장소 정하기
+
+- **A** Where are you standing now?
+  - 지금 어디에 서 있어요?
+- **B** I'm on the first floor, near the escalator.
+  - 1층 에스컬레이터 근처에 있어요.
+- **A** Do you see a coffee shop with a green sign?
+  - 초록색 간판이 있는 커피숍이 보여요?
+- **B** Yes, it's right beside the escalator.
+  - 네, 에스컬레이터 바로 옆에 있어요.
+- **A** Wait there. I'll be down in two minutes.
+  - 거기서 기다려요. 2분 안에 내려갈게요.
+- **B** Okay, I'll stand by the coffee shop.
+  - 알겠어요. 커피숍 옆에 서 있을게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 시장에 왔지만 입구가 여러 개라 어느 쪽인지 모릅니다. 
   - 알겠습니다. 시계 아래에서 기다릴게요.
 
 길을 잃었다면 현재 위치에서 보이는 가게 이름이나 큰 구조물을 하나 말하세요.
+
+### 2. 역 출구에서 위치 확인하기
+
+- **A** Which exit are you near?
+  - 어느 출구 근처에 있어요?
+- **B** I'm outside exit four, by a newspaper stand.
+  - 4번 출구 밖, 신문 가판대 옆에 있어요.
+- **A** Can you see a taxi stand?
+  - 택시 승강장이 보여요?
+- **B** Yes, it's just beyond the crosswalk.
+  - 네, 횡단보도 바로 너머에 있어요.
+- **A** Stay by the newspaper stand. I'll walk over.
+  - 신문 가판대 옆에 있어요. 제가 걸어갈게요.
+- **B** Okay. I'll keep an eye out for you.
+  - 알겠어요. 잘 보고 있을게요.
 
 ## 복습
 

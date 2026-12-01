@@ -28,6 +28,21 @@ B는 공공시설의 2층에 가려고 합니다. A는 계단을 쓰지 않는 �
 - **B** Great. Thanks for the directions.
   - 좋네요. 안내해 주셔서 감사합니다.
 
+### 2. 휠체어와 이동 경로 확인하기
+
+- **A** Do you need help getting around?
+  - 이동하는 데 도움이 필요하세요?
+- **B** Yes, do you have a wheelchair I can use?
+  - 네, 사용할 수 있는 휠체어가 있나요?
+- **A** You can get one at the information desk.
+  - 안내 데스크에서 받을 수 있어요.
+- **B** Good. Is there an elevator upstairs?
+  - 좋네요. 위층으로 가는 엘리베이터가 있나요?
+- **A** Yes, and it's wide enough for a wheelchair.
+  - 네, 휠체어가 들어갈 만큼 넓어요.
+- **B** Perfect. I'll go get one now.
+  - 좋습니다. 지금 가지러 갈게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 공공시설의 2층에 가려고 합니다. A는 계단을 쓰지 않는 �
   - 좋아요. 그걸 이용할게요.
 
 입구에 갈 수 있는지, 그곳에서 엘리베이터까지 계단이 없는지, 목적 층에 서는지 차례로 물어봅니다.
+
+### 2. 자동문과 호출 버튼 확인하기
+
+- **A** Is the entrance door automatic?
+  - 입구 문이 자동문인가요?
+- **B** Yes, it opens when you step close.
+  - 네, 가까이 다가서면 열려요.
+- **A** Are the elevator buttons easy to reach?
+  - 엘리베이터 버튼은 손이 닿기 쉬운가요?
+- **B** The lower panel is at waist height.
+  - 아래쪽 패널은 허리 높이에 있어요.
+- **A** Can someone help me inside?
+  - 안에서 누가 도와줄 수 있나요?
+- **B** Yes, use the call button by the door.
+  - 네, 문 옆 호출 버튼을 누르세요.
 
 ## 복습
 

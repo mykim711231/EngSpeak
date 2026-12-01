@@ -28,6 +28,21 @@ B는 행사장으로 차를 몰고 가기 전에 직원 A에게 주차 위치를
 - **B** Got it. Oak Street, behind the building.
   - 알겠습니다. 오크 스트리트, 건물 뒤쪽이군요.
 
+### 2. 운전자와 주차 안내원 / 상황: 주차 높이 제한과 전기차 충전 확인
+
+- **A** Are you parking here today?
+  - 오늘 여기에 주차하시나요?
+- **B** Yes. Is there a height limit in the garage?
+  - 네. 주차장에 높이 제한이 있나요?
+- **A** Yes, it's six feet eight inches.
+  - 네, 6피트 8인치예요.
+- **B** My van should fit. Do you have EV chargers?
+  - 제 밴은 들어갈 거예요. 전기차 충전기가 있나요?
+- **A** We have two on the ground floor, but you need to bring your own cable.
+  - 1층에 두 대 있는데, 케이블은 직접 가져오셔야 해요.
+- **B** Good to know. I'll grab mine.
+  - 알아 둘게요. 제 것을 챙길게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 입차한 뒤 안내 데스크에서 주차 할인과 결제 장소를 묻�
   - 좋아요. 감사합니다.
 
 주차 할인 방식은 장소마다 다를 수 있습니다. `Do you validate parking?`으로 시설에서 이용 확인을 해 주는지 물을 수 있습니다.
+
+### 2. 운전자와 주차 안내원 / 문제: 만차로 인근 주차장 안내
+
+- **A** Sorry, the garage is full right now.
+  - 죄송합니다, 지금 주차장이 만차예요.
+- **B** Is there another lot close by?
+  - 가까운 곳에 다른 주차장이 있나요?
+- **A** There's one on Maple Avenue, about two blocks away.
+  - 메이플 애비뉴에 하나 있는데 두 블록쯤 떨어져 있어요.
+- **B** Does it have the same rate?
+  - 요금은 같은가요?
+- **A** It's a little cheaper, but it closes at midnight.
+  - 조금 더 싼데 자정에 문을 닫아요.
+- **B** That works. I'll head over there.
+  - 괜찮습니다. 그쪽으로 갈게요.
 
 ## 복습
 

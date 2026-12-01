@@ -28,6 +28,21 @@ B가 은행에 와서 일상 결제에 쓸 계좌에 대해 A에게 문의합니
 - **B** Thank you. Could you print it for me?
   - 감사합니다. 인쇄해 주실래요?
 
+### 2. 저축 계좌 조건 문의하기
+
+- **A** Are you also interested in a savings account?
+  - 저축 계좌에도 관심이 있으세요?
+- **B** Yes. What interest rate does it pay?
+  - 네. 이자율은 얼마인가요?
+- **A** It's shown on this sheet.
+  - 이 안내지에 나와 있어요.
+- **B** Is there a limit on withdrawals?
+  - 출금 횟수 제한이 있나요?
+- **A** You can withdraw up to six times a month.
+  - 한 달에 최대 여섯 번 출금할 수 있어요.
+- **B** Good. I'll think about both accounts.
+  - 좋네요. 두 계좌 모두 생각해 볼게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A가 여러 계좌 상품을 설명하고, B는 매달 내는 비용의 조건�
   - 감사합니다. 결정하기 전에 이걸 읽어 볼게요.
 
 `monthly fee`는 매달 내는 비용이고 `minimum balance`는 조건으로 정해 둔 잔액입니다. 실제 금액과 적용 조건은 은행에 확인합니다.
+
+### 2. 해외 송금 수수료 확인하기
+
+- **A** Do you need help with anything else?
+  - 다른 도움이 필요하세요?
+- **B** I'd like to send money overseas. What's the transfer fee?
+  - 해외로 송금하고 싶어요. 송금 수수료는 얼마인가요?
+- **A** It depends on the amount and the country.
+  - 금액과 국가에 따라 달라요.
+- **B** How long does the transfer take?
+  - 송금에는 얼마나 걸리나요?
+- **A** Usually two to three business days.
+  - 보통 영업일 기준 이틀에서 사흘이에요.
+- **B** Please write that down for me.
+  - 그 내용을 적어 주세요.
 
 ## 복습
 

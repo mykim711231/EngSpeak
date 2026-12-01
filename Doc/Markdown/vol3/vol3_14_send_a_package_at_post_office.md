@@ -28,6 +28,21 @@ B는 책을 담은 소포를 국내 다른 도시로 보냅니다. A는 우체�
 - **B** Great. Does this option include tracking?
   - 좋아요. 이 방법에는 배송 추적도 포함되나요?
 
+### 2. 편지와 우표 구매하기
+
+- **A** Is this package ready to ship?
+  - 이 소포는 보낼 준비가 됐나요?
+- **B** Yes, but I also have a letter to mail.
+  - 네, 그런데 부칠 편지도 있어요.
+- **A** Does it need a stamp?
+  - 우표가 필요한가요?
+- **B** I'm not sure. How much is a stamp?
+  - 잘 모르겠어요. 우표 한 장은 얼마인가요?
+- **A** Sixty cents for a regular letter.
+  - 일반 편지는 60센트예요.
+- **B** I'll take two stamps, please.
+  - 우표 두 장 주세요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -201,6 +216,21 @@ B에게는 빠른 배송이 필요하지 않습니다. 주소와 배송 추적 �
   - 좋습니다. 영수증은 가지고 있을게요.
 
 `What are my options?`로 가능한 배송 방법을 듣고, 예상 날짜와 가격을 함께 비교합니다. 도착일이 중요하다면 실제로 보장되는지 직원에게 확인합니다.
+
+### 2. 반송된 소포 다시 접수하기
+
+- **A** This parcel came back to us.
+  - 이 소포가 저희에게 반송됐어요.
+- **B** Why was it returned?
+  - 왜 반송됐나요?
+- **A** The address was incomplete.
+  - 주소가 불완전했어요.
+- **B** Can I fix the label and resend it?
+  - 라벨을 고쳐서 다시 보낼 수 있나요?
+- **A** Sure. Write the apartment number clearly.
+  - 물론이죠. 아파트 호수를 또렷하게 적으세요.
+- **B** Okay. I'll correct it now.
+  - 알겠습니다. 지금 고칠게요.
 
 ## 복습
 

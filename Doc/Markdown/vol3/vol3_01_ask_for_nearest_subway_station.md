@@ -28,6 +28,21 @@
 - **B** Great. Thank you!
   - 좋네요. 감사합니다!
 
+### 2. 관광객과 행인 / 상황: 공사 구간에서 우회로 확인
+
+- **A** Are you looking for the subway?
+  - 지하철 찾으세요?
+- **B** Yeah. My app says it's close, but I can't find the entrance.
+  - 네. 앱에는 가깝다고 나오는데 입구를 못 찾겠어요.
+- **A** It's across from the pharmacy, just past the traffic light.
+  - 약국 맞은편, 신호등을 지나서 있어요.
+- **B** Got it. Is that the one with the big blue sign?
+  - 알겠습니다. 큰 파란 표지판이 있는 곳인가요?
+- **A** That's the one. Take the stairs down by the newsstand.
+  - 맞아요. 신문 가판대 옆 계단으로 내려가세요.
+- **B** Perfect. Thanks for pointing me the right way.
+  - 완벽하네요. 길 알려 주셔서 고마워요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -201,6 +216,21 @@
   - 알겠습니다. 도와주셔서 감사합니다.
 
 역을 찾았더라도 입구가 다르면 길이 달라질 수 있습니다. `Where's the other entrance?`로 진입할 수 있는 곳을 확인합니다.
+
+### 2. 관광객과 역무원 / 문제: 공사로 입구가 막혀 임시 통로 이용
+
+- **A** Heads up—this entrance is under repair.
+  - 미리 알려 드리면, 이 입구는 수리 중이에요.
+- **B** So how do I get to the platform?
+  - 그럼 승강장에는 어떻게 가나요?
+- **A** Use the temporary walkway on the left. It leads straight to the turnstiles.
+  - 왼쪽 임시 통로를 이용하세요. 개찰구까지 바로 이어져요.
+- **B** Do the turnstiles take cards, or do I need cash?
+  - 개찰구에서 카드가 되나요, 아니면 현금이 필요한가요?
+- **A** Cards work fine. Just tap at the gate.
+  - 카드도 잘 돼요. 개찰구에서 대기만 하면 돼요.
+- **B** Great, I'll follow the walkway.
+  - 좋아요, 통로를 따라갈게요.
 
 ## 복습
 

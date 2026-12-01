@@ -28,6 +28,21 @@ B는 머리 모양은 유지하고 끝부분만 다듬고 싶습니다. A가 원
 - **B** Yes, that's what I want.
   - 네, 제가 원하는 길이예요.
 
+### 2. 레이어와 볼륨 상담하기
+
+- **A** Would you like any layers?
+  - 레이어를 넣어 드릴까요?
+- **B** Just a few around my face.
+  - 얼굴 주변에만 조금요.
+- **A** Should I add volume at the crown?
+  - 정수리 부분에 볼륨을 넣을까요?
+- **B** No, please keep it flat there.
+  - 아니요, 그 부분은 눌러 주세요.
+- **A** How about the back?
+  - 뒤쪽은 어떻게 할까요?
+- **B** Keep the back even with the sides.
+  - 뒤쪽은 옆머리와 길이를 맞춰 주세요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A가 머리 길이를 손가락으로 보여 줍니다. B는 머리를 묶을 �
   - 그 정도면 좋아요.
 
 자를 길이와 남길 길이는 다릅니다. 사진이나 손가락으로 가리킨 길이를 보고 말로 다시 확인하세요.
+
+### 2. 염색 색상 상담하기
+
+- **A** Are we coloring your hair today?
+  - 오늘 머리 염색도 하시나요?
+- **B** I'd like a darker shade, but not black.
+  - 더 어두운 색으로 하고 싶은데 검은색은 싫어요.
+- **A** How about a dark brown?
+  - 짙은 갈색은 어때요?
+- **B** That sounds good. Will it fade quickly?
+  - 좋네요. 색이 금방 빠지나요?
+- **A** It may fade after a few washes.
+  - 몇 번 감으면 빠질 수 있어요.
+- **B** That's fine. Let's go with it.
+  - 괜찮아요. 그걸로 할게요.
 
 ## 복습
 

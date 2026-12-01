@@ -28,6 +28,21 @@ B는 약국에서 반창고와 체온계를 찾습니다. A는 매장 직원입�
 - **B** Got it. Thank you.
   - 알겠습니다. 감사합니다.
 
+### 2. 감기약 위치와 복용법 묻기
+
+- **A** Can I help you find something else?
+  - 다른 것도 찾아 드릴까요?
+- **B** Yes, do you have cold medicine?
+  - 네, 감기약이 있나요?
+- **A** It's in aisle five, next to the cough drops.
+  - 5번 통로, 기침약 옆에 있어요.
+- **B** Is it safe to take with food?
+  - 음식과 함께 먹어도 안전한가요?
+- **A** Please ask the pharmacist about that.
+  - 그건 약사님께 여쭤보세요.
+- **B** Okay. Where can I find the pharmacist?
+  - 알겠습니다. 약사님은 어디에 계세요?
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B가 찾은 반창고는 진열대에 남은 것이 없습니다. 재고와 포�
   - 좋아요. 작은 포장으로 할게요.
 
 물건 위치나 재고는 매장 직원에게 물을 수 있고, 약사와 직접 이야기하고 싶다면 `Can I speak to the pharmacist?`라고 말합니다.
+
+### 2. 알레르기약 대안 찾기
+
+- **A** The allergy pills you want are sold out.
+  - 찾으시는 알레르기약은 품절이에요.
+- **B** Is there a store brand I can try?
+  - 사용해 볼 수 있는 자체 브랜드가 있나요?
+- **A** Yes, this one has the same ingredient.
+  - 네, 이 제품은 성분이 같아요.
+- **B** Does it cause drowsiness?
+  - 졸음을 유발하나요?
+- **A** The non-drowsy kind is on the bottom shelf.
+  - 졸음이 없는 종류는 맨 아래 선반에 있어요.
+- **B** I'll take that one, then.
+  - 그럼 그걸로 할게요.
 
 ## 복습
 
