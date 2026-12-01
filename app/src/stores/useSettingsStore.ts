@@ -27,6 +27,7 @@ export type SettingsData = {
   flashcardAutoPlay: boolean;
   rate: number;
   voiceMode: 'device' | 'recorded';
+  deviceAB: boolean;
   voiceUri: string | null;
   voiceUriB: string | null;
   readKoreanInLessons: boolean;
@@ -69,6 +70,7 @@ export function isPlaybackRate(value: unknown): value is number {
 
 type S = SettingsData & {
   setVoiceMode: (v: 'device' | 'recorded') => void;
+  setDeviceAB: (v: boolean) => void;
   setVoiceUri: (v: string | null) => void;
   setVoiceUriB: (v: string | null) => void;
   setKoreanVoiceUri: (v: string | null) => void;
@@ -98,9 +100,11 @@ export const useSettingsStore = create<S>()(
       fontSize: 'md',
       rate: 1,
       voiceMode: 'device',
+      deviceAB: true,
       ...KOREAN_AUDIO_DEFAULTS,
       ...STUDY_SETTING_DEFAULTS,
       setVoiceMode: (voiceMode) => set({ voiceMode }),
+      setDeviceAB: (deviceAB) => set({ deviceAB }),
       voiceUri: null,
       setVoiceUri: (voiceUri) => set({ voiceUri }),
       voiceUriB: null,
@@ -119,17 +123,18 @@ export const useSettingsStore = create<S>()(
       setAutoDownload: (autoDownload) => set({ autoDownload }),
       setOnboarded: (onboarded) => set({ onboarded }),
       dismissInstall: () => set({ installDismissedAt: Date.now() }),
-      resetSettings: () => set((state) => ({ showEn: true, showKo: true, showChunks: false, fontSize: 'md', ...STUDY_SETTING_DEFAULTS, ...KOREAN_AUDIO_DEFAULTS, rate: 1, voiceMode: 'device', voiceUri: null, voiceUriB: null, onboarded: state.onboarded, installDismissedAt: state.installDismissedAt, autoDownload: state.autoDownload })),
+      resetSettings: () => set((state) => ({ showEn: true, showKo: true, showChunks: false, fontSize: 'md', ...STUDY_SETTING_DEFAULTS, ...KOREAN_AUDIO_DEFAULTS, rate: 1, voiceMode: 'device', deviceAB: true, voiceUri: null, voiceUriB: null, onboarded: state.onboarded, installDismissedAt: state.installDismissedAt, autoDownload: state.autoDownload })),
       setRate: (rate) => set({ rate }),
     }),
     {
       name: 'engspeak-settings',
-      version: 2,
+      version: 3,
       migrate: (persisted) => {
         const state = (persisted ?? {}) as Partial<S>;
         return {
           ...state,
           theme: state.theme === 'system' || !state.theme ? 'light' : state.theme,
+          deviceAB: state.deviceAB ?? true,
           voiceUriB: state.voiceUriB ?? null,
         } as S;
       },

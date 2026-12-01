@@ -192,8 +192,9 @@ export function speakAsync(text: string, rate = useSettingsStore.getState().rate
 }
 
 export function speakDialogueB(text: string, rate = useSettingsStore.getState().rate): Promise<void> {
-  const { voiceMode, voiceUri, voiceUriB } = useSettingsStore.getState();
+  const { voiceMode, deviceAB, voiceUri, voiceUriB } = useSettingsStore.getState();
   if (voiceMode === 'device') {
+    if (deviceAB === false) return speakAsync(text, rate, voiceUri);
     const voices = ttsSupported() ? window.speechSynthesis.getVoices() : [];
     const bUri = findVoice(cleanVoices(voices, 'en-US'), voiceUriB)?.voiceURI
       ?? pickAlternateVoice(voices, 'en-US', voiceUri)?.voiceURI
