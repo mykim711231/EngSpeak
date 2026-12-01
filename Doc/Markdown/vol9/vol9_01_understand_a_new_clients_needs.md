@@ -28,6 +28,21 @@ A는 디지털 제품 스튜디오 Pinecrest의 담당 리드 Maya이고, B는 �
 - **B** That's right. / I'd add one thing— / store managers need to see orders on a tablet. / Could we cover that next time?
   - 맞습니다. 하나 덧붙이면, 매장 관리자가 태블릿으로 주문을 볼 수 있어야 합니다. 다음에 그 부분을 다룰 수 있을까요?
 
+### 2. 현재 주문 시스템과 팀 구성 확인
+
+- **A** Could you tell me which system your staff use to enter orders today?
+  - 오늘 직원들이 주문을 입력할 때 어떤 시스템을 쓰는지 알려 주시겠어요?
+- **B** A basic order tool we built years ago. It works, but only on desktop.
+  - 몇 년 전에 만든 기본 주문 도구입니다. 작동은 하지만 데스크톱에서만 됩니다.
+- **A** And who maintains it now?
+  - 그리고 지금은 누가 관리하나요?
+- **B** One contractor, about two days a week.
+  - 계약직 한 명이 주당 이틀 정도 관리합니다.
+- **A** Understood. Could you tell me how many staff enter orders on a busy day?
+  - 알겠습니다. 바쁜 날 주문을 입력하는 직원이 몇 명인지 알려 주시겠어요?
+- **B** Usually six, and up to ten on holidays.
+  - 보통 6명이고, 연휴에는 10명까지 됩니다.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 디지털 제품 스튜디오 Pinecrest의 담당 리드 Maya이고, B는 �
   - 네, 맞습니다. 금요일까지 짧은 요약을 주시면 팀의 의견을 맞추는 데 도움이 되겠습니다.
 
 새 참석자가 합류하면 이미 들은 내용을 한 문장으로 압축해 전달한 뒤, 새 요구가 첫 출시와 후속 단계 중 어디에 속하는지 확인합니다. `Just so I understand—`는 상대의 말을 끊지 않고 의도를 확인할 때 유용합니다.
+
+### 2. 온라인 주문의 주 고객과 측정 방법
+
+- **A** Before we wrap up, could you tell me who you picture as the main online customer?
+  - 마무리하기 전에 온라인 주문의 주 고객을 누구로 생각하시는지 알려 주시겠어요?
+- **B** Busy parents, mostly. They order from the parking lot before pickup.
+  - 주로 바쁜 부모입니다. 픽업 전에 주차장에서 주문합니다.
+- **A** That helps. And how would marketing measure whether the new site works?
+  - 도움이 됩니다. 마케팅에서는 새 사이트가 잘 작동하는지 어떻게 측정하시겠어요?
+- **B** Repeat orders per customer, and time from cart to checkout.
+  - 고객당 재주문 수와 장바구니에서 결제까지 걸리는 시간입니다.
+- **A** Got it. Would a weekly report cover what you need?
+  - 알겠습니다. 주간 보고서면 필요한 내용이 충분할까요?
+- **B** Weekly is fine, as long as it starts on day one.
+  - 첫날부터 시작한다면 주간이면 충분합니다.
 
 ## 복습
 

@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — P
 
-단어 수: 339
+단어 수: 343
 
 ### p | pi
 - 어원: p.m.(post meridiem)의 머리글자 p; 라틴 post '후'
@@ -100,6 +100,10 @@
 ### paper receipt | ˈpeɪ.pɚ ɹɪˈsit
 - 어원: paper(종이)+receipt(영수증)의 결합
 1. 종이에 인쇄해 받은 영수증
+
+### paperwork | ˈpeɪ.pɚˌwɝk
+- 출처: vol9-11
+1. [명사] 서류 작업
 
 ### parade | pəˈɹeɪd
 1. [명사 (n.)] 행렬, 퍼레이드
@@ -385,6 +389,10 @@
 - 출처: vol5-05
 1. [명사] 허가증, 허가
 
+### perpetual | pɚˈpɛtʃ.u.əl
+- 출처: vol9-08
+1. [형용사] 영구적인, 영속하는
+
 ### person | ˈpɝsən
 - 어원: 라틴어 persona(가면, 인격)에서
 1. 사람, 개인
@@ -640,6 +648,10 @@
 ### place an order | ˌpleɪs ən ˈɔɹ.dɚ
 - 어원: place(라틴어 platea '넓은 길') + order(라틴어 ordo).
 1. 주문을 넣다
+
+### placeholder | ˈpleɪsˌhoʊl.dɚ
+- 출처: vol9-11
+1. [명사] 자리 표시자, 임시 대체물
 
 ### plan | plæn
 - 어원: 라틴어 planum(평면)에서 프랑스어 거쳐 유래
@@ -1262,6 +1274,10 @@
 ### provider | pɹəˈvaɪ.dɚ
 - 어원: provide(제공하다, 라틴어)+-er 파생
 1. 전기나 인터넷 서비스를 공급하는 회사
+
+### provision | pɹəˈvɪʒ.ən
+- 출처: vol9-11
+1. [동사] 제공하다, 설정하다
 
 ### provisional | pɹəˈvɪʒ.ə.nəl
 - 어원: provision(준비)+-al(형용사형)의 결합

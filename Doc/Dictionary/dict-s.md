@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — S
 
-단어 수: 519
+단어 수: 521
 
 ### safe | seɪf
 - 어원: 라틴어 salvus(온전한)에서
@@ -1111,6 +1111,10 @@
 - 어원: 고대 영어 smoca(연기)에서
 1. 연기
 
+### smooth | smuð
+- 출처: vol9-20
+1. [형용사] 순조로운, 매끄러운
+
 ### smoother | ˈsmu.ðɚ
 - 어원: smooth(매끄러운)+-er(비교급) 파생
 1. 더 부드러운
@@ -2058,6 +2062,10 @@
 ### survey | ˈsɝ.veɪ
 - 어원: 프랑스어 surveoir(내려다보다)에서
 1. 여러 사람에게 물어 결과를 모은 조사
+
+### survive | sɚˈvaɪv
+- 출처: vol9-08
+1. [동사] 살아남다, 유지되다
 
 ### suspend | səˈspɛnd
 - 어원: 라틴어 suspendere ← sub(아래)+pendere(매달다)

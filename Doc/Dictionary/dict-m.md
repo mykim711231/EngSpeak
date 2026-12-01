@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — M
 
-단어 수: 222
+단어 수: 225
 
 ### m | ɛm
 - 어원: 알파벳 열셋째 글자, meter·minute 등 약자
@@ -67,6 +67,10 @@
 ### mainly | ˈmeɪnli
 - 어원: main(고대영어 mægen)+-ly
 1. 주로, 대부분
+
+### maintain | meɪnˈteɪn
+- 출처: vol9-01
+1. [동사] 유지하다, 관리하다
 
 ### maintenance | ˈmeɪn.t̬ən.əns
 - 어원: 고대 프랑스어 maintenance, maintenir(유지하다)에서
@@ -712,6 +716,10 @@
 1. 적당한, 소박한
 2. 겸손한
 
+### module | ˈmɑdʒ.ul
+- 출처: vol9-18
+1. [명사] 모듈, 구성 요소
+
 ### mom | mɑm
 - 어원: 축약어; 어원 불확실(mommy에서)
 1. 엄마
@@ -862,6 +870,10 @@
 
 ### mug | mʌɡ
 1. [명사 (n.)] 머그컵
+
+### multiyear | ˌmʌl.tiˈjɪɹ
+- 출처: vol9-18
+1. [형용사] 다년간의
 
 ### museum | mjuˈzi.əm
 - 어원: 그리스어 mouseion('뮤즈의 신전').

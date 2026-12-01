@@ -28,6 +28,21 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 - **B** I'll confirm them. / Send me the incident report, / and we'll review progress at the May 15 checkpoint.
   - 확인하겠습니다. 장애 보고서를 보내 주시면 5월 15일 점검 회의에서 진행 상황을 검토하겠습니다.
 
+### 2. 로그인 장애의 재발 방지
+
+- **A** I want to walk through the plan for the login issue.
+  - 로그인 문제에 대한 계획을 차례로 설명드리겠습니다.
+- **B** What was the root cause?
+  - 근본 원인이 무엇이었나요?
+- **A** An expired certificate on the login service. / Its expiration date wasn't tracked anywhere.
+  - 로그인 서비스의 인증서 만료였습니다. 만료일이 어디에도 관리되지 않았습니다.
+- **B** What's being changed?
+  - 무엇이 바뀌나요?
+- **A** Expiration dates are being added to the monitoring dashboard, / and each service now has a named owner. / We'll review the list every quarter so nothing is overlooked, / and that work is due May 20.
+  - 만료일이 모니터링 대시보드에 추가되고 있고, 이제 각 서비스에 담당자가 지정됩니다. 분기마다 목록을 검토해 놓치는 것이 없도록 하겠습니다. 이 작업은 5월 20일까지입니다.
+- **B** Good. / Send me the updated plan.
+  - 좋습니다. 수정된 계획을 보내 주세요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
   - 그렇게 하죠. 페이지를 승인하고, 4월 28일에 알림 절차를 시험하겠습니다.
 
 재발 방지 계획은 무엇을 언제까지 누가 하는지까지 말해야 신뢰를 얻습니다. 출시 전에 끝나는 조치와 후속 조치를 구분하고, 남은 위험과 그때의 대응 절차를 함께 알려 주세요.
+
+### 2. 재발 시 크레딧 조건 협의
+
+- **A** Our legal team wants a credit if this happens again.
+  - 법무 팀이 같은 일이 다시 생기면 크레딧을 받는 조건을 원합니다.
+- **B** Can we add one?
+  - 추가할 수 있나요?
+- **A** We can, / but it needs to be tied to a defined outage, not any delay.
+  - 가능하지만, 단순한 지연이 아니라 정해진 장애에 연동되어야 합니다.
+- **B** What condition would apply?
+  - 어떤 조건이 적용되나요?
+- **A** If delivery falls below a ninety-five percent threshold for more than an hour, / you'd get a five percent credit. / We'd need to cap it at one month's fee.
+  - 전달률이 한 시간 넘게 95퍼센트 기준선 아래로 떨어지면 5퍼센트 크레딧을 받습니다. 다만 한 달 요금을 상한으로 두어야 합니다.
+- **B** That's reasonable. / Send me the terms, / and our legal team will review them.
+  - 합리적입니다. 조건을 보내 주시면 법무 팀이 검토하겠습니다.
 
 ## 복습
 

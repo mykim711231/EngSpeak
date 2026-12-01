@@ -28,6 +28,21 @@ A는 Harbor Market의 재무 책임자 Priya이고, B는 Pinecrest의 담당 리
 - **B** That works for us. / Send me the revised wording, / and I'll confirm it with our legal team before Friday.
   - 저희도 괜찮습니다. 수정 문구를 보내 주시면 금요일 전에 법무팀과 확인하겠습니다.
 
+### 2. 해지 조항 확인
+
+- **A** The next clause is termination. Could you tell me what notice period applies?
+  - 다음 조항은 해지입니다. 통지 기간이 어떻게 적용되는지 알려 주시겠어요?
+- **B** Thirty days for convenience, and fourteen days for cause.
+  - 임의 해지는 30일, 사유가 있을 때는 14일입니다.
+- **A** And 'cause'—could you tell me what counts as cause here?
+  - 그리고 '사유'란 여기서 무엇을 의미하는지 알려 주시겠어요?
+- **B** Missing payment twice, or a serious breach of confidentiality.
+  - 두 번의 결제 누락, 또는 심각한 비밀 유지 위반입니다.
+- **A** That seems narrow enough. Could we word 'twice' as 'two consecutive months'?
+  - 충분히 명확해 보입니다. '두 번'을 '연속 두 달'로 표현할 수 있을까요?
+- **B** Yes. I'll update the draft and send it back.
+  - 네. 초안을 고쳐서 다시 보내겠습니다.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Harbor Market의 재무 책임자 Priya이고, B는 Pinecrest의 담당 리
   - 네. 두 사항을 수정안에 반영하고, 월요일에 함께 검토하죠.
 
 계약 문구를 다룰 때는 상대의 의도를 먼저 확인하고, 문제가 될 해석을 예로 든 뒤, 원하는 문장을 그대로 제안합니다. `That's one reading`은 상대를 공격하지 않고 해석 차이를 드러내는 표현입니다.
+
+### 2. 지식재산권과 라이선스
+
+- **A** One clause says all work product becomes ours on payment. Is that right?
+  - 한 조항은 대금 지급 시 모든 작업물이 저희 소유가 된다고 합니다. 맞나요?
+- **B** For custom work, yes. We keep rights to our pre-existing tools.
+  - 맞춤 작업은 그렇습니다. 저희는 기존 도구에 대한 권리를 유지합니다.
+- **A** Could you tell me which tools those are?
+  - 그 도구들이 무엇인지 알려 주시겠어요?
+- **B** Our scheduling engine and the design library. You get a license to use them.
+  - 저희 일정 엔진과 디자인 라이브러리입니다. 사용 라이선스를 받으시게 됩니다.
+- **A** That's fine, as long as the license survives if we leave.
+  - 저희가 떠나도 라이선스가 유지된다면 괜찮습니다.
+- **B** It does. It's perpetual and non-exclusive. I'll mark it in the redline.
+  - 그렇습니다. 영구적이고 비독점적입니다. 수정안에 표시하겠습니다.
 
 ## 복습
 

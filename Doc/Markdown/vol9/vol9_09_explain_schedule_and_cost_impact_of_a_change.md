@@ -28,6 +28,21 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
 - **B** Neither works for us right now. / Let's defer loyalty to the third quarter, / and I'll confirm that in writing by Friday.
   - 지금은 둘 다 어렵습니다. 로열티는 3분기로 미루고, 금요일까지 서면으로 확인하겠습니다.
 
+### 2. 태블릿 화면 변경의 영향
+
+- **A** Your team also asked for a new tablet layout. Should we price that too?
+  - 고객사 팀이 새 태블릿 레이아웃도 요청했습니다. 그것도 견적을 낼까요?
+- **B** Yes. How much would it add?
+  - 네. 얼마나 더 들까요?
+- **A** About one week and four thousand, with no effect on the launch date.
+  - 약 1주와 4천 달러이고, 출시일에는 영향이 없습니다.
+- **B** Why doesn't it move the date?
+  - 왜 날짜가 밀리지 않나요?
+- **A** Because it runs in parallel with testing. If testing slips, though, the date moves.
+  - 테스트와 병행해서 진행되기 때문입니다. 다만 테스트가 밀리면 날짜도 밀립니다.
+- **B** Understood. Let's approve the layout and keep testing on track.
+  - 알겠습니다. 레이아웃을 승인하고 테스트는 일정대로 가죠.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
   - 알겠습니다. 금요일까지 메모를 보내고, 3분기에 로열티를 다시 논의하겠습니다.
 
 변경을 나눌 때는 일정과 비용만 보지 말고, 기능 사이의 의존 관계를 함께 확인합니다. 일부만 승인하면 얻는 것과 잃는 것이 동시에 생기므로, 어느 쪽이 더 큰 위험인지 설명해 주세요.
+
+### 2. 변경 승인 기한과 부분 승인
+
+- **A** We need your decision on the change by next Wednesday.
+  - 다음 주 수요일까지 변경에 대한 결정이 필요합니다.
+- **B** What happens if we miss that date?
+  - 그 날짜를 놓치면 어떻게 되나요?
+- **A** Then it can't go into this release. It would move to the next one.
+  - 그러면 이번 출시에 들어갈 수 없습니다. 다음 출시로 넘어갑니다.
+- **B** Can we approve part of it now and the rest later?
+  - 일부는 지금 승인하고 나머지는 나중에 할 수 있나요?
+- **A** Yes, but each part needs its own change order. Otherwise the scope gets unclear.
+  - 네, 다만 각 부분에 별도 변경 주문이 필요합니다. 그렇지 않으면 범위가 불분명해집니다.
+- **B** Then we'll decide on everything at once on Wednesday.
+  - 그럼 수요일에 전부 한꺼번에 결정하겠습니다.
 
 ## 복습
 

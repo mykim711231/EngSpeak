@@ -28,6 +28,21 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
 - **B** Okay. / Can you confirm the stores are still getting orders? / And call me at 10:45 either way.
   - 알겠습니다. 매장이 계속 주문을 받고 있는지 확인해 주시겠어요? 그리고 어느 쪽이든 10시 45분에 전화해 주세요.
 
+### 2. 결제 처리 지연 알림
+
+- **A** I'm calling about a slowdown in checkout.
+  - 계산 과정의 속도 저하 때문에 전화드렸습니다.
+- **B** How bad is it?
+  - 얼마나 심한가요?
+- **A** Payment is taking about eight seconds instead of two. / It started at 2:10. / No payments have failed, / but some customers are retrying.
+  - 결제가 2초 대신 약 8초 걸립니다. 2시 10분에 시작됐습니다. 실패한 결제는 없지만 일부 고객이 다시 시도하고 있습니다.
+- **B** Are we sure no payments went through twice?
+  - 결제가 두 번 처리된 것은 없는 게 확실한가요?
+- **A** We're checking now. / Duplicate payments haven't been confirmed. / I'll have an answer by 2:40.
+  - 지금 확인 중입니다. 중복 청구는 아직 확인되지 않았습니다. 2시 40분까지 답을 드리겠습니다.
+- **B** Please send a short note to the store leads, / and call me at 2:40.
+  - 매장 책임자들에게 짧은 안내를 보내고, 2시 40분에 전화해 주세요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
   - 좋습니다. 초안을 보내 주세요. 10시 30분 전에 승인하겠습니다.
 
 장애를 알릴 때는 원인을 추정하지 말고 확인된 사실만 말합니다. 고객 공지는 "무엇이 지연되는지, 무엇은 안전한지, 다음 업데이트가 언제인지" 세 가지로 제한하면 혼란을 줄일 수 있습니다.
+
+### 2. 공지 문구 법무 검토
+
+- **A** Our social team wrote a post about the delay.
+  - 소셜 팀이 지연에 관한 게시물을 작성했습니다.
+- **B** Can we publish it now?
+  - 지금 올릴 수 있나요?
+- **A** I'd wait until legal vets the text. / It mentions a cause we haven't confirmed.
+  - 법무가 문구를 검토할 때까지 기다리는 게 좋겠습니다. 아직 확인되지 않은 원인을 언급하고 있습니다.
+- **B** What can we say in the meantime?
+  - 그동안에는 무엇을 말할 수 있나요?
+- **A** We can say alerts are delayed and orders are safe, / without speculating about the cause. / Legal can clear it in twenty minutes.
+  - 알림이 지연되고 주문은 안전하다고만 말할 수 있습니다. 원인을 추측하지 않고요. 법무가 20분 안에 승인할 수 있습니다.
+- **B** Fine. / Send it to legal, / and don't post anything else until they clear it.
+  - 좋습니다. 법무에 보내고, 승인 전에는 다른 무엇도 올리지 마세요.
 
 ## 복습
 

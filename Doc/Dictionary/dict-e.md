@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — E
 
-단어 수: 178
+단어 수: 181
 
 ### E-5023 | ˈiˌfaɪvˌoʊˌtuˌθɹi
 - 어원: 제품·모델 코드(E 약자+숫자), 어원 불확실
@@ -324,6 +324,10 @@
 - 어원: 프랑스어 engagement ← engager(약속하다)
 1. 사람들이 관심을 갖고 참여하는 정도
 
+### engine | ˈɛn.dʒən
+- 출처: vol9-08
+1. [명사] 엔진, 처리 엔진
+
 ### engineer | ˌɛn.dʒəˈnɪɹ
 - 어원: 라틴어 ingenium(재능) ← in+gen(낳다)
 1. 기술 업무를 맡는 엔지니어
@@ -643,6 +647,10 @@
 - 어원: expect(기대하다)+-ing(진행형)의 결합
 1. 기다리는, 예상하는
 
+### expedite | ˈɛk.spə.daɪt
+- 출처: vol9-11
+1. [동사] 신속히 처리하다, 앞당기다
+
 ### expense | ɪkˈspɛns
 - 어원: 라틴어 expensa(지출)에서, expendere 파생
 1. 행사에 쓴 비용
@@ -654,6 +662,10 @@
 ### experience | ɪkˈspɪɹ.i.əns
 - 어원: 라틴 experientia(experiri 시험하다)+프랑스어
 1. 어떤 일을 해 본 경험
+
+### expiration | ˌɛk.spəˈɹeɪ.ʃən
+- 출처: vol9-13
+1. [명사] 만료
 
 ### expire | ɪkˈspaɪɚ
 1. [동사] 만료되다, 끝나다

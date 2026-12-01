@@ -28,6 +28,21 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
 - **B** Agreed. / I'll request the credentials today, / and we'll freeze the scope. / Let's keep the same checkpoint next Tuesday.
   - 동의합니다. 오늘 자격 증명을 요청하고 범위를 확정하겠습니다. 다음 주 화요일에 같은 방식으로 점검하죠.
 
+### 2. 메뉴 데이터 이전과 교육 준비
+
+- **A** Let's check the menu migration and the staff training.
+  - 메뉴 이전과 직원 교육을 점검하겠습니다.
+- **B** Sure. / Where are we on the menu data?
+  - 좋습니다. 메뉴 데이터는 어디까지 됐나요?
+- **A** The menu data has been migrated, / but the photos are still being resized. / We're one day behind because the image files came in late.
+  - 메뉴 데이터는 이전되었지만 사진은 아직 크기를 조정하는 중입니다. 이미지 파일이 늦게 들어와 하루 지연되었습니다.
+- **B** Will that hold up training?
+  - 그것이 교육을 늦추나요?
+- **A** Not yet. / We have a two-day buffer before the store training starts. / If the photos aren't ready in time, we'll train with placeholders and replace them later.
+  - 아직은 아닙니다. 매장 교육이 시작되기 전에 이틀의 여유가 있습니다. 사진이 제때 준비되지 않으면 임시 이미지로 교육하고 나중에 교체하겠습니다.
+- **B** Good. / Let's mark the migration as at risk, not blocked, / and review it Friday.
+  - 좋습니다. 이전 작업을 차단이 아니라 위험 상태로 표시하고 금요일에 다시 보죠.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
   - 타당합니다. 4월 30일을 유지하고 계약 인력을 추가하죠. 오늘 매장에 알리겠습니다.
 
 점검에서는 상태만 나열하지 말고 계획 대비 차이와 결정이 필요한 지점을 함께 말합니다. 일정을 지키는 비용과 품질 위험을 나란히 보여 주면 고객이 더 나은 결정을 할 수 있습니다.
+
+### 2. 계약 인력의 시스템 접근 지연
+
+- **A** The contractor starts Monday, / but her system access hasn't been provisioned yet.
+  - 계약 인력이 월요일에 시작하는데, 아직 시스템 접근 권한이 부여되지 않았습니다.
+- **B** How long does that usually take?
+  - 보통 얼마나 걸리나요?
+- **A** Two business days. / If it isn't done by Friday, / she'll lose her first two days.
+  - 영업일 기준 이틀입니다. 금요일까지 안 되면 첫 이틀을 그냥 잃게 됩니다.
+- **B** Can she start with paperwork instead?
+  - 대신 서류 작업부터 시작할 수 있나요?
+- **A** Yes. / I'll have her review the test cases until access is ready. / That keeps the schedule intact.
+  - 네. 접근 권한이 나올 때까지 테스트 사례를 검토하게 하겠습니다. 그래야 일정이 그대로 유지됩니다.
+- **B** Do that, / and ask IT to expedite the request today.
+  - 그렇게 하고, 오늘 IT에 요청을 신속히 처리해 달라고 하세요.
 
 ## 복습
 

@@ -28,6 +28,21 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 - **B** Good. / Please send me the introduction today, / and I'll make time Thursday.
   - 좋습니다. 오늘 소개 메일을 보내 주시고, 목요일 시간을 내겠습니다.
 
+### 2. 데이터 보관 위치 변경 요청
+
+- **A** There's one more request I can't decide alone. / Your security team wants all data stored in the U.S. only.
+  - 제가 혼자 결정할 수 없는 요청이 하나 더 있습니다. 고객사 보안 팀이 모든 데이터를 미국에만 저장하기를 원합니다.
+- **B** Can you support that?
+  - 지원할 수 있나요?
+- **A** Technically yes, / but it changes the hosting cost and needs legal review. / That's above my authority.
+  - 기술적으로는 가능하지만 호스팅 비용이 바뀌고 법무 검토가 필요합니다. 제 권한 밖입니다.
+- **B** Who should we talk to?
+  - 누구와 이야기해야 하나요?
+- **A** Our operations director. / I'll set up a call and send you a short summary of the impact by Wednesday.
+  - 운영 디렉터입니다. 통화를 잡고 수요일까지 영향 요약을 보내겠습니다.
+- **B** Good. / Please include the cost difference in the summary.
+  - 좋습니다. 요약에 비용 차이도 포함해 주세요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
   - 좋습니다. 오늘 요약과 크레딧 확인서를 보내 주시고, 내일 9시 통화에 응하겠습니다.
 
 권한을 넘는 요청을 받으면 거절만 하지 말고, 지금 승인할 수 있는 부분과 상위 담당자가 결정할 부분을 나눕니다. 인계 전에 고객의 핵심 요구를 요약하고, 통화 시점과 결정 기한을 함께 약속하면 신뢰가 유지됩니다.
+
+### 2. 상위 담당자 부재 중 결정
+
+- **A** Jordan is out until Monday, / so the decision will slip.
+  - 조던이 월요일까지 자리에 없어서 결정이 밀리게 됩니다.
+- **B** That's a problem. / We needed it this week.
+  - 문제네요. 이번 주에 필요했습니다.
+- **A** I know. / I can ask his deputy to review the costed option tomorrow.
+  - 압니다. 내일 부책임자에게 비용 산정안 검토를 요청할 수 있습니다.
+- **B** Would that be binding?
+  - 그것이 구속력을 갖나요?
+- **A** Not fully. / The deputy can approve up to ten percent, / but anything higher still needs Jordan.
+  - 완전히는 아닙니다. 부책임자는 10퍼센트까지 승인할 수 있지만, 그 이상은 여전히 조던이 필요합니다.
+- **B** Then ask the deputy for the ten percent now, / and book Jordan for Monday.
+  - 그러면 지금 부책임자에게 10퍼센트를 요청하고, 월요일 조던 일정을 잡아 주세요.
 
 ## 복습
 

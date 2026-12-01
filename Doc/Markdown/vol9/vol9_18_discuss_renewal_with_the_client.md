@@ -28,6 +28,21 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 - **B** Send me the details for the middle option and a formal proposal, / and I'll confirm our intent by July 1.
   - 중간 안의 세부 내용과 정식 제안서를 보내 주시면 7월 1일까지 의향을 확정하겠습니다.
 
+### 2. 다년 계약 옵션
+
+- **A** Before you decide, / there's a multiyear option.
+  - 결정하시기 전에 다년 계약 선택지가 있습니다.
+- **B** How does it work?
+  - 어떻게 운영되나요?
+- **A** If you sign for two years, / the rate stays the same in the second year.
+  - 2년으로 계약하시면 둘째 해에도 요율이 그대로입니다.
+- **B** What's the catch?
+  - 숨은 조건이 무엇인가요?
+- **A** You'd commit to the same support level for both years, / and the first payment is due up front.
+  - 두 해 모두 같은 지원 수준을 약정하셔야 하고, 첫 결제는 선불입니다.
+- **B** Send me the numbers. / If the savings are real, we'll consider it.
+  - 숫자를 보내 주세요. 절감액이 실제로 크면 검토하겠습니다.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
   - 좋습니다. 금요일까지 수정 제안서를 보내고, 7월 15일 전에 서명하겠습니다.
 
 갱신 협상에서는 먼저 성과를 숫자로 확인하고, 고객의 우려를 인정한 뒤, 단계별 조건을 제시합니다. 예산이 줄면 무엇을 줄이고 무엇을 유지할지 고객이 직접 고르게 하세요.
+
+### 2. 모듈 제외와 시간 추가
+
+- **A** If we renew, / can we drop the notification module?
+  - 갱신하면 알림 모듈을 빼도 되나요?
+- **B** You can, / but it's bundled with support.
+  - 가능하지만 지원과 묶여 있습니다.
+- **A** So removing it won't lower the price?
+  - 그러면 빼도 가격이 내려가지 않나요?
+- **B** Not much. / The module is a small part of the fee. / I could remove it and add ten more enhancement hours instead.
+  - 별로 내려가지 않습니다. 모듈은 비용에서 작은 부분입니다. 대신 모듈을 빼고 개선 작업 10시간을 더할 수 있습니다.
+- **A** Let's do that. / It keeps the value without paying for something we don't use.
+  - 그렇게 하죠. 쓰지 않는 것에 비용을 내지 않으면서 가치를 유지할 수 있습니다.
+- **B** I'll revise the proposal and send it tomorrow.
+  - 제안서를 수정해 내일 보내겠습니다.
 
 ## 복습
 

@@ -28,6 +28,21 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 - **B** Let's do that. / If finance approves the quarterly schedule, / we'll sign the twenty-four-month option by Friday.
   - 그렇게 하죠. 재무팀에서 분기 결제 일정을 승인하면 금요일까지 24개월 계약안에 서명하겠습니다.
 
+### 2. 사용자 수가 늘어날 때
+
+- **A** The renewal assumes up to two hundred users. What happens if you grow?
+  - 갱신안은 최대 200명 사용자를 전제합니다. 인원이 늘면 어떻게 되나요?
+- **B** We might reach three hundred next year.
+  - 내년에 300명이 될 수도 있습니다.
+- **A** If you add users above two hundred, we charge a small per-seat fee.
+  - 200명을 넘겨 추가하면 좌석당 소액을 청구합니다.
+- **B** How much per seat?
+  - 좌석당 얼마인가요?
+- **A** Forty dollars a year. But if you commit to three hundred now, I'll cap the fee.
+  - 연 40달러입니다. 지금 300명을 약정하시면 요금을 상한으로 묶어 드리겠습니다.
+- **B** Let's keep two hundred and revisit it in six months.
+  - 200명으로 두고 6개월 뒤 다시 논의하죠.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
   - 좋습니다. 승인을 받아 목요일까지 돌려보내겠습니다.
 
 양보의 크기는 조건의 크기와 함께 움직입니다. 결제 방식이나 포함 항목이 바뀌면 할인율을 다시 계산해 `If ..., I can ...`으로 분명히 제시하고, 상대가 받아들일 때만 효력이 있다는 점을 남기세요.
+
+### 2. 사례 연구를 조건으로 할인 더 받기
+
+- **A** Marketing asked whether we could feature Harbor Market in a case study.
+  - 마케팅에서 Harbor Market을 사례 연구로 소개할 수 있는지 물었습니다.
+- **B** We'd consider it. What would that involve?
+  - 고려해 볼 수 있습니다. 무엇이 필요한가요?
+- **A** A short interview and approval of the final text. No customer data.
+  - 짧은 인터뷰와 최종 문구 승인입니다. 고객 데이터는 없습니다.
+- **B** Could that earn us a better rate?
+  - 그것으로 더 나은 단가를 받을 수 있을까요?
+- **A** If you approve the case study by June, I can add two percent to the discount.
+  - 6월까지 사례 연구를 승인하시면 할인에 2퍼센트를 더할 수 있습니다.
+- **B** Then let's link the two in the renewal.
+  - 그럼 갱신서에서 둘을 연계하죠.
 
 ## 복습
 

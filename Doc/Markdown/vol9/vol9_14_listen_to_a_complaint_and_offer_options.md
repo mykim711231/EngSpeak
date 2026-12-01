@@ -28,6 +28,21 @@ A는 Harbor Market의 매장 운영 관리자 Karen이고, B는 Pinecrest의 담
 - **B** I'd recommend manual checks plus dedicated monitoring. / We can start manual checks on Monday. / Monitoring will help us spot delays earlier while we investigate the cause. / I'll send the schedule by Wednesday.
   - 수동 확인과 전용 모니터링을 함께 권합니다. 수동 확인은 월요일에 시작할 수 있습니다. 원인을 조사하는 동안 모니터링으로 지연을 더 일찍 발견할 수 있습니다. 수요일까지 일정을 보내겠습니다.
 
+### 2. 중복 청구 불만 접수
+
+- **A** I need to flag a billing problem.
+  - 청구 문제를 제기해야겠습니다.
+- **B** I'm sorry. / What happened?
+  - 죄송합니다. 무슨 일인가요?
+- **A** A customer was charged twice for the same order on Friday.
+  - 금요일에 한 고객이 같은 주문으로 두 번 청구되었습니다.
+- **B** Do you know which order?
+  - 어느 주문인지 아시나요?
+- **A** Order 8841. / The second charge is still pending on her card.
+  - 8841번 주문입니다. 두 번째 청구가 아직 카드에 대기 중입니다.
+- **B** We'll refund it today and send her a confirmation. / If the pending charge doesn't fall off in three days, call me.
+  - 오늘 환불하고 확인서를 보내겠습니다. 대기 중인 청구가 사흘 안에 사라지지 않으면 전화해 주세요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Harbor Market의 매장 운영 관리자 Karen이고, B는 Pinecrest의 담
   - 네. 정오까지 주문 번호를 보내 주시면 오늘 전화드리고 크레딧을 서면으로 확인해 드리겠습니다.
 
 불만을 받을 때는 해명부터 하지 말고 영향과 범위를 먼저 확인합니다. 선택지는 비용과 속도, 지속성의 절충을 함께 보여 주고, 고객이 실제로 가장 원하는 것이 무엇인지 물어야 합니다.
+
+### 2. 알림이 너무 많은 불만
+
+- **A** The alerts are too noisy now.
+  - 이제 알림이 너무 많아 시끄럽습니다.
+- **B** What do you mean?
+  - 무슨 뜻인가요?
+- **A** We get a ping for every status change, / and staff have started ignoring them.
+  - 상태가 바뀔 때마다 알림이 와서, 직원들이 이제 무시하기 시작했습니다.
+- **B** That's a real problem. / Which alerts matter most?
+  - 심각한 문제네요. 어떤 알림이 가장 중요한가요?
+- **A** New orders and cancellations. / The rest can wait.
+  - 신규 주문과 취소입니다. 나머지는 기다릴 수 있습니다.
+- **B** Then we'll group the low-priority alerts into one hourly digest, / and send urgent ones as they happen. / We can test it next week.
+  - 그러면 우선순위가 낮은 알림은 매시간 요약 하나로 묶고, 긴급한 것은 발생 즉시 보내겠습니다. 다음 주에 시험할 수 있습니다.
 
 ## 복습
 

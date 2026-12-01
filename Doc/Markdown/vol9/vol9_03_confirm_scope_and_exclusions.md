@@ -28,6 +28,21 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
 - **B** That's fair. / Please put those assumptions in writing, / and flag anything else that would change the price.
   - 타당하네요. 그 가정들을 서면으로 정리해 주시고, 가격이 바뀔 수 있는 다른 사항도 표시해 주세요.
 
+### 2. 콘텐츠와 교육 범위 확인
+
+- **A** We should also confirm content and training, since they affect the schedule.
+  - 일정에 영향을 주니 콘텐츠와 교육 범위도 확인해야 합니다.
+- **B** What's included there?
+  - 거기에는 무엇이 포함되나요?
+- **A** We migrate your product photos and descriptions, but you write the new help text.
+  - 제품 사진과 설명은 저희가 이전하지만, 새 도움말 문구는 고객사에서 작성합니다.
+- **B** And the store training?
+  - 매장 교육은요?
+- **A** Two online sessions are included. If you want on-site training, that's a change order.
+  - 온라인 교육 두 회가 포함됩니다. 현장 교육을 원하시면 변경 주문입니다.
+- **B** Understood. Let's keep it online, as long as the recordings are shared.
+  - 알겠습니다. 녹화본을 공유해 주신다면 온라인으로 하죠.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
   - 1단계에는 그걸로 충분합니다. 로열티는 2단계 항목으로 적어 두고, 변경 주문은 나중에 확정하겠습니다.
 
 범위 밖 요청을 받으면 바로 거절하기보다, 변경 주문의 크기와 범위 안의 대안을 함께 제시합니다. 상대가 지금 필요한 목적을 확인하면 더 작은 대안으로도 합의할 수 있습니다.
+
+### 2. 데이터 소유권과 접근 권한
+
+- **A** One thing we haven't covered is who owns the data after launch.
+  - 출시 후 데이터 소유권에 대해 아직 다루지 않았습니다.
+- **B** We assume we own our customer data.
+  - 고객 데이터는 저희 소유라고 생각합니다.
+- **A** You do. We only access it to support you, and we remove our access at handoff.
+  - 맞습니다. 저희는 지원을 위해서만 접근하고, 인계 시 접근 권한을 제거합니다.
+- **B** What about the code you write?
+  - 작성하신 코드는요?
+- **A** The code is yours once the final invoice is paid. That's in the contract already.
+  - 최종 청구서가 지불되면 코드는 고객사 소유입니다. 이미 계약서에 있습니다.
+- **B** Good. Please point me to that section in writing.
+  - 좋습니다. 그 조항을 서면으로 알려 주세요.
 
 ## 복습
 

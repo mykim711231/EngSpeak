@@ -28,6 +28,21 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 - **B** That works. / Send the test plan today, / and we'll confirm the store testers by Monday.
   - 좋습니다. 오늘 테스트 계획을 보내 주시고, 월요일까지 매장 테스트 담당자를 확정하겠습니다.
 
+### 2. 거래 취소 인수 테스트
+
+- **A** Let's agree on the void test before we run it.
+  - 실행 전에 거래 취소 테스트 기준을 합의하죠.
+- **B** What has to pass?
+  - 무엇을 통과해야 하나요?
+- **A** Twenty voids through the tablet, / a receipt for each one, / and no manual correction needed.
+  - 태블릿으로 거래 취소 20건, 건별 영수증, 수동 수정이 필요 없어야 합니다.
+- **B** Who checks the receipts?
+  - 영수증은 누가 확인하나요?
+- **A** Our QA lead compares them with the payment log. / You just confirm the staff can void a sale in under a minute. / If a receipt is missing, we treat it as a defect and retest the same day.
+  - 저희 QA 책임자가 결제 기록과 대조합니다. 고객사는 직원이 1분 안에 거래를 취소할 수 있는지만 확인해 주시면 됩니다. 영수증이 없으면 결함으로 처리하고 같은 날 다시 테스트합니다.
+- **B** Understood. / Send the test plan today.
+  - 알겠습니다. 오늘 테스트 계획을 보내 주세요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
   - 알겠습니다. 오늘 서면 승인을 보내고, 4월 28일 승인 일정은 유지하겠습니다.
 
 인수 조건을 바꿔야 할 때는 대체 방법과 그 결과가 어떻게 표시되는지 먼저 합의합니다. 예외는 서면 승인으로 남기고, 나중에 발견된 결함이 어느 절차로 처리되는지도 함께 정하세요.
+
+### 2. 테스트 담당자 결원
+
+- **A** Two of your testers are out sick next week.
+  - 다음 주에 고객사 테스트 담당자 두 명이 병가입니다.
+- **B** Can we still finish by April 22?
+  - 그래도 4월 22일까지 마칠 수 있나요?
+- **A** Not at the same pace. / We could add two people from our side, / but they can't sign the store sheet.
+  - 같은 속도로는 어렵습니다. 저희 쪽에서 두 명을 추가할 수 있지만, 그들은 매장 시트에 서명할 수 없습니다.
+- **B** What if a store manager witnesses the test remotely?
+  - 매장 관리자가 원격으로 테스트를 입회하면 어떨까요?
+- **A** That works / if the manager confirms the results in writing afterward.
+  - 관리자가 나중에 결과를 서면으로 확인하면 가능합니다.
+- **B** Then let's do that for the two stores.
+  - 그러면 두 매장은 그렇게 하죠.
 
 ## 복습
 

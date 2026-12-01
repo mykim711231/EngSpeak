@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — C
 
-단어 수: 423
+단어 수: 426
 
 ### C | si
 - 어원: 알파벳 세 번째 글자, 라틴어 C에서
@@ -195,6 +195,10 @@
 ### cars | kɑɹz
 - 어원: car(자동차)의 복수형, 라틴어 carrus(수레)에서
 1. 자동차들, 차들
+
+### cart | kɑɹt
+- 출처: vol9-01
+1. [명사] 장바구니, 수레
 
 ### carve-outs | ˈkɑɹvˌaʊts
 - 어원: carve(고대영어 ceorfan 새기다)+out(분리) 예외
@@ -1068,6 +1072,10 @@
 - 어원: 라틴 confidere(믿다)+-ent
 1. 자신 있는, 확신하는
 
+### confidentiality | ˌkɑn.fə.dɛn.ʃiˈæl.ə.ti
+- 출처: vol9-08
+1. [명사] 기밀성, 비밀 유지
+
 ### configuration | kənˌfɪɡ.jəˈɹeɪ.ʃən
 - 어원: 라틴어 configurare(함께 형태 짓다)에서
 1. 시스템을 업무에 맞게 설정하는 일
@@ -1138,6 +1146,10 @@
 ### connection | kəˈnɛk.ʃən
 - 어원: 라틴어 connectere(연결하다)에서
 1. 갈아타기로 한 연결편
+
+### consecutive | kənˈsɛk.jə.tɪv
+- 출처: vol9-08
+1. [형용사] 연속되는, 연이은
 
 ### consent | kənˈsɛnt
 - 어원: 라틴 consentire(com-+sentire 느끼다)→프랑스어 consentir

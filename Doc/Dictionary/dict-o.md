@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — O
 
-단어 수: 178
+단어 수: 179
 
 ### o'clock | əˈklɑk
 - 어원: of the clock의 축약, '시계의'
@@ -667,6 +667,10 @@
 ### overlap | ˌoʊ.vɚˈlæp
 - 출처: vol8-18
 1. [동사] 겹치다, 중복되다
+
+### overlook | ˌoʊ.vɚˈlʊk
+- 출처: vol9-13
+1. [동사] 간과하다, 놓치다
 
 ### overnight | ˌoʊ.vɚˈnaɪt
 - 어원: over(고대 영어 ofer) + night(고대 영어 niht).

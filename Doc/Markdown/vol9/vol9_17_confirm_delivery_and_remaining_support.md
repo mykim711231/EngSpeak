@@ -28,6 +28,21 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
 - **B** That's clear. / Please send the support guide, / and we'll share it with the stores this week.
   - 명확합니다. 지원 안내서를 보내 주시면 이번 주에 매장에 공유하겠습니다.
 
+### 2. 관리자 계정 이관
+
+- **A** There's one item we haven't covered: admin accounts.
+  - 아직 다루지 않은 항목이 하나 있습니다. 관리자 계정입니다.
+- **B** Right. / Who keeps admin rights after launch?
+  - 맞습니다. 출시 후 관리자 권한은 누가 갖나요?
+- **A** Your IT lead should own them. / We'll transfer the accounts on May 1 / and remove our rights the same day.
+  - 고객사 IT 책임자가 갖는 게 맞습니다. 5월 1일에 계정을 이관하고 같은 날 저희 권한은 제거하겠습니다.
+- **B** Will that interrupt anything?
+  - 그 때문에 무언가 중단되나요?
+- **A** No. / The transfer happens during the maintenance window, / and we'll stay on the call in case something breaks.
+  - 아닙니다. 이관은 점검 시간에 진행하고, 문제가 생기면 통화에 남아 있겠습니다.
+- **B** Good. / Add it to the launch checklist.
+  - 좋습니다. 출시 체크리스트에 추가해 주세요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
   - 좋습니다. 다음 주 화요일로 교육을 잡고, 금요일까지 수정된 안내서를 보내겠습니다.
 
 지원 범위를 안내할 때는 채널과 응답 시간, 적용되는 요일을 함께 말합니다. 예외가 생기면 안내서를 고치고, 추가 지원은 비용과 조건을 분명히 제시하세요.
+
+### 2. 지원 기간 연장 요청
+
+- **A** Our busy season starts in June. / Can we extend support?
+  - 성수기가 6월에 시작됩니다. 지원을 연장할 수 있나요?
+- **B** Yes. / We can extend the window by thirty days for four thousand.
+  - 네. 4천 달러로 지원 기간을 30일 연장할 수 있습니다.
+- **A** Does that include weekends?
+  - 주말도 포함되나요?
+- **B** Yes, but only for critical issues. / Standard requests stay on business days.
+  - 네, 다만 치명적 문제만입니다. 일반 요청은 영업일 기준으로 처리됩니다.
+- **A** That's fine. / Send the order form, / and we'll approve it before May 30.
+  - 괜찮습니다. 주문서를 보내 주시면 5월 30일 전에 승인하겠습니다.
+- **B** I'll send it today, / and support will stay active until June 29.
+  - 오늘 보내겠습니다. 지원은 6월 29일까지 유효합니다.
 
 ## 복습
 

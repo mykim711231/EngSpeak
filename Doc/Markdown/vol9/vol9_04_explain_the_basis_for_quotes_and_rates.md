@@ -28,6 +28,21 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 재무 책임자 
 - **B** That's clear. / Please send it by Monday, / and we'll review it with our CFO.
   - 명확합니다. 월요일까지 보내 주시면 CFO와 검토하겠습니다.
 
+### 2. 테스트와 결제 조건 설명
+
+- **A** You asked what the testing hours actually cover.
+  - 테스트 시간이 실제로 무엇을 포함하는지 물으셨죠.
+- **B** Yes. Five days seems long to me.
+  - 네. 5일은 저에게 길게 느껴집니다.
+- **A** It covers device testing on twelve phones, two rounds of fixes, and a final regression pass.
+  - 12종 휴대폰 기기 테스트, 두 차례 수정, 최종 회귀 테스트를 포함합니다.
+- **B** And the payment schedule?
+  - 결제 일정은요?
+- **A** Forty percent at signing, forty at first release, and twenty at launch.
+  - 계약 시 40퍼센트, 첫 출시 시 40퍼센트, 출시 시 20퍼센트입니다.
+- **B** That works. Please send the breakdown with the quote.
+  - 괜찮습니다. 견적서와 함께 세부 내역을 보내 주세요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 재무 책임자 
   - 그렇게 해 주세요. 숫자가 비슷하면 표시 가격이 아니라 총비용으로 비교하겠습니다.
 
 경쟁 견적을 평가할 때는 상대 업체를 낮추기보다, 빠진 항목과 나중에 생길 비용을 근거로 설명합니다. `Based on ...`으로 근거를 밝히고 `I'd rather ... than ...`으로 지키고 싶은 원칙을 말하면 신뢰를 잃지 않습니다.
+
+### 2. 견적 상한과 추가 작업
+
+- **A** Finance asked whether the estimate could be capped.
+  - 재무팀에서 견적에 상한을 둘 수 있는지 물었습니다.
+- **B** A not-to-exceed number would help us plan.
+  - 초과 불가 금액이 있으면 계획에 도움이 됩니다.
+- **A** We can set a cap at ninety-eight thousand. If we go over, we absorb the cost.
+  - 9만 8천 달러로 상한을 정할 수 있습니다. 초과하면 저희가 부담합니다.
+- **B** What if we ask for extra work?
+  - 추가 작업을 요청하면요?
+- **A** Then it's a change order with its own estimate, outside the cap.
+  - 그러면 상한 밖의 별도 견적이 붙는 변경 주문입니다.
+- **B** That's clear. Let's include the cap in the contract.
+  - 명확합니다. 계약서에 상한을 포함하죠.
 
 ## 복습
 

@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — V
 
-단어 수: 53
+단어 수: 54
 
 ### vacancy | ˈveɪ.kən.si
 - 어원: 라틴어 vacare(비다)에서 유래
@@ -183,6 +183,10 @@
 ### voices | ˈvɔɪsɪz
 - 어원: voice(라틴어 vox 목소리)+-s 복수
 1. 목소리들
+
+### void | vɔɪd
+- 출처: vol9-16
+1. [명사] (거래) 취소, 무효 처리
 
 ### volume | ˈvɑl.jum
 - 어원: 라틴어 volumen(두루마리) ← volvere(말다)

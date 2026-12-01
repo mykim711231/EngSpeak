@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — I
 
-단어 수: 146
+단어 수: 148
 
 ### I | aɪ
 - 어원: 고대 영어 ic에서 유래, 인도유럽조어 *éǵ(나)와 관련
@@ -93,6 +93,10 @@
 ### ignoring | ɪɡˈnɔɹɪŋ
 - 어원: ignore(라틴어 ignorare 모르다)+-ing 결합
 1. 무시하는, 외면하는
+
+### image | ˈɪm.ɪdʒ
+- 출처: vol9-11
+1. [명사] 이미지, 사진
 
 ### imagine | ɪˈmædʒɪn
 - 어원: 라틴어 imaginari, imago(형상)에서
@@ -376,6 +380,10 @@
 ### insurance card | ɪnˈʃʊɹ.əns ˌkɑɹd
 - 어원: insure(라틴 securus)+-ance, card(그리스 khartēs) 결합
 1. 보험 가입과 적용 범위를 확인하는 카드
+
+### intact | ɪnˈtækt
+- 출처: vol9-11
+1. [형용사] 온전한, 손상되지 않은
 
 ### integration | ˌɪn.t̬əˈɡɹeɪ.ʃən
 - 어원: 라틴어 integrare(완성하다)에서 파생

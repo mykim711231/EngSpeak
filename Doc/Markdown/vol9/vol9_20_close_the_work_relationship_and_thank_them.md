@@ -28,6 +28,21 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 - **B** Good. / Let's keep in touch, / and thank you to your team as well.
   - 좋습니다. 계속 연락하고 지내죠. 그리고 팀에도 감사 인사 전해 주세요.
 
+### 2. 사례 연구 요청
+
+- **A** Before we close, / would you be open to a case study?
+  - 마무리 전에 사례 연구에 응해 주실 수 있나요?
+- **B** What would it involve?
+  - 무엇이 포함되나요?
+- **A** A short interview and a quote about the results. / You'd approve every word before it goes out.
+  - 짧은 인터뷰와 성과에 대한 인용문입니다. 게시 전에 모든 문구를 승인하시게 됩니다.
+- **B** Would our name be used?
+  - 저희 이름이 사용되나요?
+- **A** Only if you agree. / We can also keep it anonymous.
+  - 동의하실 때만 사용합니다. 익명으로 유지할 수도 있습니다.
+- **B** Let's do a short one, / and keep our name out of it for now.
+  - 짧게 하죠. 지금은 이름은 빼 주세요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
   - 저희도 감사합니다. 8월 검토에서 뵙겠습니다.
 
 마무리 인사는 성과를 숫자로 확인하고, 상대의 기여를 구체적으로 언급하고, 앞으로의 연락 경로를 남기는 순서가 자연스럽습니다. 감사는 짧게 여러 번 전하는 편이 과장보다 오래 남습니다.
+
+### 2. 새 개발자 지식 이전
+
+- **A** One last item: knowledge transfer for your new developer.
+  - 마지막 항목입니다. 새 개발자를 위한 지식 이전입니다.
+- **B** Right. / He starts in July.
+  - 맞습니다. 7월에 시작합니다.
+- **A** I'll run two sessions before we close / and film them so he can rewatch.
+  - 마무리 전에 두 번의 세션을 진행하고, 다시 볼 수 있게 촬영하겠습니다.
+- **B** Will you still answer questions after that?
+  - 그 후에도 질문에 답해 주시나요?
+- **A** Through the portal, yes. / For the first month, / I'll also join a short weekly call.
+  - 포털을 통해서는 네. 첫 달 동안은 짧은 주간 통화에도 참여하겠습니다.
+- **B** Perfect. / That gives him a smooth start.
+  - 좋습니다. 그럼 순조롭게 시작할 수 있겠네요.
 
 ## 복습
 

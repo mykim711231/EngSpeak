@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — W
 
-단어 수: 177
+단어 수: 178
 
 ### wage | weɪdʒ
 - 어원: 앵글로프랑스어 wage(고대 프랑스어 wagier '서약하다').
@@ -547,6 +547,10 @@
 ### withstand | wɪðˈstænd
 - 어원: with(반대)+stand(고대 영어 standan 서다)
 1. 압력이나 재난을 견디다
+
+### witness | ˈwɪt.nəs
+- 출처: vol9-16
+1. [동사] 목격하다, 입회하다
 
 ### won | wʌn
 - 어원: win(이기다)의 과거형, 고대 영어 winnan에서

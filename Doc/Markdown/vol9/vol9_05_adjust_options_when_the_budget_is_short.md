@@ -28,6 +28,21 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 - **B** So it's less scope, two releases, or a later launch. / Let me take these to my team, / and I'll decide by Friday.
   - 그러니까 범위를 줄이거나, 두 번에 나누거나, 출시를 늦추는 것이군요. 팀에 가져가서 금요일까지 결정하겠습니다.
 
+### 2. 하반기 예산이 늘어날 경우
+
+- **A** If more budget opens up in the third quarter, what would you add first?
+  - 3분기에 예산이 더 생기면 무엇을 먼저 추가하시겠어요?
+- **B** Notifications, and then the tablet view.
+  - 알림, 그다음 태블릿 화면입니다.
+- **A** Good. If we plan that now, we can reserve the work without delaying launch.
+  - 좋습니다. 지금 계획하면 출시를 늦추지 않고 작업을 확보할 수 있습니다.
+- **B** Would reserving it cost anything today?
+  - 지금 확보하는 데 비용이 드나요?
+- **A** No. It only locks the price for six months.
+  - 아닙니다. 6개월 동안 가격만 고정됩니다.
+- **B** Then reserve notifications, as long as the price holds.
+  - 그럼 가격이 유지되는 조건으로 알림을 확보하죠.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
   - 괜찮습니다. 보내 주세요. 이번 주에 서명하겠습니다.
 
 예산이 일부 늘어나도 조건이 함께 바뀌면 세 가지 안을 다시 조합합니다. `If that works, ...`로 합의를 확인하고, 별도 승인 항목은 금액과 시점을 분명히 밝혀 기대를 맞춥니다.
+
+### 2. 출시일이 6월로 바뀔 경우
+
+- **A** The board may ask for a June launch instead of late April.
+  - 이사회가 4월 말 대신 6월 출시를 요청할 수 있습니다.
+- **B** Is that easier or harder for you?
+  - 그게 더 쉽나요, 어렵나요?
+- **A** Easier. If we move to June, we can include notifications in the first release.
+  - 더 쉽습니다. 6월로 옮기면 첫 출시에 알림을 포함할 수 있습니다.
+- **B** At what price?
+  - 얼마인가요?
+- **A** About eighty-eight thousand, still under the cap.
+  - 약 8만 8천 달러로, 여전히 상한 아래입니다.
+- **B** Then keep both options open until the board meets.
+  - 그럼 이사회가 열릴 때까지 두 안을 모두 열어 두세요.
 
 ## 복습
 

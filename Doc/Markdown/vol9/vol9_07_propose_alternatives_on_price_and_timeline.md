@@ -28,6 +28,21 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
 - **B** Let me check the campaign date with marketing, / and I'll confirm by Friday.
   - 마케팅과 캠페인 날짜를 확인하고 금요일까지 확정하겠습니다.
 
+### 2. 기능을 줄인 대안
+
+- **A** There's a third path we haven't priced: a smaller feature set.
+  - 아직 견적을 내지 않은 세 번째 길이 있습니다. 기능을 줄이는 안입니다.
+- **B** What would we cut?
+  - 무엇을 줄이게 되나요?
+- **A** Order-ready alerts only. No delivery updates at first.
+  - 주문 준비 알림만입니다. 처음에는 배송 업데이트가 없습니다.
+- **B** When could that ship?
+  - 언제 출시할 수 있나요?
+- **A** May 10, at nine thousand. If that fits the campaign, we save six weeks of rush fees.
+  - 5월 10일, 9천 달러입니다. 캠페인에 맞으면 6주치 급행 비용을 아낍니다.
+- **B** Let's hold that as the fallback. I'll compare it with the full option.
+  - 그걸 대안으로 남겨 두죠. 전체 안과 비교해 보겠습니다.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
   - 두 안 모두 서면으로 보내 주세요. 월요일에 마케팅과 결정하겠습니다.
 
 일정을 앞당길수록 의존 요소의 여유가 줄어듭니다. 두 대안을 숫자와 날짜로 나란히 제시하고, 어느 쪽이든 지켜야 할 선행 조건을 먼저 확인하게 하세요.
+
+### 2. 푸시 계정이 일찍 준비될 경우
+
+- **A** If your push service account is ready early, the May 6 date gets safer.
+  - 푸시 서비스 계정이 일찍 준비되면 5월 6일 날짜가 더 안전해집니다.
+- **B** How much earlier would help?
+  - 얼마나 이르면 도움이 되나요?
+- **A** Two weeks. That gives us room if the app review runs long.
+  - 2주입니다. 앱 심사가 길어질 경우 여유가 생깁니다.
+- **B** Could we start the partial release before the account is ready?
+  - 계정이 준비되기 전에 부분 출시를 시작할 수 있나요?
+- **A** Not for alerts. But the screens can be built and tested without it.
+  - 알림은 안 됩니다. 하지만 화면은 없이도 만들고 테스트할 수 있습니다.
+- **B** Then we'll build the screens first and plug in alerts later.
+  - 그럼 화면을 먼저 만들고 알림은 나중에 연결하죠.
 
 ## 복습
 

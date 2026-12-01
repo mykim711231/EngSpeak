@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — D
 
-단어 수: 228
+단어 수: 231
 
 ### D | di
 - 어원: 알파벳 넷째 글자, 그리스어 delta에서
@@ -355,6 +355,10 @@
 - 어원: 프랑스어 dépôt(창고), 라틴어 depositum에서
 1. 차량을 보관하고 충전하는 기지
 
+### deputy | ˈdɛp.jə.ti
+- 출처: vol9-15
+1. [명사] 대리인, 부관
+
 ### describe | dɪˈskɹaɪb
 - 어원: 라틴 describere(de-+scribere 쓰다)
 1. 설명하다, 묘사하다
@@ -363,6 +367,10 @@
 - 어원: describe(라틴어 describere 써내려가다)+-ing 결합
 1. 설명하기, 묘사하기
 2. 묘사하는
+
+### description | dɪˈskɹɪp.ʃən
+- 출처: vol9-03
+1. [명사] 설명, 기술
 
 ### deserve | dɪˈzɝv
 - 어원: 라틴어 deservire(열심히 섬기다)에서
@@ -432,6 +440,10 @@
 - 어원: 프랑스어 développer(펼치다)에서 파생
 1. 개발, 발전
 2. (부동산) 개발
+
+### device | dɪˈvaɪs
+- 출처: vol9-04
+1. [명사] 기기, 장치
 
 ### dial | ˈdaɪəl
 - 어원: 라틴 dialis(낮의), dies(날)에서

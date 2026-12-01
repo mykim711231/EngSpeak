@@ -28,6 +28,21 @@ A는 Pinecrest의 비즈니스 분석가 Jisoo이고, B는 Harbor Market 운영 
 - **B** That's right. / The photos are a must-have, / and the palette can wait for phase two. / A prioritized list by Thursday would help us sign off.
   - 맞습니다. 사진은 필수이고, 색상은 2단계로 미뤄도 됩니다. 목요일까지 우선순위를 표시한 목록을 주시면 승인하는 데 도움이 되겠습니다.
 
+### 2. 인수 기준을 숫자로 맞추기
+
+- **A** Let's set acceptance criteria for the tablet view. What would count as done?
+  - 태블릿 화면의 인수 기준을 정하죠. 무엇이면 완료로 볼 수 있을까요?
+- **B** A new order shows up within one minute, every time.
+  - 새 주문이 매번 1분 안에 나타나야 합니다.
+- **A** So it's written as: an order is displayed within sixty seconds, in ninety-nine percent of cases.
+  - 그럼 이렇게 적겠습니다. 주문은 99퍼센트의 경우 60초 안에 표시됩니다.
+- **B** That's fair. What about when the connection drops?
+  - 타당합니다. 연결이 끊기면요?
+- **A** Then the tablet is queued and synced when it reconnects. Shall I add that as a second criterion?
+  - 그러면 태블릿에 대기되었다가 다시 연결되면 동기화됩니다. 두 번째 기준으로 추가할까요?
+- **B** Yes, please. That one matters on busy weekends.
+  - 네, 부탁합니다. 바쁜 주말에는 그게 중요합니다.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Pinecrest의 비즈니스 분석가 Jisoo이고, B는 Harbor Market 운영 
   - 그렇게 해 주세요. 목요일 전에 보내 주시면 IT와 함께 검토하겠습니다.
 
 기술 제약이 생기면 전체 요구사항을 흔들기보다 기본값과 선택 항목을 나눕니다. 고객이 체감하는 부분이 그대로라면 필수 항목은 유지된다는 점을 분명히 말하세요.
+
+### 2. 접근성과 언어 지원 확인
+
+- **A** One more request came in from your team. Should the app support screen readers?
+  - 팀에서 요청이 하나 더 왔습니다. 앱이 화면 읽기 기능을 지원해야 하나요?
+- **B** Yes. Some of our older customers rely on them.
+  - 네. 나이 든 고객 일부가 그 기능에 의존합니다.
+- **A** Then it becomes a must-have. A screen reader is supported on every checkout screen.
+  - 그러면 필수 항목이 됩니다. 모든 결제 화면에서 화면 읽기가 지원됩니다.
+- **B** Good. Could we also add a Spanish version?
+  - 좋습니다. 스페인어 버전도 추가할 수 있을까요?
+- **A** That's a nice-to-have for now. It can be scheduled for phase two.
+  - 지금은 선택 항목입니다. 2단계로 예정할 수 있습니다.
+- **B** Works for me. Please note both in the list.
+  - 저는 괜찮습니다. 두 가지 모두 목록에 적어 주세요.
 
 ## 복습
 

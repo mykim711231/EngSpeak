@@ -28,6 +28,21 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 - **B** It does. / Send the notes, / and we'll review progress in August.
   - 다 담겼습니다. 회의록을 보내 주시면 8월에 진행 상황을 검토하겠습니다.
 
+### 2. 핫픽스 배포 회고
+
+- **A** Let's look at the release process itself. / Two hotfixes went out without a second reviewer.
+  - 출시 절차 자체를 보겠습니다. 두 건의 긴급 수정이 두 번째 검토자 없이 배포되었습니다.
+- **B** What happened because of that?
+  - 그 때문에 무슨 일이 생겼나요?
+- **A** Both caused extra work. / We were rushing to hit the launch date, so the review step was skipped twice.
+  - 둘 다 추가 작업을 일으켰습니다. 출시일을 맞추느라 서두르다 검토 단계가 두 번 건너뛰어졌습니다.
+- **B** Then the fix is simple: / no hotfix ships without a second pair of eyes, / even during a launch.
+  - 그럼 해결은 간단합니다. 출시 중에도 두 번째 검토 없이는 긴급 수정이 배포되지 않게 하면 됩니다.
+- **A** Agreed. / I'll write it into the release process and share the update this week.
+  - 동의합니다. 출시 절차에 명문화하고 이번 주에 공유하겠습니다.
+- **B** Good. / Let's make it a rule, not a note.
+  - 좋습니다. 메모가 아니라 규칙으로 만듭시다.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
   - 동의합니다. 두 항목을 회의록에 추가하고, 금요일까지 담당자를 확정하겠습니다.
 - **B** Good. / Send the notes today, / and we'll start the August review with these.
   - 좋습니다. 오늘 회의록을 보내 주시면 8월 검토를 이것부터 시작하겠습니다.
+
+### 2. 액션 아이템 추적 방식
+
+- **A** How will we manage the action items after today?
+  - 오늘 이후 후속 조치 항목은 어떻게 관리하나요?
+- **B** I thought the notes were enough.
+  - 회의록이면 충분하다고 생각했습니다.
+- **A** They get buried in email. / I'd suggest a shared tracker with an owner and a deadline for each item.
+  - 이메일에 묻혀 버립니다. 항목마다 담당자와 마감 기한이 있는 공유 추적 도구를 제안합니다.
+- **B** Who updates it?
+  - 누가 업데이트하나요?
+- **A** Each owner does, / and we review it in the monthly call. / If something is stuck, it shows up immediately.
+  - 각 담당자가 하고, 월간 통화에서 검토합니다. 막힌 항목은 바로 드러납니다.
+- **B** That works. / Set it up and send me the link.
+  - 좋습니다. 만들어서 링크를 보내 주세요.
 
 ## 복습
 

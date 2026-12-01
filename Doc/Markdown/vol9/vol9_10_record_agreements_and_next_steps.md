@@ -28,6 +28,21 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 - **B** Understood. / Please send the minutes today, / and we'll review them at the April 10 checkpoint.
   - 알겠습니다. 오늘 회의록을 보내 주시면 4월 10일 점검 회의에서 검토하겠습니다.
 
+### 2. 회의록 형식과 행동 항목
+
+- **A** Before I send the minutes, how would you like the action items listed?
+  - 회의록을 보내기 전에 행동 항목을 어떻게 정리하길 원하시나요?
+- **B** By owner and due date, please.
+  - 담당자와 마감일 기준으로 부탁합니다.
+- **A** Will do. Each item is listed with an owner and a due date.
+  - 그렇게 하겠습니다. 각 항목은 담당자와 마감일과 함께 정리됩니다.
+- **B** And decisions—are they kept separate?
+  - 결정 사항은 따로 구분되나요?
+- **A** Yes. Decisions are recorded first, then open items, then next steps.
+  - 네. 결정 사항이 먼저 기록되고, 그다음 미결 항목, 그다음 후속 조치 순입니다.
+- **B** That's the format we use. Please send it by five today.
+  - 저희가 쓰는 형식입니다. 오늘 5시까지 보내 주세요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
   - 좋습니다. 4월 10일 점검 회의에서 검토하죠.
 
 기록은 합의를 지키는 장치입니다. 확정된 항목과 새 요청을 섞지 말고, 새 요청은 미결 항목으로 남긴 뒤 변경 주문 절차와 검토 시점을 함께 안내하세요.
+
+### 2. 변경 기록과 버전 관리
+
+- **A** We also keep a change log, so no one works from an old plan.
+  - 저희는 변경 기록도 유지해서 아무도 예전 계획으로 일하지 않게 합니다.
+- **B** How is the change log shared?
+  - 변경 기록은 어떻게 공유되나요?
+- **A** It's updated after every approved change, and a new version number is added.
+  - 승인된 변경이 있을 때마다 갱신되고, 새 버전 번호가 붙습니다.
+- **B** Can our team see the old versions too?
+  - 저희 팀도 예전 버전을 볼 수 있나요?
+- **A** Yes. Old versions are archived, not deleted.
+  - 네. 예전 버전은 삭제되지 않고 보관됩니다.
+- **B** Good. Then let's attach it to the April 10 pack.
+  - 좋습니다. 그럼 4월 10일 자료에 첨부하죠.
 
 ## 복습
 
