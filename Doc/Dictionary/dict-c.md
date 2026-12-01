@@ -1256,7 +1256,7 @@
 - 어원: 라틴어 continuare(continuus '이어진').
 1. 계속하는, 지속하는
 
-### contraband | ˈkɑn.trə.bænd
+### contraband | ˈkɑn.tɹə.bænd
 - 출처: vol11-11
 1. [명사] 밀수품, 금지품
 
