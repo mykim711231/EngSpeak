@@ -3,7 +3,9 @@ import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 
 export const normalizeAudioText = (text) => text.replace(/\s+/g, ' ').trim();
-export const audioFilename = (text) => `${createHash('sha1').update(normalizeAudioText(text)).digest('hex').slice(0, 12)}.mp3`;
+// 음성·포맷이 바뀌면 이 값을 올린다. 파일명이 바뀌므로 오프라인/서비스워커 캐시가 자동 무효화된다.
+const AUDIO_REVISION = 'ava-1';
+export const audioFilename = (text) => `${createHash('sha1').update(`${AUDIO_REVISION}:${normalizeAudioText(text)}`).digest('hex').slice(0, 12)}.mp3`;
 
 export function selectAudioVolumes(dataDirectory, options, positionals) {
   if (positionals.length > 1 || (options.vol && positionals.length) || (options.all && (options.vol || positionals.length))) {

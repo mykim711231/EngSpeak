@@ -10,10 +10,10 @@ const APP = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = join(APP, 'public', 'data');
 const TTS_DIR = join(APP, 'public', 'tts');
 const MANIFEST = join(DATA, 'en-tts-manifest.json');
-const VOICE = 'en-US-AriaNeural';
+const VOICE = 'en-US-AvaNeural';
 
 const { values, positionals } = parseArgs({ allowPositionals: true, options: {
-  all: { type: 'boolean' }, vol: { type: 'string' }, limit: { type: 'string' }, jobs: { type: 'string' },
+  all: { type: 'boolean' }, vol: { type: 'string' }, limit: { type: 'string' }, jobs: { type: 'string' }, manifest: { type: 'string' },
 } });
 const volumes = selectAudioVolumes(DATA, values, positionals);
 const jobs = Number(values.jobs ?? 1);
@@ -22,7 +22,8 @@ if (!Number.isInteger(jobs) || jobs < 1 || jobs > 6) throw new Error('--jobs mus
 if (values.limit !== undefined && (!Number.isSafeInteger(limit) || limit < 0)) throw new Error('--limit must be a non-negative integer.');
 
 mkdirSync(TTS_DIR, { recursive: true });
-const manifest = existsSync(MANIFEST) ? JSON.parse(readFileSync(MANIFEST, 'utf8')) : {};
+const manifestPath = values.manifest ? join(DATA, values.manifest) : MANIFEST;
+const manifest = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, 'utf8')) : {};
 const texts = new Set();
 for (const volume of volumes) {
   const lessons = JSON.parse(readFileSync(join(DATA, `lessons-vol${volume}.json`), 'utf8'));
@@ -48,10 +49,10 @@ const queue = pending.slice(0, limit);
 console.log(`unique=${texts.size} missing=${pending.length} queued=${queue.length} jobs=${jobs}`);
 
 function saveManifest() {
-  const temporary = `${MANIFEST}.${process.pid}.tmp`;
+  const temporary = `${manifestPath}.${process.pid}.tmp`;
   const ordered = Object.fromEntries(Object.entries(manifest).sort(([a], [b]) => a < b ? -1 : a > b ? 1 : 0));
   writeFileSync(temporary, JSON.stringify(ordered));
-  renameSync(temporary, MANIFEST);
+  renameSync(temporary, manifestPath);
 }
 
 async function synth(tts, text) {
