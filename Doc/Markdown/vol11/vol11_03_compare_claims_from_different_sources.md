@@ -29,6 +29,21 @@ A는 Priya, B는 Tom입니다. 두 사람은 팀 보고서에 넣을 원격 근�
 - **B** They measure different things, / so we can't draw one overall conclusion about productivity.
   - 두 자료의 측정 대상이 다르니 생산성에 대해 하나의 결론을 내리기는 어려워.
 
+### 2. 배달 앱 자료 두 개 비교하기
+
+- **A** I found two reports on the delivery app, / and they point in opposite directions.
+  - 배달 앱에 관한 보고서 두 개를 찾았는데, 서로 반대 방향을 가리켜.
+- **B** Opposite how? / What does each one actually measure?
+  - 어떻게 반대인데? 각각 정확히 무엇을 재는데?
+- **A** One says local restaurant sales rose nine percent. / The other says five nearby shops closed.
+  - 하나는 지역 식당 매출이 9퍼센트 올랐다고 해. 다른 하나는 인근 가게 다섯 곳이 문을 닫았다고 하고.
+- **B** Those aren't the same measure. / Sales and closures tell different stories.
+  - 그건 같은 척도가 아니야. 매출과 폐업은 다른 이야기를 해.
+- **A** The first covers 200 restaurants over a year. / The second looks at one street for three months.
+  - 첫 번째는 1년 동안 식당 200곳을, 두 번째는 석 달 동안 한 거리를 봐.
+- **B** Given those differences, we can't say it helped or hurt overall. / We'd need matching data.
+  - 그런 차이를 고려하면 전체적으로 도움이 됐다거나 해가 됐다고 말할 수 없어. 같은 기준의 자료가 필요해.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -196,6 +211,21 @@ A는 Priya, B는 Tom입니다. 이제 한 뉴스 사이트가 대학 연구를 �
   - 그렇지, 하지만 근거가 실제로 말하는 건 그거야. 요약을 그렇게 쓰자.
 
 기사를 인용할 때는 `The headline says ...`로 보도된 표현을 그대로 옮기고, 곧바로 `The study was about ..., not ...`으로 범위를 좁힙니다. `So the supported claim is ...`처럼 근거와 결론을 한 문장으로 묶으면, 제목의 과장을 감정적으로 비판하지 않고 바로잡을 수 있습니다.
+
+### 2. 업체 사례 인용 따져 보기
+
+- **A** The vendor's deck says their tool "cut support tickets by forty percent." / My manager wants to buy it.
+  - 업체 발표 자료에는 그들의 도구가 "지원 요청을 40퍼센트 줄였다"고 나와. 팀장이 그걸 사고 싶어 해.
+- **B** Cut them where? / The deck probably highlights one happy customer.
+  - 어디서 줄였다는 거지? 그 자료는 아마 만족한 고객 한 곳만 강조했을 거야.
+- **A** It's one company, / and the results are from their first six months.
+  - 한 회사이고, 결과도 첫 6개월치야.
+- **B** Our support team is twice that size and handles different issues. / The case may not carry over.
+  - 우리 지원팀은 규모가 두 배이고 다루는 문제도 달라. 그 사례가 그대로 이어지지 않을 수 있어.
+- **A** So the claim is true for them, / but it doesn't prove the tool would work here.
+  - 그럼 그 주장은 그들에겐 사실이지만, 이 도구가 여기서도 통한다는 증명은 아니네.
+- **B** Right. / If we buy it, we should run a small test and measure our own tickets.
+  - 맞아. 사게 되면 작게 시험해 보고 우리 요청 건수를 직접 재야 해.
 
 ## 복습
 

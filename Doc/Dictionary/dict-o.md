@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — O
 
-단어 수: 179
+단어 수: 187
 
 ### o'clock | əˈklɑk
 - 어원: of the clock의 축약, '시계의'
@@ -27,6 +27,14 @@
 - 어원: object(라틴 obicere 던지다)+-s 3인칭 단수
 1. 반대하다, 이의를 제기하다
 
+### observe | əbˈzɝv
+- 출처: vol11-06
+1. [동사] 관찰하다, 관측하다
+
+### obstruction | əbˈstɹʌk.ʃən
+- 출처: vol11-11
+1. [명사] 방해, 장애
+
 ### obvious | ˈɑbviəs
 - 어원: 라틴어 obvius(마주치는)에서 유래
 1. 분명한, 뻔한
@@ -34,6 +42,14 @@
 ### occasion | əˈkeɪ.ʒən
 - 어원: 라틴어 occasio(때)에서 유래
 1. 모임이나 행사의 계기
+
+### occupancy | ˈɑ.kjə.pən.si
+- 출처: vol11-17
+1. [명사] 입주율, 점유율
+
+### occupy | ˈɑ.kjə.paɪ
+- 출처: vol11-17
+1. [동사] (건물이나 공간을) 차지하다, 입주하다
 
 ### October | ɑkˈtoʊbɚ
 - 어원: 라틴어 octo(여덟)에서, 로마력 8월
@@ -74,6 +90,10 @@
 ### off-topic | ˌɔfˈtɑp.ɪk
 - 출처: vol8-05
 1. [형용사 (adj.)] 주제에서 벗어난
+
+### offend | əˈfɛnd
+- 출처: vol11-19
+1. [동사] 불쾌하게 하다, 기분을 상하게 하다
 
 ### offer | ˈɔ.fɚ
 - 어원: 라틴 offerre, ob+ferre(가져오다)
@@ -429,6 +449,10 @@
 - 어원: oppose(라틴 opponere)+-ed
 1. 반대하는
 
+### opposite | ˈɑ.pə.zɪt
+- 출처: vol11-03
+1. [형용사] 반대의, 반대편의
+
 ### opposition | ˌɑpəˈzɪʃən
 - 어원: oppose(반대하다)+-ition(명사형)의 결합
 1. 반대, 대립
@@ -680,6 +704,10 @@
 - 어원: over(지나치게)+promise(약속)의 결합
 1. 지킬 수 없는 것까지 크게 약속하다
 
+### overrepresent | ˌoʊ.vɚˌɹɛp.ɹɪˈzɛnt
+- 출처: vol11-04
+1. [동사] 과대 대표하다
+
 ### override | ˌoʊvɚˈɹaɪd
 - 어원: over(위)+ride(타다) 덮어쓰다
 1. 무효화하다, 덮어쓰다
@@ -697,6 +725,10 @@
 ### overseas | ˌoʊvɚˈsiz
 - 어원: over(너머)+seas(바다들): 해외
 1. 해외에, 해외의
+
+### oversell | ˌoʊ.vɚˈsɛl
+- 출처: vol11-13
+1. [동사] 과장하다, 지나치게 장담하다
 
 ### overselling | ˌoʊvɚˈsɛlɪŋ
 - 어원: over(과도)+sell(고대영어 sellan 주다)+-ing 결합

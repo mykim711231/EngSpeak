@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — L
 
-단어 수: 190
+단어 수: 192
 
 ### lab | læb
 - 어원: laboratory(라틴어 laborare 일하다)의 줄임
@@ -15,6 +15,10 @@
 - 어원: 라틴어 labellum(작은 조각)에서 표찰
 1. 라벨, 꼬리표
 2. 표시
+
+### lack | læk
+- 출처: vol11-16
+1. [명사] 부족, 결핍
 
 ### ladle | ˈleɪ.dəl
 1. [명사] 국자
@@ -306,6 +310,10 @@
 ### leave soon | liv sun
 - 어원: leave(떠나다)+soon(곧)
 1. 곧 나가야 하다
+
+### lecture | ˈlɛk.tʃɚ
+- 출처: vol11-15
+1. [명사] 강의, 수업
 
 ### led | lɛd
 - 어원: lead(이끌다)의 과거형, 고대 영어 lædan

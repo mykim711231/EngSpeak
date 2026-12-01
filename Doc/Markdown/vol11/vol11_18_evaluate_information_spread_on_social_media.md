@@ -28,6 +28,21 @@ A는 Rina, B는 Joel입니다. 동네 온라인 모임의 운영진인 두 사�
 - **B** That's a modest fix, but it's within our control.
   - 작은 개선이지만 우리가 통제할 수 있는 범위야.
 
+### 2. 단체 채팅방의 확인되지 않은 소식
+
+- **A** Someone posted in the group chat that the clinic is closing tomorrow. / No link, no name.
+  - 누군가 단체 채팅방에 병원이 내일 문을 닫는다고 올렸어. 링크도, 이름도 없이.
+- **B** That's exactly the kind of message that spreads fast. / Did anyone call the clinic?
+  - 바로 그런 메시지가 빨리 퍼지지. 누가 병원에 전화해 봤어?
+- **A** I just called. / The clinic is open; only the pharmacy next door is moving.
+  - 방금 전화해 봤어. 병원은 열고, 옆 약국만 이사한대.
+- **B** So the message mixed up two facts. / That's how a correction gets harder.
+  - 그럼 두 가지 사실을 섞은 거네. 그래서 정정이 더 어려워지는 거고.
+- **A** Should I reply in the chat with the correct information?
+  - 채팅방에 정확한 정보로 답글을 달까?
+- **B** Yes, and ask people to stop forwarding the original.
+  - 응, 그리고 원래 메시지를 더 이상 전달하지 말아 달라고 해.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -195,6 +210,21 @@ A는 Rina, B는 Joel입니다. 이번에는 가짜 스크린샷이 다시 퍼지
   - 좋아. 제한적이지만 우리가 통제할 수 있는 범위에 솔직한 거지.
 
 확산 원인을 말할 때는 `Platforms amplify ...`와 `corrections don't catch up`을 함께 두어 플랫폼과 사용자 양쪽을 다룹니다. 안전장치는 `A source rule, a date rule, and faster moderation.`처럼 실행 항목으로 나열하고, `It's limited, but it's honest about what we can control.`으로 범위를 인정하면 신뢰를 얻을 수 있습니다.
+
+### 2. 확산을 줄일 그룹 규칙 정하기
+
+- **A** If we add a source rule, some members will just post less.
+  - 출처 규칙을 넣으면 일부 회원은 그냥 글을 덜 올릴 거야.
+- **B** That's a real cost. / A quiet group is safer but less useful.
+  - 그건 실제 비용이지. 조용한 모임은 안전하지만 덜 유용해.
+- **A** What if we only require sources for health and money posts?
+  - 건강과 금전 관련 글에만 출처를 요구하면 어때?
+- **B** That targets the harmful ones without slowing everything down.
+  - 해로운 글만 겨냥하면서 모든 걸 늦추지는 않네.
+- **A** And a pinned note explaining why the rule exists.
+  - 그리고 규칙이 왜 있는지 설명하는 고정 공지도.
+- **B** Good. / People follow rules they understand.
+  - 좋아. 사람들은 이해하는 규칙은 따르니까.
 
 ## 복습
 

@@ -28,6 +28,21 @@ A는 Lena, B는 Omar입니다. Lena가 놓친 지역 항공사 노선 감축 소
 - **B** That the real problem was pay and staffing. / The article didn't say how many jobs would be affected.
   - 진짜 문제는 임금과 인력 배치라고 했어. 기사에는 몇 개 일자리가 영향을 받는지는 안 나왔어.
 
+### 2. 도서관 휴관 소식 요약
+
+- **A** I missed the news about the main library. / What happened?
+  - 중앙 도서관 소식을 놓쳤어. 무슨 일이 있었어?
+- **B** The report said it would close for repairs starting in April.
+  - 보도에서 4월부터 보수 공사로 문을 닫는다고 했어.
+- **A** For how long, / and what about the branches?
+  - 얼마나 오래? 그리고 분관들은?
+- **B** About three months. / The two branches stay open with longer hours.
+  - 약 석 달이야. 분관 두 곳은 운영 시간을 늘려 문을 열어.
+- **A** Did the city confirm that, / or is the longer hours part just a plan?
+  - 시가 그걸 확인했어, 아니면 연장 운영은 계획일 뿐이야?
+- **B** The city confirmed the closure. / The longer branch hours are a proposal the council hasn't voted on.
+  - 시는 휴관을 확인했어. 분관 연장 운영은 의회가 아직 표결하지 않은 제안이야.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -195,6 +210,21 @@ A는 Lena, B는 Omar입니다. Lena가 지역 라디오에서 90초 안에 이 �
   - 일자리 영향이 불분명하다는 정도만. "일자리가 없어진다"가 아니라 "일자리 영향이 불분명하다"고 해.
 
 요약 대본에서는 `will suspend`로 예정된 사실을, `blames`와 `says`로 각 당사자의 주장을, `is disputed`로 미결 상태를 표시합니다. `That's not established.`와 `is unclear`를 쓰면 확인되지 않은 내용을 단정하지 않고 방송할 수 있습니다.
+
+### 2. 친구에게 문자로 요약하기
+
+- **A** Can you text me the short version of the library story? / I have two minutes.
+  - 도서관 소식 짧은 버전으로 문자해 줄래? 2분밖에 없어.
+- **B** Sure. / The main library closes in April for about three months of repairs.
+  - 응. 중앙 도서관이 4월에 닫고 약 석 달간 보수 공사를 해.
+- **A** And the branches?
+  - 분관들은?
+- **B** They stay open later, / but that part is only a proposal so far.
+  - 운영 시간을 늘려 여는데, 그건 아직 제안 단계일 뿐이야.
+- **A** So can I tell people the branches will definitely stay open late?
+  - 그럼 분관이 확실히 늦게까지 연다고 사람들에게 말해도 돼?
+- **B** No—say the city confirmed the closure, / and the longer hours are still being decided.
+  - 아니. 시가 휴관을 확인했다고 하고, 연장 운영은 아직 결정 중이라고 해.
 
 ## 복습
 

@@ -28,6 +28,21 @@ A는 Nadia, B는 Paul입니다. 시가 주말마다 메인 스트리트 차량 �
 - **A** Pretty much—yes, provided the city reviews it after six months.
   - 거의 그래. 시가 6개월 뒤 검토한다는 조건이면 찬성이야.
 
+### 2. 비닐봉투 금지안
+
+- **A** The city wants to ban plastic bags at all stores next year.
+  - 시가 내년에 모든 가게에서 비닐봉투를 금지하려 해.
+- **B** Where do you stand on that?
+  - 넌 거기에 대해 어느 쪽이야?
+- **A** I'm for it in principle, / but small shops need time to adjust.
+  - 원칙적으로는 찬성인데, 작은 가게들은 적응할 시간이 필요해.
+- **B** What would make it work for you?
+  - 어떤 조건이면 받아들일 수 있어?
+- **A** I'd support it if the ban started with big stores / and gave small ones a year to switch.
+  - 대형 매장부터 시작하고 작은 가게에 1년의 전환 기간을 주면 찬성할 거야.
+- **B** So a phased ban, as long as the city helps with the cost. / That's a fair trade-off.
+  - 그럼 시가 비용을 돕는다는 조건의 단계적 금지네. 공정한 맞바꿈이야.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Nadia, B는 Paul입니다. 시의회가 상인 대표로 Nadia를 공개 �
   - 솔직하네. 계획을 조정하면 다시 논의할 여지도 남고.
 
 공개 발언에서도 `I'm for it in principle`로 방향을 밝히고, `but I won't pretend ...`로 한계를 인정하면 단정적인 찬반 구도에 갇히지 않습니다. `provided`와 `as long as`로 조건을 붙이고, `keeps the door open`처럼 조정 가능성을 남기면 대화가 끊기지 않습니다.
+
+### 2. 서명 요청에 조건 달기
+
+- **A** A neighbor asked me to sign the petition for a car-free plaza downtown. / Should I?
+  - 이웃이 시내 차 없는 광장을 위한 청원에 서명해 달라고 했어. 해야 할까?
+- **B** Do you actually support the idea?
+  - 그 생각을 정말 지지해?
+- **A** Mostly, / but I don't want to sign a blank check. / The petition doesn't mention deliveries or parking.
+  - 대체로는. 그런데 백지수표에 서명하고 싶지는 않아. 청원에는 배송이나 주차가 언급돼 있지 않아.
+- **B** Then sign only if the group adds those details. / Ask them what happens to delivery trucks.
+  - 그럼 단체가 그 세부 내용을 넣을 때만 서명해. 배송 트럭은 어떻게 되는지 물어봐.
+- **A** Good point. / I'd sign if they promise a review after the first summer.
+  - 좋은 지적이야. 첫여름 뒤에 검토하겠다고 약속하면 서명할 거야.
+- **B** That's reasonable. / You're for the idea, / not for every version of it.
+  - 합리적이네. 생각 자체에는 찬성하되, 모든 버전에 찬성하는 건 아니니까.
 
 ## 복습
 

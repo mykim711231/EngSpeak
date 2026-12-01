@@ -28,6 +28,21 @@ A는 Priya, B는 Marcus입니다. 학군의 등교 시간을 8시 30분으로 �
 - **B** That's at least an honest disagreement.
   - 적어도 솔직한 의견 차이네.
 
+### 2. 주차장을 공원으로 바꾸기
+
+- **A** The city wants to turn the lot on Fifth Street into a small park.
+  - 시가 5번가 주차장을 작은 공원으로 바꾸려 해.
+- **B** I like the idea, / but that lot is where the evening market parks.
+  - 생각은 좋지만, 그 주차장은 저녁 시장 차량이 주차하는 곳이야.
+- **A** That's a fair point. / Vendors would lose their usual spot.
+  - 타당한 지적이야. 상인들이 늘 쓰던 자리를 잃겠네.
+- **B** And some of them drive in from other towns with heavy equipment.
+  - 게다가 몇몇은 장비를 싣고 다른 동네에서 차로 와.
+- **A** True—that's a real cost, / not just an inconvenience.
+  - 맞아. 그건 단순한 불편이 아니라 실제 비용이야.
+- **B** So we agree on the problem; / we just weigh the park and the market differently.
+  - 그럼 문제에는 동의하고, 공원과 시장에 무게를 두는 방식만 다른 거네.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -195,6 +210,21 @@ A는 Priya, B는 Marcus입니다. 공개 회의에서 한 참석자가 "등교 �
   - 아니라고 말해. 가능한 범위에서 운동장 시간을 지키면서 등교 시간도 늦추자고 요청하는 거라고.
 
 공개 토론에서는 `The coach is right that ...`으로 상대의 타당한 점을 먼저 인정하고, `you agree on the schedule cost; you disagree on what should outweigh it`처럼 사실과 가치를 나눕니다. `where it can`을 붙이면 요구가 절대적이지 않아, 반대편의 우려를 존중하면서도 자기 입장을 지킬 수 있습니다.
+
+### 2. 왜곡된 편지에 답하기
+
+- **A** A letter in the paper says people who want the park don't care about the market vendors.
+  - 신문에 실린 편지에서 공원을 원하는 사람들은 시장 상인을 신경 쓰지 않는다고 했어.
+- **B** That's not fair, / and it's not what we've said.
+  - 그건 공정하지 않고, 우리가 한 말도 아니야.
+- **A** Right. / I want to answer it without sounding defensive.
+  - 맞아. 방어적으로 들리지 않게 답하고 싶어.
+- **B** Start by agreeing that the vendors matter. / Then explain the difference.
+  - 상인들이 중요하다는 데 동의하는 것부터 시작해. 그다음 차이를 설명해.
+- **A** Like "We agree the market needs a home; / we disagree on whether it has to be this lot."
+  - "시장에 자리가 필요하다는 데는 동의하지만, 꼭 이 주차장이어야 하는지에는 의견이 다르다"처럼.
+- **B** Exactly. / Name the shared fact, / then show where the priorities split.
+  - 바로 그거야. 공통된 사실을 말하고, 우선순위가 갈리는 지점을 보여 줘.
 
 ## 복습
 

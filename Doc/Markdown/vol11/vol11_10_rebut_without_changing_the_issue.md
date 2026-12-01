@@ -28,6 +28,21 @@ A는 Dana, B는 Ravi입니다. 회사에서 주 4일 근무 시범 도입을 두
 - **B** It is—which is why the question is whether a small, measured trial here is worth it.
   - 맞아. 그래서 질문은 여기서 작게라도 측정 가능한 시범을 할 가치가 있느냐는 거야.
 
+### 2. 새 협업 도구 도입 반박
+
+- **A** I don't think we should switch to the new project tool. / The last team that tried it went back to the old one.
+  - 새 프로젝트 도구로 바꿔야 한다고 생각하지 않아. 지난번에 시도한 팀도 예전 걸로 돌아갔어.
+- **B** Let me make sure I have your argument. / You're saying one team's failure means it won't work for us.
+  - 주장을 제대로 이해했는지 확인할게. 한 팀의 실패가 우리에게도 안 통한다는 뜻이지.
+- **A** Basically. / Why spend months migrating if they gave up?
+  - 대체로 그래. 그들이 포기했는데 왜 몇 달씩 이전 작업을 해?
+- **B** That's a fair concern. / The strongest version is that migration costs may outweigh the benefits.
+  - 타당한 우려야. 가장 강한 형태로 말하면, 이전 비용이 이익보다 클 수 있다는 거지.
+- **A** Right. / So why risk it?
+  - 맞아. 그래서 왜 위험을 감수해?
+- **B** Because their team was much smaller, and they never trained anyone. / The question is whether a short pilot here would tell us more.
+  - 그 팀은 훨씬 작았고 아무도 교육하지 않았거든. 질문은 여기서 짧게 시범을 하면 더 알 수 있느냐야.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -195,6 +210,21 @@ A는 Dana, B는 Ravi입니다. 이번에는 Ravi가 먼저 주장을 꺼내고, 
   - 맞아. 그리고 그건 우리가 처음에 던진 질문 그대로지, 새로운 질문이 아니야.
 
 반박할 때는 `Let me restate that fairly`로 상대 주장을 먼저 세우고, `The problem is that ...`으로 근거의 범위를 정확히 짚습니다. `that's the same question we started with`라고 마무리하면, 논점을 다른 곳으로 옮기지 않았다는 점을 분명히 할 수 있습니다.
+
+### 2. 고객 조사가 불필요하다는 주장
+
+- **A** I'll argue we don't need another customer survey. / We already know what they want.
+  - 나는 또 고객 조사를 할 필요가 없다고 주장할게. 고객이 원하는 건 이미 알아.
+- **B** Alright, make your case.
+  - 좋아, 말해 봐.
+- **A** We get complaints every week, / so we have plenty of feedback already.
+  - 매주 불만이 들어오니까 이미 충분한 의견이 있어.
+- **B** Let me restate that fairly. / You're saying complaints give us enough to act on without a survey.
+  - 공정하게 다시 말해 볼게. 설문 없이도 불만만으로 행동할 만큼 충분하다는 거지.
+- **A** Yes. / Why spend money asking questions we can already answer?
+  - 응. 이미 답할 수 있는 질문에 왜 돈을 써?
+- **B** The problem is that complaints come from the loudest users, not a representative sample. / A short survey would tell us about the quiet majority.
+  - 문제는 불만이 대표 표본이 아니라 가장 목소리 큰 사용자에게서 나온다는 거야. 짧은 설문이면 조용한 다수에 대해 알 수 있어.
 
 ## 복습
 

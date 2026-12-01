@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — R
 
-단어 수: 312
+단어 수: 315
 
 ### rabies | ˈɹeɪ.biz
 - 어원: 라틴어 rabies(미침) ← rabere(미치다)
@@ -666,6 +666,10 @@
 - 어원: replace(re+place)+-ing 결합
 1. 대체하기, 교체
 
+### replay | ɹiˈpleɪ
+- 출처: vol11-15
+1. [동사] 다시 보다, 다시 재생하다
+
 ### replicate | ˈɹɛp.lɪ.keɪt
 - 어원: 라틴어 replicare ← re(다시)+plicare(접다)
 1. 같은 연구를 다시 해 결과를 확인하다
@@ -798,6 +802,14 @@
 ### resolve | ɹɪˈzɑlv
 - 어원: 라틴어 resolvere(풀다)에서, re+solvere
 1. 문제를 완전히 해결하다
+
+### respect | ɹɪˈspɛkt
+- 출처: vol11-19
+1. [동사] 존중하다
+
+### respectful | ɹɪˈspɛkt.fəl
+- 출처: vol11-19
+1. [형용사] 존중하는, 예의 바른
 
 ### respectfully | ɹɪˈspɛktfəli
 - 어원: respect(존중)+-ful+-ly; 라틴어 respicere

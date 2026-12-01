@@ -28,6 +28,21 @@ A는 Jihoon, B는 Elena입니다. 지역 교통 단체 소식지를 준비하는
 - **B** Definitely not. / The survey can't tell us that.
   - 절대 안 돼. 그 조사로는 그걸 알 수 없어.
 
+### 2. 도서관 운영 시간 조사
+
+- **A** The library survey says eight in ten members want longer weekend hours.
+  - 도서관 조사에서 회원 10명 중 8명이 주말 운영 시간 연장을 원한다고 해.
+- **B** Who did they ask, and how many? / That number needs some context.
+  - 누구에게 몇 명이나 물었어? 그 숫자는 앞뒤 맥락이 필요해.
+- **A** Members who filled out a form at the front desk. / About 220 responses.
+  - 안내 데스크에서 양식을 작성한 회원들이야. 응답은 약 220건이야.
+- **B** That's a self-selected sample, / so the people who care most may be overrepresented.
+  - 그건 자발적 참여 표본이라, 관심이 가장 많은 사람들이 과대 대표됐을 수 있어.
+- **A** And the question was just "longer hours," right? / Not "longer hours with more staff."
+  - 그리고 질문은 그냥 "연장"이었지? "직원을 더 두고 연장"이 아니라.
+- **B** Right. / So we can report the wish for longer hours, / but not assume everyone would accept the cost.
+  - 맞아. 그래서 연장을 바란다는 점은 전할 수 있지만, 모두가 그 비용을 받아들인다고 가정할 수는 없어.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Jihoon, B는 Elena입니다. 소셜 담당자가 "Riders demand later train
   - 바로 그거야. 숫자를 전하고, 한계를 밝히는 거지.
 
 게시물이나 소식지 문구를 다듬을 때는 `That's closer to what was asked.`로 질문과 표현을 맞추고, `Report the number, name the limit.`처럼 결과와 한계를 한 쌍으로 제시합니다. `The agency noted that ...`으로 조사 설계의 조건을 전하면, 결과를 숨기지 않으면서도 과장을 피할 수 있습니다.
+
+### 2. 공원 설문 문구 다듬기
+
+- **A** Our flyer says "Residents demand a dog park." / The survey only asked if they'd like one.
+  - 우리 전단에는 "주민들이 반려견 공원을 요구한다"고 쓰여 있어. 설문은 그냥 원하는지 물었을 뿐인데.
+- **B** "Demand" is too strong for a survey answer. / It sounds like a protest.
+  - "요구한다"는 설문 응답에 너무 강해. 시위처럼 들려.
+- **A** And it was an online form, / so mostly dog owners probably answered.
+  - 게다가 온라인 양식이라 아마 대부분 반려견 주인이 답했을 거야.
+- **B** What if we write "Most respondents said they'd like a dog park"?
+  - "대부분의 응답자가 반려견 공원을 원한다고 답했다"라고 쓰면?
+- **A** Better. / Should we add that the survey was online and open to members?
+  - 좋네. 설문이 온라인이고 회원 누구나 참여할 수 있었다는 점도 넣을까?
+- **B** Yes. / Then people can see who answered and judge the result for themselves.
+  - 응. 그러면 누가 답했는지 보고 결과를 스스로 판단할 수 있어.
 
 ## 복습
 

@@ -28,6 +28,21 @@ A는 Nia, B는 Ben입니다. 두 사람은 동네 계획 모임에서 공유 킥
 - **B** Exactly. / The trend is encouraging, but to show cause, we'd need to compare similar streets.
   - 바로 그거야. 추세는 고무적이지만, 원인을 보이려면 비슷한 거리들을 비교해야 해.
 
+### 2. 새 공원과 범죄 감소
+
+- **A** This neighborhood group says the new park cut petty crime by half. / That sounds too neat.
+  - 이 주민 단체는 새 공원이 경범죄를 절반으로 줄였다고 해. 너무 딱 맞아떨어지는 것 같아.
+- **B** It does. / Crime fell the same year the park opened, but other things changed too.
+  - 그러네. 공원이 문을 연 해에 범죄가 줄었지만, 다른 것들도 바뀌었어.
+- **A** Like what?
+  - 뭐가?
+- **B** The city added more streetlights and hired two more patrol officers that spring.
+  - 시가 그 봄에 가로등을 더 설치하고 순찰관 두 명을 더 뽑았어.
+- **A** So the park might be one factor, / but the lights and patrols could explain it as well.
+  - 그럼 공원이 한 요인일 수는 있지만, 가로등과 순찰도 설명이 될 수 있네.
+- **B** Right. / The drop is real, / but calling the park the cause goes beyond the data.
+  - 맞아. 감소는 실제지만, 공원을 원인이라고 하는 건 자료를 넘어서는 거야.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -195,6 +210,21 @@ A는 Nia, B는 Ben입니다. 시의원이 "공유 자전거가 사고 감소를 
   - 좋아. 근거를 과대 포장하지 않고도 확대를 지지할 수 있겠어.
 
 정책을 지지하면서도 근거를 정확히 말할 때는 `I support ..., but "proves" is too strong.`으로 입장과 근거를 분리합니다. `What would a stronger case look like?`로 필요한 자료를 구체화하고, `We can back expansion without overselling the evidence.`처럼 지지와 과장을 구분하면 설득력이 오히려 높아집니다.
+
+### 2. 새 시간표와 성적 상승
+
+- **A** The principal says the new schedule raised test scores, / and she wants every grade to adopt it.
+  - 교장은 새 시간표가 시험 점수를 올렸다며 모든 학년에 도입하자고 해.
+- **B** I'd support trying it, / but "raised" claims a cause we haven't shown.
+  - 나도 시도에는 찬성하지만, "올렸다"는 우리가 아직 보여 주지 못한 인과를 주장하는 거야.
+- **A** What else changed last year?
+  - 작년에 또 뭐가 바뀌었지?
+- **B** They started after-school tutoring and cut class sizes in two grades.
+  - 방과 후 과외를 시작했고 두 학년의 학급 규모를 줄였어.
+- **A** So scores went up while three things changed at once.
+  - 그럼 세 가지가 한꺼번에 바뀌는 동안 점수가 오른 거네.
+- **B** Exactly. / To make the case, compare grades that used the schedule with similar ones that didn't.
+  - 바로 그거야. 근거를 세우려면 그 시간표를 쓴 학년과 비슷하지만 쓰지 않은 학년을 비교해야 해.
 
 ## 복습
 

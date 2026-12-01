@@ -28,6 +28,21 @@ A는 Leila, B는 Tom입니다. 두 사람은 물류 창고 자동화에 관한 �
 - **B** Then we should brief that uncertainty, not a headline.
   - 그럼 헤드라인이 아니라 그 불확실성을 브리핑해야겠네.
 
+### 2. 은행 창구 직원의 재훈련
+
+- **A** A bank teller told me her branch installed cash machines last month. / She's worried about her role.
+  - 한 은행 창구 직원이 지난달 지점에 현금 자동기가 설치됐다고 했어. 자기 역할이 걱정된대.
+- **B** Did the bank offer her retraining?
+  - 은행이 재훈련을 제안했어?
+- **A** Yes, but only online courses. / She says she learns better with a mentor.
+  - 응, 그런데 온라인 강좌뿐이야. 그녀는 멘토와 배우는 게 더 낫다고 해.
+- **B** That's a design gap, not a lack of effort.
+  - 그건 노력 부족이 아니라 설계의 빈틈이네.
+- **A** She also asked whether her pay stays the same during training.
+  - 훈련 기간에 임금이 그대로인지도 물었어.
+- **B** Good question. / If pay drops, retraining shifts the risk again.
+  - 좋은 질문이야. 임금이 줄면 재훈련이 또 위험을 떠넘기는 거지.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -195,6 +210,21 @@ A는 Leila, B는 Tom입니다. 공청회에서 시의원이 "자동화가 이 �
   - 맞아. 그리고 미래를 예측할 필요도 없어.
 
 단정적인 발언을 바로잡을 때는 `That's a prediction, not a finding.`으로 근거의 성격을 구분하고, `Some roles may shrink; we don't have a reliable count.`처럼 가능성과 한계를 함께 말합니다. `it doesn't require us to predict the future`로 마무리하면, 불확실성을 인정하면서도 실행 가능한 제안을 남길 수 있습니다.
+
+### 2. 재훈련 프로그램을 직접 점검하기
+
+- **A** The company sent us its retraining plan. / It's mostly videos and a quiz.
+  - 회사가 재훈련 계획을 보내 왔어. 대부분 영상과 퀴즈야.
+- **B** Does it lead to a real credential, or just a certificate of attendance?
+  - 실제 자격으로 이어져? 아니면 그냥 수료증이야?
+- **A** Just attendance. / And there's no guarantee of a different job at the end.
+  - 그냥 수료증이야. 그리고 끝에 다른 직무를 보장하지도 않아.
+- **B** Then it's training without a path. / Workers finish and return to the same task.
+  - 그럼 경로 없는 훈련이네. 근로자들은 끝내고 같은 업무로 돌아가.
+- **A** We should ask for a placement rate, not just completion.
+  - 수료율만이 아니라 배치률을 요구해야겠어.
+- **B** Right. / A program should be judged by where people land.
+  - 맞아. 프로그램은 사람들이 어디에 자리 잡는지로 평가해야지.
 
 ## 복습
 

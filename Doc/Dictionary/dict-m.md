@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — M
 
-단어 수: 225
+단어 수: 226
 
 ### m | ɛm
 - 어원: 알파벳 열셋째 글자, meter·minute 등 약자
@@ -420,6 +420,10 @@
 ### membership fee | ˈmɛm.bɚ.ʃɪp ˌfi
 - 어원: membership(회원)+fee(회비)의 결합
 1. 모임에 가입하고 내는 회비
+
+### memo | ˈmɛm.oʊ
+- 출처: vol11-14
+1. [명사] 메모, 내부 문서
 
 ### mention | ˈmɛn.ʃən
 - 어원: 라틴어 mentio(언급)에서, '언급하다'의 뜻

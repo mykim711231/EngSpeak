@@ -28,6 +28,21 @@ A는 Maya, B는 Alex입니다. 학교의 수업 중 휴대폰 사용을 전면 �
 - **B** That's more workable than what I expected. / I could support that.
   - 생각보다 실행 가능하네. 그거라면 지지할 수 있어.
 
+### 2. 학부모 설문을 교사에게 전하기
+
+- **A** The principal asked me to bring the parent survey to you. / Before I do, tell me how you'd summarize it.
+  - 교장 선생님이 학부모 설문을 선생님께 전하라고 했어요. 전하기 전에, 이걸 어떻게 요약할지 말씀해 주세요.
+- **B** Most parents want clear limits, not a total ban. / They mainly worry about distractions during lessons.
+  - 대부분의 학부모는 전면 금지가 아니라 명확한 제한을 원합니다. 주로 수업 중 방해를 걱정하고요.
+- **A** Let me repeat that back. / Parents support limits, but they don't want phones treated like contraband. / Did I capture it?
+  - 다시 말해 볼게요. 학부모들은 제한에는 찬성하지만, 휴대폰을 금지품처럼 다루는 건 원하지 않는다는 거죠? 제가 제대로 담았나요?
+- **B** Close. / I'd add that they want the rules explained to students, not just posted.
+  - 거의 맞아요. 규칙을 게시만 하지 말고 학생들에게 설명해 주길 원한다는 점을 덧붙이겠어요.
+- **A** Good point. / So the fair summary is: limits yes, shame no, and clear explanations.
+  - 좋은 지적이에요. 그럼 공정한 요약은 이렇네요. 제한은 찬성, 낙인은 반대, 그리고 분명한 설명.
+- **B** That's accurate. / Say it that way and the parents will feel heard.
+  - 정확해요. 그렇게 말하면 학부모들도 존중받는다고 느낄 거예요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -195,6 +210,21 @@ A는 Maya, B는 Alex입니다. 교장이 예외 없는 전면 금지를 밀어�
   - 좋아. 그렇게 말해 주면 나도 그 안을 지지할게.
 
 요약을 전달할 때는 `You're saying ...`로 시작해 상대 주장을 가장 강한 형태로 세우고, `Fair?`로 확인합니다. 자기 제안으로 넘어갈 때 `I'll argue for ..., and I'll credit that point to you.`라고 하면, 상대를 이기지 않고 공동의 안으로 묶을 수 있습니다.
+
+### 2. 교장에게 반대 입장을 전달하기
+
+- **A** The principal wants my summary of Alex's position by noon. / I'm worried I'll make it sound weaker than it is.
+  - 교장 선생님이 정오까지 Alex 입장 요약을 달라고 하세요. 실제보다 약하게 전달할까 봐 걱정이에요.
+- **B** Start with his strongest point, not his conclusion. / He's arguing about who pays, not about phones.
+  - 결론이 아니라 가장 강한 주장부터 시작하세요. 그가 문제 삼는 건 휴대폰이 아니라 비용 부담이에요.
+- **A** So: a no-exceptions rule moves the cost onto students with real needs. / Is that fair to him?
+  - 그러니까 예외 없는 규칙이 비용을 실제 필요가 있는 학생에게 옮긴다는 거죠? 그에게 공정한가요?
+- **B** Yes, and add that he offered a solution, not just a complaint.
+  - 네, 그리고 그가 불평만 한 게 아니라 해결책도 냈다는 점을 덧붙이세요.
+- **A** Right—an exceptions process the school can still control.
+  - 맞아요. 학교가 여전히 통제할 수 있는 예외 절차요.
+- **B** Then the principal can't dismiss it as obstruction. / That's a fair summary.
+  - 그러면 교장 선생님도 그걸 방해로 치부할 수 없겠네요. 공정한 요약이에요.
 
 ## 복습
 

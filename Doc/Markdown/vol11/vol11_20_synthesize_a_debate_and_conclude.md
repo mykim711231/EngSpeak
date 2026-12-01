@@ -28,6 +28,21 @@ A는 Tessa, B는 Marco입니다. 시 공청회에서 일회용 플라스틱 규�
 - **B** Then the conclusion should be conditional, not a victory for either side.
   - 그럼 결론은 어느 한쪽의 승리가 아니라 조건부여야 해.
 
+### 2. 주말 차 없는 거리 토론 정리하기
+
+- **A** The next agenda item is closing Main Street to cars on weekends. / How do we summarize it?
+  - 다음 안건은 주말에 메인 스트리트를 차 없는 거리로 만드는 거야. 어떻게 정리할까?
+- **B** Both sides want more foot traffic. / They split on delivery access.
+  - 양측 모두 유동 인구 증가를 원해. 배송 차량 접근에서 갈리지.
+- **A** Shops say deliveries would be hard; residents want quieter weekends.
+  - 상점들은 배송이 어려울 거라고 하고, 주민들은 더 조용한 주말을 원해.
+- **B** So the common ground is foot traffic, and the clash is access.
+  - 그럼 공통점은 유동 인구, 충돌 지점은 접근성이네.
+- **A** I'd recommend a summer pilot with morning delivery hours.
+  - 아침 배송 시간을 둔 여름 시범 운영을 권하고 싶어.
+- **B** And review the sales data after three months. / That keeps it testable.
+  - 그리고 3개월 뒤 매출 자료를 검토하자. 그러면 검증 가능하게 유지돼.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -195,6 +210,21 @@ A는 Tessa, B는 Marco입니다. 폐회 발언 초안을 다듬으며, 두 사�
   - 좋아. 그리고 다음 질문을 남기자. 실제로 쓰레기를 줄이는가?
 
 종합 발언은 `Most testimony focused on ...`로 쟁점의 무게를 밝히고, `the compromise is ...`로 절충안을 제시합니다. `With a review in twelve months`와 `name the next question`을 붙이면, 결론을 닫힌 판정이 아니라 검증 가능한 다음 단계로 만들 수 있습니다.
+
+### 2. 폐회 성명에 다음 단계 넣기
+
+- **A** The draft ends with the recommendation. / Is that enough?
+  - 초안이 권고안으로 끝나. 그걸로 충분해?
+- **B** No. / A conclusion without a next step sounds final, and it isn't.
+  - 아니. 다음 단계 없는 결론은 최종처럼 들리는데, 실제로는 아니야.
+- **A** Then I'll add a review date and a named owner.
+  - 그럼 검토 날짜와 담당자를 넣을게.
+- **B** And a line about who was not in the room. / Renters and workers spoke least.
+  - 그리고 누가 논의에서 빠졌는지도 한 줄 넣어. 세입자와 근로자가 가장 적게 발언했어.
+- **A** Good point. / We should invite them to the next session.
+  - 좋은 지적이야. 다음 회의에 초대해야겠어.
+- **B** That makes the process fairer, not just the wording.
+  - 그러면 문구만이 아니라 과정 자체가 더 공정해져.
 
 ## 복습
 

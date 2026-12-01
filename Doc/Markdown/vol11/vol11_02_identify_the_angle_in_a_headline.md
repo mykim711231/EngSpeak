@@ -28,6 +28,21 @@ A는 Hana, B는 Owen입니다. 두 사람은 지역 식료품점이 3년 만에 
 - **B** Right. / So the useful question is what each one leaves out. / Like who owns the building now.
   - 맞아. 그럼 각 기사가 무엇을 빼놓았는지가 중요하지. 이를테면 지금 건물 주인이 누구인지 같은 거.
 
+### 2. 새 주택 단지 제목 비교하기
+
+- **A** The same housing project got two headlines today: / "City approves 300 homes" and "Council paves over the last green lot."
+  - 같은 주택 사업이 오늘 두 개의 제목으로 나왔어. "시, 주택 300채 승인"과 "의회, 마지막 녹지를 뒤덮다."
+- **B** One sounds like progress, the other like a loss. / Same vote, different frame.
+  - 하나는 진전처럼, 다른 하나는 상실처럼 들려. 같은 표결인데 구도가 다르네.
+- **A** The first leaves out the green lot. / The second leaves out the 300 homes.
+  - 첫 번째는 녹지를 빼고, 두 번째는 주택 300채를 빼.
+- **B** So each headline leads with the side it wants you to notice.
+  - 그래서 각 제목이 독자가 먼저 보길 바라는 쪽을 앞세우는 거야.
+- **A** I wouldn't call either one biased, though. / We don't know why they chose those words.
+  - 그래도 둘 중 하나를 편향됐다고 하지는 않겠어. 왜 그런 단어를 골랐는지는 모르니까.
+- **B** Right. / The useful question is what each one wants us to feel first.
+  - 맞아. 중요한 건 각 제목이 우리에게 무엇을 먼저 느끼게 하려는가야.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -195,6 +210,21 @@ A는 Hana, B는 Owen입니다. Hana의 사촌이 "Downtown Grocer on the Brink"�
   - 그럼 공정한 해석은 "매장 하나가 닫는다"까지야. 그 이상은 추측이고.
 
 제목 한 줄에서 결론을 끌어낼 때는 `On the brink of what?`처럼 빠진 정보를 먼저 묻습니다. `That's a big jump.`나 `Anything past that is speculation.`으로 해석의 범위를 표시하면, 상대의 걱정을 무시하지 않으면서도 과대 해석을 피할 수 있습니다.
+
+### 2. "임대료 폭등" 제목 따져 보기
+
+- **A** My coworker sent me this headline: / "Rents soar as new towers sit empty." / He says the housing policy totally failed.
+  - 직장 동료가 이 제목을 보냈어. "새 아파트는 텅 비었는데 임대료는 치솟는다." 주택 정책이 완전히 실패했다고 해.
+- **B** Does the article actually connect the two? / The headline just puts them side by side.
+  - 기사가 정말 둘을 연결해? 제목은 그냥 나란히 놓았을 뿐이잖아.
+- **A** I skimmed it. / It mentions one new building that opened last month, still half empty.
+  - 훑어봤어. 지난달 문을 연 새 건물 하나가 아직 절반이 비어 있다고 나와.
+- **B** That's one building. / The city approved a dozen. / And rents have been rising for years.
+  - 그건 건물 하나야. 시는 열두 개를 승인했고. 게다가 임대료는 몇 년째 오르고 있었어.
+- **A** So the headline hints that the towers caused the rent spike, / but the piece doesn't show that.
+  - 그래서 제목은 새 건물이 임대료 급등을 일으켰다고 암시하지만, 기사는 그걸 보여 주지 않아.
+- **B** Exactly. / "Side by side" isn't "because of." / Both things can be true without one causing the other.
+  - 바로 그거야. "나란히 있다"는 "때문이다"가 아니야. 하나가 다른 하나를 일으키지 않아도 둘 다 사실일 수 있어.
 
 ## 복습
 

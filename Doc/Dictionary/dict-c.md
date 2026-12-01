@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — C
 
-단어 수: 427
+단어 수: 435
 
 ### C | si
 - 어원: 알파벳 세 번째 글자, 라틴어 C에서
@@ -120,6 +120,10 @@
 ### capacity | kəˈpæs.ə.t̬i
 - 어원: 라틴 capacitas(capere 잡다)→프랑스어 capacité
 1. 한 사람이 감당할 수 있는 업무의 한도
+
+### capture | ˈkæp.tʃɚ
+- 출처: vol11-11
+1. [동사] (말이나 의미를) 정확히 담다, 포착하다
 
 ### car | kɑɹ
 - 어원: 라틴어 carrus('수레')에서.
@@ -401,6 +405,10 @@
 - 출처: vol8-18
 1. [명사] 챗봇
 
+### cheap | tʃip
+- 출처: vol11-17
+1. [형용사] 값싼, 저렴한
+
 ### cheaper | ˈtʃi.pɚ
 - 어원: cheap(고대영어 cēap 거래)+-er 비교급
 1. 가격이 더 저렴한
@@ -579,6 +587,10 @@
 - 어원: 라틴 claritas(clarus 맑은)+-ity
 1. 명확성, 명료함
 
+### clash | klæʃ
+- 출처: vol11-20
+1. [명사] 충돌, 대립
+
 ### class | klæs
 - 어원: 라틴 classis(부류)→프랑스어 classe
 1. 수업
@@ -674,6 +686,10 @@
 - 어원: 그리스어 klinē(침대)에서 라틴어 거쳐 유래
 1. 외래 진료를 하는 동네 의원
 
+### clip | klɪp
+- 출처: vol11-01
+1. [명사] (짧은) 영상 클립
+
 ### clippers | ˈklɪpɚz
 1. [명사] (손톱·머리털을) 깎는 기구
 
@@ -708,6 +724,10 @@
 ### closet | ˈklɑzɪt
 - 어원: 고대 프랑스어 closet('작은 닫힌 곳').
 1. 벽장, 옷장
+
+### closure | ˈkloʊ.ʒɚ
+- 출처: vol11-07
+1. [명사] 폐쇄, 휴관
 
 ### clothes | kloʊz
 - 어원: 고대영어 clathas(천 조각들), cloth의 복수형
@@ -912,6 +932,10 @@
 ### commute | kəˈmjut
 - 어원: 라틴어 commutare(com+mutare '바꾸다').
 1. 집과 직장 사이를 오가는 일
+
+### commuter | kəˈmju.tɚ
+- 출처: vol11-14
+1. [명사] 통근자
 
 ### companies | ˈkʌmpəniz
 - 어원: 라틴어 companio(com+panis '빵') '동료들'.
@@ -1231,6 +1255,10 @@
 ### continuing | kənˈtɪnjuɪŋ
 - 어원: 라틴어 continuare(continuus '이어진').
 1. 계속하는, 지속하는
+
+### contraband | ˈkɑn.trə.bænd
+- 출처: vol11-11
+1. [명사] 밀수품, 금지품
 
 ### contract | ˈkɑn.tɹækt
 - 어원: 라틴어 contractus ← com(함께)+trahere(끌다)
@@ -1563,6 +1591,10 @@
 ### crew | kɹu
 - 어원: 고대 프랑스어 creue('증가, 무리').
 1. 팀, 작업반
+
+### crime | kɹaɪm
+- 출처: vol11-01
+1. [명사] 범죄
 
 ### criteria | kɹaɪˈtɪɹ.i.ə
 - 어원: 그리스어 kritērion('판단 기준').

@@ -28,6 +28,21 @@ A는 Lena, B는 Owen입니다. 아파트에 도입될 출입 앱이 공용 구�
 - **B** Fair. / So what would make it acceptable to you?
   - 타당해. 그럼 어떤 조건이면 받아들일 수 있어?
 
+### 2. 택배함 앱의 보관 기간 확인하기
+
+- **A** The new package locker wants my phone number and keeps it for a year. / That feels unnecessary.
+  - 새 택배함이 제 전화번호를 요구하고 1년간 보관한대요. 그건 불필요해 보여요.
+- **B** It probably uses the number to send pickup codes. / They could delete it after delivery, though.
+  - 아마 수령 코드를 보내려고 번호를 쓸 거예요. 그래도 배송 후에 지울 수는 있죠.
+- **A** Does the app let me choose a shorter period?
+  - 앱에서 더 짧은 기간을 선택할 수 있나요?
+- **B** I don't know. / Ask the front desk whether that setting is required or optional.
+  - 모르겠어요. 관리실에 그 설정이 필수인지 선택인지 물어보세요.
+- **A** If it's required, I'll use the old lockers instead.
+  - 필수라면 그냥 예전 택배함을 쓸게요.
+- **B** That's a fair line to draw. / Convenience shouldn't cost more data than it needs.
+  - 그 정도 선은 합리적이에요. 편의가 필요 이상의 정보를 요구해서는 안 되죠.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -195,6 +210,21 @@ A는 Lena, B는 Owen입니다. 입주민 투표를 앞두고 두 사람은 보�
   - 좋은 생각이야. 그러면 약속이 아니라 확인 가능한 것이 되지.
 
 조건부 입장을 말할 때는 `I'd support that, but ...`로 편익과 우려를 함께 두고, `with one more condition`으로 조건을 하나씩 추가합니다. `That turns it from a promise into something we can check.`처럼 확인 수단을 붙이면 개인정보 보호가 선언에 그치지 않게 됩니다.
+
+### 2. 동의 화면을 함께 읽어 보기
+
+- **A** The sign-up screen has three switches, and they're all on by default. / I almost tapped through it.
+  - 가입 화면에 스위치가 세 개 있는데 전부 기본으로 켜져 있어요. 하마터면 그냥 넘길 뻔했어요.
+- **B** Which one is for location, and which is for marketing?
+  - 어느 게 위치고, 어느 게 마케팅인가요?
+- **A** The first is location, the second shares data with partners, the third is ads. / Only the first is needed to open the door.
+  - 첫째가 위치, 둘째는 협력사와 자료 공유, 셋째는 광고예요. 문을 여는 데 필요한 건 첫째뿐이에요.
+- **B** Then turn off the other two before you sign.
+  - 그럼 가입 전에 나머지 둘을 끄세요.
+- **A** The app makes it hard—the switches are gray and small.
+  - 앱이 어렵게 만들어 놨어요. 스위치가 회색이고 작아요.
+- **B** That's a dark pattern. / Defaults should protect the user, not the vendor.
+  - 그건 다크 패턴이에요. 기본값은 업체가 아니라 사용자를 보호해야죠.
 
 ## 복습
 

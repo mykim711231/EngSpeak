@@ -28,6 +28,21 @@ A는 Amina, B는 Greg입니다. 동네 적응 예산 한 줄로 폭염 쉼터, �
 - **B** Then start with who's most exposed.
   - 그럼 가장 노출된 사람부터 시작하자.
 
+### 2. 가로수와 쿨루프 중 고르기
+
+- **A** The neighborhood group has money for either shade trees or white roofs. / Which cools more?
+  - 주민 모임에 가로수나 쿨루프 중 하나에 쓸 돈이 있어요. 어느 쪽이 더 시원하게 해 주나요?
+- **B** Trees cool the whole street, but they take years to grow. / White roofs work right away, one building at a time.
+  - 가로수는 거리 전체를 시원하게 하지만 자라는 데 몇 년이 걸려요. 쿨루프는 건물 하나씩 바로 효과가 있고요.
+- **A** So trees are slower but reach more people?
+  - 그럼 가로수는 느리지만 더 많은 사람에게 닿는 건가요?
+- **B** In the long run, yes. / For this summer, roofs would help more.
+  - 장기적으로는 그래요. 이번 여름만 보면 지붕 쪽이 더 도움이 될 거예요.
+- **A** Then maybe split the budget: trees on the main street, roofs on the senior center.
+  - 그럼 예산을 나누는 건 어때요? 큰길은 가로수, 경로당은 쿨루프로요.
+- **B** That covers both timelines. / It won't be enough to do either at full scale, though.
+  - 그러면 두 시간표를 모두 챙기네요. 다만 어느 쪽도 전면 규모로 하기는 부족할 거예요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -195,6 +210,21 @@ A는 Amina, B는 Greg입니다. 예산이 3분의 1 줄어 한 가지만 고를 
   - 마음에 들지는 않지만, 그 맞바꿈은 설명할 수 있겠어.
 
 예산이 줄었을 때는 `We can fund one main option, not two full ones.`로 제약을 분명히 하고, `That's why I'd pair A with B`로 대안을 제시합니다. `It won't rebuild a shop, but it prevents a total loss.`처럼 편익의 한계를 인정하면, 정책의 효과를 과장하지 않으면서 지지 이유를 설명할 수 있습니다.
+
+### 2. 보험 지원을 줄일 때 설명하기
+
+- **A** The council wants to cut the insurance pool and keep the shelters. / How do we explain that?
+  - 시의회가 보험 기금을 줄이고 쉼터는 유지하려 해요. 그걸 어떻게 설명할까요?
+- **B** Be honest about who loses. / Households that can't get coverage will feel it first.
+  - 누가 손해를 보는지 솔직하게 말해야죠. 보장을 못 받는 가구가 가장 먼저 느낄 거예요.
+- **A** But shelters protect more people per dollar, so the tradeoff is still defensible.
+  - 그래도 쉼터가 돈 대비 더 많은 사람을 보호하니, 그 맞바꿈은 여전히 설명할 수 있어요.
+- **B** Only if we pair it with a smaller pool, not a cut to zero.
+  - 0으로 줄이는 게 아니라 더 작은 기금과 함께 갈 때만요.
+- **A** Right. / A small pool still prevents a total loss.
+  - 맞아요. 작은 기금도 전부 잃는 것은 막아 주니까요.
+- **B** Then say that plainly and don't oversell it.
+  - 그럼 그렇게 분명히 말하고 과장하지 마세요.
 
 ## 복습
 

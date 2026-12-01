@@ -28,6 +28,21 @@ A는 Iris, B는 Cole입니다. 시 주거위원회에서 정해진 예산으로 
 - **B** So no option wins on every criterion.
   - 그럼 모든 기준에서 이기는 대안은 없네.
 
+### 2. 소형 주택과 공유 주거 비교하기
+
+- **A** A builder proposed micro-apartments downtown. / A nonprofit proposed shared housing instead.
+  - 한 건설사가 도심에 초소형 주택을 제안했어. 비영리단체는 대신 공유 주거를 제안했고.
+- **B** Micro-units are cheap per unit, but they're tiny. / Shared housing needs common space and management.
+  - 초소형 주택은 세대당 비용이 낮지만 너무 좁아. 공유 주거는 공용 공간과 관리가 필요하고.
+- **A** Which one fits single adults with low incomes?
+  - 저소득 1인 가구에는 어느 쪽이 맞아?
+- **B** Both, but shared housing may suit older residents who don't want to live alone.
+  - 둘 다지만, 혼자 살고 싶지 않은 고령 거주자에게는 공유 주거가 맞을 수 있어.
+- **A** Then let's pilot both and compare turnover and satisfaction.
+  - 그럼 둘 다 시범 운영하고 거주 기간과 만족도를 비교하자.
+- **B** That's better than guessing from the drawings.
+  - 도면만 보고 짐작하는 것보다 낫네.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -195,6 +210,21 @@ A는 Iris, B는 Cole입니다. 주(州)가 주거 보조금을 20퍼센트 삭�
   - 그럼 임대료 지원은 지금, 공공주택은 더 느리게, 용도지역은 장기 투자로 가는 거네.
 
 예산이 줄면 `protect the people with the fewest options`처럼 보호 대상을 먼저 정하고, 각 대안의 한계를 `but`으로 붙입니다. `don't count on private builders for a deadline`처럼 외부 조건에 기대는 부분을 밝히면, 계획이 시장 상황에 흔들릴 수 있음을 정직하게 전달할 수 있습니다.
+
+### 2. 공유 주거의 관리 비용 따지기
+
+- **A** The shared housing group asked for money to cover a live-in manager.
+  - 공유 주거 단체가 상주 관리인 비용을 지원해 달라고 했어.
+- **B** A manager can make shared housing work, / but it's a recurring cost, not a one-time one.
+  - 관리인이 있으면 공유 주거가 잘 돌아갈 수 있지만, 일회성이 아니라 반복 비용이야.
+- **A** Does the rent cover it if the building is fully occupied?
+  - 건물이 다 찼을 때 임대료로 충당되나?
+- **B** Only at full occupancy. / Empty rooms turn it into a loss.
+  - 만실일 때만. 빈방이 생기면 손실이 돼.
+- **A** Then the subsidy should shrink as occupancy rises.
+  - 그럼 입주율이 오르면 보조금을 줄여야겠네.
+- **B** Exactly. / That rewards results instead of locking in aid.
+  - 맞아. 그러면 지원을 고정하기보다 성과에 보상하는 거지.
 
 ## 복습
 

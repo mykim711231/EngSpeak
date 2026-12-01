@@ -28,6 +28,21 @@ A는 Jisoo, B는 Clara입니다. 새 동료 Tom이 회의 중 피드백을 받�
 - **B** Then adjust for him, not for a whole country. / People differ within cultures too.
   - 그럼 그 사람에 맞추는 거지, 나라 전체에 맞추는 게 아니라. 같은 문화 안에서도 사람마다 달라.
 
+### 2. 회식 제안을 거절한 동료
+
+- **A** I invited the new designer to dinner, and she said she'd skip it. / Maybe I offended her?
+  - 새 디자이너를 저녁 식사에 초대했는데 안 온다고 했어. 혹시 불쾌하게 했나?
+- **B** That's a big leap. / She may just have plans, or prefer quiet evenings.
+  - 그건 너무 성급한 결론이야. 그냥 약속이 있거나 조용한 저녁을 선호할 수도 있어.
+- **A** Her last team had dinners every week, so I assumed it was normal here too.
+  - 그녀의 전 팀은 매주 저녁을 먹어서 여기도 그런 줄 알았어.
+- **B** "Normal" varies. / Ask if she'd like lunch instead; it's lower pressure.
+  - "보통"은 사람마다 달라. 대신 점심은 어떤지 물어봐. 부담이 덜하니까.
+- **A** Good idea. / I'll ask her directly and not make it about culture.
+  - 좋은 생각이야. 문화 얘기로 몰고 가지 않고 직접 물어볼게.
+- **B** That's the respectful move. / Let her tell you what she prefers.
+  - 그게 존중하는 방식이야. 그녀가 선호를 직접 말하게 해.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -195,6 +210,21 @@ A는 Jisoo, B는 Clara입니다. Jisoo가 Tom에게 직접 물어보고 돌아�
   - 좋아. 그를 어떤 범주로 만들지 않고도 그에게 맞는 방식이네.
 
 확인 결과가 예상과 다를 때는 `That's a clarity problem, not a culture problem.`처럼 원인을 다시 규정합니다. `That works for him without turning him into a category.`는 개인에게 맞춘 조정이 집단 전체에 대한 고정관념으로 번지지 않게 한다는 뜻으로, 존중의 핵심을 담고 있습니다.
+
+### 2. 피드백 방식을 팀 규칙으로 만들기
+
+- **A** Now the whole team wants a rule for how feedback is given.
+  - 이제 팀 전체가 피드백 방식에 대한 규칙을 원해.
+- **B** Be careful. / A rule that fits Tom may not fit the next hire.
+  - 조심해야 해. Tom에게 맞는 규칙이 다음 신입에게 맞지 않을 수 있어.
+- **A** So maybe the rule is about asking first, not about the format.
+  - 그럼 형식이 아니라 먼저 물어보는 것에 대한 규칙은 어때?
+- **B** That works. / "Public or private?" can be a simple default question.
+  - 그거 괜찮네. "공개로 할까, 따로 할까?"를 기본 질문으로 둘 수 있어.
+- **A** And new hires can change their answer anytime.
+  - 그리고 신입은 언제든 답을 바꿀 수 있고.
+- **B** Good. / That respects the person without freezing anyone into a label.
+  - 좋아. 누구를 어떤 꼬리표에 고정하지 않고 그 사람을 존중하는 거야.
 
 ## 복습
 

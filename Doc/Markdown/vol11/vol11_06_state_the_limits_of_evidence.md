@@ -28,6 +28,21 @@ A는 Mira, B는 Dev입니다. 두 사람은 학군이 새 읽기 프로그램을
 - **B** Not yet. / So I'd say the evidence is encouraging, not conclusive.
   - 아직 없어. 그래서 근거는 고무적이지만 결정적이지는 않다고 말하겠어.
 
+### 2. 사내 건강 앱 결과
+
+- **A** The company says its wellness app cut sick days by a third. / That's a big claim.
+  - 회사가 자사 건강 앱이 병가를 3분의 1 줄였다고 해. 큰 주장이야.
+- **B** Promising, / but let's see what the data actually covers.
+  - 유망하지만, 자료가 실제로 무엇을 담는지 보자.
+- **A** It's from one office, / and only people who used the app are counted.
+  - 한 사무실 자료이고, 앱을 쓴 사람만 집계됐어.
+- **B** That's a self-selected group. / The people who downloaded it may already be healthier.
+  - 그건 자발적 참여 집단이야. 앱을 내려받은 사람들은 이미 더 건강했을 수 있어.
+- **A** And it ran for just two months, / so we can't say the effect lasts.
+  - 게다가 두 달만 운영했으니 효과가 지속된다고는 말할 수 없어.
+- **B** So we can say users took fewer sick days, / not that the app caused it or that it works everywhere.
+  - 그래서 사용자들이 병가를 덜 냈다고는 말할 수 있지만, 앱이 원인이라거나 어디서나 통한다고는 말할 수 없어.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -195,6 +210,21 @@ A는 Mira, B는 Dev입니다. 학군 이사회가 프로그램을 모든 학교�
   - 응. 그리고 결과가 어떻든 공개해서 우리가 실제로 배우게 하자.
 
 확대를 권고할 때도 `phased rollout`처럼 범위를 나누고, `saw a gain while using the program`처럼 관찰된 사실만 말하면 원인을 단정하지 않을 수 있습니다. 교란 요인을 먼저 이름 붙이면 나중에 지적받을 빈틈을 줄이고, 결과를 공개하자는 제안으로 근거의 한계를 학습의 기회로 바꿀 수 있습니다.
+
+### 2. 병원 분류 시스템 확대
+
+- **A** One ward cut waiting times by twenty minutes with the new triage system. / The board wants it hospital-wide.
+  - 한 병동이 새 분류 시스템으로 대기 시간을 20분 줄였어. 이사회는 병원 전체로 확대하길 원해.
+- **B** I'd pilot it in two more wards before going wide. / One ward isn't enough.
+  - 전체로 가기 전에 두 병동에서 더 시험해 보겠어. 한 병동으로는 부족해.
+- **A** The staff there also got extra training that month. / Does that matter?
+  - 그 병동 직원들은 그달에 추가 교육도 받았어. 그게 문제가 될까?
+- **B** It does. / That's a confounder. / We can't tell how much came from the system.
+  - 그래. 그건 교란 요인이야. 시스템 덕분인지 얼마나인지 알 수 없어.
+- **A** So the honest line is "waiting times fell in one ward during the pilot."
+  - 그럼 솔직한 표현은 "시범 기간에 한 병동에서 대기 시간이 줄었다"까지네.
+- **B** Right. / Say what was observed, / and name what we still don't know.
+  - 맞아. 관찰된 것을 말하고, 아직 모르는 것을 밝히는 거야.
 
 ## 복습
 

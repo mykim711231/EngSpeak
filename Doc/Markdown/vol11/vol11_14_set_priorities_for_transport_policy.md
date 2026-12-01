@@ -28,6 +28,21 @@ A는 Noor, B는 Chris입니다. 시 교통위원회에서 네 가지 제안 중 
 - **B** So on our criteria, bus lanes first, then bike lanes, then pricing.
   - 그럼 우리 기준으로는 버스 전용차로가 먼저, 자전거 도로가 다음, 통행료가 그다음이네.
 
+### 2. 버스 증차와 심야 연장 비교하기
+
+- **A** Two smaller ideas came in: more buses at rush hour, or later service at night. / Which should we score first?
+  - 더 작은 제안 두 개가 들어왔어. 출퇴근 시간 증차, 아니면 심야 연장. 어느 걸 먼저 평가할까?
+- **B** They serve different riders. / Rush hour helps commuters; late service helps shift workers.
+  - 대상 승객이 달라. 출퇴근 시간은 통근자, 심야는 교대 근무자에게 도움이 돼.
+- **A** On cost per rider, more buses looks stronger.
+  - 승객당 비용으로는 증차가 더 나아 보여.
+- **B** But late service is about fairness, not volume. / Shift workers have no other option.
+  - 그런데 심야 연장은 이용량이 아니라 형평성 문제야. 교대 근무자는 다른 선택지가 없어.
+- **A** So our ranking depends on whether we weight fairness above cost.
+  - 그럼 순위는 비용보다 형평성에 얼마나 비중을 두느냐에 달려 있네.
+- **B** Exactly. / Let's state that assumption in the memo.
+  - 바로 그거야. 그 전제를 메모에 밝히자.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -195,6 +210,21 @@ A는 Noor, B는 Chris입니다. 시의회가 금요일까지 단일 권고를 �
   - 좋아. 맞바꿈이 공짜인 척하지 않으면서 순위를 정직하게 유지하는 거지.
 
 단일 권고를 만들 때는 `prioritize ... and sequence the rest`로 우선순위와 순서를 나눕니다. `A toll hits hardest before alternatives exist.`처럼 부담이 큰 시점을 설명하면, 반대를 무시하지 않으면서도 왜 순서를 조정했는지 근거를 댈 수 있습니다.
+
+### 2. 예산이 늘었을 때 순위 다시 매기기
+
+- **A** The state added money for next year. / Does the ranking stay the same?
+  - 주정부가 내년 예산을 더했어. 순위가 그대로일까?
+- **B** With more money, we can fund two at once. / But the order still matters.
+  - 돈이 더 있으면 두 개를 동시에 할 수 있지. 그래도 순서는 중요해.
+- **A** Then I'd keep bus lanes first and start bike lanes in the same year.
+  - 그럼 버스 전용차로를 먼저 유지하고 같은 해에 자전거 도로를 시작하겠어.
+- **B** And pricing? / Extra money might make the fairness problem worse.
+  - 통행료는? 예산이 늘면 형평성 문제가 오히려 커질 수도 있어.
+- **A** True—unless we fund alternatives before the toll starts.
+  - 맞아. 통행료를 시작하기 전에 대안을 지원하지 않는 한은.
+- **B** Then the extra money should buy buses, not just toll gates.
+  - 그럼 추가 예산은 통행료 징수소가 아니라 버스를 사는 데 써야겠네.
 
 ## 복습
 

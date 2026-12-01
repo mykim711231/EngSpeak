@@ -28,6 +28,21 @@ A는 Hannah, B는 Diego입니다. 학군이 내년에 주 1회 원격 수업을 
 - **B** That sounds harder to run, but fairer.
   - 운영은 더 어려워 보이지만 더 공평하네.
 
+### 2. 통학이 먼 학생과 원격 수업
+
+- **A** One group we haven't discussed is students with long commutes. / Remote days save them two hours.
+  - 아직 논의하지 않은 집단이 통학이 먼 학생들이야. 원격 수업은 그들에게 두 시간을 아껴 줘.
+- **B** That's real, but saving time isn't the same as learning more.
+  - 그건 사실이지만, 시간을 아끼는 것과 더 많이 배우는 건 다르지.
+- **A** True. / For them, a recorded lesson they can replay might beat a live class.
+  - 맞아. 그런 학생들에게는 다시 볼 수 있는 녹화 수업이 실시간 수업보다 나을 수도 있어.
+- **B** Then the issue is lesson design, not the format itself.
+  - 그럼 문제는 형식 자체가 아니라 수업 설계네.
+- **A** So our recommendation should include training for teachers, too.
+  - 그럼 권고안에 교사 연수도 포함해야겠어.
+- **B** Agreed. / Otherwise we're just moving the same lecture online.
+  - 동의해. 아니면 같은 강의를 온라인으로 옮기는 것뿐이야.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Hannah, B는 Diego입니다. 이사회가 하이브리드 일정을 학군 
   - 그건 옹호할 수 있겠네. 아직 모른다는 걸 인정하는 거니까.
 
 권고안을 만들 때는 `Only if it's flexible.`로 조건을 먼저 밝히고, `let each school decide by grade`처럼 결정 단위를 좁힙니다. `track outcomes for a year before expanding`을 붙이면, 근거가 엇갈리는 상태에서도 무리한 확대를 피하면서 배울 여지를 남길 수 있습니다.
+
+### 2. 원격 수업의 형평성 우려에 답하기
+
+- **A** A parent asked whether remote days favor students with good internet at home.
+  - 한 학부모가 원격 수업이 집에 좋은 인터넷이 있는 학생에게 유리한지 물었어.
+- **B** That's a fair concern. / Some students share a device with siblings.
+  - 타당한 우려야. 어떤 학생들은 형제자매와 기기를 함께 써.
+- **A** So the recommendation needs a device and hotspot plan, not just a schedule.
+  - 그럼 권고안에는 일정만이 아니라 기기와 핫스팟 지원 계획도 필요하네.
+- **B** And a quiet place to study, if home is crowded.
+  - 그리고 집이 붐비면 조용히 공부할 장소도 필요하고.
+- **A** The library could stay open on remote days.
+  - 원격 수업 날에는 도서관을 열어 둘 수 있겠어.
+- **B** That turns access from an assumption into a policy.
+  - 그러면 접근성이 전제가 아니라 정책이 되네.
 
 ## 복습
 

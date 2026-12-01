@@ -28,6 +28,21 @@ A는 Jina, B는 Marcus입니다. 두 사람은 같은 동네에 사는 친구로
 - **B** Then I'd file that under claim, not fact. / We'd need the actual polling data before repeating it.
   - 그럼 그건 사실이 아니라 주장으로 분류해야지. 우리가 옮겨 말하려면 실제 조사 자료가 필요해.
 
+### 2. 공원 조명 기사
+
+- **A** This article about the new park lights is going around. / It says crime fell by twenty percent.
+  - 새 공원 조명에 관한 이 기사가 돌고 있어. 범죄가 20퍼센트 줄었다고 해.
+- **B** Where did that twenty percent come from—the police or a neighborhood group?
+  - 그 20퍼센트는 어디서 나온 거야? 경찰이야, 아니면 주민 단체야?
+- **A** The police department. / They compared reported incidents before and after the lights went in.
+  - 경찰이야. 조명이 들어오기 전과 후의 신고 건수를 비교했어.
+- **B** Then the drop is a measured figure. / The line about people feeling safer is an opinion, though.
+  - 그럼 감소는 측정된 수치네. 다만 사람들이 더 안전하게 느낀다는 문장은 의견이고.
+- **A** Right. / The reporter talked to one dog walker. / That's a single story, not a survey.
+  - 맞아. 기자가 반려견 산책자 한 명과 이야기했어. 그건 한 사람의 이야기지 조사가 아니야.
+- **B** So we can say reported incidents fell, / but not that everyone feels safer.
+  - 그래서 신고된 사건이 줄었다고는 말할 수 있지만, 모두가 더 안전하게 느낀다고는 말할 수 없어.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -195,6 +210,21 @@ A는 Jina, B는 Marcus입니다. 두 사람은 같은 동네에 사는 친구로
   - 그럼 공정한 표현은 초기 수치가 엇갈렸다는 거야. 누군가를 부정직하다고 하지 않고도 그렇게 말할 수 있어.
 
 게시물을 그대로 옮기지 말고 `It says ...`로 시작해 누가 무엇을 주장했는지 밝힌 뒤, `That's a claim`과 `Let's check ...`로 근거를 확인합니다. 원문을 확인한 뒤에는 `Then ... doesn't hold up.`처럼 결론을 근거에 묶어 말하면 감정적인 비난 없이 정리할 수 있습니다.
+
+### 2. 짧은 영상의 주장 확인하기
+
+- **A** A short video says the bus lanes made traffic worse downtown. / It already has fifty thousand views.
+  - 짧은 영상에서 버스 전용차로 때문에 시내 교통이 더 나빠졌다고 해. 벌써 조회수가 5만이야.
+- **B** Worse according to what? / Does the video show a count, or just one bad afternoon?
+  - 뭐에 근거해서 나빠졌다는 거지? 영상에 집계라도 나와? 아니면 그냥 안 좋았던 어느 오후 하나야?
+- **A** Just one clip of cars backed up. / The narrator says "everyone knows it's worse."
+  - 차가 막힌 장면 하나뿐이야. 해설자는 "다들 더 나빠졌다는 걸 안다"고 해.
+- **B** That's an opinion, not a measurement. / Did the city publish anything?
+  - 그건 의견이지 측정이 아니야. 시가 뭐라도 공개했어?
+- **A** There's a monthly traffic report. / It shows small delays on two side streets but faster buses overall.
+  - 월간 교통 보고서가 있어. 두 골목에서 약간의 지연이 있지만 전체적으로 버스는 빨라졌대.
+- **B** Then the fair summary is mixed, not "worse for everyone." / Let's not share the clip as fact.
+  - 그럼 공정한 요약은 "모두에게 나빠졌다"가 아니라 엇갈린 결과야. 그 영상을 사실인 양 공유하지 말자.
 
 ## 복습
 

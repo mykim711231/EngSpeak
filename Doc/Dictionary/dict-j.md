@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — J
 
-단어 수: 35
+단어 수: 36
 
 ### jacket | ˈdʒæk.ɪt
 - 어원: 고대 프랑스어 jaquet(짧은 옷)에서
@@ -86,6 +86,10 @@
 ### Jordan's | ˈdʒɔɹdənz
 - 어원: Jordan(고유 이름)+'s(소유격)의 결합
 1. 조던의 (사람 이름의 소유격)
+
+### judge | dʒʌdʒ
+- 출처: vol11-04
+1. [동사] 판단하다, 평가하다
 
 ### judgment | ˈdʒʌdʒmənt
 - 어원: 고대 프랑스어 jugement ← juger(판단하다)
