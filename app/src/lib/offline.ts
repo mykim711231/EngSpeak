@@ -24,15 +24,23 @@ export async function volUrls(vol: number): Promise<string[]> {
   return [...new Set(urls.filter((url): url is string => !!url))];
 }
 
-export async function allAudioUrls(signal?: AbortSignal): Promise<string[]> {
-  const response = await fetch(`${B}data/en-tts-manifest.json`, { signal });
+async function manifestFiles(name: string, signal?: AbortSignal): Promise<string[]> {
+  const response = await fetch(`${B}data/${name}`, { signal });
   if (!response.ok) throw new Error('음원 목록을 가져올 수 없어요.');
   const manifest: Record<string, string> = await response.json();
   const files = Object.values(manifest);
   if (!files.length || files.some((file) => typeof file !== 'string' || !/^[a-f0-9]+\.mp3$/.test(file))) {
     throw new Error('음원 목록을 확인할 수 없어요.');
   }
-  return [...new Set(files)].map((file) => `${B}tts/${file}`);
+  return files;
+}
+
+export async function allAudioUrls(signal?: AbortSignal): Promise<string[]> {
+  const files = new Set(await manifestFiles('en-tts-manifest.json', signal));
+  // B 화자 음성은 새 배포에서만 있으므로, 목록이 없으면 기본 음성만 받는다.
+  const bFiles = await manifestFiles('en-b-tts-manifest.json', signal).catch(() => []);
+  for (const file of bFiles) files.add(file);
+  return [...files].map((file) => `${B}tts/${file}`);
 }
 
 /** 이전 공용 캐시에서 EngSpeak 음원만 옮긴다. */

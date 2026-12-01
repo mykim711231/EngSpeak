@@ -17,8 +17,25 @@ const loadManifest = (): Promise<Record<string, string>> =>
       return {};
     }));
 
+let bManifestP: Promise<Record<string, string>> | null = null;
+const loadBManifest = (): Promise<Record<string, string>> =>
+  (bManifestP ??= fetch(`${B}data/en-b-tts-manifest.json`)
+    .then((r) => {
+      if (!r.ok) throw new Error('Could not load the B audio manifest.');
+      return r.json() as Promise<Record<string, string>>;
+    })
+    .catch(() => {
+      bManifestP = null;
+      return {};
+    }));
+
 export async function enMp3Url(text: string): Promise<string | null> {
   const f = (await loadManifest())[normalize(text)];
+  return f ? `${B}tts/${f}` : null;
+}
+
+export async function enBMp3Url(text: string): Promise<string | null> {
+  const f = (await loadBManifest())[normalize(text)];
   return f ? `${B}tts/${f}` : null;
 }
 
@@ -121,6 +138,56 @@ export function speakAsync(text: string, rate = useSettingsStore.getState().rate
       };
       a.onerror = useDeviceVoice;
       a.play().catch(useDeviceVoice);
+    });
+  });
+}
+
+export function speakDialogueB(text: string, rate = useSettingsStore.getState().rate): Promise<void> {
+  if (useSettingsStore.getState().voiceMode === 'device') return speakAsync(text, rate);
+  stopSpeak();
+  const my = token;
+  return new Promise((resolve) => {
+    let done = false;
+    let objectUrl: string | undefined;
+    const release = () => {
+      if (objectUrl) { URL.revokeObjectURL(objectUrl); objectUrl = undefined; }
+    };
+    const finish = () => {
+      if (done) return;
+      done = true;
+      release();
+      if (settle === finish) settle = null;
+      resolve();
+    };
+    // B 음성이 없거나 재생에 실패하면 기존 기본 음성 경로로 넘긴다.
+    const usePrimary = () => {
+      if (done) return;
+      done = true;
+      release();
+      if (settle === finish) settle = null;
+      void speakAsync(text, rate).then(resolve, () => resolve());
+    };
+    settle = finish;
+    void enBMp3Url(text).then(async (url) => {
+      if (my !== token) return finish();
+      if (!url) return usePrimary();
+      const stored = await readStoredAudio(url);
+      if (my !== token) return finish();
+      if (stored?.size) objectUrl = URL.createObjectURL(stored);
+      const a = new Audio();
+      if (!objectUrl) a.crossOrigin = 'anonymous';
+      a.src = objectUrl ?? url;
+      a.playbackRate = rate;
+      a.volume = useSettingsStore.getState().ttsVolume;
+      audio = a;
+      a.onended = () => { if (audio === a) audio = null; finish(); };
+      const fallback = () => {
+        if (my !== token || audio !== a) return;
+        audio = null;
+        usePrimary();
+      };
+      a.onerror = fallback;
+      a.play().catch(fallback);
     });
   });
 }

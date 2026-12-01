@@ -4,7 +4,7 @@ import { useSettingsStore } from '../stores/useSettingsStore';
 
 const B = import.meta.env.BASE_URL;
 const CORE_CACHE = 'engspeak-core-v1';
-const CORE = ['index.html', 'data/lessons-meta.json', 'data/word-index.json', 'data/expression-index.json', 'data/vocabulary-groups.json', 'data/en-tts-manifest.json',
+const CORE = ['index.html', 'data/lessons-meta.json', 'data/word-index.json', 'data/expression-index.json', 'data/vocabulary-groups.json', 'data/en-tts-manifest.json', 'data/en-b-tts-manifest.json',
   ...Array.from({ length: 12 }, (_, i) => `data/lessons-vol${i + 1}.json`)];
 let registration: ServiceWorkerRegistration | undefined;
 let running: Promise<void> | undefined;

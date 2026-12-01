@@ -4,38 +4,53 @@ import { setTimeout as delay } from 'node:timers/promises';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 import { MsEdgeTTS, OUTPUT_FORMAT } from 'msedge-tts';
-import { audioFilename, audioTexts, normalizeAudioText, selectAudioVolumes } from './audio-catalog.mts';
+import {
+  B_VOICE,
+  audioFilename,
+  audioTexts,
+  bAudioFilename,
+  bDialogueTexts,
+  normalizeAudioText,
+  selectAudioVolumes,
+} from './audio-catalog.mts';
 
 const APP = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = join(APP, 'public', 'data');
 const TTS_DIR = join(APP, 'public', 'tts');
 const MANIFEST = join(DATA, 'en-tts-manifest.json');
+const B_MANIFEST = join(DATA, 'en-b-tts-manifest.json');
 const VOICE = 'en-US-AvaNeural';
 
 const { values, positionals } = parseArgs({ allowPositionals: true, options: {
   all: { type: 'boolean' }, vol: { type: 'string' }, limit: { type: 'string' }, jobs: { type: 'string' }, manifest: { type: 'string' },
+  b: { type: 'boolean' }, 'b-manifest': { type: 'string' },
 } });
 const volumes = selectAudioVolumes(DATA, values, positionals);
-const jobs = Number(values.jobs ?? 1);
+const b = Boolean(values.b);
+const voice = b ? B_VOICE : VOICE;
+const jobs = Number(values.jobs ?? (b ? 4 : 1));
 const limit = values.limit === undefined ? Infinity : Number(values.limit);
 if (!Number.isInteger(jobs) || jobs < 1 || jobs > 6) throw new Error('--jobs must be between 1 and 6.');
 if (values.limit !== undefined && (!Number.isSafeInteger(limit) || limit < 0)) throw new Error('--limit must be a non-negative integer.');
 
 mkdirSync(TTS_DIR, { recursive: true });
-const manifestPath = values.manifest ? join(DATA, values.manifest) : MANIFEST;
+const manifestPath = b
+  ? (values['b-manifest'] ? join(DATA, values['b-manifest']) : B_MANIFEST)
+  : (values.manifest ? join(DATA, values.manifest) : MANIFEST);
 const manifest = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, 'utf8')) : {};
 const texts = new Set();
 for (const volume of volumes) {
   const lessons = JSON.parse(readFileSync(join(DATA, `lessons-vol${volume}.json`), 'utf8'));
-  const volumeTexts = audioTexts(lessons);
-  console.log(`vol${volume}: ${volumeTexts.size} audio texts`);
+  const volumeTexts = b ? bDialogueTexts(lessons) : audioTexts(lessons);
+  console.log(`vol${volume}: ${volumeTexts.size} ${b ? 'B dialogue ' : ''}audio texts`);
   for (const text of volumeTexts) texts.add(text);
 }
 
 const pending = [];
 const files = new Map();
+const filename = b ? bAudioFilename : audioFilename;
 for (const text of texts) {
-  const file = audioFilename(text);
+  const file = filename(text);
   if (files.has(file)) throw new Error(`Audio filename collision for ${text} and ${files.get(file)}.`);
   files.set(file, text);
   const existing = statSync(join(TTS_DIR, file), { throwIfNoEntry: false });
@@ -81,7 +96,7 @@ async function worker() {
         try {
           if (!tts) {
             tts = new MsEdgeTTS({ connectionTimeoutMs: 12000, synthesisTimeoutMs: 20000 });
-            await tts.setMetadata(VOICE, OUTPUT_FORMAT.AUDIO_24KHZ_48KBITRATE_MONO_MP3);
+            await tts.setMetadata(voice, OUTPUT_FORMAT.AUDIO_24KHZ_48KBITRATE_MONO_MP3);
           }
           const path = join(TTS_DIR, file);
           const temporary = `${path}.${process.pid}.tmp`;

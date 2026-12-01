@@ -5,7 +5,10 @@ import { join } from 'node:path';
 export const normalizeAudioText = (text) => text.replace(/\s+/g, ' ').trim();
 // 음성·포맷이 바뀌면 이 값을 올린다. 파일명이 바뀌므로 오프라인/서비스워커 캐시가 자동 무효화된다.
 const AUDIO_REVISION = 'ava-1';
+export const B_AUDIO_REVISION = 'en-b-1';
+export const B_VOICE = 'en-US-AndrewNeural';
 export const audioFilename = (text) => `${createHash('sha1').update(`${AUDIO_REVISION}:${normalizeAudioText(text)}`).digest('hex').slice(0, 12)}.mp3`;
+export const bAudioFilename = (text) => `${createHash('sha1').update(`${B_AUDIO_REVISION}:${normalizeAudioText(text)}`).digest('hex').slice(0, 12)}.mp3`;
 
 export function selectAudioVolumes(dataDirectory, options, positionals) {
   if (positionals.length > 1 || (options.vol && positionals.length) || (options.all && (options.vol || positionals.length))) {
@@ -21,6 +24,22 @@ export function selectAudioVolumes(dataDirectory, options, positionals) {
   if (!available.includes(volume)) throw new Error(`Unknown volume: ${volume}`);
   return [volume];
 }
+
+export function dialogueTexts(lessons, speaker) {
+  const texts = new Set();
+  for (const lesson of lessons) {
+    for (const dialog of lesson.dialogs) {
+      for (const turn of dialog.turns) {
+        if (turn.speaker !== speaker) continue;
+        const normalized = normalizeAudioText(turn.en);
+        if (normalized) texts.add(normalized);
+      }
+    }
+  }
+  return texts;
+}
+
+export const bDialogueTexts = (lessons) => dialogueTexts(lessons, 'B');
 
 export function audioTexts(lessons) {
   const texts = new Set();
@@ -44,26 +63,31 @@ export function audioTexts(lessons) {
 
 export function buildAudioCatalog(volumes, dataDirectory, audioDirectory) {
   const path = join(dataDirectory, 'en-tts-manifest.json');
+  const bPath = join(dataDirectory, 'en-b-tts-manifest.json');
   const manifest = existsSync(path) ? JSON.parse(readFileSync(path, 'utf8')) : {};
+  const bManifest = existsSync(bPath) ? JSON.parse(readFileSync(bPath, 'utf8')) : {};
   const sizes = new Map();
   return volumes.map((lessons, index) => {
     const texts = audioTexts(lessons);
+    const bTexts = bDialogueTexts(lessons);
     const files = new Set();
     let available = 0;
-    for (const text of texts) {
-      const file = manifest[text];
-      if (typeof file !== 'string' || !/^[a-f0-9]+\.mp3$/.test(file)) continue;
+    const addFile = (file) => {
+      if (typeof file !== 'string' || !/^[a-f0-9]+\.mp3$/.test(file)) return;
       if (!sizes.has(file)) {
         const stats = statSync(join(audioDirectory, file), { throwIfNoEntry: false });
         sizes.set(file, stats?.isFile() ? stats.size : 0);
       }
-      if (!sizes.get(file)) continue;
+      if (!sizes.get(file)) return;
+      if (files.has(file)) return;
       available++;
       files.add(file);
-    }
+    };
+    for (const text of texts) addFile(manifest[text]);
+    for (const text of bTexts) addFile(bManifest[text]);
     return {
       vol: index + 1,
-      total: texts.size,
+      total: texts.size + bTexts.size,
       available,
       files: [...files],
       bytes: [...files].reduce((sum, file) => sum + sizes.get(file), 0),

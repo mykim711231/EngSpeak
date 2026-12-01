@@ -5,7 +5,7 @@ import { loadLesson, loadMeta } from '../lib/contentLoader';
 import { useListeningTarget } from '../hooks/useListeningTarget';
 import { LISTENING_TARGETS, targetLines, type ListeningTarget } from '../lib/listeningTargets';
 import ListeningTargetSelector from '../components/ListeningTargetSelector';
-import { speakAsync, speakKorean, stopSpeak } from '../lib/tts';
+import { speakAsync, speakDialogueB, speakKorean, stopSpeak } from '../lib/tts';
 import { today, useProgressStore } from '../stores/useProgressStore';
 import { useSettingsStore } from '../stores/useSettingsStore';
 import type { Lesson, LessonMeta } from '../types/lesson';
@@ -103,7 +103,8 @@ export default function DailyPage() {
           await playbackDelay(250, signal);
           if (signal.aborted) break;
         }
-        await speakAsync(lines[i].en, rate, voiceUri);
+        if (lines[i].speaker === 'B') await speakDialogueB(lines[i].en, rate);
+        else await speakAsync(lines[i].en, rate, voiceUri);
         const spent = Date.now() - started;
         if (signal.aborted) break;
         if (readKorean && step !== 4 && !koFirst) {

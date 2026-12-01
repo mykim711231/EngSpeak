@@ -54,7 +54,7 @@ export default function ShadowPractice({ turns, active, done, onDone }: {
             </div>
 
             <div className="flex flex-wrap gap-2">
-              <button type="button" disabled={blocking} onClick={() => void recording.play(index, 'original', turn.en)} className={`${control} border-brand text-brand`}>
+              <button type="button" disabled={blocking} onClick={() => void recording.play(index, 'original', turn.en, turn.speaker)} className={`${control} border-brand text-brand`}>
                 <Icon name={playing === 'original' ? 'stop' : 'speaker'} size={15} /> {playing === 'original' ? '원문 멈추기' : '원문 듣기'}
               </button>
               {recording.supported && (

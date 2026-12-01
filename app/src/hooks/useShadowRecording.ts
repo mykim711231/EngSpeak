@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
-import { speakAsync, stopSpeak } from '../lib/tts';
+import { speakAsync, speakDialogueB, stopSpeak } from '../lib/tts';
 
 export const MAX_RECORDING_SECONDS = 60;
 
@@ -179,7 +179,7 @@ export function useShadowRecording(active: boolean) {
     }
   };
 
-  const play = async (index: number, kind: Playback['kind'], text: string) => {
+  const play = async (index: number, kind: Playback['kind'], text: string, speaker?: 'A' | 'B') => {
     if (!active || currentCapture.current) return;
     const previous = currentPlayback.current;
     stopPlayback();
@@ -199,7 +199,8 @@ export function useShadowRecording(active: boolean) {
     currentPlayback.current = run;
     setPlayback(run);
     if (kind === 'original') {
-      await speakAsync(text);
+      if (speaker === 'B') await speakDialogueB(text);
+      else await speakAsync(text);
       finish();
       return;
     }

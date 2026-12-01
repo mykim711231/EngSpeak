@@ -189,6 +189,7 @@ export default function SettingsPage() {
             />
           </Row>
         </Card>
+        <p className="mt-2 px-1 text-xs text-slate-500">대화 A/B 화자 음성은 녹음 음성에서만 적용돼요. 기기 음성(특히 iPhone)은 한 목소리로 재생됩니다.</p>
       </section>
 
       <section>

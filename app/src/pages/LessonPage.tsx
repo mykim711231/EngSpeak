@@ -7,7 +7,7 @@ import { LESSON_TABS, parseLessonTab, type LessonTab } from '../lib/listeningTar
 import type { ExpressionKind } from '../lib/expressionSearch';
 import { usePlaybackFollow } from '../hooks/usePlaybackFollow';
 import { sentenceMarkId } from '../lib/sentenceMarks';
-import { speakAsync, speakKorean, stopSpeak } from '../lib/tts';
+import { speakAsync, speakDialogueB, speakKorean, stopSpeak } from '../lib/tts';
 import { useProgressStore } from '../stores/useProgressStore';
 import { useSettingsStore } from '../stores/useSettingsStore';
 import type { Lesson, LessonMeta, Turn, Vocab, VocabularyGroup } from '../types/lesson';
@@ -26,7 +26,7 @@ const LISTENING_STAGES: { label: string; showEn: boolean; showKo: boolean; shado
   { label: '영어를 보며 따라 말하기', showEn: true, showKo: false, shadow: true },
   { label: '한국어를 보고 영어 떠올리기', showEn: true, showKo: true, recall: true },
 ];
-type ListeningLine = { kind: 'basic' | 'applied' | 'vocab' | 'memory'; idx: number; text: string; translation: string };
+type ListeningLine = { kind: 'basic' | 'applied' | 'vocab' | 'memory'; idx: number; text: string; translation: string; speaker?: Turn['speaker'] };
 type Playback =
   | { kind: ListeningLine['kind']; idx: number; sequence: { group: Tab; stage: number | null; recalling: boolean; position: number; total: number } }
   | { kind: string; idx: number; text: string; sequence?: undefined };
@@ -36,7 +36,7 @@ function listeningLines(dialogues: ReturnType<typeof lessonDialogues>, group: Ta
   const lines: ListeningLine[] = [];
   let offset = 0;
   for (const dialog of dialogues[group] ?? []) {
-    dialog.turns.forEach((turn, index) => lines.push({ kind: group, idx: offset + index, text: turn.en, translation: turn.ko }));
+    dialog.turns.forEach((turn, index) => lines.push({ kind: group, idx: offset + index, text: turn.en, translation: turn.ko, speaker: turn.speaker }));
     offset += dialog.turns.length;
   }
   return lines;
@@ -164,7 +164,8 @@ export default function LessonPage() {
             await playbackDelay(250, signal);
             if (signal.aborted) return;
           }
-          await speakAsync(line.text, settings.rate, settings.voiceUri);
+          if (line.speaker === 'B') await speakDialogueB(line.text, settings.rate);
+          else await speakAsync(line.text, settings.rate, settings.voiceUri);
           if (signal.aborted) return;
           if (readKorean && line.translation && !koFirst) {
             await playbackDelay(250, signal);
@@ -182,14 +183,15 @@ export default function LessonPage() {
     }
   };
 
-  const playText = async (kind: string, idx: number, text: string) => {
+  const playText = async (kind: string, idx: number, text: string, speaker?: Turn['speaker']) => {
     stopAll();
     if (document.hidden) return;
     const controller = new AbortController();
     session.current = controller;
     const { signal } = controller;
     setPlaying({ kind, idx, text });
-    await speakAsync(text, settings.rate, settings.voiceUri);
+    if (speaker === 'B') await speakDialogueB(text, settings.rate);
+    else await speakAsync(text, settings.rate, settings.voiceUri);
     if (!signal.aborted) { session.current = null; setPlaying(null); }
   };
 
@@ -349,7 +351,7 @@ export default function LessonPage() {
                     const current = playing?.kind === dialog.kind && playing.idx === index;
                     const showEn = showEnglish && (!stage?.recall || current);
                     return (
-                      <DialogueLine key={i} turn={t} markId={sentenceMarkId(lesson.id, dialog.kind, t.en)} playing={current} showEn={showEn} showKo={showKorean} showChunks={settings.showChunks} onPlay={() => void playText(dialog.kind, index, t.en)} onWord={openWord} location={location(dialog.kind, index)} />
+                      <DialogueLine key={i} turn={t} markId={sentenceMarkId(lesson.id, dialog.kind, t.en)} playing={current} showEn={showEn} showKo={showKorean} showChunks={settings.showChunks} onPlay={() => void playText(dialog.kind, index, t.en, t.speaker)} onWord={openWord} location={location(dialog.kind, index)} />
                     );
                   })}
                 </section>

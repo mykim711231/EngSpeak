@@ -4,7 +4,7 @@ import { Link, useSearchParams } from 'react-router-dom';
 import { loadLesson } from '../lib/contentLoader';
 import { useListeningTarget } from '../hooks/useListeningTarget';
 import { targetLines, type ListeningTarget } from '../lib/listeningTargets';
-import { speakAsync, speakKorean, stopSpeak } from '../lib/tts';
+import { speakAsync, speakDialogueB, speakKorean, stopSpeak } from '../lib/tts';
 import { useSettingsStore } from '../stores/useSettingsStore';
 import LessonRange from '../components/LessonRange';
 import { useLessonRange } from '../hooks/useLessonRange';
@@ -105,7 +105,8 @@ export default function PassivePage() {
           await playbackDelay(250, signal);
           if (signal.aborted) return;
         }
-        await speakAsync(line.en, rate, voiceUri);
+        if (line.speaker === 'B') await speakDialogueB(line.en, rate);
+        else await speakAsync(line.en, rate, voiceUri);
         if (signal.aborted) return;
         if (readKorean && !koFirst) {
           await playbackDelay(250, signal);

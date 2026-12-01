@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { loadLesson, loadMeta } from '../lib/contentLoader';
-import { speak, speakAsync, stopSpeak } from '../lib/tts';
+import { speak, speakAsync, speakDialogueB, stopSpeak } from '../lib/tts';
 import { onPlaybackExit } from '../lib/playbackLifecycle';
 import { useProgressStore } from '../stores/useProgressStore';
 import { useReviewStore } from '../stores/useReviewStore';
@@ -33,7 +33,8 @@ function usePlayAll(turns: ListeningItem[]) {
       if (token.current !== my) return;
       setPlaying(i);
       const t = turns[i];
-      await speakAsync(t.en);
+      if (t.speaker === 'B') await speakDialogueB(t.en);
+      else await speakAsync(t.en);
       if (token.current !== my) return;
       await new Promise((r) => setTimeout(r, 400));
     }
@@ -182,7 +183,11 @@ function Quiz({ turns, onWrong, onDone }: { turns: ListeningItem[]; onWrong: (tu
   const [correct, setCorrect] = useState(0);
   const q = questions[i];
 
-  useEffect(() => { if (q) speak(q.turn.en, rate, voiceUri); }, [q, rate, voiceUri]);
+  useEffect(() => {
+    if (!q) return;
+    if (q.turn.speaker === 'B') void speakDialogueB(q.turn.en, rate);
+    else speak(q.turn.en, rate, voiceUri);
+  }, [q, rate, voiceUri]);
   if (!questions.length) return <p className="text-sm text-slate-500">문장이 없습니다.</p>;
   if (!q) return null;
 
@@ -200,7 +205,7 @@ function Quiz({ turns, onWrong, onDone }: { turns: ListeningItem[]; onWrong: (tu
   return (
     <section className="card space-y-3">
       <div className="flex items-center justify-between text-xs text-slate-500"><span>{i + 1}/{questions.length}</span><span>듣고 뜻 고르기</span></div>
-      <button type="button" onClick={() => speak(q.turn.en, rate, voiceUri)} className="inline-flex items-center gap-1.5 rounded-full border border-brand px-3 py-1.5 text-sm font-semibold text-brand"><Icon name="speaker" size={14} /> 다시 듣기</button>
+      <button type="button" onClick={() => { if (q.turn.speaker === 'B') void speakDialogueB(q.turn.en, rate); else speak(q.turn.en, rate, voiceUri); }} className="inline-flex items-center gap-1.5 rounded-full border border-brand px-3 py-1.5 text-sm font-semibold text-brand"><Icon name="speaker" size={14} /> 다시 듣기</button>
       <p className="text-sm text-slate-500">문장을 듣고 알맞은 뜻을 고르세요.</p>
       <ul className="space-y-2">
         {q.options.map((opt) => {
@@ -239,7 +244,8 @@ function Recall({ turns, onWrong, onDone }: { turns: ListeningItem[]; onWrong: (
     stopPlayback();
     const run = new AbortController();
     playback.current = run;
-    await speakAsync(t.en);
+    if (t.speaker === 'B') await speakDialogueB(t.en);
+    else await speakAsync(t.en);
     if (playback.current === run) playback.current = null;
   };
   const grade = (ok: boolean) => {
