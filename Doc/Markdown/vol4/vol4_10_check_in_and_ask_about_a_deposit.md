@@ -28,6 +28,21 @@ B가 호텔에 도착해 A에게 예약을 확인합니다.
 - **B** Thank you.
   - 감사합니다.
 
+### 2. 조식 시간과 객실 위치
+
+- **A** Breakfast is served from six thirty to ten.
+  - 조식은 6시 30분부터 10시까지 제공돼요.
+- **B** Is it on the ground floor?
+  - 1층에 있나요?
+- **A** Yes, next to the lobby.
+  - 네, 로비 옆에 있어요.
+- **B** Could I have a room away from the elevator?
+  - 엘리베이터에서 떨어진 방으로 받을 수 있을까요?
+- **A** I'll put you on the top floor.
+  - 최상층 방으로 배정해 드릴게요.
+- **B** That sounds perfect, thanks.
+  - 딱 좋네요, 감사합니다.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 카드에 잡힐 금액과 언제 풀리는지 확인합니다. A는 호텔
   - 감사합니다. 도움이 되네요.
 
 호텔의 카드 가승인과 실제 청구는 구분해서 물어볼 수 있습니다. 금액과 해제 시점은 그 호텔과 카드사의 안내로 확인합니다.
+
+### 2. 늦은 체크아웃과 짐 보관
+
+- **A** Checkout is at eleven a.m.
+  - 체크아웃은 오전 11시예요.
+- **B** Could I have a late checkout?
+  - 늦게 체크아웃할 수 있을까요?
+- **A** We can extend it to one p.m. for free.
+  - 오후 1시까지 무료로 연장해 드릴 수 있어요.
+- **B** Can I leave my bags here after checkout?
+  - 체크아웃 후에 짐을 여기 맡길 수 있나요?
+- **A** Yes, we'll store them behind the front desk.
+  - 네, 프런트 뒤에 보관해 드릴게요.
+- **B** Perfect. I'll pick them up before my flight.
+  - 좋아요. 비행기 타기 전에 찾을게요.
 
 ## 복습
 

@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — P
 
-단어 수: 315
+단어 수: 318
 
 ### p | pi
 - 어원: p.m.(post meridiem)의 머리글자 p; 라틴 post '후'
@@ -9,6 +9,9 @@
 ### P-A-R-K | ˌpi ˌeɪ ˌɑɹ ˈkeɪ
 - 어원: 철자로 부르는 'park'(고대 프랑스어 parc).
 1. 박(Park)의 철자
+
+### pace | peɪs
+1. [명사] 속도, 걸음
 
 ### pack | pæk
 - 어원: 중세 네덜란드어 pak(묶음)에서
@@ -199,6 +202,9 @@
 ### pass criteria | ˈpæs kɹaɪˈtɪɹ.i.ə
 - 어원: pass(라틴 passus 걸음)+criteria(그리스 kritērion) 결합
 1. 합격으로 인정하는 조건
+
+### passenger | ˈpæs.ən.dʒɚ
+1. [명사] 승객
 
 ### passes | ˈpæsɪz
 - 어원: 라틴 passus(걸음)에서 온 pass의 3인칭 단수
@@ -1063,6 +1069,9 @@
 ### products | ˈpɹɑdəkts
 - 어원: product(제품)+-s 복수
 1. 제품, 상품
+
+### professional | pɹəˈfɛʃ.ə.nəl
+1. [형용사] 전문적인
 
 ### program | ˈpɹoʊˌɡɹæm
 - 어원: 그리스어 programma(공고)에서, '계획'의 뜻

@@ -28,6 +28,21 @@
 - **B** B twelve at four fifteen. Thanks.
   - 4시 15분에 B12군요. 감사합니다.
 
+### 2. 새 탑승구까지 가는 길
+
+- **A** The new gate is in Terminal C.
+  - 새 탑승구는 C 터미널에 있어요.
+- **B** How long does it take to walk there?
+  - 거기까지 걸어서 얼마나 걸리나요?
+- **A** About fifteen minutes at a normal pace.
+  - 보통 걸음으로 15분 정도예요.
+- **B** Is there a train inside the terminal?
+  - 터미널 안에 기차가 있나요?
+- **A** Yes, take the people mover to Concourse C.
+  - 네, C 콘코스로 가는 무인 열차를 타세요.
+- **B** Great. I'll take the train.
+  - 좋아요. 기차를 탈게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -201,6 +216,21 @@ A와 B가 같은 항공편의 새 탑승구 표기를 놓고 확인합니다. �
   - 거기에도 B12라고 나와요. 가요.
 
 공항에는 같은 도시로 가는 항공편이 여러 개 있을 수 있습니다. 목적지뿐 아니라 내 항공편 번호를 함께 확인하세요.
+
+### 2. 지연으로 바뀐 탑승 시각
+
+- **A** Our flight is delayed by forty minutes.
+  - 저희 항공편이 40분 지연됐어요.
+- **B** Does that change the boarding time?
+  - 그러면 탑승 시각도 바뀌나요?
+- **A** Yes, boarding now starts at four fifty-five.
+  - 네, 탑승이 이제 4시 55분에 시작해요.
+- **B** Will the gate stay the same?
+  - 탑승구는 그대로인가요?
+- **A** For now, yes. Watch the departure board.
+  - 지금은 그래요. 출발 전광판을 계속 보세요.
+- **B** I'll check the board again in ten minutes.
+  - 10분 뒤에 전광판을 다시 확인할게요.
 
 ## 복습
 

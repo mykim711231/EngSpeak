@@ -28,6 +28,21 @@ B는 오후에 공항에 갈 예정이라 체크아웃 뒤 여행 가방을 호�
 - **B** Thanks. I'll be back at three.
   - 감사합니다. 3시에 돌아올게요.
 
+### 2. 유모차까지 함께 맡기기
+
+- **A** Are you ready to check out?
+  - 체크아웃하실 준비가 되셨나요?
+- **B** Yes. Could I leave three bags here until this evening?
+  - 네. 가방 세 개를 오늘 저녁까지 여기에 맡길 수 있나요?
+- **A** Of course. Are they all suitcases?
+  - 물론이죠. 모두 여행 가방인가요?
+- **B** Two are suitcases, and one is a stroller.
+  - 두 개는 여행 가방이고, 하나는 유모차예요.
+- **A** We can store the stroller, too. Here are three tags.
+  - 유모차도 맡아 드릴 수 있어요. 여기 이름표 세 개입니다.
+- **B** Thanks. I'll pick everything up at six.
+  - 감사합니다. 여섯 시에 모두 찾을게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -201,6 +216,21 @@ B가 방을 더 오래 쓰려다가 추가 요금을 듣고 정시에 나온 뒤
   - 알겠습니다. 감사합니다.
 
 객실을 늦게 비우는 것과 퇴실한 뒤 가방만 맡기는 것은 별개의 서비스입니다. 방이 필요한지 짐 보관만 필요한지 먼저 말해 주세요.
+
+### 2. 체크아웃 후 객실에 둔 충전기 찾기
+
+- **A** What can I do for you?
+  - 무엇을 도와드릴까요?
+- **B** I just checked out of room 305.
+  - 방금 305호에서 체크아웃했어요.
+- **A** Yes. Is something wrong?
+  - 네. 무슨 문제라도 있으신가요?
+- **B** I think I left my charger in the room.
+  - 충전기를 방에 두고 나온 것 같아요.
+- **A** Let me call housekeeping to check.
+  - 하우스키핑에 확인 전화를 해 볼게요.
+- **B** Thank you. I'll wait here at the front desk.
+  - 감사합니다. 프런트에서 기다릴게요.
 
 ## 복습
 

@@ -28,6 +28,21 @@
 - **B** Thanks. My flight home is on Friday.
   - 고맙습니다. 귀국편이 금요일이에요.
 
+### 2. 택시에 두고 내린 여권
+
+- **A** What seems to be the problem?
+  - 무슨 문제인가요?
+- **B** I think I left my passport in a taxi.
+  - 택시에 여권을 두고 내린 것 같아요.
+- **A** Do you have the taxi receipt?
+  - 택시 영수증이 있나요?
+- **B** Yes. It has the company's phone number.
+  - 네. 회사 전화번호가 적혀 있어요.
+- **A** I'll call them and ask about lost items.
+  - 회사에 전화해서 분실물을 물어볼게요.
+- **B** Thank you. Please let me know what they say.
+  - 감사합니다. 그쪽에서 뭐라고 하는지 알려 주세요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B가 영사관에 연락하는 방법을 묻고, A가 필요한 절차를 확인
   - 감사합니다. 안내를 읽은 뒤에는 뭘 해야 하나요?
 
 분실 사실과 출국 날짜는 아는 그대로 말합니다. 필요한 서류와 절차는 본인이 연락하는 한국 공관에 확인하세요.
+
+### 2. 경찰 신고서와 긴급 여행 서류
+
+- **A** Did you file a police report?
+  - 경찰 신고를 하셨나요?
+- **B** Yes, I filed one this morning.
+  - 네, 오늘 아침에 신고했어요.
+- **A** Good. Keep a copy for the consulate.
+  - 잘하셨어요. 영사관에 낼 사본을 보관하세요.
+- **B** I have it. Do I need an emergency travel document?
+  - 갖고 있어요. 긴급 여행 서류가 필요한가요?
+- **A** The consulate can tell you. Are you flying home soon?
+  - 영사관에서 알려 줄 거예요. 곧 귀국하시나요?
+- **B** On Friday. I'll ask them about an appointment today.
+  - 금요일이에요. 오늘 영사관에 예약 가능한지 물어볼게요.
 
 ## 복습
 

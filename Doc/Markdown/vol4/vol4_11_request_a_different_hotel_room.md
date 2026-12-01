@@ -28,6 +28,21 @@ B의 방은 에어컨이 작동하지 않습니다. B가 프런트 직원 A에�
 - **B** Thank you. I'll come down now.
   - 감사합니다. 지금 내려갈게요.
 
+### 2. 객실에서 담배 냄새가 날 때
+
+- **A** Housekeeping. Is everything okay with your room?
+  - 하우스키핑입니다. 객실은 괜찮으신가요?
+- **B** Not really. The room smells like smoke.
+  - 괜찮지 않아요. 방에서 담배 냄새가 나요.
+- **A** I'm sorry. Did you book a non-smoking room?
+  - 죄송합니다. 금연 객실로 예약하셨나요?
+- **B** Yes, but I'd like to change rooms.
+  - 네, 하지만 방을 바꾸고 싶어요.
+- **A** Room 508 is available. It's a non-smoking room.
+  - 508호가 비어 있어요. 금연 객실입니다.
+- **B** Perfect. I'll come down for the key.
+  - 좋아요. 열쇠를 받으러 내려갈게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 엘리베이터 근처 소음 때문에 방을 바꾸고 싶습니다. 같�
   - 감사합니다. 그러면 도움이 되겠어요.
 
 `It isn't working.`이라고 말할 때 어떤 장치인지 함께 말하세요. 방이 바로 준비될 수 없다면 언제 연락을 받을지 확인합니다.
+
+### 2. 침대가 두 개인 방으로 변경
+
+- **A** How's the new room working out?
+  - 새 방은 어떠세요?
+- **B** It's better, but we booked a room with two beds.
+  - 더 좋아요. 그런데 저희는 침대 두 개인 방을 예약했어요.
+- **A** I see. This room has one king bed.
+  - 그렇군요. 이 방에는 킹 침대가 하나예요.
+- **B** Right. Could we move to a room with two queen beds?
+  - 맞아요. 퀸 침대 두 개가 있는 방으로 옮길 수 있나요?
+- **A** We have one on the third floor.
+  - 3층에 하나 있어요.
+- **B** Perfect. We'll take it.
+  - 좋아요. 그 방으로 할게요.
 
 ## 복습
 

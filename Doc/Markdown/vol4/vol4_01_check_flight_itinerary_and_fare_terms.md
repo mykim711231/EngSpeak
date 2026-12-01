@@ -28,6 +28,21 @@ A는 항공사 상담원입니다. B는 예약하기 전에 화면에 나온 여
 - **B** Got it. I'll check the fare terms, too.
   - 알겠습니다. 운임 조건도 확인할게요.
 
+### 2. 좌석 지정과 수하물 확인
+
+- **A** Would you like to choose your seats now?
+  - 지금 좌석을 지정하시겠어요?
+- **B** Yes. Are aisle seats still available?
+  - 네. 통로 쪽 좌석이 아직 있나요?
+- **A** There are two aisle seats near the wing.
+  - 날개 근처에 통로 좌석 두 개가 있어요.
+- **B** Do they cost extra?
+  - 추가 요금이 있나요?
+- **A** No, seat selection is free on this fare.
+  - 아니요, 이 운임은 좌석 지정이 무료예요.
+- **B** Then please assign those two seats to us.
+  - 그럼 그 두 좌석을 저희에게 지정해 주세요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -201,6 +216,21 @@ B는 일정이 바뀔 수 있어 운임 조건을 상담원에게 확인합니�
   - 알겠습니다. 도와주셔서 감사합니다.
 
 `change fee`와 `fare difference`는 다른 비용입니다. 둘 다 적용되는지 물어보고 실제 조건은 여행 날짜와 선택 운임에 맞춰 확인하세요.
+
+### 2. 마일리지로 업그레이드 문의
+
+- **A** You have enough miles for an upgrade.
+  - 업그레이드에 쓸 마일이 충분히 있으세요.
+- **B** Would the upgrade change my layover in Denver?
+  - 업그레이드하면 덴버 경유가 바뀌나요?
+- **A** No, the connection stays the same.
+  - 아니요, 연결편은 그대로예요.
+- **B** Is there a co-pay with the miles?
+  - 마일 외에 추가로 내는 금액이 있나요?
+- **A** Yes, there's a small fee plus the miles.
+  - 네, 마일과 별도로 적은 수수료가 있어요.
+- **B** I'll think about it and call you back.
+  - 생각해 보고 다시 전화드릴게요.
 
 ## 복습
 

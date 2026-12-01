@@ -28,6 +28,21 @@ B가 예약한 보트 투어가 강풍으로 취소됐습니다. A는 일정 변
 - **B** Thank you. I'll look for the email.
   - 감사합니다. 이메일을 찾아볼게요.
 
+### 2. 카약 투어를 도보 투어로 변경
+
+- **A** The kayak tour is canceled because of high waves.
+  - 높은 파도 때문에 카약 투어가 취소됐어요.
+- **B** I see. Can I switch to the walking tour instead?
+  - 알겠습니다. 대신 도보 투어로 바꿀 수 있나요?
+- **A** Yes, there are two spots left at one o'clock.
+  - 네, 1시 투어에 자리 두 개가 남아 있어요.
+- **B** Is there a price difference?
+  - 가격 차이가 있나요?
+- **A** The walking tour is ten dollars cheaper.
+  - 도보 투어가 10달러 더 저렴해요.
+- **B** Good. Please switch me to that tour.
+  - 좋네요. 그 투어로 변경해 주세요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -201,6 +216,21 @@ B는 다음 날 떠나야 해서 내일 일정으로 바꿀 수 없습니다. �
   - 감사합니다. 환불 조건도 설명해 주실래요?
 
 이용 가능한 날짜를 먼저 알려 주세요. 다른 활동을 고를 때는 기존에 낸 금액을 사용할 수 있는지, 그리고 가능한 환불이나 변경 조건을 확인합니다.
+
+### 2. 모레로 일정 변경과 픽업
+
+- **A** We can move you to the day after tomorrow.
+  - 모레로 일정을 옮겨 드릴 수 있어요.
+- **B** That works. What time does it start?
+  - 괜찮아요. 몇 시에 시작하나요?
+- **A** Nine in the morning, with hotel pickup at eight fifteen.
+  - 오전 9시이고, 8시 15분에 호텔로 픽업하러 와요.
+- **B** Is pickup included in the price?
+  - 픽업이 가격에 포함되나요?
+- **A** Yes, pickup is included.
+  - 네, 픽업이 포함되어 있어요.
+- **B** Great. Please book it for two people.
+  - 좋아요. 두 명으로 예약해 주세요.
 
 ## 복습
 

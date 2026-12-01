@@ -28,6 +28,21 @@ B가 예약한 차를 인수합니다. A는 렌터카 업체 직원입니다.
 - **B** Okay. I'll check before I drive off.
   - 알겠습니다. 출발하기 전에 확인할게요.
 
+### 2. 추가 운전자와 카시트 요청
+
+- **A** Would you like to add another driver?
+  - 다른 운전자를 추가하시겠어요?
+- **B** Yes, my wife will drive, too.
+  - 네, 아내도 운전할 거예요.
+- **A** I'll need her license and a small daily fee.
+  - 아내분 면허증과 소액의 일일 요금이 필요해요.
+- **B** That's fine. Do you also have child seats?
+  - 괜찮아요. 어린이용 카시트도 있나요?
+- **A** We do. How old is your child?
+  - 있어요. 아이는 몇 살인가요?
+- **B** She's three, so I need a forward-facing seat.
+  - 세 살이라 정면을 향하는 카시트가 필요해요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B의 일정이 늦어져 업체가 문을 닫은 뒤 차를 반납할 수 있는
   - 알겠습니다. 차량 반납 안내를 보여 주실래요?
 
 반납은 지점마다 운영시간과 방법이 다를 수 있습니다. 열쇠를 어디에 둘지, 어느 주차 구역으로 들어갈지 실제 안내를 확인하세요.
+
+### 2. 렌터카 하루 연장
+
+- **A** Do you need to keep the car longer?
+  - 차를 더 오래 쓰셔야 하나요?
+- **B** Yes. Can I keep it one more day?
+  - 네. 하루 더 쓸 수 있나요?
+- **A** Yes, but the daily rate changes on weekends.
+  - 네, 다만 주말에는 일일 요금이 달라져요.
+- **B** How much is the extra day?
+  - 하루 추가 요금은 얼마인가요?
+- **A** It's sixty dollars, plus tax.
+  - 60달러에 세금이 더해져요.
+- **B** I'll return it tomorrow morning, then.
+  - 그럼 내일 아침에 반납할게요.
 
 ## 복습
 

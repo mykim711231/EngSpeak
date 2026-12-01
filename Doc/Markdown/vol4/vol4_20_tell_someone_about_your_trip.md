@@ -28,6 +28,21 @@ A가 돌아온 여행자 B에게 여행은 어땠는지 묻습니다.
 - **B** Yes, I'd like to go back in the spring.
   - 네, 봄에 다시 가 보고 싶어요.
 
+### 2. 보스턴 여행 이야기
+
+- **A** How was your trip to Boston?
+  - 보스턴 여행은 어땠어요?
+- **B** It was fun, but the traffic was terrible.
+  - 재미있었지만 교통이 정말 안 좋았어요.
+- **A** Did you take the subway?
+  - 지하철을 탔어요?
+- **B** Yes, the subway was easy to use.
+  - 네, 지하철은 이용하기 쉬웠어요.
+- **A** What did you like most?
+  - 무엇이 가장 좋았어요?
+- **B** The old streets near the harbor.
+  - 항구 근처의 오래된 거리들이요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 비 때문에 바꾼 일정이 오히려 기억에 남았다고 이야기�
   - 네, 인기 투어는 금방 마감돼요.
 
 후기를 말할 때는 좋았다는 말에 실제로 한 일을 붙입니다. 계획이 바뀐 이야기는 `instead` 뒤의 대안까지 전해 보세요.
+
+### 2. 비행기 지연 경험
+
+- **A** Did anything go wrong on your trip?
+  - 여행 중에 문제가 있었어요?
+- **B** Yes, our flight was delayed for six hours.
+  - 네, 비행기가 여섯 시간 지연됐어요.
+- **A** That's a long wait. What did you do?
+  - 정말 긴 기다림이었네요. 뭐 했어요?
+- **B** We explored the airport and had a long dinner.
+  - 공항을 둘러보고 저녁을 오래 먹었어요.
+- **A** Would you fly with that airline again?
+  - 그 항공사를 다시 이용할 건가요?
+- **B** Probably, but I'd book an earlier flight next time.
+  - 아마도요. 하지만 다음에는 더 이른 항공편을 예약할 거예요.
 
 ## 복습
 

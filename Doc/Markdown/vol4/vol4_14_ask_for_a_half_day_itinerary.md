@@ -28,6 +28,21 @@ A는 관광 안내소 직원입니다. B는 저녁까지 약 4시간만 자유 �
 - **B** Great. I'll start at the waterfront.
   - 좋아요. 물가에서 시작할게요.
 
+### 2. 유모차로 다니기 편한 코스
+
+- **A** Are you traveling with a stroller?
+  - 유모차를 가지고 여행 중이신가요?
+- **B** Yes. Which route is easy with a stroller?
+  - 네. 유모차로 다니기 편한 코스는 어디인가요?
+- **A** The waterfront path is flat and has no stairs.
+  - 물가 산책로는 평평하고 계단이 없어요.
+- **B** What about the market?
+  - 시장은 어떤가요?
+- **A** Use the front entrance on Market Street. The side door has a step.
+  - 마켓 스트리트 쪽 정문을 이용하세요. 옆문에는 한 단 턱이 있어요.
+- **B** Great. We'll start at the waterfront.
+  - 좋아요. 물가에서 시작할게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B가 날씨가 변할 경우를 대비해 실내에서 즐길 일정을 묻습�
   - 좋아요. 공원은 다음에 갈게요.
 
 추천을 받기 전에 사용할 수 있는 시간, 보고 싶은 것, 이용할 교통수단을 하나씩 알려 주면 실현 가능한 계획을 듣기 쉽습니다.
+
+### 2. 오후 반나절 섬 여행
+
+- **A** How much time do you have this afternoon?
+  - 오늘 오후에 시간이 얼마나 있으세요?
+- **B** About four hours. What can I see?
+  - 네 시간 정도요. 무엇을 볼 수 있나요?
+- **A** You could take the ferry to the island. It's twenty minutes each way.
+  - 섬으로 가는 페리를 타 보세요. 편도 20분이에요.
+- **B** Is there time to walk around the island?
+  - 섬을 둘러볼 시간이 있나요?
+- **A** Yes, if you take the two o'clock ferry back by five.
+  - 네, 2시 페리를 타고 5시까지 돌아오면 돼요.
+- **B** Perfect. We'll do that.
+  - 좋아요. 그렇게 할게요.
 
 ## 복습
 

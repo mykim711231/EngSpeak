@@ -28,6 +28,21 @@ B는 다음 날 도보 투어 참가를 앞두고 담당자 A에게 안내를 �
 - **B** Great. I'll be there early.
   - 좋습니다. 일찍 가 있을게요.
 
+### 2. 아이와 함께하는 투어 준비물
+
+- **A** How old is your son?
+  - 아들은 몇 살인가요?
+- **B** He's eight. Can he join the tour?
+  - 여덟 살이에요. 투어에 참여할 수 있나요?
+- **A** Yes, children over six can join.
+  - 네, 여섯 살 이상 어린이는 참여할 수 있어요.
+- **B** Are there restrooms along the route?
+  - 경로를 따라 화장실이 있나요?
+- **A** We stop at the visitor center halfway through.
+  - 중간에 방문자 센터에서 잠시 멈춰요.
+- **B** Good. I'll bring water and snacks for him.
+  - 좋네요. 아이 물과 간식을 챙길게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 다음 날 도보 투어 참가를 앞두고 담당자 A에게 안내를 �
   - 알아 두면 좋겠네요. 감사합니다.
 
 집결 시각은 투어 시작보다 빠를 수 있습니다. 장소가 바뀌면 새 입구와 주변 표지를 다시 확인합니다.
+
+### 2. 투어 종료 시각과 짐 보관
+
+- **A** The tour ends around noon at the visitor center.
+  - 투어는 정오쯤 방문자 센터에서 끝나요.
+- **B** I have a lunch reservation at one. Will we be back in time?
+  - 1시에 점심 예약이 있어요. 제시간에 돌아올 수 있을까요?
+- **A** Yes, we finish by twelve thirty.
+  - 네, 12시 30분까지 마쳐요.
+- **B** Is there a place to leave a backpack during the tour?
+  - 투어 중에 배낭을 맡길 곳이 있나요?
+- **A** You can leave it in our office for no charge.
+  - 저희 사무실에 무료로 맡길 수 있어요.
+- **B** Great. Thank you.
+  - 좋아요. 감사합니다.
 
 ## 복습
 

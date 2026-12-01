@@ -28,6 +28,21 @@ B는 미술관 상설 전시에서 사진을 찍기 전에 A에게 질문합니�
 - **B** Okay. Photos only, no flash.
   - 알겠습니다. 플래시 없이 사진만 찍는 거군요.
 
+### 2. 삼각대와 전문 카메라
+
+- **A** Is that a professional camera?
+  - 전문가용 카메라인가요?
+- **B** Yes, but I'm not shooting for work.
+  - 네, 하지만 업무용으로 찍는 건 아니에요.
+- **A** Personal photos are fine without a flash.
+  - 플래시 없이 찍는 개인 사진은 괜찮아요.
+- **B** Can I set up a tripod here?
+  - 여기에서 삼각대를 설치해도 되나요?
+- **A** No, tripods aren't allowed in this room.
+  - 아니요, 이 방에서는 삼각대를 사용할 수 없어요.
+- **B** Okay. I'll take the tripod back to my hotel.
+  - 알겠습니다. 삼각대는 호텔로 다시 가져갈게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 상설 전시에서 사진 촬영이 허용된다는 말을 듣고 특별 �
   - 감사합니다. 거기 도착할 때까지 기다렸다가 찍을게요.
 
 촬영 규칙은 같은 시설 안에서도 전시실마다 다를 수 있습니다. 사진과 영상, 플래시를 각각 확인하세요.
+
+### 2. 다른 관람객 촬영
+
+- **A** Please be careful when you take photos in this room.
+  - 이 방에서 사진을 찍을 때는 주의해 주세요.
+- **B** Is it okay to photograph other visitors?
+  - 다른 관람객을 찍어도 되나요?
+- **A** Please avoid photographing people you don't know.
+  - 모르는 사람은 찍지 말아 주세요.
+- **B** What about my family in front of the painting?
+  - 그림 앞에서 가족을 찍는 건 어떤가요?
+- **A** That's fine if no one else is in the shot.
+  - 다른 사람이 화면에 없으면 괜찮아요.
+- **B** Great. I'll ask a staff member to take our picture.
+  - 좋아요. 직원에게 우리 사진을 부탁할게요.
 
 ## 복습
 

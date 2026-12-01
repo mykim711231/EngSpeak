@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — S
 
-단어 수: 497
+단어 수: 503
 
 ### safe | seɪf
 - 어원: 라틴어 salvus(온전한)에서
@@ -150,6 +150,9 @@
 ### scan the code | skæn ðə koʊd
 - 어원: scan(라틴어 scandere '오르다') + code(라틴어 codex).
 1. 코드 표시를 앱으로 읽다
+
+### scanner | ˈskæn.ɚ
+1. [명사] 스캐너
 
 ### scarce | skɛɹs
 - 어원: 고대 프랑스어 scars, 라틴어 excarpsus(뽑아낸)에서
@@ -347,6 +350,9 @@
 ### seen | sin
 - 어원: see(보다)의 과거분사, 고대 영어 seon에서
 1. 본 (see의 과거분사)
+
+### selection | səˈlɛk.ʃən
+1. [명사] 선택, 선택지
 
 ### selective | səˈlɛk.tɪv
 - 어원: select(선택하다)+-ive(형용사형)의 결합
@@ -588,6 +594,9 @@
 ### shall | ʃæl
 - 어원: 고대영어 sceal(빚지다, …해야 한다) 1·3인칭
 1. …할까요? (제안·의문)
+
+### shampoo | ʃæmˈpu
+1. [명사] 샴푸
 
 ### shape | ʃeɪp
 - 어원: 고대 영어 sceap '창조, 형태'
@@ -1071,6 +1080,9 @@
 - 어원: 고대영어 smeortan(아프다)에서; '재치 있는'으로 확장
 1. 현명한, 좋은 생각인
 
+### smell | smɛl
+1. [동사] 냄새가 나다, 냄새를 맡다
+
 ### smoke | smoʊk
 - 어원: 고대 영어 smoca(연기)에서
 1. 연기
@@ -1082,6 +1094,9 @@
 ### SMS | ˌɛsɛmˈɛs
 - 어원: Short Message Service의 약자
 1. 문자 메시지
+
+### snack | snæk
+1. [명사] 간식
 
 ### snow | snoʊ
 1. [명사] 눈
@@ -1264,6 +1279,9 @@
 ### spare key | spɛɹ ki
 - 어원: spare(고대 영어 sparian '아끼다') + key(고대 영어 cǣg).
 1. 비상시를 위해 따로 보관하는 여분의 열쇠
+
+### sparkle | ˈspɑɹ.kəl
+1. [동사] 반짝이다
 
 ### speak | spik
 - 어원: 고대영어 specan(말하다); 게르만어 *sprekaną

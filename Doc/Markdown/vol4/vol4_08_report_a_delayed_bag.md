@@ -28,6 +28,21 @@ B의 여행 가방이 수하물 벨트에 나오지 않았습니다. A는 항공
 - **B** Thank you. Could I get a reference number?
   - 감사합니다. 접수 번호를 받을 수 있나요?
 
+### 2. 가방 안의 약
+
+- **A** Is there anything important inside the bag?
+  - 가방 안에 중요한 물건이 있나요?
+- **B** Yes, my medication is in the front pocket.
+  - 네, 앞 주머니에 제 약이 있어요.
+- **A** We'll mark that on the report.
+  - 신고서에 그 내용을 표시할게요.
+- **B** What if the bag doesn't arrive tonight?
+  - 오늘 밤에도 가방이 안 오면 어떻게 하나요?
+- **A** We'll give you a small emergency kit.
+  - 작은 비상용 키트를 드릴게요.
+- **B** That would help a lot.
+  - 그러면 큰 도움이 되겠어요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 신고한 뒤 짐을 찾으면 어디로 보내는지와 진행 확인 방�
   - 좋습니다. 수하물표 접수증과 같이 보관할게요.
 
 태그 접수증과 신고 접수 번호는 각각 부친 짐과 이후 신고 내역을 찾는 데 쓰입니다. 어떤 번호를 나중에 말해야 하는지 확인하세요.
+
+### 2. 보험 청구용 서류
+
+- **A** I can email you a copy of the report.
+  - 신고서 사본을 이메일로 보내 드릴게요.
+- **B** I need it for my travel insurance.
+  - 여행자 보험에 필요해요.
+- **A** Keep your receipts and submit them with the claim.
+  - 영수증을 모아 청구서와 함께 제출하세요.
+- **B** How long do I have to file the claim?
+  - 청구는 언제까지 해야 하나요?
+- **A** You have twenty-one days from today.
+  - 오늘부터 21일 안에 하시면 돼요.
+- **B** I'll save every receipt until then.
+  - 그때까지 영수증을 모두 보관할게요.
 
 ## 복습
 

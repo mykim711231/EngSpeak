@@ -28,6 +28,21 @@ B는 공항 안내 데스크에서 호텔 셔틀을 찾습니다.
 - **B** Okay, I will. Thank you.
   - 알겠습니다. 감사합니다.
 
+### 2. 경전철로 시내 가기
+
+- **A** You can take the light rail into downtown.
+  - 경전철을 타고 시내로 갈 수 있어요.
+- **B** Where do I buy a ticket?
+  - 표는 어디에서 사나요?
+- **A** There are machines near the platform.
+  - 승강장 근처에 발매기가 있어요.
+- **B** How much is a one-way ticket?
+  - 편도 표는 얼마예요?
+- **A** It's three dollars, and the ride takes forty minutes.
+  - 3달러이고, 40분 걸려요.
+- **B** Great. I'll take the light rail.
+  - 좋아요. 경전철을 탈게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -201,6 +216,21 @@ B는 공항 안내 데스크에서 호텔 셔틀을 찾습니다.
   - 알겠습니다. 감사합니다.
 
 호텔 셔틀, 버스, 택시의 승차 장소가 서로 다를 수 있습니다. 운행 중인지 확인하고 어떤 출입문으로 가야 하는지 물어보세요.
+
+### 2. 차량 호출 서비스 이용
+
+- **A** You can also call a rideshare from your phone.
+  - 휴대전화로 차량 호출 서비스를 부를 수도 있어요.
+- **B** Where do rideshares pick up passengers?
+  - 차량 호출 서비스는 어디에서 승객을 태우나요?
+- **A** On the second level of the parking garage.
+  - 주차장 2층에서요.
+- **B** Is it cheaper than a taxi?
+  - 택시보다 저렴한가요?
+- **A** Usually, but prices go up at night.
+  - 보통은요, 그런데 밤에는 요금이 올라요.
+- **B** Then I'll compare both before I choose.
+  - 그럼 둘을 비교해 보고 고를게요.
 
 ## 복습
 

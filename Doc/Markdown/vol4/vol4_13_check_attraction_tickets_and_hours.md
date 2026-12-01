@@ -28,6 +28,21 @@ B는 오후에 미술관에 도착해서 매표 담당자 A에게 입장 조건�
 - **B** Yes, please.
   - 네, 부탁합니다.
 
+### 2. 아이와 함께하는 가족 입장권
+
+- **A** How many tickets would you like?
+  - 표를 몇 장 원하세요?
+- **B** Two adults and one child, please.
+  - 어른 두 장과 아이 한 장 주세요.
+- **A** How old is the child?
+  - 아이는 몇 살인가요?
+- **B** She's eight.
+  - 여덟 살이에요.
+- **A** Children under ten get in free.
+  - 열 살 미만 어린이는 무료로 입장해요.
+- **B** Great. So I only need two adult tickets.
+  - 좋네요. 그럼 어른 표 두 장만 필요한 거군요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -201,6 +216,21 @@ B는 오후에 미술관에 도착해서 매표 담당자 A에게 입장 조건�
   - 좋아요. 입장권을 온라인으로 살 수 있나요?
 
 운영 종료 시각보다 입장이 일찍 끝날 수 있습니다. 늦게 도착한다면 마지막 입장 시각과 남은 입장권을 함께 확인합니다.
+
+### 2. 재입장 가능 여부 확인
+
+- **A** Are you leaving the museum now?
+  - 지금 미술관에서 나가시나요?
+- **B** Yes, we'd like to go out for lunch and come back.
+  - 네, 점심을 먹으러 나갔다가 다시 오고 싶어요.
+- **A** That's fine. Just keep your ticket and re-enter before five.
+  - 괜찮아요. 표를 갖고 계시고 5시 전에 다시 들어오세요.
+- **B** Do we need to show the ticket at the door?
+  - 문에서 표를 보여 줘야 하나요?
+- **A** Yes, please show it at the main entrance.
+  - 네, 정문에서 보여 주세요.
+- **B** Great. We'll be back by four.
+  - 좋아요. 4시까지 돌아올게요.
 
 ## 복습
 

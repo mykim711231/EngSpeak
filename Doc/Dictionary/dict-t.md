@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — T
 
-단어 수: 301
+단어 수: 304
 
 ### t | ti
 - 어원: 알파벳 스무째 글자, ton·time 등 약자
@@ -300,6 +300,9 @@
 
 ### terminal | ˈtɝ.mə.nəl
 1. [명사 (n.)] 터미널, 종점
+
+### terrible | ˈtɛɹ.ə.bəl
+1. [형용사] 끔찍한, 형편없는
 
 ### test | tɛst
 - 어원: 라틴어 testum(도가니, 진흙 그릇)에서 온 고대 프랑스어 test에서 유래
@@ -973,6 +976,9 @@
 - 어원: travel(프랑스어 travailler)+-s 결합
 1. 퍼져 나가다, 전파되다
 
+### tray | tɹeɪ
+1. [명사] 쟁반, 트레이
+
 ### treat | tɹit
 - 어원: 라틴어 tractare(다루다)에서, '대접·치료'의 뜻
 1. (어떤 방식으로) 대하다, 지내다
@@ -1020,6 +1026,9 @@
 ### triples | ˈtɹɪpəlz
 - 어원: triple(라틴어 triplus 세 배)+-s
 1. 세 배가 되다
+
+### tripod | ˈtɹaɪ.pɑd
+1. [명사] 삼각대
 
 ### trouble | ˈtɹʌbəl
 - 어원: 라틴 turbula(turba 무리·소란)→프랑스어 trouble

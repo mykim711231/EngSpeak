@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — H
 
-단어 수: 145
+단어 수: 147
 
 ### ha | hɑ
 - 어원: 감탄사; 웃음소리를 흉내 낸 말
@@ -34,6 +34,9 @@
 ### half marathon | ˌhæf ˈmæɹ.ə.θɑn
 - 어원: half(절반)+marathon(마라톤)의 결합
 1. 약 21킬로미터를 달리는 경기
+
+### halfway | ˌhæfˈweɪ
+1. [부사] 중간쯤에, 절반쯤
 
 ### hall | hɔl
 - 어원: 고대 영어 heall(큰 방)에서 유래
@@ -542,6 +545,9 @@
 ### household | ˈhaʊs.hoʊld
 - 어원: house(집)+hold(지님) 가정
 1. 함께 사는 가구
+
+### housekeeping | ˈhaʊsˌki.pɪŋ
+1. [명사] 가사 관리, (호텔) 객실 정리
 
 ### housewarming | ˈhaʊsˌwɔɹ.mɪŋ
 - 어원: house(고대영어 hūs)+warm(고대영어 wearm)+-ing 결합

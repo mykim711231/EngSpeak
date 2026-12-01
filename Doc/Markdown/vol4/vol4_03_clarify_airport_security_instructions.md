@@ -28,6 +28,21 @@ A는 보안 검색 직원이고 B는 가방 속 노트북을 어떻게 해야 �
 - **B** Okay, I'll wait here.
   - 알겠습니다. 여기서 기다릴게요.
 
+### 2. 액체류와 태블릿
+
+- **A** Are there any liquids in your bag?
+  - 가방에 액체류가 있나요?
+- **B** Yes, a small bottle of shampoo.
+  - 네, 작은 샴푸 병이 하나 있어요.
+- **A** Please put it in a clear bag.
+  - 투명한 봉투에 넣어 주세요.
+- **B** Does my tablet go in a separate bin?
+  - 제 태블릿도 별도 바구니에 넣어야 하나요?
+- **A** Yes, and take it out of its case.
+  - 네, 그리고 케이스에서 꺼내 주세요.
+- **B** Okay, I'll take the case off.
+  - 알겠습니다. 케이스를 벗길게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 보안 검색 직원이고 B는 가방 속 노트북을 어떻게 해야 �
   - 알겠습니다. 표지판 옆에서 기다릴게요.
 
 검색대의 장비나 통로에 따라 안내가 다를 수 있습니다. 그 자리에서 들은 지시를 확인하고 이해한 장소를 짧게 다시 말하세요.
+
+### 2. 신발과 금속류
+
+- **A** Please take off your shoes and place them in a bin.
+  - 신발을 벗어 바구니에 넣어 주세요.
+- **B** Do I need to remove my watch as well?
+  - 시계도 벗어야 하나요?
+- **A** Yes, all metal items go in the bin.
+  - 네, 금속 물품은 모두 바구니에 넣으세요.
+- **B** Will I get a pat-down after the scanner?
+  - 검색대를 지나면 신체 검사를 받나요?
+- **A** Only if the scanner beeps.
+  - 검색대에서 소리가 날 때만요.
+- **B** Understood. I'll put everything in the bin.
+  - 알겠습니다. 모든 것을 바구니에 넣을게요.
 
 ## 복습
 

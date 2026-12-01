@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — E
 
-단어 수: 168
+단어 수: 170
 
 ### E-5023 | ˈiˌfaɪvˌoʊˌtuˌθɹi
 - 어원: 제품·모델 코드(E 약자+숫자), 어원 불확실
@@ -272,6 +272,9 @@
 ### ending | ˈɛndɪŋ
 - 어원: end(고대영어 ende)+-ing
 1. 끝남, 종료
+
+### endorse | ɪnˈdɔɹs
+1. [동사] 지지하다, 보증하다
 
 ### ends | ɛndz
 - 어원: end(끝)+-s, 고대 영어 ende
@@ -640,6 +643,9 @@
 ### explicit | ɪkˈsplɪsət
 - 어원: 라틴어 explicare ← ex(밖)+plicare(접다)
 1. 명시적인, 분명한
+
+### explore | ɪkˈsplɔɹ
+1. [동사] 탐험하다, 살펴보다
 
 ### exposed | ɪkˈspoʊzd
 - 어원: expose(드러내다)의 과거분사, 라틴어 exponere

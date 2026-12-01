@@ -28,6 +28,21 @@ A는 입국 심사 직원이고 B는 시애틀에서 일주일 동안 관광할 
 - **B** I'm flying home next Tuesday.
   - 다음 주 화요일에 비행기로 돌아가요.
 
+### 2. 회의 참석 목적
+
+- **A** What will you do during your stay?
+  - 머무는 동안 무엇을 하실 건가요?
+- **B** I'm attending a conference downtown.
+  - 시내에서 열리는 회의에 참석해요.
+- **A** Do you have a letter from the organizer?
+  - 주최자에게 받은 서한이 있나요?
+- **B** Yes, it's in this folder.
+  - 네, 이 폴더 안에 있어요.
+- **A** How will you pay for your trip?
+  - 여행 경비는 어떻게 마련하셨나요?
+- **B** My company is covering the costs.
+  - 회사에서 비용을 부담해요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 입국 심사 직원이고 B는 시애틀에서 일주일 동안 관광할 
   - 네, 휴대전화로 보여 드릴 수 있어요.
 
 방문 목적과 기간은 실제 계획에 맞게 답합니다. 질문을 놓치면 `Could you repeat the question, please?`라고 요청하세요.
+
+### 2. 음식 반입 신고
+
+- **A** Are you bringing any food into the country?
+  - 나라 안으로 음식을 가져오시나요?
+- **B** I have some packaged snacks.
+  - 포장된 간식을 조금 가지고 있어요.
+- **A** Please declare them on this form.
+  - 이 양식에 신고해 주세요.
+- **B** Should I write down the brand names?
+  - 브랜드 이름도 적어야 하나요?
+- **A** Just the type of food is enough.
+  - 음식 종류만 적으면 충분해요.
+- **B** Okay, I'll fill out the form now.
+  - 알겠습니다. 지금 양식을 작성할게요.
 
 ## 복습
 

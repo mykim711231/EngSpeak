@@ -28,6 +28,21 @@ A는 항공사 체크인 직원이고 B는 여행 가방 한 개를 부칩니다
 - **B** Thank you. I'll keep it with my boarding pass.
   - 감사합니다. 탑승권과 같이 보관할게요.
 
+### 2. 가방 두 개와 추가 요금
+
+- **A** How many bags are you checking today?
+  - 오늘 가방을 몇 개 부치시나요?
+- **B** Two. Is the second bag free?
+  - 두 개요. 두 번째 가방은 무료인가요?
+- **A** No, the second bag costs forty dollars.
+  - 아니요, 두 번째 가방은 40달러예요.
+- **B** Can I pay by card at this counter?
+  - 이 카운터에서 카드로 낼 수 있나요?
+- **A** Yes, the card reader is right here.
+  - 네, 카드 단말기가 바로 여기 있어요.
+- **B** Okay. Please tag both bags to Seattle.
+  - 알겠습니다. 두 가방 모두 시애틀로 표를 붙여 주세요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B가 부칠 가방이 무게 제한을 조금 넘습니다. 직원에게 진행 
   - 감사합니다.
 
 부친 짐의 접수표에는 나중에 짐을 찾을 때 필요한 정보가 있습니다. 경유지에서 짐을 찾아야 하는지는 지금 예약한 여정에 대해 확인하세요.
+
+### 2. 체크인 마감 직전
+
+- **A** The check-in desk closes in ten minutes.
+  - 체크인 데스크가 10분 뒤에 닫아요.
+- **B** Will my bag still make the flight?
+  - 제 가방이 그래도 비행기에 실릴까요?
+- **A** Yes, if you finish by then.
+  - 네, 그때까지 끝내면요.
+- **B** Where do I take the bag after tagging?
+  - 표를 붙인 뒤 가방을 어디로 가져가나요?
+- **A** Just leave it on the belt behind me.
+  - 제 뒤에 있는 벨트에 그냥 올려두세요.
+- **B** Got it. I'll hurry.
+  - 알겠습니다. 서두를게요.
 
 ## 복습
 

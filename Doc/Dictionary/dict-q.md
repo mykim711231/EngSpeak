@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — Q
 
-단어 수: 22
+단어 수: 23
 
 ### Q | kju
 - 어원: 알파벳 글자, 라틴어 Q에서
@@ -37,6 +37,9 @@
 ### quarterly review | ˈkwɔɹ.tɚ.li ɹɪˈvju
 - 어원: quarterly(분기별)+review(검토)의 결합
 1. 분기마다 성과와 계획을 검토하는 자리
+
+### queen | kwin
+1. [명사] 여왕
 
 ### question | ˈkwɛstʃən
 - 어원: 라틴어 quaestio(질문)에서 온 고대 프랑스어 question에서 유래

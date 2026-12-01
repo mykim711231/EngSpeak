@@ -28,6 +28,21 @@ B가 비행기 안에서 추워 A 승무원에게 담요를 부탁합니다.
 - **B** Thank you very much.
   - 정말 감사합니다.
 
+### 2. 기내식 선택
+
+- **A** Would you like chicken or pasta for dinner?
+  - 저녁으로 닭고기와 파스타 중 어느 것으로 드릴까요?
+- **B** I'll have the chicken, please.
+  - 닭고기로 주세요.
+- **A** Would you like something to drink with that?
+  - 함께 드실 음료가 필요하세요?
+- **B** Just sparkling water, please.
+  - 탄산수만 주세요.
+- **A** Here's your tray. Enjoy your meal.
+  - 트레이 여기 있습니다. 맛있게 드세요.
+- **B** Could I get an extra napkin?
+  - 냅킨 하나 더 받을 수 있을까요?
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -201,6 +216,21 @@ B가 빈 것처럼 보이는 통로 자리로 옮기고 싶어 승무원 A에게
   - 이해했습니다. 여기 앉아 있을게요.
 
 얼핏 비어 보이는 자리도 다른 승객이 배정받았을 수 있습니다. 자리 변경은 먼저 승무원에게 물어봅니다.
+
+### 2. 아이와 함께 앉기
+
+- **A** The seat next to you is open now.
+  - 옆자리가 지금 비었어요.
+- **B** Could I move there so my child can sit with me?
+  - 아이와 같이 앉을 수 있게 그리로 옮겨도 될까요?
+- **A** Let me ask the passenger in that row.
+  - 그 줄에 앉은 승객에게 물어볼게요.
+- **B** Thank you. I'll wait here for your answer.
+  - 감사합니다. 여기서 답을 기다릴게요.
+- **A** She says it's fine. You can move now.
+  - 괜찮다고 하네요. 지금 옮기셔도 돼요.
+- **B** Great. I'll take my bag with me.
+  - 좋아요. 가방도 같이 가져갈게요.
 
 ## 복습
 

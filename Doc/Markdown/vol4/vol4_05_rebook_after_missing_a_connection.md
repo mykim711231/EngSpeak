@@ -28,6 +28,21 @@ B가 지연된 첫 항공편 때문에 연결편을 놓쳤습니다. A는 항공
 - **B** Thank you. Will my checked bag go on that flight?
   - 감사합니다. 제가 부친 짐도 그 항공편에 실리나요?
 
+### 2. 오늘 밤 숙박 제공
+
+- **A** The next flight leaves tomorrow at six a.m.
+  - 다음 항공편은 내일 오전 6시에 출발해요.
+- **B** Will the airline provide a hotel tonight?
+  - 항공사에서 오늘 밤 호텔을 제공하나요?
+- **A** Yes, we can arrange a room near the airport.
+  - 네, 공항 근처에 방을 마련해 드릴 수 있어요.
+- **B** How do I get to the hotel?
+  - 호텔까지 어떻게 가나요?
+- **A** Take the courtesy shuttle from Door Two.
+  - 2번 문에서 무료 셔틀을 타세요.
+- **B** Thank you. Where do I pick up the voucher?
+  - 감사합니다. 바우처는 어디에서 받나요?
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -201,6 +216,21 @@ B가 지연된 첫 항공편 때문에 연결편을 놓쳤습니다. A는 항공
   - 감사합니다. 새 여정을 보내 주실래요?
 
 대기 명단과 확정 예약은 다릅니다. 시간뿐 아니라 `Is that seat confirmed?`로 실제 탑승 가능성이 확정됐는지 확인합니다.
+
+### 2. 다른 항공사로 재예약
+
+- **A** We can put you on a partner airline.
+  - 제휴 항공사 편으로 태워 드릴 수 있어요.
+- **B** Will my ticket be valid on that flight?
+  - 그 항공편에서 제 항공권이 유효한가요?
+- **A** Yes, I'll endorse it to the partner.
+  - 네, 제휴 항공사로 항공권을 이관할게요.
+- **B** Does the partner fly into the same airport?
+  - 그 제휴 항공사도 같은 공항으로 가나요?
+- **A** It lands at a different airport across town.
+  - 시내 반대편의 다른 공항에 도착해요.
+- **B** Then I'd prefer to wait for your next flight.
+  - 그럼 그냥 다음 항공편을 기다리겠습니다.
 
 ## 복습
 
