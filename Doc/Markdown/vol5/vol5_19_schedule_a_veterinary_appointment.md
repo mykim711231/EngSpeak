@@ -9,20 +9,20 @@
 
 ## 기본 대화
 
-A는 동물병원 접수 직원이고 B는 사흘째 귀를 긁는 반려견을 키우는 보호자입니다. B가 전화로 증상을 설명하고 진료 시간과 준비 사항을 확인합니다.
+A는 동물병원 접수 직원이고 B는 3일째 귀를 긁는 반려견을 키우는 보호자입니다. B가 전화로 증상을 설명하고 진료 시간과 준비 사항을 확인합니다.
 
 - **A** Happy Paws Veterinary Clinic. / How can I help?
   - 해피 포스 동물병원입니다. 무엇을 도와드릴까요?
 - **B** Hi, my dog has been scratching his ears / for three days, / and I'd like to book a visit.
-  - 안녕하세요, 강아지가 사흘째 귀를 긁어서 진료를 예약하고 싶어요.
+  - 안녕하세요, 강아지가 3일째 귀를 긁어서 진료를 예약하고 싶어요.
 - **A** Is he eating and drinking normally?
   - 밥과 물은 평소처럼 먹고 있나요?
 - **B** He's eating fine, / but he keeps shaking his head, / so I think it's bothering him.
   - 밥은 잘 먹는데 계속 머리를 흔들어서 불편한 것 같아요.
 - **A** We can see him today at four thirty. / Could you tell me / if he's up to date on his shots?
-  - 오늘 네 시 삼십 분에 진료할 수 있어요. 예방접종을 다 맞았는지 알려 주시겠어요?
+  - 오늘 4시 30분에 진료할 수 있어요. 예방접종을 다 맞았는지 알려 주시겠어요?
 - **B** Yes, he had his rabies shot in March. / Do you need the record?
-  - 네, 삼월에 광견병 주사를 맞았어요. 기록이 필요한가요?
+  - 네, 3월에 광견병 주사를 맞았어요. 기록이 필요한가요?
 - **A** Please bring it if you have it. / Also, don't feed him after noon / in case he needs a sedative.
   - 있으면 가져와 주세요. 그리고 진정제가 필요할 경우를 대비해 정오 이후에는 먹이를 주지 마세요.
 - **B** Okay. / Could you tell me / how long the visit usually takes?
@@ -33,7 +33,7 @@ A는 동물병원 접수 직원이고 B는 사흘째 귀를 긁는 반려견을 
 ### 필수 표현
 
 - My dog has been scratching his ears for three days.
-  - 강아지가 사흘째 귀를 긁고 있어요.
+  - 강아지가 3일째 귀를 긁고 있어요.
 - I'd like to book a visit.
   - 진료를 예약하고 싶어요.
 - Could you tell me if he's up to date on his shots?
@@ -48,9 +48,9 @@ A는 동물병원 접수 직원이고 B는 사흘째 귀를 긁는 반려견을 
 - He keeps shaking his head, so I think it's bothering him.
   - 계속 머리를 흔들어서 불편한 것 같아요.
 - We can see him today at four thirty.
-  - 오늘 네 시 삼십 분에 진료할 수 있어요.
+  - 오늘 4시 30분에 진료할 수 있어요.
 - He had his rabies shot in March.
-  - 삼월에 광견병 주사를 맞았어요.
+  - 3월에 광견병 주사를 맞았어요.
 - Please bring the vaccination record.
   - 예방접종 기록을 가져와 주세요.
 - Don't feed him after noon in case he needs a sedative.
@@ -158,7 +158,7 @@ A는 동물병원 접수 직원이고 B는 사흘째 귀를 긁는 반려견을 
 - 발음 (미국식 IPA) · /ˌkæn.səˈleɪ.ʃən/
 - 뜻 · 취소되어 다시 비게 된 예약 시간
 - 예문 · We had a cancellation at two fifteen.
-- 번역 · 두 시 십오 분에 취소가 나왔어요.
+- 번역 · 2시 15분에 취소가 나왔어요.
 
 ### exam
 
@@ -187,15 +187,15 @@ B는 강아지 귀 상태가 나빠져 더 이른 시간으로 바꿀 수 있는
 - **B** Hi, I called this morning about my dog's ears. / They're red and he's crying, / so I'd like to bring him in sooner if I can.
   - 안녕하세요, 아침에 강아지 귀 때문에 전화했어요. 빨갛고 낑낑대서 가능하면 더 빨리 데려가고 싶어요.
 - **A** I'm sorry he's uncomfortable. / You're still booked for four thirty, / but we had a cancellation at two fifteen.
-  - 불편해 보여서 안타깝네요. 네 시 삼십 분 예약은 그대로 있고, 두 시 십오 분에 취소가 나왔어요.
+  - 불편해 보여서 안타깝네요. 4시 30분 예약은 그대로 있고, 2시 15분에 취소가 나왔어요.
 - **B** Two fifteen is better. / Could you tell me / roughly what the exam will cost?
-  - 두 시 십오 분이 더 좋아요. 진찰비가 대략 얼마인지 알려 주시겠어요?
+  - 2시 15분이 더 좋아요. 진찰비가 대략 얼마인지 알려 주시겠어요?
 - **A** The exam is sixty dollars, / and treatment may add forty or more.
-  - 진찰비는 육십 달러이고, 치료비로 사십 달러 이상이 더 들 수 있어요.
+  - 진찰비는 60달러이고, 치료비로 40달러 이상이 더 들 수 있어요.
 - **B** That helps. / Do you know / if I should go to an emergency clinic instead?
   - 도움이 되네요. 대신 응급 동물병원에 가야 하는지 아세요?
 - **A** If he stops eating or his ear starts bleeding, yes. / Otherwise, two fifteen should be fine.
-  - 밥을 먹지 않거나 귀에서 피가 나면 그렇게 하세요. 그렇지 않으면 두 시 십오 분이면 괜찮을 거예요.
+  - 밥을 먹지 않거나 귀에서 피가 나면 그렇게 하세요. 그렇지 않으면 2시 15분이면 괜찮을 거예요.
 - **B** Okay. / I'll be there with his record from the other clinic.
   - 알겠습니다. 다른 병원에서 받은 기록을 가지고 갈게요.
 
@@ -217,21 +217,21 @@ B는 강아지 귀 상태가 나빠져 더 이른 시간으로 바꿀 수 있는
 - 1번 · B
 - 2번 · `Could you tell me if he's up to date on his shots?`
 - 3번 · 정오 이후에는 주지 않습니다.
-- 4번 · 두 시 십오 분으로 옮겼습니다.
+- 4번 · 2시 15분으로 옮겼습니다.
 
 ## 듣고 답하기
 
 ### 1. 증상 설명하고 예약하기
 
 - 상대 음성 · Happy Paws Veterinary Clinic. How can I help?
-- 힌트 · 강아지가 사흘째 귀를 긁는다고 말하고 진료를 예약하세요.
+- 힌트 · 강아지가 3일째 귀를 긁는다고 말하고 진료를 예약하세요.
 - 예시 답변 · Hi, my dog has been scratching his ears for three days, and I'd like to book a visit.
 - 확인 · 증상과 기간, 예약 의사를 모두 말했나요?
 
 ### 2. 예방접종 기록 확인하기
 
 - 상대 음성 · We can see him today at four thirty.
-- 힌트 · 네 시 삼십 분으로 하겠다고 하고 예방접종을 다 맞았는지 물으세요.
+- 힌트 · 4시 30분으로 하겠다고 하고 예방접종을 다 맞았는지 물으세요.
 - 예시 답변 · Four thirty works. Could you tell me if he's up to date on his shots?
 - 확인 · 시간을 정하고 접종 여부를 물었나요?
 

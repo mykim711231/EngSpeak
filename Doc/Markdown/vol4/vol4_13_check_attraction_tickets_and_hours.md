@@ -20,7 +20,7 @@ B는 오후에 미술관에 도착해서 매표 담당자 A에게 입장 조건�
 - **B** What time do you close today?
   - 오늘 몇 시에 문을 닫나요?
 - **A** We close at six. Last entry is at five thirty.
-  - 여섯 시에 닫아요. 마지막 입장은 다섯 시 반이에요.
+  - 6시에 닫아요. 마지막 입장은 5시 반이에요.
 - **B** Can I go in right now?
   - 지금 들어갈 수 있나요?
 - **A** Yes. One adult ticket?
@@ -50,16 +50,15 @@ B는 오후에 미술관에 도착해서 매표 담당자 A에게 입장 조건�
 - Do I need a timed ticket?
   - 입장 시간이 정해진 표가 필요한가요?
 - The two o'clock slot is sold out.
-  - 두 시 입장권은 매진이에요.
+  - 2시 입장권은 매진이에요.
 - Is there a later time available?
   - 더 늦게 입장할 수 있는 시간이 있나요?
 - Can I buy the ticket online?
-  - 표를 온라인으로 살 수 있나요?
+  - 입장권을 온라인으로 살 수 있나요?
 - Are there discounts for students?
   - 학생 할인이 있나요?
 - The gallery is closed on Mondays.
   - 미술관은 월요일마다 문을 닫아요.
-  - 입장권을 온라인으로 살 수 있나요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -125,14 +124,14 @@ B는 오후에 미술관에 도착해서 매표 담당자 A에게 입장 조건�
 - 발음 (미국식 IPA) · /slɑt/
 - 뜻 · 예약 가능한 일정 시간대
 - 예문 · There's a slot at three.
-- 번역 · 세 시에 입장할 수 있어요.
+- 번역 · 3시에 입장할 수 있어요.
 
 ### sold out
 
 - 발음 (미국식 IPA) · /soʊld aʊt/
 - 뜻 · 남은 입장권이 없는 매진 상태
 - 예문 · The two o'clock slot is sold out.
-- 번역 · 두 시 입장권은 매진이에요.
+- 번역 · 2시 입장권은 매진이에요.
 
 ### available
 
@@ -174,7 +173,7 @@ B는 오후에 미술관에 도착해서 매표 담당자 A에게 입장 조건�
 - 발음 (미국식 IPA) · /spend/
 - 뜻 · 시간을 보내다
 - 예문 · Most people spend about an hour.
-- 번역 · 대부분 한 시간 정도 머물러요.
+- 번역 · 대부분 1시간 정도 머물러요.
 
 ## 발음 포인트
 
@@ -182,22 +181,22 @@ B는 오후에 미술관에 도착해서 매표 담당자 A에게 입장 조건�
 
 ## 응용 대화
 
-특별 전시는 시간 지정 입장권이 필요합니다. B가 두 시 표가 매진됐다는 안내를 듣습니다.
+특별 전시는 시간 지정 입장권이 필요합니다. B가 2시 표가 매진됐다는 안내를 듣습니다.
 
 - **A** This exhibit requires a timed ticket.
   - 이 전시는 입장 시간이 정해진 표가 필요해요.
 - **B** Can I get a ticket for two o'clock?
-  - 두 시 입장권을 살 수 있나요?
+  - 2시 입장권을 살 수 있나요?
 - **A** The two o'clock slot is sold out.
-  - 두 시 입장권은 매진이에요.
+  - 2시 입장권은 매진이에요.
 - **B** Is there a later time available?
   - 더 늦게 입장할 수 있는 시간이 있나요?
 - **A** There's a slot at three.
-  - 세 시에 입장할 수 있어요.
+  - 3시에 입장할 수 있어요.
 - **B** How long does the exhibit take?
   - 전시를 보는 데 얼마나 걸리나요?
 - **A** Most people spend about an hour.
-  - 대부분 한 시간 정도 머물러요.
+  - 대부분 1시간 정도 머물러요.
 - **B** Great. Can I buy the ticket online?
   - 좋아요. 입장권을 온라인으로 살 수 있나요?
 
@@ -205,11 +204,11 @@ B는 오후에 미술관에 도착해서 매표 담당자 A에게 입장 조건�
 
 ## 복습
 
-1. 시설이 여섯 시에 닫고 `Last entry is at five thirty.`라고 합니다. 마지막 입장은 언제인가요?
-   - A. 여섯 시
-   - B. 다섯 시 반
-   - C. 두 시
-   - D. 세 시
+1. 시설이 6시에 닫고 `Last entry is at five thirty.`라고 합니다. 마지막 입장은 언제인가요?
+   - A. 6시
+   - B. 5시 반
+   - C. 2시
+   - D. 3시
 2. 입장권이 필요한지 물으세요.
 3. 응용 대화에서 아직 입장 시간이 남은 표는 몇 시인가요?
 4. 온라인 구매가 가능한지 물으세요.
@@ -218,7 +217,7 @@ B는 오후에 미술관에 도착해서 매표 담당자 A에게 입장 조건�
 
 - 1번 · B
 - 2번 · `Do I need a ticket to get in?`
-- 3번 · 세 시입니다.
+- 3번 · 3시입니다.
 - 4번 · `Can I buy the ticket online?`
 
 ## 듣고 답하기

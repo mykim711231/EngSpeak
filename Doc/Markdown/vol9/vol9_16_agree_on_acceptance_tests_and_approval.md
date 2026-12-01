@@ -56,7 +56,7 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 - If everything passes, we'd ask for written sign-off by April 28.
   - 모두 통과하면 4월 28일까지 서면 승인을 요청드리겠습니다.
 - Send the test plan today, and we'll confirm the store testers by Monday.
-  - 오늘 테스트 계획을 보내 주세요, 월요일까지 매장 테스트 담당자를 확정하겠습니다.
+  - 오늘 테스트 계획을 보내 주세요. 월요일까지 매장 테스트 담당자를 확정하겠습니다.
 - Screenshots of the dashboard and the order IDs you used.
   - 대시보드 화면 캡처와 사용한 주문 번호입니다.
 

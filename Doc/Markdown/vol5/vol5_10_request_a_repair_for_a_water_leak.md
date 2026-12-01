@@ -24,7 +24,7 @@ A는 건물 정비 사무실 직원이고 B는 부엌 싱크대 아래에서 물
 - **B** I did that. / Could someone come today?
   - 잠갔어요. 오늘 누가 와 줄 수 있나요?
 - **A** We have a technician / available between two and four.
-  - 두 시에서 네 시 사이에 가능한 기사가 있어요.
+  - 2시에서 4시 사이에 가능한 기사가 있어요.
 - **B** That works. / What should I do / if the leak gets worse?
   - 괜찮아요. 누수가 심해지면 어떻게 해야 하나요?
 
@@ -48,7 +48,7 @@ A는 건물 정비 사무실 직원이고 B는 부엌 싱크대 아래에서 물
 - I've put a bucket underneath.
   - 아래에 양동이를 받쳐 두었어요.
 - We have a technician available between two and four.
-  - 두 시에서 네 시 사이에 가능한 기사가 있어요.
+  - 2시에서 4시 사이에 가능한 기사가 있어요.
 - What should I do if the leak gets worse?
   - 누수가 심해지면 어떻게 해야 하나요?
 - Will the repair be covered by the landlord?
@@ -195,7 +195,7 @@ B는 윗집에서 내려오는 천장 누수를 발견합니다. A는 긴급 수
 - **B** Thanks. / Will the repair be covered by the landlord?
   - 감사합니다. 수리비는 집주인이 부담하나요?
 - **A** If the leak comes from the building or the unit above, / it should be covered.
-  - 건물이나 윗집에서 발생한 누수라면 부담될 거예요.
+  - 건물이나 윗집에서 발생한 누수라면 집주인이 부담할 거예요.
 - **B** Good. / Could you call me before you arrive?
   - 좋아요. 도착하기 전에 전화해 주시겠어요?
 
@@ -216,7 +216,7 @@ B는 윗집에서 내려오는 천장 누수를 발견합니다. A는 긴급 수
 
 - 1번 · B
 - 2번 · `Water is leaking under the kitchen sink.`
-- 3번 · 두 시에서 네 시 사이입니다.
+- 3번 · 2시에서 4시 사이입니다.
 - 4번 · `Could you call me before you arrive?`
 
 ## 듣고 답하기

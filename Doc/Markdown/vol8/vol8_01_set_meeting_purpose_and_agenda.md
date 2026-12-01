@@ -18,7 +18,7 @@ A는 프로젝트 리드 Maya이고 B는 팀원 Jisoo입니다. Maya가 출시 �
 - **A** We're finalizing the launch plan. / The design is finished, / and testing is still in progress.
   - 출시 계획을 마무리하고 있습니다. 디자인은 끝났고, 테스트는 아직 진행 중입니다.
 - **B** Got it. / Could you tell us what's first on the agenda?
-  - 알겠습니다. 안건에서 무엇이 먼저인지 알려 주시겠어요?
+  - 알겠습니다. 안건 중 무엇을 먼저 다룰지 알려 주시겠어요?
 - **A** First, a quick status update, / then the launch date, / and finally open issues.
   - 먼저 간단한 현황 공유, 그다음 출시일, 마지막으로 남은 쟁점입니다.
 - **B** Thanks. / Could you tell us how long each item will take? / And could we cover the customer email?
@@ -37,7 +37,7 @@ A는 프로젝트 리드 Maya이고 B는 팀원 Jisoo입니다. Maya가 출시 �
 - The design is finished, and testing is still in progress.
   - 디자인은 끝났고 테스트는 아직 진행 중입니다.
 - Could you tell us what's first on the agenda?
-  - 안건에서 무엇이 먼저인지 알려 주시겠어요?
+  - 안건 중 무엇을 먼저 다룰지 알려 주시겠어요?
 - Is there anything else we should add?
   - 더 추가할 것이 있을까요?
 
@@ -76,7 +76,7 @@ A는 프로젝트 리드 Maya이고 B는 팀원 Jisoo입니다. Maya가 출시 �
 - 발음 (미국식 IPA) · /əˈdʒen.də/
 - 뜻 · 회의에서 다룰 안건 목록
 - 예문 · Could you tell us what's first on the agenda?
-- 번역 · 안건에서 무엇이 먼저인지 알려 주시겠어요?
+- 번역 · 안건 중 무엇을 먼저 다룰지 알려 주시겠어요?
 
 ### finalize
 

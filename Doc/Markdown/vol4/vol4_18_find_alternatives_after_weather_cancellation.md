@@ -16,17 +16,17 @@ B가 예약한 보트 투어가 강풍으로 취소됐습니다. A는 일정 변
 - **B** I see. Can I reschedule for tomorrow?
   - 알겠습니다. 내일로 바꿀 수 있나요?
 - **A** We have room on the ten o'clock tour.
-  - 열 시 투어에 자리가 있어요.
+  - 10시 투어에 자리가 있어요.
 - **B** Does my original booking carry over?
   - 기존 예약이 그대로 넘어가나요?
 - **A** I can transfer it once you confirm the new time.
   - 새 시각을 확정해 주시면 예약을 옮겨 드릴 수 있어요.
 - **B** Ten o'clock works for me.
-  - 열 시면 괜찮아요.
+  - 10시면 괜찮아요.
 - **A** Great. I'll send a new confirmation.
   - 좋아요. 새 예약 확인서를 보낼게요.
 - **B** Thank you. I'll look for the email.
-  - 감사합니다. 이메일 오면 확인할게요.
+  - 감사합니다. 이메일을 찾아볼게요.
 
 ## 핵심 문장
 
@@ -54,12 +54,11 @@ B가 예약한 보트 투어가 강풍으로 취소됐습니다. A는 일정 변
 - Can I apply what I paid to the indoor tour?
   - 이미 낸 금액을 실내 투어에 쓸 수 있나요?
 - Could you explain the refund policy?
-  - 환불 규정을 설명해 주시겠어요?
+  - 환불 조건을 설명해 주실래요?
 - Can I get a full refund?
   - 전액 환불받을 수 있나요?
 - Is the museum tour still available?
   - 박물관 투어에 아직 자리가 있나요?
-  - 환불 조건을 설명해 주실래요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -151,16 +150,16 @@ B가 예약한 보트 투어가 강풍으로 취소됐습니다. A는 일정 변
 ### ninety minutes
 
 - 발음 (미국식 IPA) · /ˈnaɪn.ti ˈmɪn.ɪts/
-- 뜻 · 구십 분
+- 뜻 · 90분
 - 예문 · It starts at two, and it lasts about ninety minutes.
-- 번역 · 두 시에 시작하고 구십 분 정도 걸려요.
+- 번역 · 2시에 시작하고 90분 정도 걸려요.
 
 ### start
 
 - 발음 (미국식 IPA) · /stɑɹt/
 - 뜻 · 일정이 시작하다
 - 예문 · It starts at two.
-- 번역 · 두 시에 시작해요.
+- 번역 · 2시에 시작해요.
 
 ### still available
 
@@ -185,11 +184,11 @@ B가 예약한 보트 투어가 강풍으로 취소됐습니다. A는 일정 변
 B는 다음 날 떠나야 해서 내일 일정으로 바꿀 수 없습니다. 같은 날 실내 대안을 문의합니다.
 
 - **A** The outdoor tour was canceled. We can move your booking to tomorrow.
-  - 야외 투어가 취소됐어요. 예약을 내일로 옮길 수 있습니다.
+  - 야외 투어가 취소됐어요. 예약을 내일로 옮길 수 있어요.
 - **B** I can't make it tomorrow. Do you have an indoor option?
   - 내일은 갈 수 없어요. 실내에서 할 수 있는 선택지가 있나요?
 - **A** Yes, there's a museum tour at two today.
-  - 네, 오늘 두 시에 박물관 투어가 있어요.
+  - 네, 오늘 2시에 박물관 투어가 있어요.
 - **B** Can I apply what I paid to the indoor tour?
   - 이미 낸 금액을 실내 투어에 쓸 수 있나요?
 - **A** Let me check the terms for your booking.
@@ -197,7 +196,7 @@ B는 다음 날 떠나야 해서 내일 일정으로 바꿀 수 없습니다. �
 - **B** When is the museum tour?
   - 박물관 투어는 몇 시예요?
 - **A** It starts at two, and it lasts about ninety minutes.
-  - 두 시에 시작하고 구십 분 정도 걸려요.
+  - 2시에 시작하고 90분 정도 걸려요.
 - **B** Thank you. Could you explain the refund policy, too?
   - 감사합니다. 환불 조건도 설명해 주실래요?
 
@@ -218,7 +217,7 @@ B는 다음 날 떠나야 해서 내일 일정으로 바꿀 수 없습니다. �
 
 - 1번 · C
 - 2번 · `Can I reschedule for tomorrow?`
-- 3번 · 두 시 박물관 투어입니다.
+- 3번 · 2시 박물관 투어입니다.
 - 4번 · `Could you explain the refund policy?`
 
 ## 듣고 답하기

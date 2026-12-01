@@ -24,7 +24,7 @@ A와 B는 동네 행사 준비 위원이고, 행사가 끝난 직후 현장에 �
 - **B** The schedule board, definitely. / People liked picking their own slots.
   - 일정 게시판은 확실해. 사람들이 자기 시간대를 직접 고르는 걸 좋아했어.
 - **A** Agreed. / Let's do a quick debrief on Tuesday at seven. / Are you free?
-  - 맞아. 화요일 일곱 시에 짧게 평가 회의를 하자. 시간 돼?
+  - 맞아. 화요일 7시에 짧게 평가 회의를 하자. 시간 돼?
 - **B** I am. / I'll send a calendar invite, / and we can decide what to change for next spring.
   - 돼. 내가 일정 초대를 보낼게, 그리고 내년 봄에 뭘 바꿀지 정하자.
 
@@ -39,7 +39,7 @@ A와 B는 동네 행사 준비 위원이고, 행사가 끝난 직후 현장에 �
 - I'll upload the photos tomorrow.
   - 나는 내일 사진을 올릴게.
 - Let's do a quick debrief on Tuesday at seven.
-  - 화요일 일곱 시에 짧게 평가 회의를 하자.
+  - 화요일 7시에 짧게 평가 회의를 하자.
 
 ### 확장 표현
 
@@ -193,13 +193,13 @@ A와 B는 동네 행사 준비 위원이고, 행사가 끝난 직후 현장에 �
 - **B** Great. / I'll email the volunteers tonight / and ask for quick feedback.
   - 좋아. 나는 오늘 밤 자원봉사자들에게 메일을 보내고 짧은 피드백을 부탁할게.
 - **A** Good. / Are we still meeting on Friday to review it?
-  - 좋아. 금요일에 아직 만나는 거지?
+  - 좋아. 금요일에 그대로 만나는 거지?
 - **B** Yes, at noon. / We're going to look at what to carry over, / and what to drop.
   - 응, 정오에. 우리가 이어 갈 것과 버릴 것을 볼 거야.
 - **A** Sounds good. / I'll bring the photos and the sign-in sheets.
   - 좋아. 내가 사진과 서명지를 가져갈게.
 - **B** Perfect. / If we finish by one, / we can clean up the storage room after.
-  - 완벽해. 한 시까지 끝나면 그다음에 창고를 정리할 수 있어.
+  - 완벽해. 1시까지 끝나면 그다음에 창고를 정리할 수 있어.
 
 행사 뒤에는 잘된 점을 먼저 말해 분위기를 살린 다음, 남은 일을 구체적으로 나누면 부담이 줄어듭니다. 다음 행사를 위한 계획은 `be going to`, 바로 정한 일은 `will`, 날짜가 정해진 약속은 현재진행형으로 구분해 말하세요.
 
@@ -211,7 +211,7 @@ A와 B는 동네 행사 준비 위원이고, 행사가 끝난 직후 현장에 �
    - C. 주차장
    - D. 접수처
 2. 사진을 내일 올리겠다고 will로 말해 보세요.
-3. 화요일 일곱 시에 짧은 평가 회의를 제안해 보세요.
+3. 화요일 7시에 짧은 평가 회의를 제안해 보세요.
 4. 응용 대화에서 두 사람이 금요일 정오에 하기로 한 일은 무엇인가요?
 
 ### 정답과 예시 답변
@@ -240,6 +240,6 @@ A와 B는 동네 행사 준비 위원이고, 행사가 끝난 직후 현장에 �
 ### 3. 평가 회의 잡기
 
 - 상대 음성 · So what worked that we should carry over to next year?
-- 힌트 · 일정 게시판을 꼽고, 화요일 일곱 시에 짧은 평가 회의를 제안하세요.
+- 힌트 · 일정 게시판을 꼽고, 화요일 7시에 짧은 평가 회의를 제안하세요.
 - 예시 답변 · The schedule board, definitely. Let's do a quick debrief on Tuesday at seven.
 - 확인 · 잘된 점과 구체적인 회의 시간을 함께 말했나요?

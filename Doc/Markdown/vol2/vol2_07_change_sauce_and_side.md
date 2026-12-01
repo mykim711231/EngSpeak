@@ -20,7 +20,7 @@ B는 버거와 함께 나오는 소스와 곁들임을 자기 취향에 맞게 �
 - **B** Could I get a salad instead of fries?
   - 감자튀김 대신 샐러드로 바꿔 주실래요?
 - **A** Yes. There's a two-dollar charge for the salad.
-  - 네. 샐러드로 바꾸면 이 달러가 더 붙어요.
+  - 네. 샐러드로 바꾸면 2달러가 더 붙어요.
 - **B** That's fine. I'll have the salad.
   - 괜찮아요. 샐러드로 주세요.
 - **A** Okay. Sauce on the side, and a salad instead of fries.
@@ -54,7 +54,7 @@ B는 버거와 함께 나오는 소스와 곁들임을 자기 취향에 맞게 �
 - We can do a side salad.
   - 곁들임 샐러드는 가능해요.
 - There's a two-dollar charge.
-  - 이 달러가 더 붙어요.
+  - 2달러가 더 붙어요.
 - Could I get the dressing on the side?
   - 드레싱은 따로 주실래요?
 - Can I get extra pickles?
@@ -191,7 +191,7 @@ B는 버거와 함께 나오는 소스와 곁들임을 자기 취향에 맞게 �
 - **B** Is there an extra charge?
   - 추가 요금이 있나요?
 - **A** Yes. There's a two-dollar charge.
-  - 네. 이 달러가 더 붙어요.
+  - 네. 2달러가 더 붙어요.
 - **B** Okay, I'll keep the fries.
   - 알겠어요. 감자튀김은 그대로 주세요.
 - **A** Sounds good. / Anything else?

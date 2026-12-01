@@ -139,7 +139,7 @@ A는 제품 매니저 Maya이고 B는 엔지니어링 리드 Daniel입니다. �
 - 발음 (미국식 IPA) · /ˈkɑn.tɹæk.tɚ/
 - 뜻 · 기간을 정해 일하는 외부 계약 직원
 - 예문 · I don't think we should hire a contractor for the rollout.
-- 번역 · 전개 작업을 위해 외부 계약 직원을 채용하는 건 반대합니다.
+- 번역 · 도입 작업을 위해 외부 계약 직원을 채용하는 건 반대합니다.
 
 ### workload
 
@@ -185,7 +185,7 @@ A는 제품 매니저 Maya이고 B는 엔지니어링 리드 Daniel입니다. �
 A는 운영 리드 Jisoo이고 B는 재무 담당 Daniel입니다. 외부 계약 직원을 채용할지 두고 의견이 갈리지만, 납기라는 공동 목표를 확인하고 한 달 시험 채용으로 합의합니다.
 
 - **A** I don't think we should hire a contractor for the rollout.
-  - 전개 작업을 위해 외부 계약 직원을 채용하는 건 반대합니다.
+  - 도입 작업을 위해 외부 계약 직원을 채용하는 건 반대합니다.
 - **B** I hear you. / My concern is the team's workload.
   - 무슨 말인지 알겠어요. 팀의 업무량이 걱정입니다.
 - **A** I know. / But given the cost, / a contractor may not be the best use of the budget.

@@ -56,10 +56,9 @@ B는 박물관에 가려고 역 직원 A에게 갈아타는 곳과 나올 출구
 - Walk past the ticket machines.
   - 표 발매기를 지나서 걸어가세요.
 - The Green Line runs every six minutes.
-  - 그린 라인은 육 분마다 와요.
+  - 그린 라인은 6분마다 와요.
 - Take the escalator up to the street.
   - 에스컬레이터를 타고 지상으로 올라가세요.
-  - 표 발매기를 지나가세요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -165,9 +164,9 @@ B는 박물관에 가려고 역 직원 A에게 갈아타는 곳과 나올 출구
 ### fifteen minutes
 
 - 발음 (미국식 IPA) · /ˌfɪfˈtin ˈmɪn.ɪts/
-- 뜻 · 십오 분
+- 뜻 · 15분
 - 예문 · About fifteen minutes, including the transfer.
-- 번역 · 환승 시간 포함해서 십오 분 정도예요.
+- 번역 · 환승 시간 포함해서 15분 정도예요.
 
 ### how long
 
@@ -197,7 +196,7 @@ B는 박물관에 가려고 역 직원 A에게 갈아타는 곳과 나올 출구
 - **B** How long does it take to get there?
   - 거기까지 얼마나 걸리나요?
 - **A** About fifteen minutes, including the transfer.
-  - 환승 시간 포함해서 십오 분 정도예요.
+  - 환승 시간 포함해서 15분 정도예요.
 - **B** Exit Four, past the ticket machines. Thank you.
   - 표 발매기를 지나 4번 출구로 가는 거군요. 감사합니다.
 

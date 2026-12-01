@@ -54,12 +54,11 @@ B는 공유 자전거를 처음 이용하며 도움을 주는 직원 A에게 질
 - The dock light turned green.
   - 거치대 표시등이 초록색으로 바뀌었어요.
 - The app says the ride is complete.
-  - 앱에 주행이 끝났다고 나와요.
+  - 앱에 이용이 끝났다고 나와요.
 - Make sure the bike clicks into the dock.
   - 자전거가 거치대에 딸깍 소리가 나며 잠기게 하세요.
 - You'll get a receipt by email.
   - 이메일로 영수증을 받게 돼요.
-  - 앱에 이용이 끝났다고 나와요.
 
 ## 문장 구조와 바꿔 말하기
 

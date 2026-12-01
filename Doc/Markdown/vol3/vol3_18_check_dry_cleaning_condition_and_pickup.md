@@ -24,9 +24,9 @@ B는 소매에 얼룩이 생긴 재킷을 가져와 A에게 보여 줍니다.
 - **B** When can I pick it up?
   - 언제 찾으러 올 수 있나요?
 - **A** It should be ready on Thursday after three.
-  - 목요일 세 시 이후에 찾아가실 수 있을 것 같아요.
+  - 목요일 3시 이후에 찾아가실 수 있을 것 같아요.
 - **B** Thursday after three. Thank you.
-  - 목요일 세 시 이후군요. 감사합니다.
+  - 목요일 3시 이후군요. 감사합니다.
 
 ## 핵심 문장
 
@@ -46,7 +46,7 @@ B는 소매에 얼룩이 생긴 재킷을 가져와 A에게 보여 줍니다.
 - We'll check the care label.
   - 세탁 표시를 확인할게요.
 - It should be ready on Thursday after three.
-  - 목요일 세 시 이후에 찾아가실 수 있을 것 같아요.
+  - 목요일 3시 이후에 찾아가실 수 있을 것 같아요.
 - I need it for an event on Friday.
   - 금요일 행사에 입어야 해요.
 - Can you send me a text when it's ready?
@@ -59,12 +59,11 @@ B는 소매에 얼룩이 생긴 재킷을 가져와 A에게 보여 줍니다.
   - 이 얼룩을 없앨 수 있나요?
 - It might not come out completely.
   - 완전히 빠지지 않을 수도 있어요.
-  - 일이 끝나고 들를게요.
 
 ## 문장 구조와 바꿔 말하기
 
 - 대화 문장 · It should be ready on Thursday after three.
-- 문장 구조 · `It`(세탁물) + `should be ready`(준비될 것으로 본다) + `on Thursday`(요일) + `after three`(세 시 이후)
+- 문장 구조 · `It`(세탁물) + `should be ready`(준비될 것으로 본다) + `on Thursday`(요일) + `after three`(3시 이후)
 - 뜻과 어순 · `on Thursday`는 목요일에라는 뜻이고 `by Thursday`는 목요일을 넘기지 않는다는 뜻입니다. 급히 필요하면 어떤 날까지인지 `Will it be ready by Thursday?`로 물을 수 있습니다.
 - 바꿔 말하기 · 수요일까지 필요한 상황으로 바꿔 `Will it be ready by Wednesday?`라고 물으세요.
 
@@ -122,9 +121,9 @@ B는 소매에 얼룩이 생긴 재킷을 가져와 A에게 보여 줍니다.
 ### after three
 
 - 발음 (미국식 IPA) · /ˈæf.tɚ θɹi/
-- 뜻 · 세 시가 지난 뒤에
+- 뜻 · 3시가 지난 뒤에
 - 예문 · Thursday after three. Thank you.
-- 번역 · 목요일 세 시 이후군요. 감사합니다.
+- 번역 · 목요일 3시 이후군요. 감사합니다.
 
 ### event
 
@@ -145,7 +144,7 @@ B는 소매에 얼룩이 생긴 재킷을 가져와 A에게 보여 줍니다.
 - 발음 (미국식 IPA) · /kʌm baɪ/
 - 뜻 · 장소에 잠깐 들르다
 - 예문 · I'll come by after work.
-- 번역 · 일이 끝나고 들를게요.
+- 번역 · 퇴근 후에 들를게요.
 
 ### charge extra
 
@@ -198,7 +197,7 @@ B는 금요일에 재킷이 필요해 목요일까지 가능한지 확인합니�
 - **A** No, it's included in the regular price.
   - 아니요, 기본 요금에 포함되어 있어요.
 - **B** Okay. I'll come by after work.
-  - 알겠습니다. 일이 끝나고 들를게요.
+  - 알겠습니다. 퇴근 후에 들를게요.
 
 얼룩이 보이는 위치를 보여 주면 확인이 쉬워집니다. 아직 예상 단계라면 언제 연락을 받을지 확인합니다.
 
@@ -217,7 +216,7 @@ B는 금요일에 재킷이 필요해 목요일까지 가능한지 확인합니�
 
 - 1번 · B
 - 2번 · `There's a stain on the left sleeve.`
-- 3번 · 목요일 세 시 이후입니다.
+- 3번 · 목요일 3시 이후입니다.
 - 4번 · `Can you send me a text when it's ready?`
 
 ## 듣고 답하기

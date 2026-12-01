@@ -54,12 +54,11 @@ A와 B는 공원에서 만나기로 했습니다. A가 전화하고, B는 보이
 - I'm standing under a clock.
   - 시계 아래에 서 있어요.
 - Stay there. I'll come to you.
-  - 거기 있어요. 제가 갈게요.
+  - 거기 계세요. 제가 갈게요.
 - There's a bus stop right behind me.
   - 바로 제 뒤에 버스 정류장이 있어요.
 - I'm near the east gate of the market.
   - 시장 동쪽 문 근처에 있어요.
-  - 거기 계세요. 제가 갈게요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -173,7 +172,7 @@ A와 B는 공원에서 만나기로 했습니다. A가 전화하고, B는 보이
 - 발음 (미국식 IPA) · /steɪ ɑn ðə laɪn/
 - 뜻 · 전화를 끊지 않고 기다리다
 - 예문 · About ten minutes. Stay on the line.
-- 번역 · 십 분 정도요. 전화 끊지 마세요.
+- 번역 · 10분 정도요. 전화 끊지 마세요.
 
 ## 발음 포인트
 
@@ -196,7 +195,7 @@ B는 시장에 왔지만 입구가 여러 개라 어느 쪽인지 모릅니다. 
 - **B** How long will you take to get here?
   - 오시는 데 얼마나 걸려요?
 - **A** About ten minutes. Stay on the line.
-  - 십 분 정도요. 전화 끊지 마세요.
+  - 10분 정도요. 전화 끊지 마세요.
 - **B** Okay. I'll wait under the clock.
   - 알겠습니다. 시계 아래에서 기다릴게요.
 

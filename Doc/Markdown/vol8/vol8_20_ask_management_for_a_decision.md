@@ -20,7 +20,7 @@ A는 프로젝트 리드 Maya이고 B는 경영진 Daniel입니다. Maya가 고�
 - **B** What does the evidence say?
   - 근거는 무엇을 말하나요?
 - **A** Based on the three-month trial, / the new vendor cut response time by forty percent / at about the same cost.
-  - 3개월 시험을 보면 새 업체는 비용은 비슷하게 유지하면서 응답 시간을 40퍼센트 줄였습니다.
+  - 3개월 시험 결과를 보면 새 업체는 비용은 비슷하게 유지하면서 응답 시간을 40퍼센트 줄였습니다.
 - **B** What's the tradeoff?
   - 절충해야 할 것은 무엇인가요?
 - **A** The switch requires a six-week migration, / and there's a risk of downtime during the move. / Given that, / I recommend the new vendor with a phased migration. / Can we decide by Friday?
@@ -35,7 +35,7 @@ A는 프로젝트 리드 Maya이고 B는 경영진 Daniel입니다. Maya가 고�
 - I'm asking for a decision on the support platform.
   - 고객 지원 플랫폼에 대한 결정을 요청드립니다.
 - Based on the three-month trial, the new vendor cut response time by forty percent.
-  - 3개월 시험을 보면 새 업체가 응답 시간을 40퍼센트 줄였습니다.
+  - 3개월 시험 결과를 보면 새 업체가 응답 시간을 40퍼센트 줄였습니다.
 - I recommend the new vendor with a phased migration.
   - 단계 마이그레이션으로 새 업체를 추천합니다.
 - Can we decide by Friday?

@@ -16,7 +16,7 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 - **B** Please. / What stands out?
   - 말씀하세요. 어떤 점이 눈에 띄나요?
 - **A** Online orders reached thirty-four percent, / above the thirty percent target. / Alert delivery is at ninety-nine point two percent, / and no critical defects were open at handoff.
-  - 온라인 주문이 34퍼센트에 도달해 30퍼센트 목표를 넘었습니다. 알림 전달률은 99.2퍼센트이고, 인계 시점에 열려 있던 치명적 결함은 없었습니다.
+  - 온라인 주문이 34퍼센트에 도달해 30퍼센트 목표를 넘었습니다. 알림 전달률은 99.2퍼센트이고, 인계 시점에 남아 있던 치명적 결함은 없었습니다.
 - **B** The stores feel the difference. / The tablet view especially.
   - 매장에서 차이를 느낍니다. 특히 태블릿 화면이요.
 - **A** That's good to hear. / None of it would have happened without your team's testing and feedback. / Thank you for that.
@@ -50,7 +50,7 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 - Alert delivery is at ninety-nine point two percent.
   - 알림 전달률은 99.2퍼센트입니다.
 - No critical defects were open at handoff.
-  - 인계 시점에 열려 있던 치명적 결함은 없었습니다.
+  - 인계 시점에 남아 있던 치명적 결함은 없었습니다.
 - The stores feel the difference.
   - 매장에서 차이를 느낍니다.
 - We appreciate the way you handled the incident.
@@ -167,7 +167,7 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 - 발음 (미국식 IPA) · /ˈhænd.ɑf/
 - 뜻 · 업무를 다음 담당자에게 넘기는 시점
 - 예문 · No critical defects were open at handoff.
-- 번역 · 인계 시점에 열려 있던 치명적 결함은 없었습니다.
+- 번역 · 인계 시점에 남아 있던 치명적 결함은 없었습니다.
 
 ### check in
 
@@ -210,7 +210,7 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
    - B. 온라인 주문 20퍼센트
    - C. 알림 전달률 90퍼센트
    - D. 매장 2곳
-2. 인계 시점에 열려 있던 치명적 결함은 몇 건이었나요?
+2. 인계 시점에 남아 있던 치명적 결함은 몇 건이었나요?
 3. 향후 지원 연락 방법을 말해 보세요.
 4. 감사 인사에서 언급한 고객 기여는 무엇인가요?
 
@@ -219,7 +219,7 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 운영 책임자 
 - 1번 · A
 - 2번 · 없었습니다.
 - 3번 · 일반 요청은 지원 포털, 치명적 문제는 24시간 지원 전화선이며, 7월까지는 Alex가 일상 담당자이고 Maya는 상업 담당자로 남습니다.
-- 4번 · 테스트와 피드백, 그리고 장애를 신뢰를 쌓는 방식으로 처리한 점입니다.
+- 4번 · 테스트와 피드백, 그리고 장애를 신뢰가 쌓이도록 처리한 점입니다.
 
 ## 듣고 답하기
 

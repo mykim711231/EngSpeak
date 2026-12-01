@@ -24,7 +24,7 @@ A는 파일럿 결과를 발표하는 매니저 Daniel이고 B는 참석자 Jiso
 - **B** Thanks. / And what percentage were active in week two?
   - 감사합니다. 그중 몇 퍼센트가 둘째 주에도 활동했나요?
 - **A** About sixty percent. / We're still checking the exact figure.
-  - 약 60퍼센트입니다. 정확한 수치는 아직 확인 중이에요.
+  - 약 60퍼센트입니다. 정확한 수치는 아직 확인 중입니다.
 - **B** Thanks, that helps. / Go ahead.
   - 감사합니다. 이해됐어요. 계속 말씀하세요.
 
@@ -193,7 +193,7 @@ A는 시스템 개선안을 발표하는 리드 Daniel이고 B는 책임자 Mina
 - **B** I see. / Does that affect payments?
   - 그렇군요. 그게 결제에도 영향을 주나요?
 - **A** It doesn't. / Payments run on a separate server.
-  - 영향을 주지 않습니다. 결제는 별도 서버에서 돌아가요.
+  - 영향을 주지 않습니다. 결제는 별도 서버에서 돌아갑니다.
 - **B** Good. / And do you know when we'll see the test results?
   - 다행이네요. 그리고 테스트 결과는 언제 볼 수 있는지 아세요?
 - **A** By Friday. / I'll send them as soon as they're in.

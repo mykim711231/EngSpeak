@@ -24,9 +24,9 @@
 - **B** What time does boarding start?
   - 탑승이 몇 시에 시작하나요?
 - **A** Boarding starts at four fifteen.
-  - 네 시 십오 분에 탑승이 시작돼요.
+  - 4시 15분에 탑승이 시작돼요.
 - **B** B twelve at four fifteen. Thanks.
-  - 네 시 십오 분에 B12군요. 감사합니다.
+  - 4시 15분에 B12군요. 감사합니다.
 
 ## 핵심 문장
 
@@ -59,7 +59,6 @@
   - 탑승 시각도 바뀌었나요?
 - Listen for the final call at the gate.
   - 탑승구에서 마지막 안내 방송을 들으세요.
-  - 마지막 탑승 안내입니다.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -160,7 +159,7 @@
 - 발음 (미국식 IPA) · /dɪˈpɑɹ.tʃɚ/
 - 뜻 · 비행기의 출발
 - 예문 · Ten minutes before departure.
-- 번역 · 출발 십 분 전이에요.
+- 번역 · 출발 10분 전이에요.
 
 ### listen for
 
@@ -197,7 +196,7 @@ A와 B가 같은 항공편의 새 탑승구 표기를 놓고 확인합니다. �
 - **B** When does boarding close?
   - 탑승 마감은 언제예요?
 - **A** Ten minutes before departure.
-  - 출발 십 분 전이에요.
+  - 출발 10분 전이에요.
 - **B** It says B twelve there, too. Let's go.
   - 거기에도 B12라고 나와요. 가요.
 
@@ -218,7 +217,7 @@ A와 B가 같은 항공편의 새 탑승구 표기를 놓고 확인합니다. �
 
 - 1번 · A
 - 2번 · `Did the gate change?`
-- 3번 · 네 시 십오 분입니다.
+- 3번 · 4시 15분입니다.
 - 4번 · `Please proceed to Gate C seven.`
 
 ## 듣고 답하기

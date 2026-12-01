@@ -199,7 +199,7 @@ A는 회의 진행자, B는 팀원입니다. 갑자기 레거시 도구 전환�
 - **A** So what's your recommendation?
   - 그래서 권고는 무엇인가요?
 - **B** Move the billing and support workflows first, then the rest next quarter. / That's the whole case.
-  - 청구와 지원 워크플로를 먼저 옮기고, 나머지는 다음 분기에 옮기십시오. 그게 전부입니다.
+  - 청구와 지원 워크플로를 먼저 옮기고, 나머지는 다음 분기에 옮기는 게 좋겠습니다. 그게 전부입니다.
 
 즉석 질문에는 `That's a good question—let me think for a second`로 잠깐 시간을 법니다. 이어서 `Short version`으로 요점을 말하고, 이유와 사례를 하나씩만 붙인 뒤, `That's the whole case`로 멈춥니다. 1분 발언에서 중요한 것은 많이 말하는 것이 아니라 요점이 끝까지 유지되는 것입니다.
 

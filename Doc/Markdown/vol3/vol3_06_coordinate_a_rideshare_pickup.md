@@ -50,7 +50,7 @@ A는 차량 호출 기사이고 B는 호텔 입구에서 기다리는 승객입�
 - The license plate ends in four-two.
   - 차량 번호판 끝 두 자리가 42예요.
 - The app shows Door Three.
-  - 앱에는 삼 번 문이 나와요.
+  - 앱에는 3번 문이 나와요.
 - You can meet me at the west entrance.
   - 서쪽 입구에서 만나면 돼요.
 - I'll be there in two minutes.
@@ -59,7 +59,6 @@ A는 차량 호출 기사이고 B는 호텔 입구에서 기다리는 승객입�
   - 길가에 서 있을게요.
 - Send me a message when you arrive.
   - 도착하면 메시지를 보내 주세요.
-  - 2분 뒤에 도착할게요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -132,7 +131,7 @@ A는 차량 호출 기사이고 B는 호텔 입구에서 기다리는 승객입�
 - 발음 (미국식 IPA) · /æp/
 - 뜻 · 휴대전화에 설치한 앱
 - 예문 · The app shows Door Three.
-- 번역 · 앱에는 삼 번 문이 나와요.
+- 번역 · 앱에는 3번 문이 나와요.
 
 ### west entrance
 
@@ -182,10 +181,10 @@ A는 차량 호출 기사이고 B는 호텔 입구에서 기다리는 승객입�
 
 ## 응용 대화
 
-쇼핑몰 승차 구역에서 B의 앱은 삼 번 문을 가리키지만 A는 그곳에 차를 댈 수 없습니다.
+쇼핑몰 승차 구역에서 B의 앱은 3번 문을 가리키지만 A는 그곳에 차를 댈 수 없습니다.
 
 - **A** The app shows Door Three, but I can't stop there.
-  - 앱에는 삼 번 문이 나오지만 거기에는 차를 세울 수 없어요.
+  - 앱에는 3번 문이 나오지만 거기에는 차를 세울 수 없어요.
 - **B** Where should we meet instead?
   - 대신 어디에서 만날까요?
 - **A** You can meet me at the west entrance.

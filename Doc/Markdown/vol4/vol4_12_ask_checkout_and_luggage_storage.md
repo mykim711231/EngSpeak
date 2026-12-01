@@ -16,17 +16,17 @@ B는 오후에 공항에 갈 예정이라 체크아웃 뒤 여행 가방을 호�
 - **B** What time is checkout?
   - 체크아웃은 몇 시인가요?
 - **A** Checkout is at eleven.
-  - 열한 시에 체크아웃이에요.
+  - 11시에 체크아웃이에요.
 - **B** Could you store my bags after checkout?
   - 체크아웃 뒤에 제 가방을 맡아 주실래요?
 - **A** Yes. How many bags do you have?
   - 네. 가방이 몇 개예요?
 - **B** Two. Can I pick them up at three?
-  - 두 개예요. 세 시에 찾을 수 있나요?
+  - 두 개예요. 3시에 찾을 수 있나요?
 - **A** Yes. Please keep this claim ticket.
   - 네. 이 짐 보관표를 갖고 계세요.
 - **B** Thanks. I'll be back at three.
-  - 감사합니다. 세 시에 돌아올게요.
+  - 감사합니다. 3시에 돌아올게요.
 
 ## 핵심 문장
 
@@ -37,14 +37,14 @@ B는 오후에 공항에 갈 예정이라 체크아웃 뒤 여행 가방을 호�
 - Could you store my bags after checkout?
   - 체크아웃 뒤에 제 가방을 맡아 주실래요?
 - Can I pick them up at three?
-  - 세 시에 찾을 수 있나요?
+  - 3시에 찾을 수 있나요?
 - Could I get a late checkout?
   - 늦게 체크아웃할 수 있을까요?
 
 ### 확장 표현
 
 - Checkout is at eleven.
-  - 열한 시에 체크아웃이에요.
+  - 11시에 체크아웃이에요.
 - How many bags do you have?
   - 가방이 몇 개예요?
 - Please keep this claim ticket.
@@ -54,19 +54,18 @@ B는 오후에 공항에 갈 예정이라 체크아웃 뒤 여행 가방을 호�
 - I'll check out at the regular time.
   - 정해진 시간에 체크아웃할게요.
 - Where should I leave my bags?
-  - 짐을 어디에 맡겨야 하나요?
+  - 가방은 어디에 두면 되나요?
 - Can I store a stroller, too?
   - 유모차도 맡길 수 있나요?
 - Please tag each bag with your name.
   - 각 가방에 이름표를 붙여 주세요.
-  - 가방은 어디에 두면 되나요?
 
 ## 문장 구조와 바꿔 말하기
 
 - 대화 문장 · Could you store my bags after checkout?
 - 문장 구조 · `Could`(조동사) + `you`(주어) + `store`(맡아 두다) + `my bags`(가방) + `after checkout`(언제)
 - 뜻과 어순 · `after checkout`은 방을 비운 뒤라는 뜻입니다. 짐을 다시 가져가는 시각은 `Can I pick them up at three?`처럼 따로 말합니다.
-- 바꿔 말하기 · 가방을 여섯 시에 찾는 일정으로 바꾸어 물으세요.
+- 바꿔 말하기 · 가방을 6시에 찾는 일정으로 바꾸어 물으세요.
 - 확인 예문 · `Could you store my bags until six?` `Could I pick up my bags at six?`
 
 ## 주요 단어와 표현
@@ -81,9 +80,9 @@ B는 오후에 공항에 갈 예정이라 체크아웃 뒤 여행 가방을 호�
 ### eleven
 
 - 발음 (미국식 IPA) · /ɪˈlev.ən/
-- 뜻 · 여기서는 오전 열한 시
+- 뜻 · 여기서는 오전 11시
 - 예문 · Checkout is at eleven.
-- 번역 · 열한 시에 체크아웃이에요.
+- 번역 · 11시에 체크아웃이에요.
 
 ### store my bags
 
@@ -104,7 +103,7 @@ B는 오후에 공항에 갈 예정이라 체크아웃 뒤 여행 가방을 호�
 - 발음 (미국식 IPA) · /pɪk ðem ʌp/
 - 뜻 · 보관한 가방을 가지러 가다
 - 예문 · Can I pick them up at three?
-- 번역 · 세 시에 찾을 수 있나요?
+- 번역 · 3시에 찾을 수 있나요?
 
 ### claim ticket
 
@@ -151,7 +150,7 @@ B는 오후에 공항에 갈 예정이라 체크아웃 뒤 여행 가방을 호�
 ### midnight
 
 - 발음 (미국식 IPA) · /ˈmɪd.naɪt/
-- 뜻 · 밤 열두 시, 자정
+- 뜻 · 밤 12시, 자정
 - 예문 · Yes, it's open until midnight.
 - 번역 · 네, 자정까지 열려 있어요.
 
@@ -218,7 +217,7 @@ B가 방을 더 오래 쓰려다가 추가 요금을 듣고 정시에 나온 뒤
 
 - 1번 · A
 - 2번 · `What time is checkout?`
-- 3번 · 세 시입니다.
+- 3번 · 3시입니다.
 - 4번 · `Is there a fee for late checkout?`
 
 ## 듣고 답하기
@@ -233,6 +232,6 @@ B가 방을 더 오래 쓰려다가 추가 요금을 듣고 정시에 나온 뒤
 ### 2. 짐 찾을 시간 확인
 
 - 상대 음성 · Yes, we can store your bags.
-- 힌트 · 세 시에 찾을 수 있는지 물으세요.
+- 힌트 · 3시에 찾을 수 있는지 물으세요.
 - 예시 답변 · Can I pick them up at three?
 - 확인 · 다시 찾을 시각을 확인했나요?

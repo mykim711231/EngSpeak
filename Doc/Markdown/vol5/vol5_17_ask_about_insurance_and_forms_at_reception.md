@@ -52,7 +52,7 @@ A는 병원 접수처 직원이고 B는 처음 방문한 환자입니다. B가 �
 - According to your plan, today's visit is covered.
   - 가입하신 상품을 확인해 보니 오늘 진료에 보험이 적용됩니다.
 - Your co-pay will be twenty dollars.
-  - 본인 부담금은 이십 달러입니다.
+  - 본인 부담금은 20달러입니다.
 - Where should I hand these in?
   - 이 서류는 어디에 내면 되나요?
 - The nurse will call your name when it's your turn.
@@ -102,7 +102,7 @@ A는 병원 접수처 직원이고 B는 처음 방문한 환자입니다. B가 �
 - 발음 (미국식 IPA) · /ˈkoʊ.peɪ/
 - 뜻 · 진료를 받을 때 환자가 내는 정해진 금액
 - 예문 · The co-pay is twenty dollars today.
-- 번역 · 오늘 본인 부담금은 이십 달러예요.
+- 번역 · 오늘 본인 부담금은 20달러예요.
 
 ### referral
 
@@ -144,7 +144,7 @@ A는 병원 접수처 직원이고 B는 처음 방문한 환자입니다. B가 �
 - 발음 (미국식 IPA) · /ˌɹedʒ.əˈstɹeɪ.ʃən/
 - 뜻 · 새 환자의 정보를 병원에 등록하는 일
 - 예문 · Registration takes about five minutes.
-- 번역 · 등록에는 오 분 정도 걸려요.
+- 번역 · 등록에는 5분 정도 걸려요.
 
 ### in network
 
@@ -217,7 +217,7 @@ B는 이번 달에 보험을 바꾸고 새 상품의 적용 시작일을 확인�
 - 1번 · B
 - 2번 · `Could you tell me which insurance plans you accept?`
 - 3번 · 필요하지 않습니다.
-- 4번 · 이십 달러입니다.
+- 4번 · 20달러입니다.
 
 ## 듣고 답하기
 

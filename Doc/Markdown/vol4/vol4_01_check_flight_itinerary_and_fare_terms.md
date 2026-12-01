@@ -20,9 +20,9 @@ A는 항공사 상담원입니다. B는 예약하기 전에 화면에 나온 여
 - **B** How long is the layover?
   - 경유 대기 시간은 얼마예요?
 - **A** Two hours. You'll arrive in Seattle at six fifteen.
-  - 두 시간입니다. 시애틀에는 여섯 시 십오 분에 도착해요.
+  - 2시간입니다. 시애틀에는 6시 15분에 도착해요.
 - **B** Is that six fifteen local time?
-  - 현지 시각으로 여섯 시 십오 분인가요?
+  - 현지 시각으로 6시 15분인가요?
 - **A** Yes. The times shown are local.
   - 네. 표시된 시각은 현지 시각이에요.
 - **B** Got it. I'll check the fare terms, too.
@@ -37,7 +37,7 @@ A는 항공사 상담원입니다. B는 예약하기 전에 화면에 나온 여
 - How long is the layover?
   - 경유 대기 시간은 얼마예요?
 - Is that six fifteen local time?
-  - 현지 시각으로 여섯 시 십오 분인가요?
+  - 현지 시각으로 6시 15분인가요?
 - Can I change this ticket?
   - 이 항공권을 변경할 수 있나요?
 
@@ -58,8 +58,7 @@ A는 항공사 상담원입니다. B는 예약하기 전에 화면에 나온 여
 - Are there any restrictions on this fare?
   - 이 운임에 제한 조건이 있나요?
 - The ticket is valid for one year.
-  - 이 항공권은 일 년 동안 유효해요.
-  - 예약하기 전에 여정을 다시 확인할게요.
+  - 이 항공권은 1년 동안 유효해요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -97,7 +96,7 @@ A는 항공사 상담원입니다. B는 예약하기 전에 화면에 나온 여
 - 발음 (미국식 IPA) · /ˈloʊ.kəl taɪm/
 - 뜻 · 해당 지역의 현지 시각
 - 예문 · Is that six fifteen local time?
-- 번역 · 현지 시각으로 여섯 시 십오 분인가요?
+- 번역 · 현지 시각으로 6시 15분인가요?
 
 ### departure time
 
@@ -153,7 +152,7 @@ A는 항공사 상담원입니다. B는 예약하기 전에 화면에 나온 여
 - 발음 (미국식 IPA) · /ˈvæl.ɪd/
 - 뜻 · 정해진 기간 동안 쓸 수 있는
 - 예문 · The ticket is valid for one year.
-- 번역 · 이 항공권은 일 년 동안 유효해요.
+- 번역 · 이 항공권은 1년 동안 유효해요.
 
 ### checked bag
 

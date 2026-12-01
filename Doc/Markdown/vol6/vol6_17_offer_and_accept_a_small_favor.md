@@ -26,7 +26,7 @@ A는 같은 건물에 사는 이웃이고 B는 장을 많이 봐서 봉투를 �
 - **A** That's sweet of you. / I won't say no to that.
   - 그거 정말 고마운데요. 사양은 안 할게요.
 - **B** Great. / I'll drop by around six. / It's the least I can do.
-  - 좋아요. 여섯 시쯤에 들를게요. 그 정도는 해야죠.
+  - 좋아요. 6시쯤에 들를게요. 그 정도는 해야죠.
 
 ## 핵심 문장
 
@@ -56,7 +56,7 @@ A는 같은 건물에 사는 이웃이고 B는 장을 많이 봐서 봉투를 �
 - I won't say no to that.
   - 사양은 안 할게요.
 - I'll drop by around six.
-  - 여섯 시쯤에 들를게요.
+  - 6시쯤에 들를게요.
 - It's the least I can do.
   - 그 정도는 해야죠.
 
@@ -125,7 +125,7 @@ A는 같은 건물에 사는 이웃이고 B는 장을 많이 봐서 봉투를 �
 - 발음 (미국식 IPA) · /ˌdɹɑp ˈbaɪ/
 - 뜻 · 잠깐 들르다
 - 예문 · I'll drop by around six.
-- 번역 · 여섯 시쯤에 들를게요.
+- 번역 · 6시쯤에 들를게요.
 
 ### least I can do
 

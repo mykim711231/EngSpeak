@@ -24,9 +24,9 @@ A와 B는 사진 워크숍에서 만난 사이입니다. 수업이 끝난 뒤 �
 - **B** I'd love to. / I'll bring my new lens.
   - 정말 가고 싶어요. 새 렌즈를 가져갈게요.
 - **A** Perfect. / Let's meet at the north gate at six. / The light is best around sunset.
-  - 좋아요. 여섯 시에 북문에서 만나요. 해질 무렵 빛이 제일 좋아요.
+  - 좋아요. 6시에 북문에서 만나요. 해질 무렵 빛이 제일 좋아요.
 - **B** Six works. / I'm going to charge my battery tonight / so it doesn't die.
-  - 여섯 시 좋아요. 배터리가 다 닳지 않게 오늘 밤에 충전해 둘게요.
+  - 6시 좋아요. 배터리가 다 닳지 않게 오늘 밤에 충전해 둘게요.
 
 ## 핵심 문장
 
@@ -39,7 +39,7 @@ A와 B는 사진 워크숍에서 만난 사이입니다. 수업이 끝난 뒤 �
 - Do you want to come along?
   - 같이 갈래요?
 - Let's meet at the north gate at six.
-  - 여섯 시에 북문에서 만나요.
+  - 6시에 북문에서 만나요.
 
 ### 확장 표현
 
@@ -52,7 +52,7 @@ A와 B는 사진 워크숍에서 만난 사이입니다. 수업이 끝난 뒤 �
 - Then the night market will be a mess.
   - 그럼 야시장은 엉망이겠네요.
 - Are we still meeting at six?
-  - 여섯 시에 그대로 만나는 거죠?
+  - 6시에 그대로 만나는 거죠?
 - I'll text you when I get there.
   - 도착하면 문자할게요.
 - I'm bringing an umbrella anyway.
@@ -158,7 +158,7 @@ A와 B는 사진 워크숍에서 만난 사이입니다. 수업이 끝난 뒤 �
 - 발음 (미국식 IPA) · /ˈmeɪk ɪt/
 - 뜻 · 약속 시간을 특정 시각으로 정하다
 - 예문 · Let's make it five.
-- 번역 · 다섯 시로 하죠.
+- 번역 · 5시로 하죠.
 
 ### exit
 
@@ -189,11 +189,11 @@ A와 B는 사진 워크숍에서 만난 사이입니다. 수업이 끝난 뒤 �
 - **A** Yeah. / I'm gonna check if the indoor market is open. / It's under the station.
   - 네. 실내 시장이 여는지 확인해 볼게요. 역 아래에 있어요.
 - **B** Good idea. / If it's open, do you wanna meet at six?
-  - 좋은 생각이에요. 문을 열면 여섯 시에 만날래요?
+  - 좋은 생각이에요. 문을 열면 6시에 만날래요?
 - **A** Let's make it five. / The market closes at eight.
-  - 다섯 시로 하죠. 시장이 여덟 시에 문을 닫아요.
+  - 5시로 하죠. 시장이 8시에 문을 닫아요.
 - **B** Five works. / Where exactly should we meet?
-  - 다섯 시 좋아요. 정확히 어디서 만나요?
+  - 5시 좋아요. 정확히 어디서 만나요?
 - **A** By the ticket machines at exit four. / I'll text you when I get there.
   - 4번 출구 티켓 기계 옆이요. 도착하면 문자할게요.
 - **B** Great. / I'm bringing an umbrella anyway.
@@ -216,7 +216,7 @@ A와 B는 사진 워크숍에서 만난 사이입니다. 수업이 끝난 뒤 �
 
 - 1번 · B
 - 2번 · `I'm going to check out the night market this weekend.`
-- 3번 · 다섯 시에 4번 출구 티켓 기계 옆입니다.
+- 3번 · 5시에 4번 출구 티켓 기계 옆입니다.
 - 4번 · `I'll bring my new lens.`
 
 ## 듣고 답하기

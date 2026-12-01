@@ -20,7 +20,7 @@ B는 다음 날 도보 투어 참가를 앞두고 담당자 A에게 안내를 �
 - **B** What time should I get there?
   - 몇 시에 도착하면 되나요?
 - **A** The tour starts at ten. Please arrive ten minutes early.
-  - 투어는 열 시에 시작해요. 십 분 일찍 와 주세요.
+  - 투어는 10시에 시작해요. 10분 일찍 와 주세요.
 - **B** Do I need to bring anything?
   - 준비해야 할 게 있나요?
 - **A** Bring water and comfortable shoes.
@@ -46,7 +46,7 @@ B는 다음 날 도보 투어 참가를 앞두고 담당자 A에게 안내를 �
 - Meet outside the visitor center.
   - 방문자 센터 밖에서 만나세요.
 - Please arrive ten minutes early.
-  - 십 분 일찍 와 주세요.
+  - 10분 일찍 와 주세요.
 - Bring water and comfortable shoes.
   - 물을 가져오시고 편한 신발을 신으세요.
 - The meeting point has changed.
@@ -58,8 +58,7 @@ B는 다음 날 도보 투어 참가를 앞두고 담당자 A에게 안내를 �
 - Should I bring cash for a tip?
   - 팁으로 줄 현금을 가져가야 하나요?
 - The tour lasts about two hours.
-  - 투어는 두 시간 정도 걸려요.
-  - 늦으면 어떻게 해야 하나요?
+  - 투어는 2시간 정도 걸려요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -110,7 +109,7 @@ B는 다음 날 도보 투어 참가를 앞두고 담당자 A에게 안내를 �
 - 발음 (미국식 IPA) · /əˈɹaɪv/
 - 뜻 · 정해진 곳에 도착하다
 - 예문 · Please arrive ten minutes early.
-- 번역 · 십 분 일찍 와 주세요.
+- 번역 · 10분 일찍 와 주세요.
 
 ### early
 
@@ -166,7 +165,7 @@ B는 다음 날 도보 투어 참가를 앞두고 담당자 A에게 안내를 �
 - 발음 (미국식 IPA) · /læst/
 - 뜻 · 시간이 얼마간 걸리다
 - 예문 · The tour lasts about two hours.
-- 번역 · 투어는 두 시간 정도 걸려요.
+- 번역 · 투어는 2시간 정도 걸려요.
 
 ### guide
 
@@ -204,11 +203,11 @@ B는 다음 날 도보 투어 참가를 앞두고 담당자 A에게 안내를 �
 
 ## 복습
 
-1. 투어는 열 시에 시작하고 `Please arrive ten minutes early.`라고 합니다. 몇 시에 도착해야 하나요?
-   - A. 열 시 십 분
-   - B. 아홉 시 정각
-   - C. 오전 열 시
-   - D. 아홉 시 오십 분
+1. 투어는 10시에 시작하고 `Please arrive ten minutes early.`라고 합니다. 몇 시에 도착해야 하나요?
+   - A. 10시 10분
+   - B. 9시 정각
+   - C. 오전 10시
+   - D. 9시 50분
 2. 어디에 모이는지 물으세요.
 3. 응용 대화에서 새 집결지는 어디인가요?
 4. 가져갈 것이 있는지 물으세요.

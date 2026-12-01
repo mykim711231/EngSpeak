@@ -50,7 +50,7 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
 - The payment step stays with your current provider.
   - 결제 단계는 현 결제 대행사가 그대로 맡습니다.
 - They're in the January phase, unless you want them moved up.
-  - 1월 단계에 들어가는데, 앞당기기를 원하시면 상황이 달라집니다.
+  - 1월 단계에 들어가는데, 앞당기기를 원하시면 변경 주문이 됩니다.
 - That would be a change order.
   - 그러면 변경 주문이 됩니다.
 - We need your product data feed by March 15.

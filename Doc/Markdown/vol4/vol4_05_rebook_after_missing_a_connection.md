@@ -20,7 +20,7 @@ B가 지연된 첫 항공편 때문에 연결편을 놓쳤습니다. A는 항공
 - **B** Of course. What's the next available flight?
   - 네. 다음에 탈 수 있는 항공편이 언제인가요?
 - **A** There's a seat on the seven thirty flight.
-  - 일곱 시 반 비행기에 자리가 하나 있어요.
+  - 7시 반 비행기에 자리가 하나 있어요.
 - **B** Could you rebook me on that flight?
   - 그 항공편으로 다시 예약해 주실래요?
 - **A** Yes. I'll give you a new boarding pass.
@@ -59,7 +59,6 @@ B가 지연된 첫 항공편 때문에 연결편을 놓쳤습니다. A는 항공
   - 연결편이 있는 더 이른 항공편이 있나요?
 - I'll take whatever gets me there tonight.
   - 오늘 밤에 도착할 수 있는 편이면 무엇이든 탈게요.
-  - 내일 확정된 항공편을 타는 게 좋겠어요.
 
 ## 문장 구조와 바꿔 말하기
 

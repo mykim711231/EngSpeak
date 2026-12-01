@@ -24,7 +24,7 @@ A는 건물 관리자이고 B는 입주 전에 집을 점검하는 사람입니�
 - **B** One outlet in the bedroom doesn't work. / Could you have these fixed / before I move in?
   - 침실 콘센트 하나가 작동하지 않아요. 입주 전에 이것들을 고쳐 주실 수 있나요?
 - **A** We can. / The maintenance team usually comes / within three business days.
-  - 가능합니다. 정비팀은 보통 영업일 기준 사흘 안에 옵니다.
+  - 가능합니다. 정비팀은 보통 영업일 기준 3일 안에 옵니다.
 - **B** Great. / Could you send me a copy / of the repair list?
   - 좋습니다. 수리 목록 사본을 보내 주시겠어요?
 
@@ -48,7 +48,7 @@ A는 건물 관리자이고 B는 입주 전에 집을 점검하는 사람입니�
 - Is there anything else?
   - 또 다른 곳이 있나요?
 - The maintenance team usually comes within three business days.
-  - 정비팀은 보통 영업일 기준 사흘 안에 옵니다.
+  - 정비팀은 보통 영업일 기준 3일 안에 옵니다.
 - Could you send me a copy of the repair list?
   - 수리 목록 사본을 보내 주시겠어요?
 - Is the repair included in the rent?
@@ -116,7 +116,7 @@ A는 건물 관리자이고 B는 입주 전에 집을 점검하는 사람입니�
 - 발음 (미국식 IPA) · /ˈbɪz.nɪs deɪ/
 - 뜻 · 주말과 공휴일을 뺀 평일
 - 예문 · The team comes within three business days.
-- 번역 · 정비팀은 영업일 기준 사흘 안에 옵니다.
+- 번역 · 정비팀은 영업일 기준 3일 안에 옵니다.
 
 ### walkthrough
 

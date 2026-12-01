@@ -18,15 +18,15 @@ A는 3B로 새로 이사 온 사람이고 B는 같은 층 3A에 사는 이웃입
 - **A** Nice to meet you. / I'm Sam. / Could I ask what the quiet hours are?
   - 만나서 반가워요. 저는 샘이에요. 조용히 해야 하는 시간이 언제인지 여쭤봐도 될까요?
 - **B** Usually after ten on weeknights. / Sound carries pretty easily between units, / so we all try to keep it down.
-  - 보통 평일 밤에는 열 시 이후예요. 집들 사이로 소리가 잘 퍼져서 다들 조용히 하려고 해요.
+  - 보통 평일 밤에는 10시 이후예요. 집들 사이로 소리가 잘 퍼져서 다들 조용히 하려고 해요.
 - **A** Good to know. / Could I do laundry on Sunday mornings?
   - 알아 두면 좋겠네요. 일요일 아침에 빨래를 해도 될까요?
 - **B** Sure. / Most people do it then. / Just not before eight.
-  - 그럼요. 대부분 그때 해요. 다만 여덟 시 전에는 안 돼요.
+  - 그럼요. 대부분 그때 해요. 다만 8시 전에는 안 돼요.
 - **A** Got it. / Could you also tell me how to reserve the elevator for a furniture delivery?
   - 알겠습니다. 가구 배송 때 엘리베이터를 어떻게 예약하는지도 알려 주시겠어요?
 - **B** Call the office. / They can reserve it for two hours.
-  - 관리사무소에 전화하세요. 두 시간 동안 예약해 줄 수 있어요.
+  - 관리사무소에 전화하세요. 2시간 동안 예약해 줄 수 있어요.
 
 ## 핵심 문장
 
@@ -48,11 +48,11 @@ A는 3B로 새로 이사 온 사람이고 B는 같은 층 3A에 사는 이웃입
 - Most people do it then.
   - 대부분 그때 해요.
 - Just not before eight.
-  - 다만 여덟 시 전에는 안 돼요.
+  - 다만 8시 전에는 안 돼요.
 - Could you also tell me how to reserve the elevator?
   - 엘리베이터를 어떻게 예약하는지도 알려 주시겠어요?
 - The office can reserve it for two hours.
-  - 관리사무소에서 두 시간 동안 예약해 줄 수 있어요.
+  - 관리사무소에서 2시간 동안 예약해 줄 수 있어요.
 - Would it be okay if we used the courtyard?
   - 안뜰을 써도 괜찮을까요?
 - We'll keep the music low.
@@ -116,7 +116,7 @@ A는 3B로 새로 이사 온 사람이고 B는 같은 층 3A에 사는 이웃입
 - 발음 (미국식 IPA) · /ˈɑ.fɪs/
 - 뜻 · 건물 관리와 예약 업무를 보는 사무실
 - 예문 · The office is open from nine to five.
-- 번역 · 관리사무소는 아홉 시부터 다섯 시까지 열어요.
+- 번역 · 관리사무소는 9시부터 5시까지 열어요.
 
 ### courtyard
 
@@ -144,7 +144,7 @@ A는 3B로 새로 이사 온 사람이고 B는 같은 층 3A에 사는 이웃입
 - 발음 (미국식 IPA) · /ˌɹæp ˈʌp/
 - 뜻 · 하던 일이나 모임을 마무리하다
 - 예문 · We'll wrap up by ten.
-- 번역 · 열 시까지 마무리할게요.
+- 번역 · 10시까지 마무리할게요.
 
 ### building
 
@@ -193,7 +193,7 @@ A는 토요일에 친구 몇 명을 초대하려고 합니다. B는 안뜰을 �
 - **A** Thanks. / Could you tell me how late we can stay out there?
   - 고마워요. 거기서 몇 시까지 있을 수 있는지 알려 주시겠어요?
 - **B** Until ten. / After that, the security guard will ask you to wrap up.
-  - 열 시까지요. 그 이후에는 경비원이 마무리해 달라고 할 거예요.
+  - 10시까지요. 그 이후에는 경비원이 마무리해 달라고 할 거예요.
 - **A** That's fine. / We'll keep the music low.
   - 괜찮아요. 음악은 작게 틀게요.
 - **B** Perfect. / Have fun, / and welcome to the building.
@@ -204,10 +204,10 @@ A는 토요일에 친구 몇 명을 초대하려고 합니다. B는 안뜰을 �
 ## 복습
 
 1. B가 조용히 해야 하는 시간으로 말한 때는 언제인가요?
-   - A. 평일 열 시 이후
-   - B. 주말 여덟 시 이후
+   - A. 평일 10시 이후
+   - B. 주말 8시 이후
    - C. 매일 자정 이후
-   - D. 평일 아홉 시 이후
+   - D. 평일 9시 이후
 2. 조용히 해야 하는 시간이 언제인지 정중하게 물어보세요.
 3. A가 일요일 아침에 하려는 일은 무엇인가요?
 4. 저녁에 음악을 틀어도 되는지 정중하게 물어보세요.

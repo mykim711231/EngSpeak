@@ -24,7 +24,7 @@ A와 B는 함께 사는 룸메이트이고, 최근 부엌 청소 문제로 서�
 - **B** I can live with that. / Could we also keep the counters clear? / I need space to prep.
   - 그 정도면 괜찮아. 조리대도 비워 두면 좋겠어. 준비할 공간이 필요하거든.
 - **A** Agreed. / And if someone can't clean up, / they text the group by ten.
-  - 동의해. 그리고 정말 못 치우는 날에는 열 시까지 단체 채팅에 알리기.
+  - 동의해. 그리고 정말 못 치우는 날에는 10시까지 단체 채팅에 알리기.
 - **B** That works for me. / I'll check with Jae tonight / and confirm with everyone.
   - 나도 좋아. 오늘 밤에 재에게 확인하고 다들한테 알릴게.
 
@@ -56,7 +56,7 @@ A와 B는 함께 사는 룸메이트이고, 최근 부엌 청소 문제로 서�
 - I need space to prep.
   - 준비할 공간이 필요해.
 - If someone can't clean up, they text the group by ten.
-  - 못 치우는 날에는 열 시까지 단체 채팅에 알려.
+  - 못 치우는 날에는 10시까지 단체 채팅에 알려.
 - Before we make it official, should we check with Jae?
   - 공식적으로 정하기 전에 재에게 확인해 볼까?
 
@@ -217,7 +217,7 @@ A와 B는 함께 사는 룸메이트이고, 최근 부엌 청소 문제로 서�
 ### 정답과 예시 답변
 
 - 1번 · A
-- 2번 · 요리한 사람이 그날 치우기, 아침까지 싱크대에 그릇을 남기지 않기, 조리대 비워 두기, 못 치우면 열 시까지 단체 채팅에 알리기입니다.
+- 2번 · 요리한 사람이 그날 치우기, 아침까지 싱크대에 그릇을 남기지 않기, 조리대 비워 두기, 못 치우면 10시까지 단체 채팅에 알리기입니다.
 - 3번 · `I get stressed because I can't cook when the sink is full.`
 - 4번 · 도구를 창고에 넣기, 물 주기 표를 따르기, 물 주기를 공동 당번으로 하기, 금요일까지 단체 채팅으로 확인하기입니다.
 

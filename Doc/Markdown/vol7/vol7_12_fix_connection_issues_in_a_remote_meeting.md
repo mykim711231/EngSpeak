@@ -195,7 +195,7 @@ A는 회의 진행자 Maya이고 B는 참석자 Jisoo입니다. Jisoo의 마이�
 - **A** No, it's new. / I'll paste it in the chat.
   - 아니요, 새로 바뀌었어요. 채팅에 붙여 넣을게요.
 - **B** Thanks. / I'll stay on the phone for the rest of the call.
-  - 감사합니다. 남은 회의는 전화로 있을게요.
+  - 감사합니다. 남은 회의는 전화로 참여할게요.
 - **A** Perfect. / Can you hear everyone clearly?
   - 좋아요. 모두의 말이 잘 들리나요?
 - **B** Yes, much better. / Thanks for helping me reconnect.

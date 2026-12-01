@@ -20,7 +20,7 @@ A는 예측 모델 발표를 맡은 Maya이고 B는 회의적인 경영진 Danie
 - **B** That doesn't prove it's right.
   - 그것만으로 맞다는 게 증명되지는 않죠.
 - **A** You're right—it doesn't. / I don't want to guess beyond the data. / I can share the error range and the assumptions by Friday.
-  - 맞습니다. 그것만으로는 증명되지 않아요. 데이터 밖으로 짐작하고 싶지는 않습니다. 금요일까지 오차 범위와 가정을 공유할 수 있습니다.
+  - 맞습니다. 그것만으로는 증명되지 않습니다. 데이터 밖으로 짐작하고 싶지는 않습니다. 금요일까지 오차 범위와 가정을 공유할 수 있습니다.
 - **B** And what if those assumptions don't hold?
   - 그 가정이 맞지 않으면요?
 - **A** If the assumptions are wrong, / the recommendation would change. / But based on the current evidence, / the direction is still to move forward. / That's the main point I want to return to.
@@ -193,7 +193,7 @@ A는 일정 지연을 설명하는 리드 Jisoo이고 B는 고객 책임자 Dani
 - **B** Testing doesn't guarantee a launch.
   - 테스트가 출시를 보장하지는 않죠.
 - **A** You're right—it doesn't. / I don't want to promise a date I can't defend. / I can share the test results and a revised timeline by Tuesday.
-  - 맞습니다. 보장하지는 않아요. 지킬 수 없는 날짜를 약속하고 싶지는 않습니다. 화요일까지 테스트 결과와 수정된 일정을 공유할 수 있습니다.
+  - 맞습니다. 보장하지는 않습니다. 지킬 수 없는 날짜를 약속하고 싶지는 않습니다. 화요일까지 테스트 결과와 수정된 일정을 공유할 수 있습니다.
 - **B** And if testing fails?
   - 테스트가 실패하면요?
 - **A** If testing fails, / the date will move again. / But based on what we've seen this week, / the risk is lower than last month. / The main point is that we're now testing the fix, not waiting for it.

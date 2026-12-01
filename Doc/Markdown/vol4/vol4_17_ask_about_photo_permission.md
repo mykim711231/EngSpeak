@@ -54,12 +54,11 @@ B는 미술관 상설 전시에서 사진을 찍기 전에 A에게 질문합니�
 - Where can I take photos?
   - 어디에서 사진을 찍을 수 있나요?
 - You can take photos in the main hall.
-  - 중앙 홀에서는 사진을 찍어도 돼요.
+  - 중앙 홀에서 사진을 찍을 수 있어요.
 - Is it okay to photograph the signs?
   - 안내판을 사진으로 찍어도 되나요?
 - Please ask the staff before you shoot.
   - 촬영 전에 직원에게 물어보세요.
-  - 중앙 홀에서 사진을 찍을 수 있어요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -196,9 +195,9 @@ B는 상설 전시에서 사진 촬영이 허용된다는 말을 듣고 특별 �
 - **B** Can I use a selfie stick?
   - 셀카봉을 써도 되나요?
 - **A** No, long sticks aren't allowed in the galleries.
-  - 아니요, 전시실에서는 긴 막대는 안 돼요.
+  - 아니요, 전시실에서는 긴 막대를 사용할 수 없어요.
 - **B** Thank you. I'll wait until we get there.
-  - 감사합니다. 거기 가서 찍을게요.
+  - 감사합니다. 거기 도착할 때까지 기다렸다가 찍을게요.
 
 촬영 규칙은 같은 시설 안에서도 전시실마다 다를 수 있습니다. 사진과 영상, 플래시를 각각 확인하세요.
 

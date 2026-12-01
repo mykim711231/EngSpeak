@@ -16,7 +16,7 @@ B는 약국에서 반창고와 체온계를 찾습니다. A는 매장 직원입�
 - **B** Yes. Where can I find bandages?
   - 네. 반창고는 어디에 있어요?
 - **A** They're in aisle three with the first aid supplies.
-  - 삼 번 통로에 구급용품과 함께 있어요.
+  - 3번 통로에 구급용품과 함께 있어요.
 - **B** Thank you. Do you have digital thermometers?
   - 감사합니다. 디지털 체온계도 있나요?
 - **A** Yes, they're on the top shelf in the same aisle.
@@ -59,7 +59,6 @@ B는 약국에서 반창고와 체온계를 찾습니다. A는 매장 직원입�
   - 이건 카운터 뒤에 있나요?
 - Can I pay at the pharmacy counter?
   - 약국 카운터에서 결제할 수 있나요?
-  - 작은 포장으로 할게요.
 
 ## 문장 구조와 바꿔 말하기
 

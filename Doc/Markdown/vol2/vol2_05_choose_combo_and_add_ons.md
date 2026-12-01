@@ -191,7 +191,7 @@ B는 주문한 세트의 음료를 크게 바꾸고 아보카도를 추가할지
 - **B** I'll stick with the regular size. I'd like to add avocado, though.
   - 기본 크기로 할게요. 그런데 아보카도는 추가하고 싶어요.
 - **A** Sure. That's two dollars extra.
-  - 네. 그건 이 달러가 더 붙어요.
+  - 네. 그건 2달러가 더 붙어요.
 - **B** Okay, add avocado, please.
   - 알겠어요. 아보카도 추가해 주세요.
 - **A** Got it. One combo with avocado and a regular drink.

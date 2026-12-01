@@ -18,7 +18,7 @@ A는 B의 해고 소식을 듣고 연락한 친구이고, B는 최근에 일자�
 - **A** That makes sense. / You don't have to have it all figured out right now.
   - 그럴 만해. 지금 당장 다 정리되어 있을 필요는 없어.
 - **B** I appreciate that. / People mean well, / but the advice gets exhausting.
-  - 그렇게 말해 주니 고맙다. 다들 좋은 뜻이겠지만 조언이 쌓이면 지쳐.
+  - 그렇게 말해 주니 고맙다. 다들 좋은 뜻이겠지만 그 조언은 지치게 해.
 - **A** I get it. / It's hard / because everyone wants you to be okay right away.
   - 이해해. 다들 네가 당장 괜찮아지길 바라서 힘든 거지.
 - **B** Exactly. / I just need a few quiet days.
@@ -97,7 +97,7 @@ A는 B의 해고 소식을 듣고 연락한 친구이고, B는 최근에 일자�
 - 발음 (미국식 IPA) · /ˌmin ˈwel/
 - 뜻 · 좋은 마음으로 하는 말이나 행동이다
 - 예문 · People mean well, but the advice gets exhausting.
-- 번역 · 다들 좋은 뜻이겠지만 조언이 쌓이면 지쳐.
+- 번역 · 다들 좋은 뜻이겠지만 그 조언은 지치게 해.
 
 ### advice
 

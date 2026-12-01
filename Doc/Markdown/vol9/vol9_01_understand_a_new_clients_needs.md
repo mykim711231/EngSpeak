@@ -199,7 +199,7 @@ A는 디지털 제품 스튜디오 Pinecrest의 담당 리드 Maya이고, B는 �
 - **A** Okay. / So the priority is phone ordering for the April 30 launch, / and kiosks in the January phase. / Did I get that right?
   - 알겠습니다. 그럼 우선순위는 4월 30일 출시를 위한 휴대폰 주문이고, 키오스크는 1월 단계입니다. 제가 맞게 이해했나요?
 - **B** Yes, that's right. / A short summary by Friday would help us align the team.
-  - 네, 맞습니다. 금요일까지 짧은 요약을 주시면 팀을 정렬하는 데 도움이 되겠습니다.
+  - 네, 맞습니다. 금요일까지 짧은 요약을 주시면 팀의 의견을 맞추는 데 도움이 되겠습니다.
 
 새 참석자가 합류하면 이미 들은 내용을 한 문장으로 압축해 전달한 뒤, 새 요구가 첫 출시와 후속 단계 중 어디에 속하는지 확인합니다. `Just so I understand—`는 상대의 말을 끊지 않고 의도를 확인할 때 유용합니다.
 

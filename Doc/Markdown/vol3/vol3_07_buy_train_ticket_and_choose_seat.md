@@ -20,7 +20,7 @@ B는 매표소의 직원 A에게 리버턴까지 가는 기차표를 구매합�
 - **B** One-way, please. Is there a train this afternoon?
   - 편도로 주세요. 오늘 오후에 기차가 있나요?
 - **A** Yes. There's one at two thirty.
-  - 네. 두 시 반에 한 편 있어요.
+  - 네. 2시 반에 한 편 있어요.
 - **B** That works for me. Could I get a window seat?
   - 그 시간이 괜찮아요. 창가 자리로 받을 수 있을까요?
 - **A** Yes. Seat twelve A is by the window.
@@ -59,7 +59,6 @@ B는 매표소의 직원 A에게 리버턴까지 가는 기차표를 구매합�
   - 표 날짜를 바꿀 수 있나요?
 - The quiet car is at the front.
   - 조용한 칸은 맨 앞에 있어요.
-  - 더 늦은 열차로 할게요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -184,7 +183,7 @@ B는 매표소의 직원 A에게 리버턴까지 가는 기차표를 구매합�
 B는 일행과 붙어 앉고 싶습니다. 가까운 시각의 열차에는 통로를 사이에 둔 자리만 남았습니다.
 
 - **A** There are seats on the two thirty train.
-  - 두 시 반 열차에 자리가 있어요.
+  - 2시 반 열차에 자리가 있어요.
 - **B** Do you have two seats together?
   - 붙어 있는 자리가 두 개 있나요?
 - **A** There are two seats across the aisle.
@@ -192,7 +191,7 @@ B는 일행과 붙어 앉고 싶습니다. 가까운 시각의 열차에는 통�
 - **B** Is there a later train with seats together?
   - 더 늦은 열차에는 붙은 자리가 있나요?
 - **A** Yes, there are two seats together at three fifteen.
-  - 네, 세 시 십오 분 열차에 붙은 자리가 있어요.
+  - 네, 3시 15분 열차에 붙은 자리가 있어요.
 - **B** Is there food on the train?
   - 열차 안에서 음식을 살 수 있나요?
 - **A** Yes, there's a cafe car near the middle.
@@ -217,7 +216,7 @@ B는 일행과 붙어 앉고 싶습니다. 가까운 시각의 열차에는 통�
 
 - 1번 · C
 - 2번 · `I'd like a one-way ticket to Riverton.`
-- 3번 · 세 시 십오 분입니다.
+- 3번 · 3시 15분입니다.
 - 4번 · `Could I get a window seat?`
 
 ## 듣고 답하기

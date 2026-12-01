@@ -195,7 +195,7 @@ A는 업무를 이어받는 동료 Ryan이고 B는 곧 휴가를 떠나는 Jisoo
 - **A** Good. / What should I do if finance sends the numbers late?
   - 좋네요. 재무팀이 수치를 늦게 보내면 어떻게 해야 하나요?
 - **B** Send them to me anyway. / I'll still check email on Thursday.
-  - 그래도 저에게 보내 주세요. 목요일에는 아직 이메일을 확인해요.
+  - 그래도 저에게 보내 주세요. 목요일에도 이메일은 확인할 거예요.
 - **A** Okay. / And when should we check in again?
   - 알겠어요. 그리고 언제 다시 확인할까요?
 - **B** Friday morning, / before the deadline.

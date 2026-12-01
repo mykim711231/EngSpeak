@@ -20,11 +20,11 @@ A는 데이터 분석가 Maya이고 B는 매니저 Daniel입니다. Maya가 주�
 - **B** Where's the biggest change?
   - 가장 큰 변화는 어디인가요?
 - **A** Right here, in early April. / We added the mobile app, / and usage jumped in two weeks.
-  - 바로 여기, 4월 초입니다. 모바일 앱을 추가했고, 사용량이 2주 만에 크게 올랐어요.
+  - 바로 여기, 4월 초입니다. 모바일 앱을 추가했고, 사용량이 2주 만에 크게 올랐습니다.
 - **B** Is that all organic growth?
   - 그게 전부 자연 성장인가요?
 - **A** Not entirely. / The app campaign ran at the same time, / so we can't separate the two effects. / Still, the trend has held for two months, / so the implication is that mobile is likely driving growth.
-  - 전부는 아닙니다. 앱 캠페인이 동시에 진행돼서 두 효과를 분리할 수 없어요. 그래도 추세가 두 달째 이어지고 있어서, 모바일이 성장을 이끌고 있을 가능성이 큽니다.
+  - 전부는 아닙니다. 앱 캠페인이 동시에 진행돼서 두 효과를 분리할 수 없습니다. 그래도 추세가 두 달째 이어지고 있어서, 모바일이 성장을 이끌고 있을 가능성이 큽니다.
 - **B** Got it. / That's the number I'll take to the leadership meeting.
   - 알겠습니다. 그 숫자를 경영진 회의에 가져가겠습니다.
 

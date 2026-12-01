@@ -187,7 +187,7 @@ B는 이번 달 데이터 초과 요금도 발견합니다. A는 초과 요금�
 - **B** Yes. / There's also a thirty-dollar data overage charge.
   - 네. 30달러 데이터 초과 요금도 있어요.
 - **A** You went over your data limit / by two gigabytes.
-  - 데이터 한도를 이 기가바이트 초과하셨어요.
+  - 데이터 한도를 2기가바이트 초과하셨어요.
 - **B** I didn't realize that. / Can you waive the overage fee this time?
   - 몰랐어요. 이번에는 초과 요금을 면제해 주실 수 있나요?
 - **A** I can request a one-time credit.

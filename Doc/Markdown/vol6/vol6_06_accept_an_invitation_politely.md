@@ -20,13 +20,13 @@ A는 친구 몇 명을 집으로 초대해 저녁을 준비하는 사람이고, 
 - **B** Sounds perfect. / What time should I be there?
   - 딱 좋네. 몇 시에 가면 돼?
 - **A** Around seven. / We're going to start with some appetizers on the patio.
-  - 일곱 시쯤. 파티오에서 애피타이저로 시작할 거야.
+  - 7시쯤. 파티오에서 애피타이저로 시작할 거야.
 - **B** Seven works. / Should I bring anything?
-  - 일곱 시 좋아. 뭐 가져갈까?
+  - 7시 좋아. 뭐 가져갈까?
 - **A** Maybe a bottle of wine, if you'd like. / Oh, and could you come at six thirty instead? / I'm going to need a hand setting up.
-  - 와인 한 병이면 좋겠어, 원한다면. 아, 그리고 여섯 시 삼십 분에 와 줄 수 있어? 준비하는 데 손이 필요할 것 같아.
+  - 와인 한 병이면 좋겠어, 원한다면. 아, 그리고 6시 30분에 와 줄 수 있어? 준비하는 데 손이 필요할 것 같아.
 - **B** No problem. / I'll bring a red and get there at six thirty.
-  - 문제없어. 레드 와인을 가져가고 여섯 시 삼십 분에 도착할게.
+  - 문제없어. 레드 와인을 가져가고 6시 30분에 도착할게.
 
 ## 핵심 문장
 
@@ -50,15 +50,15 @@ A는 친구 몇 명을 집으로 초대해 저녁을 준비하는 사람이고, 
 - We're going to start with some appetizers on the patio.
   - 파티오에서 애피타이저로 시작할 거야.
 - Seven works.
-  - 일곱 시 좋아.
+  - 7시 좋아.
 - Maybe a bottle of wine, if you'd like.
   - 와인 한 병이면 좋겠어, 원한다면.
 - Could you come at six thirty instead?
-  - 대신 여섯 시 삼십 분에 와 줄 수 있어?
+  - 대신 6시 30분에 와 줄 수 있어?
 - I'm going to need a hand setting up.
   - 준비하는 데 손이 필요할 것 같아.
 - I'll bring a red and get there at six thirty.
-  - 레드 와인을 가져가고 여섯 시 삼십 분에 도착할게.
+  - 레드 와인을 가져가고 6시 30분에 도착할게.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -125,7 +125,7 @@ A는 친구 몇 명을 집으로 초대해 저녁을 준비하는 사람이고, 
 - 발음 (미국식 IPA) · /ɪnˈsted/
 - 뜻 · 앞의 것 대신에
 - 예문 · Could you come at six thirty instead?
-- 번역 · 대신 여섯 시 삼십 분에 와 줄 수 있어?
+- 번역 · 대신 6시 30분에 와 줄 수 있어?
 
 ### hand
 
@@ -146,7 +146,7 @@ A는 친구 몇 명을 집으로 초대해 저녁을 준비하는 사람이고, 
 - 발음 (미국식 IPA) · /ˌɡet ˈðeɹ/
 - 뜻 · 목적한 장소에 도착하다
 - 예문 · I'll get there at six thirty.
-- 번역 · 여섯 시 삼십 분에 도착할게.
+- 번역 · 6시 30분에 도착할게.
 
 ### pretty
 
@@ -197,9 +197,9 @@ A는 친구 몇 명을 집으로 초대해 저녁을 준비하는 사람이고, 
 - **B** Got it. / What time are we starting again?
   - 알겠어. 시작 시간이 다시 몇 시지?
 - **A** Seven, same as before. / My brother is going to grill.
-  - 전과 같이 일곱 시. 우리 형이 고기를 구울 거야.
+  - 전과 같이 7시. 우리 형이 고기를 구울 거야.
 - **B** Sounds great. / I'll be there at seven with the salad.
-  - 좋네. 일곱 시에 샐러드 들고 갈게.
+  - 좋네. 7시에 샐러드 들고 갈게.
 
 음식을 바꿔 가져갈 때는 무엇을 준비하는지와 알레르기 같은 조건을 함께 확인하면 서로 부담이 줄어듭니다.
 

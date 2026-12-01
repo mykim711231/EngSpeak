@@ -185,7 +185,7 @@ A는 프로젝트 리드 Maya이고 B는 고객 측 책임자 Daniel입니다. A
 A는 HR 리드 Jisoo이고 B는 운영 책임자 Daniel입니다. 법무 검토가 길어져 온보딩 시작일이 늦어지고, 새 날짜와 임시 체크리스트라는 절충안을 논의합니다.
 
 - **A** I want to update you on the onboarding rollout. / We're going to miss the original start date.
-  - 온보딩 전개 일정을 업데이트해 드리겠습니다. 원래 시작 날짜를 맞추지 못하게 됐습니다.
+  - 온보딩 도입 일정을 업데이트해 드리겠습니다. 원래 시작 날짜를 맞추지 못하게 됐습니다.
 - **B** What caused the delay?
   - 지연 원인이 무엇인가요?
 - **A** Legal found two issues in the checklist. / We've already revised the document, / but the review is taking longer than expected.

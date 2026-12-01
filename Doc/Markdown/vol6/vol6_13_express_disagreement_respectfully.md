@@ -9,7 +9,7 @@
 
 ## 기본 대화
 
-A와 B는 친구 넷이 함께 떠나는 여행을 준비합니다. A는 차를 빌리자고 하고, B는 비용이 걱정됩니다. 두 사람은 서로의 이유를 듣고 일주일 내내가 아니라 이틀만 빌리는 절충안을 찾습니다.
+A와 B는 친구 넷이 함께 떠나는 여행을 준비합니다. A는 차를 빌리자고 하고, B는 비용이 걱정됩니다. 두 사람은 서로의 이유를 듣고 일주일 내내가 아니라 2일만 빌리는 절충안을 찾습니다.
 
 - **A** I still think we should rent a car for the trip.
   - 나는 그래도 여행에 차를 빌려야 한다고 생각해.
@@ -20,7 +20,7 @@ A와 B는 친구 넷이 함께 떠나는 여행을 준비합니다. A는 차를 
 - **B** Fair enough. / I didn't realize the schedule was that thin.
   - 그렇구나. 버스가 그렇게 뜸한 줄은 몰랐어.
 - **A** So maybe we compromise. / We could rent for two days instead of the whole week.
-  - 그래서 절충해 보자. 일주일 내내가 아니라 이틀만 빌릴 수도 있어.
+  - 그래서 절충해 보자. 일주일 내내가 아니라 2일만 빌릴 수도 있어.
 - **B** That could work. / I'd feel better because we'd still have a cap on spending.
   - 그건 괜찮을 것 같아. 지출 상한이 있으니까 마음이 놓여.
 - **A** Exactly. / And we can split it four ways, / so it won't hit anyone too hard.
@@ -39,7 +39,7 @@ A와 B는 친구 넷이 함께 떠나는 여행을 준비합니다. A는 차를 
 - My concern is time, though.
   - 그래도 내 걱정은 시간이야.
 - We could rent for two days instead of the whole week.
-  - 일주일 내내가 아니라 이틀만 빌릴 수도 있어.
+  - 일주일 내내가 아니라 2일만 빌릴 수도 있어.
 
 ### 확장 표현
 
@@ -211,7 +211,7 @@ A와 B는 같은 여행에 친구 지수도 부르자는 이야기를 합니다.
    - C. 차가 너무 커서
    - D. 주차할 곳이 없어서
 2. 상대 의견을 인정하고 비용 걱정을 because로 말해 보세요.
-3. 이틀만 빌리자는 절충안을 제안해 보세요.
+3. 2일만 빌리자는 절충안을 제안해 보세요.
 4. 응용 대화에서 두 사람이 지수 문제로 내린 결정은 무엇인가요?
 
 ### 정답과 예시 답변

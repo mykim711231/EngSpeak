@@ -187,11 +187,11 @@ A와 B는 친한 친구입니다. 이번에는 A가 B의 생일 저녁 약속을
 - **A** I messed up, and I know it.
   - 내가 잘못했어, 그리고 그건 나도 알아.
 - **B** You forgot my birthday dinner. / I sat at the restaurant for an hour.
-  - 내 생일 저녁을 잊었잖아. 나는 식당에서 한 시간을 앉아 있었어.
+  - 내 생일 저녁을 잊었잖아. 나는 식당에서 1시간 동안 앉아 있었어.
 - **A** I did. / I was at the office trying to finish something, / but that's not a good enough reason.
   - 맞아. 사무실에서 뭔가를 끝내려고 했는데, 그건 충분한 이유가 되지 못해.
 - **B** The part that hurt was seeing your post at nine. / You looked pretty relaxed.
-  - 아팠던 건 아홉 시에 네 게시물을 본 거야. 꽤 여유로워 보이더라.
+  - 아팠던 건 9시에 네 게시물을 본 거야. 꽤 여유로워 보이더라.
 - **A** That's fair. / I should have called the moment I knew I'd miss it.
   - 그 말 맞아. 못 갈 거라는 걸 안 순간 바로 전화했어야 했어.
 - **B** Yeah. / I don't need a perfect apology. / I need to know it won't happen again.

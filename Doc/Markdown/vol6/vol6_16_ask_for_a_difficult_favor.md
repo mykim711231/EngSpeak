@@ -16,17 +16,17 @@ A는 목요일 이른 비행기를 타야 하는 사람이고, B는 차를 가�
 - **B** Sure. / What's going on?
   - 그래. 무슨 일이야?
 - **A** I have a 7 a.m. flight on Thursday, / and I can't get a ride that early. / Would you be able to drive me to the airport? / No pressure if you can't.
-  - 목요일 아침 일곱 시 비행기인데 그렇게 일찍 차를 구하기가 어려워. 공항까지 태워 줄 수 있을까? 어려우면 괜찮아.
+  - 목요일 아침 7시 비행기인데 그렇게 일찍 차를 구하기가 어려워. 공항까지 태워 줄 수 있을까? 어려우면 괜찮아.
 - **B** That's a big ask. / What time would you need me?
   - 그건 좀 큰 부탁인데. 몇 시에 필요해?
 - **A** Around five. / I know that's a lot to ask, / and I don't want to put you out. / It's completely okay if you can't.
-  - 다섯 시쯤. 많이 부탁하는 건 아는데, 너에게 폐 끼치고 싶지 않아. 정말 안 돼도 괜찮아.
+  - 5시쯤. 많이 부탁하는 건 아는데, 너에게 폐 끼치고 싶지 않아. 정말 안 돼도 괜찮아.
 - **B** Well, let me check with my family. / We're supposed to have breakfast that morning.
   - 음, 가족한테 먼저 물어볼게. 그날 아침에 같이 밥을 먹기로 했거든.
 - **A** Of course. / Take your time. / And I'd be happy to cover for you anytime.
   - 그럼. 천천히 해. 그리고 언제든 네 일을 대신해 줄 수 있어.
 - **B** Okay. / I can do it if we leave at five fifteen. / I'll let you know tonight.
-  - 좋아. 다섯 시 십오 분에 출발하면 내가 할 수 있어. 오늘 밤에 알려 줄게.
+  - 좋아. 5시 15분에 출발하면 내가 할 수 있어. 오늘 밤에 알려 줄게.
 
 ## 핵심 문장
 
@@ -46,7 +46,7 @@ A는 목요일 이른 비행기를 타야 하는 사람이고, B는 차를 가�
 - No pressure if you can't.
   - 어려우면 괜찮아.
 - I have a 7 a.m. flight on Thursday.
-  - 목요일 아침 일곱 시 비행기야.
+  - 목요일 아침 7시 비행기야.
 - I can't get a ride that early.
   - 그렇게 일찍 차를 구할 수가 없어.
 - It's completely okay if you can't.
@@ -97,14 +97,14 @@ A는 목요일 이른 비행기를 타야 하는 사람이고, B는 차를 가�
 - 발음 (미국식 IPA) · /ˈeɹ.pɔɹt/
 - 뜻 · 비행기가 뜨고 내리는 장소
 - 예문 · I need to be at the airport by five thirty.
-- 번역 · 다섯 시 삼십 분까지 공항에 가야 해.
+- 번역 · 5시 30분까지 공항에 가야 해.
 
 ### flight
 
 - 발음 (미국식 IPA) · /flaɪt/
 - 뜻 · 비행기를 타고 떠나는 일정
 - 예문 · I have a 7 a.m. flight on Thursday.
-- 번역 · 목요일 아침 일곱 시 비행기가 있어.
+- 번역 · 목요일 아침 7시 비행기가 있어.
 
 ### ride
 
@@ -193,7 +193,7 @@ A는 목요일 이른 비행기를 타야 하는 사람이고, B는 차를 가�
 - **B** Ouch. / How long is the shift?
   - 아이쿠. 근무가 몇 시간이야?
 - **A** Six hours. / I know that's a lot. / And it's completely okay if you say no.
-  - 여섯 시간. 많이 부탁하는 거 알아. 정말 안 돼도 괜찮아.
+  - 6시간. 많이 부탁하는 거 알아. 정말 안 돼도 괜찮아.
 - **B** Let me look at my week. / I could probably do the morning half.
   - 이번 주 일정을 볼게. 아마 오전은 될 것 같아.
 - **A** That would help so much. / I'll trade shifts with you next week, / and lunch is on me.
@@ -219,7 +219,7 @@ A는 목요일 이른 비행기를 타야 하는 사람이고, B는 차를 가�
 - 1번 · A
 - 2번 · `Can I ask you a big favor? Would you be able to drive me to the airport? No pressure if you can't.`
 - 3번 · `I know that's a lot to ask, and it's completely okay if you can't.`
-- 4번 · 여섯 시간 근무 중 오전 시간대입니다.
+- 4번 · 6시간 근무 중 오전 시간대입니다.
 
 ## 듣고 답하기
 
@@ -233,7 +233,7 @@ A는 목요일 이른 비행기를 타야 하는 사람이고, B는 차를 가�
 ### 2. 부담 인정하고 거절 허용하기
 
 - 상대 음성 · That's a big ask. What time would you need me?
-- 힌트 · 다섯 시쯤 필요하다고 말하고, 많이 부탁하는 건 아는데 안 돼도 괜찮다고 덧붙이세요.
+- 힌트 · 5시쯤 필요하다고 말하고, 많이 부탁하는 건 아는데 안 돼도 괜찮다고 덧붙이세요.
 - 예시 답변 · Around five. I know that's a lot to ask, and it's completely okay if you can't.
 - 확인 · 구체적인 시간과 거절 허용을 함께 말했나요?
 

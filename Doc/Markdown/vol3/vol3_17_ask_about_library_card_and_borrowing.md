@@ -24,7 +24,7 @@ B는 처음으로 동네 도서관에서 책을 빌리려고 합니다.
 - **B** How long can I keep a book?
   - 책은 얼마나 오래 빌릴 수 있나요?
 - **A** Three weeks for most books here.
-  - 여기 있는 대부분의 책은 삼 주예요.
+  - 여기 있는 대부분의 책은 3주예요.
 - **B** Great. I'd like to apply.
   - 좋습니다. 신청할게요.
 
@@ -59,7 +59,6 @@ B는 처음으로 동네 도서관에서 책을 빌리려고 합니다.
   - 어느 분관에서든 책을 반납할 수 있어요.
 - Your card is ready to use.
   - 회원증을 바로 사용할 수 있어요.
-  - 책 반납함은 정문 옆에 있어요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -178,7 +177,7 @@ B는 처음으로 동네 도서관에서 책을 빌리려고 합니다.
 
 ## 발음 포인트
 
-`How LONG can I keep a book?`은 기간을, `WHEN is this book DUE?`는 날짜를 묻습니다. 답이 ‘삼 주’인지 날짜인지 들어 보고 질문을 다시 말하세요.
+`How LONG can I keep a book?`은 기간을, `WHEN is this book DUE?`는 날짜를 묻습니다. 답이 ‘3주’인지 날짜인지 들어 보고 질문을 다시 말하세요.
 
 ## 응용 대화
 

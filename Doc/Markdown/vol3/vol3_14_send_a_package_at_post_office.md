@@ -54,12 +54,11 @@ B는 책을 담은 소포를 국내 다른 도시로 보냅니다. A는 우체�
 - Please check the ZIP code.
   - 우편번호를 확인해 주세요.
 - The tracking number is on the receipt.
-  - 운송장 번호는 영수증에 있어요.
+  - 배송 추적 번호는 영수증에 있어요.
 - I'd like to send this by express mail.
   - 이걸 속달로 보내고 싶어요.
 - Please write the return address here.
   - 여기에 반송 주소를 적어 주세요.
-  - 배송 추적 번호는 영수증에 있습니다.
 
 ## 문장 구조와 바꿔 말하기
 

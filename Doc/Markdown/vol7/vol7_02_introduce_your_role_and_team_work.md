@@ -109,7 +109,7 @@ A는 팀 매니저 Daniel이고 B는 새로 합류한 Jisoo입니다. Daniel이 
 ### training session
 
 - 발음 (미국식 IPA) · /ˈtɹeɪ.nɪŋ ˈseʃ.ən/
-- 뜻 · 교육을 진행하는 한 번의 시간
+- 뜻 · 교육을 한 번 진행하는 시간
 - 예문 · I run the first training session.
 - 번역 · 저는 첫 교육을 진행해요.
 

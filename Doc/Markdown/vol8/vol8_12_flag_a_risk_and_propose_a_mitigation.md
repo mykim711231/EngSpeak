@@ -24,7 +24,7 @@ A는 보안 리드 Maya이고 B는 책임자 Daniel입니다. 두 사람은 공�
 - **B** That's significant. / What do you propose?
   - 상당히 큰 문제네요. 무엇을 제안하나요?
 - **A** Given the risk, / I recommend a phased launch. / We can start with internal users / and add external access after the review. / Jisoo would own the migration. / Can we approve that today?
-  - 위험을 고려하면 단계 출시를 추천합니다. 내부 사용자부터 시작하고, 검토가 끝난 뒤 외부 접근을 추가할 수 있어요. 마이그레이션은 지수 씨가 맡습니다. 오늘 승인할 수 있을까요?
+  - 위험을 고려하면 단계 출시를 추천합니다. 내부 사용자부터 시작하고, 검토가 끝난 뒤 외부 접근을 추가할 수 있습니다. 마이그레이션은 지수 씨가 맡습니다. 오늘 승인할 수 있을까요?
 - **B** Yes. / Let's do that, / and we'll review the timeline again on Friday.
   - 네. 그렇게 하죠. 금요일에 일정을 다시 검토합시다.
 

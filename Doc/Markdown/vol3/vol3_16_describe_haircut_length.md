@@ -18,7 +18,7 @@ B는 머리 모양은 유지하고 끝부분만 다듬고 싶습니다. A가 원
 - **A** How much should I take off?
   - 얼마나 잘라 드릴까요?
 - **B** About an inch, please.
-  - 일 인치 정도 잘라 주세요.
+  - 1인치 정도 잘라 주세요.
 - **A** Do you want to keep the same shape?
   - 지금 모양을 유지할까요?
 - **B** Yes, please. Could you show me the length before you cut?
@@ -35,7 +35,7 @@ B는 머리 모양은 유지하고 끝부분만 다듬고 싶습니다. A가 원
 - Just a trim, please.
   - 끝부분만 다듬어 주세요.
 - Could you take off about an inch?
-  - 일 인치 정도 잘라 주실래요?
+  - 1인치 정도 잘라 주실래요?
 - Keep the top a little longer, please.
   - 윗부분은 조금 더 길게 남겨 주세요.
 - Could you show me the length before you cut?
@@ -54,18 +54,17 @@ B는 머리 모양은 유지하고 끝부분만 다듬고 싶습니다. A가 원
 - That's a little shorter than I want.
   - 제가 원하는 것보다 조금 짧아요.
 - Let's take off less.
-  - 조금만 잘라 주세요.
+  - 조금 덜 잘라 주세요.
 - Please don't use the clippers on top.
   - 윗부분은 바리캉 쓰지 말아 주세요.
 - I part my hair on the left.
-  - 저는 머리를 왼쪽으로 가르마를 타요.
-  - 조금만 더 적게 잘라요.
+  - 저는 가르마를 왼쪽으로 타요.
 
 ## 문장 구조와 바꿔 말하기
 
 - 대화 문장 · Could you take off about an inch?
 - 문장 구조 · `Could`(조동사) + `you`(주어) + `take off`(잘라내다) + `about an inch`(대략적인 길이)
-- 뜻과 어순 · `take off an inch`는 일 인치만큼 잘라낸다는 뜻입니다. 남길 길이는 `Keep …`이나 `Leave …`로 말합니다.
+- 뜻과 어순 · `take off an inch`는 1인치만큼 잘라낸다는 뜻입니다. 남길 길이는 `Keep …`이나 `Leave …`로 말합니다.
 - 바꿔 말하기 · 반 인치만 자르고 싶다면 `Could you take off about half an inch?`라고 말하세요.
 
 ## 주요 단어와 표현
@@ -82,14 +81,14 @@ B는 머리 모양은 유지하고 끝부분만 다듬고 싶습니다. A가 원
 - 발음 (미국식 IPA) · /teɪk ɔf/
 - 뜻 · 머리에서 일정한 길이만큼 잘라내다
 - 예문 · Let's take off less.
-- 번역 · 조금만 더 적게 잘라요.
+- 번역 · 조금 덜 잘라요.
 
 ### about an inch
 
 - 발음 (미국식 IPA) · /əˈbaʊt ən ɪntʃ/
-- 뜻 · 약 일 인치
+- 뜻 · 약 1인치
 - 예문 · About an inch, please.
-- 번역 · 일 인치 정도 잘라 주세요.
+- 번역 · 1인치 정도 잘라 주세요.
 
 ### shape
 
@@ -145,7 +144,7 @@ B는 머리 모양은 유지하고 끝부분만 다듬고 싶습니다. A가 원
 - 발음 (미국식 IPA) · /teɪk ɔf les/
 - 뜻 · 잘라내는 양을 줄이다
 - 예문 · Let's take off less.
-- 번역 · 조금만 더 적게 잘라요.
+- 번역 · 조금 덜 잘라요.
 
 ### bangs
 
@@ -173,7 +172,7 @@ B는 머리 모양은 유지하고 끝부분만 다듬고 싶습니다. A가 원
 - 발음 (미국식 IPA) · /pɑɹt/
 - 뜻 · 머리를 가르마로 나누어 타다
 - 예문 · I part my hair on the left.
-- 번역 · 저는 머리를 왼쪽으로 가르마를 타요.
+- 번역 · 저는 가르마를 왼쪽으로 타요.
 
 ## 발음 포인트
 
@@ -225,7 +224,7 @@ A가 머리 길이를 손가락으로 보여 줍니다. B는 머리를 묶을 �
 ### 1. 자르는 양 정하기
 
 - 상대 음성 · How much should I take off?
-- 힌트 · 일 인치 정도만 잘라 달라고 답하세요.
+- 힌트 · 1인치 정도만 잘라 달라고 답하세요.
 - 예시 답변 · About an inch, please.
 - 확인 · 자를 길이를 알려 줬나요?
 

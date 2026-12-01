@@ -16,11 +16,11 @@ A는 초등학교 사무실 직원이고 B는 담임 선생님과 면담을 원�
 - **B** Hi, I'd like to meet with my son's classroom teacher. / Could you tell me / when she has an opening?
   - 안녕하세요, 아들 담임 선생님과 면담하고 싶어요. 선생님께서 언제 시간이 되시는지 알려 주시겠어요?
 - **A** Let me check. / She has Thursday at three fifteen / or Friday at nine.
-  - 확인해 볼게요. 목요일 세 시 십오 분이나 금요일 아홉 시에 시간이 있으세요.
+  - 확인해 볼게요. 목요일 3시 15분이나 금요일 9시에 시간이 있으세요.
 - **B** Friday morning is better for me. / Do you know / how long the meeting usually takes?
   - 저는 금요일 오전이 더 좋아요. 면담이 보통 얼마나 걸리는지 아세요?
 - **A** About twenty minutes. / We'll talk about his progress / and any questions you have.
-  - 이십 분 정도 걸려요. 아이의 진도와 궁금한 점을 이야기할 거예요.
+  - 20분 정도 걸려요. 아이의 진도와 궁금한 점을 이야기할 거예요.
 - **B** Good. / I'd like to know / if a phone meeting is possible / in case I can't come in.
   - 좋아요. 제가 직접 가지 못할 경우를 대비해 전화 면담이 가능한지 알고 싶어요.
 - **A** It is. / We can also arrange an interpreter / if you need one. / The meeting is in Room 12.
@@ -44,7 +44,7 @@ A는 초등학교 사무실 직원이고 B는 담임 선생님과 면담을 원�
 ### 확장 표현
 
 - She has Thursday at three fifteen or Friday at nine.
-  - 목요일 세 시 십오 분이나 금요일 아홉 시에 시간이 있으세요.
+  - 목요일 3시 15분이나 금요일 9시에 시간이 있으세요.
 - Friday morning is better for me.
   - 저는 금요일 오전이 더 좋아요.
 - We'll talk about his progress and any questions you have.
@@ -74,7 +74,7 @@ A는 초등학교 사무실 직원이고 B는 담임 선생님과 면담을 원�
 - 발음 (미국식 IPA) · /ˈpeɹ.ənt ˈti.tʃɚ ˈmi.t̬ɪŋ/
 - 뜻 · 학부모와 담임 교사가 만나는 면담
 - 예문 · The parent-teacher meeting lasted twenty minutes.
-- 번역 · 학부모 면담은 이십 분 걸렸어요.
+- 번역 · 학부모 면담은 20분 걸렸어요.
 
 ### conference
 
@@ -88,7 +88,7 @@ A는 초등학교 사무실 직원이고 B는 담임 선생님과 면담을 원�
 - 발음 (미국식 IPA) · /ˈoʊ.pə.nɪŋ/
 - 뜻 · 면담을 잡을 수 있는 비어 있는 시간
 - 예문 · Her first opening is at nine.
-- 번역 · 선생님의 첫 번째 가능 시간은 아홉 시예요.
+- 번역 · 선생님의 첫 번째 가능 시간은 9시예요.
 
 ### schedule
 
@@ -193,9 +193,9 @@ B는 면담 당일 직접 방문이 어려워져 전화 면담으로 바꾸고 �
 - **A** We can set that up. / What's your availability on Friday?
   - 준비해 드릴 수 있어요. 금요일에 언제 시간이 되세요?
 - **B** Any time after nine. / Could you tell me / how I'll receive the call?
-  - 아홉 시 이후면 언제든 괜찮아요. 전화를 어떻게 받게 되는지 알려 주시겠어요?
+  - 9시 이후면 언제든 괜찮아요. 전화를 어떻게 받게 되는지 알려 주시겠어요?
 - **A** Ms. Lee will call you at nine thirty. / I'll confirm the details by email.
-  - 리 선생님이 아홉 시 삼십 분에 전화하실 거예요. 자세한 내용은 이메일로 확인해 드릴게요.
+  - 리 선생님이 9시 30분에 전화하실 거예요. 자세한 내용은 이메일로 확인해 드릴게요.
 - **B** Perfect. / Thanks for arranging everything.
   - 좋습니다. 모든 걸 준비해 주셔서 감사합니다.
 
@@ -216,7 +216,7 @@ B는 면담 당일 직접 방문이 어려워져 전화 면담으로 바꾸고 �
 
 - 1번 · B
 - 2번 · `Could you tell me when she has an opening?`
-- 3번 · 이십 분 정도입니다.
+- 3번 · 20분 정도입니다.
 - 4번 · `I'd like to know if a phone meeting is possible.`
 
 ## 듣고 답하기

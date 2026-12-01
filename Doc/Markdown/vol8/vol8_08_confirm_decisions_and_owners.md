@@ -130,9 +130,9 @@ A는 프로젝트 리드 Maya이고 B는 팀원 Daniel입니다. 두 사람은 �
 ### rollout
 
 - 발음 (미국식 IPA) · /ˈɹoʊl.aʊt/
-- 뜻 · 새 제도나 제품을 여러 곳에 전개하는 일
+- 뜻 · 새 제도나 제품을 여러 곳에 도입하는 일
 - 예문 · Who owns the rollout?
-- 번역 · 전개 작업은 누가 맡나요?
+- 번역 · 도입 작업은 누가 맡나요?
 
 ### legal review
 
@@ -191,11 +191,11 @@ A는 HR 리드 Jisoo이고 B는 운영 책임자 Daniel입니다. 두 사람은 
 - **A** Yes. / It's been approved by HR, / and it goes live on the first of next month.
   - 네. HR의 승인을 받았고, 다음 달 1일부터 적용됩니다.
 - **B** Good. / Who owns the rollout?
-  - 좋습니다. 전개 작업은 누가 맡나요?
+  - 좋습니다. 도입 작업은 누가 맡나요?
 - **A** I do. / The draft needs to be shared with managers by Wednesday.
   - 제가 맡아요. 초안은 수요일까지 관리자들과 공유되어야 합니다.
 - **B** Is anything still blocking the rollout?
-  - 전개를 막고 있는 게 아직 있나요?
+  - 도입을 막고 있는 게 아직 있나요?
 - **A** The legal review isn't finished yet. / The checklist can't be published until it's signed off. / We'll track progress in the weekly HR meeting.
   - 법무 검토가 아직 끝나지 않았어요. 체크리스트는 최종 승인 전에는 공개할 수 없습니다. 매주 HR 회의에서 진행 상황을 추적할게요.
 - **B** Got it. / I'll follow up with legal and update the tracker.

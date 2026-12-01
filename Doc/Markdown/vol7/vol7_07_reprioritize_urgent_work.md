@@ -39,7 +39,7 @@ A는 매니저 Daniel이고 B는 직원 Jisoo입니다. Jisoo의 마감 세 개�
 - Which one is the most urgent?
   - 어느 게 가장 급한가요?
 - I'll focus on it now.
-  - 지금 그것에 집중할게요.
+  - 지금 그 일에 집중할게요.
 
 ### 확장 표현
 

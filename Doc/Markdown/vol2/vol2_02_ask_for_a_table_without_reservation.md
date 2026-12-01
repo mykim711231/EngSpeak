@@ -48,7 +48,7 @@ A는 식당 입구 직원이고 B는 예약 없이 두 명이 함께 온 손님�
 - It's about fifteen minutes.
   - 십오 분 정도예요.
 - A table or the counter?
-  - 테이블이 좋아요, 카운터가 좋아요?
+  - 테이블로 하실래요, 카운터로 하실래요?
 - We can seat you at the counter now.
   - 지금 카운터에 앉으실 수 있어요.
 - Is the counter okay with you?

@@ -14,17 +14,17 @@ A는 아파트 관리사무소 직원이고 B는 이달 말에 이사하는 세�
 - **A** Maple Court management office. / How can I help?
   - 메이플 코트 관리사무소입니다. 무엇을 도와드릴까요?
 - **B** Hi, my lease ends on the thirtieth, / so I'm moving out that day. / Could you tell me / how I reserve the elevator?
-  - 안녕하세요, 계약이 삼십 일에 끝나서 그날 이사해요. 엘리베이터를 어떻게 예약하는지 알려 주시겠어요?
+  - 안녕하세요, 계약이 30일에 끝나서 그날 이사해요. 엘리베이터를 어떻게 예약하는지 알려 주시겠어요?
 - **A** Sure. / We reserve it in two-hour blocks. / What time do you need?
-  - 물론이죠. 두 시간 단위로 시간을 비워 둬요. 몇 시가 필요하세요?
+  - 물론이죠. 2시간 단위로 시간을 비워 둬요. 몇 시가 필요하세요?
 - **B** The movers arrive at nine, / so ten to twelve would be ideal.
-  - 이사업체가 아홉 시에 와서 열 시부터 열두 시까지가 좋겠어요.
+  - 이사업체가 9시에 와서 10시부터 12시까지가 좋겠어요.
 - **A** I'll put you down for ten to twelve. / Will you need a final walkthrough?
-  - 열 시부터 열두 시로 잡아 둘게요. 최종 점검이 필요하신가요?
+  - 10시부터 12시로 잡아 둘게요. 최종 점검이 필요하신가요?
 - **B** Yes, I'd like to be there for it. / How do I return the keys?
   - 네, 점검에 직접 있고 싶어요. 열쇠는 어떻게 반납하면 되나요?
 - **A** At the walkthrough, or by five that day. / Please also close your utility accounts that afternoon.
-  - 점검할 때 하거나 그날 다섯 시까지 하시면 돼요. 그날 오후에 공과금도 마감해 주세요.
+  - 점검할 때 하거나 그날 5시까지 하시면 돼요. 그날 오후에 공과금도 마감해 주세요.
 - **B** Got it. / I'll confirm everything by email.
   - 알겠습니다. 모든 내용을 이메일로 확인할게요.
 
@@ -33,7 +33,7 @@ A는 아파트 관리사무소 직원이고 B는 이달 말에 이사하는 세�
 ### 필수 표현
 
 - My lease ends on the thirtieth, so I'm moving out that day.
-  - 계약이 삼십 일에 끝나서 그날 이사해요.
+  - 계약이 30일에 끝나서 그날 이사해요.
 - Could you tell me how I reserve the elevator?
   - 엘리베이터를 어떻게 예약하는지 알려 주시겠어요?
 - How do I return the keys?
@@ -44,13 +44,13 @@ A는 아파트 관리사무소 직원이고 B는 이달 말에 이사하는 세�
 ### 확장 표현
 
 - We reserve the elevator in two-hour blocks.
-  - 엘리베이터는 두 시간 단위로 비워 둬요.
+  - 엘리베이터는 2시간 단위로 비워 둬요.
 - The movers arrive at nine.
-  - 이사업체가 아홉 시에 와요.
+  - 이사업체가 9시에 와요.
 - Ten to twelve would be ideal.
-  - 열 시부터 열두 시까지가 좋겠어요.
+  - 10시부터 12시까지가 좋겠어요.
 - I'll put you down for ten to twelve.
-  - 열 시부터 열두 시로 잡아 둘게요.
+  - 10시부터 12시로 잡아 둘게요.
 - Please close your utility accounts that afternoon.
   - 그날 오후에 공과금을 마감해 주세요.
 - When will the deposit be returned?
@@ -74,7 +74,7 @@ A는 아파트 관리사무소 직원이고 B는 이달 말에 이사하는 세�
 - 발음 (미국식 IPA) · /ˌmuv ˈaʊt/
 - 뜻 · 살던 집에서 짐을 빼고 나가다
 - 예문 · I'm moving out on the thirtieth.
-- 번역 · 삼십 일에 이사해요.
+- 번역 · 30일에 이사해요.
 
 ### lease
 
@@ -102,14 +102,14 @@ A는 아파트 관리사무소 직원이고 B는 이달 말에 이사하는 세�
 - 발음 (미국식 IPA) · /ˈmu.vɚ/
 - 뜻 · 이사할 때 짐을 옮겨 주는 사람이나 업체
 - 예문 · The movers arrive at nine.
-- 번역 · 이사업체가 아홉 시에 와요.
+- 번역 · 이사업체가 9시에 와요.
 
 ### walkthrough
 
 - 발음 (미국식 IPA) · /ˈwɑk.θɹu/
 - 뜻 · 이사 전후로 집 상태를 함께 확인하는 점검
 - 예문 · The walkthrough takes about twenty minutes.
-- 번역 · 최종 점검은 이십 분 정도 걸려요.
+- 번역 · 최종 점검은 20분 정도 걸려요.
 
 ### handover
 
@@ -137,14 +137,14 @@ A는 아파트 관리사무소 직원이고 B는 이달 말에 이사하는 세�
 - 발음 (미국식 IPA) · /aɪˈdi.əl/
 - 뜻 · 조건에 가장 알맞은
 - 예문 · Ten to twelve would be ideal.
-- 번역 · 열 시부터 열두 시까지가 좋겠어요.
+- 번역 · 10시부터 12시까지가 좋겠어요.
 
 ### return
 
 - 발음 (미국식 IPA) · /ɹɪˈtɝn/
 - 뜻 · 맡긴 것을 원래 주인에게 돌려주다
 - 예문 · The keys should be returned by five.
-- 번역 · 열쇠는 다섯 시까지 반납해야 해요.
+- 번역 · 열쇠는 5시까지 반납해야 해요.
 
 ### management office
 
@@ -172,7 +172,7 @@ A는 아파트 관리사무소 직원이고 B는 이달 말에 이사하는 세�
 - 발음 (미국식 IPA) · /ˈlɑ.bi/
 - 뜻 · 건물에 들어서면 있는 넓은 공용 공간
 - 예문 · I'll meet you in the lobby at four.
-- 번역 · 네 시에 로비에서 만나요.
+- 번역 · 4시에 로비에서 만나요.
 
 ## 발음 포인트
 
@@ -187,17 +187,17 @@ B는 이사업체가 늦어져 엘리베이터 예약 시간을 오후로 옮기
 - **B** Hi, this is the tenant in 4B. / The movers are running late, / so could I move my elevator reservation to the afternoon?
   - 안녕하세요, 4B 세입자예요. 이사업체가 늦어져서 엘리베이터 예약을 오후로 옮길 수 있을까요?
 - **A** Let me check. / I have one to four open. / Would that work?
-  - 확인해 볼게요. 한 시부터 네 시까지 비어 있어요. 괜찮으세요?
+  - 확인해 볼게요. 1시부터 4시까지 비어 있어요. 괜찮으세요?
 - **B** One to four is perfect. / Could we do the walkthrough right after?
-  - 한 시부터 네 시까지 딱 좋아요. 바로 이어서 최종 점검을 할 수 있을까요?
+  - 1시부터 4시까지 딱 좋아요. 바로 이어서 최종 점검을 할 수 있을까요?
 - **A** We can. / I'll meet you in the lobby at four. / Do you know how long you'll need?
-  - 가능합니다. 네 시에 로비에서 만나요. 시간이 얼마나 필요하신지 아세요?
+  - 가능합니다. 4시에 로비에서 만나요. 시간이 얼마나 필요하신지 아세요?
 - **B** About twenty minutes. / Where can the moving truck park?
-  - 이십 분 정도요. 이사 트럭은 어디에 세울 수 있나요?
+  - 20분 정도요. 이사 트럭은 어디에 세울 수 있나요?
 - **A** In the loading zone by the side door. / It's free for thirty minutes.
-  - 옆문 옆 상하차 구역에 세우면 돼요. 삼십 분까지는 무료예요.
+  - 옆문 옆 상하차 구역에 세우면 돼요. 30분까지는 무료예요.
 - **B** Great. / I'll see you at four.
-  - 좋아요. 네 시에 뵙겠습니다.
+  - 좋아요. 4시에 뵙겠습니다.
 
 이사 당일 일정이 바뀌면 엘리베이터 시간만이 아니라 최종 점검과 트럭 주차까지 다시 확인하세요. 공과금 마감과 열쇠 반납 시간도 같은 날 안에 정리하는 것이 좋습니다.
 
@@ -216,7 +216,7 @@ B는 이사업체가 늦어져 엘리베이터 예약 시간을 오후로 옮기
 
 - 1번 · B
 - 2번 · `Could you tell me how I reserve the elevator?`
-- 3번 · 이사 당일 네 시에 로비에서 합니다.
+- 3번 · 이사 당일 4시에 로비에서 합니다.
 - 4번 · 이사 당일 오후에 마감합니다.
 
 ## 듣고 답하기
@@ -224,7 +224,7 @@ B는 이사업체가 늦어져 엘리베이터 예약 시간을 오후로 옮기
 ### 1. 이사 일정과 엘리베이터 예약 문의하기
 
 - 상대 음성 · Maple Court management office. How can I help?
-- 힌트 · 계약이 삼십 일에 끝난다고 말하고 엘리베이터 예약 방법을 물으세요.
+- 힌트 · 계약이 30일에 끝난다고 말하고 엘리베이터 예약 방법을 물으세요.
 - 예시 답변 · Hi, my lease ends on the thirtieth, so I'm moving out that day. Could you tell me how I reserve the elevator?
 - 확인 · 이사 날짜와 예약 문의를 함께 말했나요?
 

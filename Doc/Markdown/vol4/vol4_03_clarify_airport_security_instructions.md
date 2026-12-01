@@ -54,12 +54,11 @@ A는 보안 검색 직원이고 B는 가방 속 노트북을 어떻게 해야 �
 - Should I leave my bag here?
   - 가방은 여기에 두면 되나요?
 - An officer will be with you shortly.
-  - 직원이 곧 갈 거예요.
+  - 직원이 곧 올 거예요.
 - Take off your belt, too.
   - 벨트도 벗어 주세요.
 - Place all electronics in a separate bin.
   - 모든 전자기기는 별도 바구니에 넣으세요.
-  - 곧 담당 직원이 올 거예요.
 
 ## 문장 구조와 바꿔 말하기
 

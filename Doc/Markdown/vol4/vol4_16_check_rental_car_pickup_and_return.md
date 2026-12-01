@@ -16,7 +16,7 @@ B가 예약한 차를 인수합니다. A는 렌터카 업체 직원입니다.
 - **B** Yes. Where do I pick up the car?
   - 네. 차는 어디에서 받나요?
 - **A** It's in space twelve in the parking garage.
-  - 주차장 십이 번 자리에 있어요.
+  - 주차장 12번 자리에 있어요.
 - **B** Do I need to return it to the same location?
   - 반납도 같은 장소로 해야 하나요?
 - **A** Yes, please return it here.
@@ -44,7 +44,7 @@ B가 예약한 차를 인수합니다. A는 렌터카 업체 직원입니다.
 ### 확장 표현
 
 - It's in space twelve.
-  - 십이 번 자리에 있어요.
+  - 12번 자리에 있어요.
 - It has a full tank now.
   - 지금 연료가 가득 차 있어요.
 - What time does the office close?
@@ -56,10 +56,9 @@ B가 예약한 차를 인수합니다. A는 렌터카 업체 직원입니다.
 - Use the key drop by the door.
   - 문 옆 열쇠 반납함에 넣으세요.
 - Could you show me the return instructions?
-  - 반납 안내를 보여 주시겠어요?
+  - 차량 반납 안내를 보여 주실래요?
 - Please note any damage on the form.
   - 차량에 흠이 있으면 신고서에 적어 주세요.
-  - 차량 반납 안내를 보여 주실래요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -87,16 +86,16 @@ B가 예약한 차를 인수합니다. A는 렌터카 업체 직원입니다.
 ### space twelve
 
 - 발음 (미국식 IPA) · /speɪs twelv/
-- 뜻 · 주차장 십이 번 자리
+- 뜻 · 주차장 12번 자리
 - 예문 · It's in space twelve.
-- 번역 · 십이 번 자리에 있어요.
+- 번역 · 12번 자리에 있어요.
 
 ### parking garage
 
 - 발음 (미국식 IPA) · /ˈpɑɹ.kɪŋ ɡəˈɹɑʒ/
 - 뜻 · 차를 세우는 건물형 주차장
 - 예문 · It's in space twelve in the parking garage.
-- 번역 · 주차장 십이 번 자리에 있어요.
+- 번역 · 주차장 12번 자리에 있어요.
 
 ### return
 
@@ -208,7 +207,7 @@ B의 일정이 늦어져 업체가 문을 닫은 뒤 차를 반납할 수 있는
    - A. 반납할 때 연료를 가득 채워야 하는지
    - B. 차를 받을 때 수하물을 어디에 둘지
    - C. 추가 운전자를 등록해야 하는지
-   - D. 주차장 십이 번이 비어 있는지
+   - D. 주차장 12번이 비어 있는지
 2. 차를 어디에서 받는지 물으세요.
 3. 응용 대화에서 영업시간이 끝난 뒤에는 열쇠를 어디에 두나요?
 4. 차량 반납 안내를 보여 달라고 요청하세요.

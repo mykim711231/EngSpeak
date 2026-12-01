@@ -20,7 +20,7 @@ A는 건물 관리자이고 B는 새로 입주한 세입자입니다. B가 로�
 - **B** Good to know. / Do you know when the trash room closes?
   - 알아 두겠습니다. 쓰레기실이 언제 닫는지 아세요?
 - **A** It's open from seven in the morning / until ten at night. / Bags and boxes should stay inside your unit, / so please don't leave them in the hallway.
-  - 아침 일곱 시부터 밤 열 시까지 열어요. 봉투와 박스는 집 안에 두셔야 하니 복도에 두지 마세요.
+  - 아침 7시부터 밤 10시까지 열어요. 봉투와 박스는 집 안에 두셔야 하니 복도에 두지 마세요.
 - **B** Thanks. / Could you also tell me / how the laundry and package rooms work?
   - 감사합니다. 세탁실과 택배실은 어떻게 이용하는지도 알려 주시겠어요?
 - **A** You need a laundry card from the office. / The machines take two dollars a load. / Packages go in the package room / next to the mailboxes.
@@ -48,7 +48,7 @@ A는 건물 관리자이고 B는 새로 입주한 세입자입니다. B가 로�
 - Bottles and cans go in the green bin.
   - 병과 캔은 초록 통에 넣어요.
 - It's open from seven in the morning until ten at night.
-  - 아침 일곱 시부터 밤 열 시까지 열어요.
+  - 아침 7시부터 밤 10시까지 열어요.
 - You need a laundry card from the office.
   - 사무실에서 세탁 카드를 받아야 해요.
 - The machines take two dollars a load.
@@ -191,11 +191,11 @@ A는 건물 관리자이고 B는 새로 입주한 세입자입니다. B가 로�
 - **B** Thanks. / Is there a sign-up sheet / for the shared laundry room?
   - 감사합니다. 공용 세탁실 이용 신청서가 있나요?
 - **A** No, it's first come, first served. / Please don't leave clothes in the machines.
-  - 아니요, 먼저 온 사람이 쓰는 거예요. 기계에 빨래를 두고 가지는 마세요.
+  - 아니요, 먼저 온 사람이 쓰는 거예요. 기계에 빨래를 두고 가지 마세요.
 - **B** Understood. / Are there rules / for the shared space on the roof?
   - 알겠습니다. 옥상 공용공간에 규칙이 있나요?
 - **A** Yes. / It closes at ten, / and guests need to sign in.
-  - 네. 열 시에 닫고, 손님은 방명록에 서명해야 해요.
+  - 네. 10시에 닫고, 손님은 방명록에 서명해야 해요.
 - **B** That's really helpful. / I appreciate the details.
   - 정말 도움이 됩니다. 자세히 알려 주셔서 감사합니다.
 
@@ -217,7 +217,7 @@ A는 건물 관리자이고 B는 새로 입주한 세입자입니다. B가 로�
 - 1번 · B
 - 2번 · `Do you know when the trash room closes?`
 - 3번 · 2달러입니다.
-- 4번 · 열 시에 닫습니다.
+- 4번 · 10시에 닫습니다.
 
 ## 듣고 답하기
 

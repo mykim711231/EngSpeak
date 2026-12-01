@@ -16,7 +16,7 @@ A는 데이터 분석가 Jisoo이고 B는 매니저 Daniel입니다. Jisoo가 �
 - **B** Thanks. / How did sign-ups do?
   - 고마워요. 가입 건수는 어땠나요?
 - **A** Sign-ups rose twelve percent from April to May. / The increase started after the new landing page went live.
-  - 가입 건수는 4월에서 5월 사이에 12퍼센트 늘었습니다. 증가는 새 랜딩 페이지가 공개된 뒤 시작됐어요.
+  - 가입 건수는 4월에서 5월 사이에 12퍼센트 늘었습니다. 증가는 새 랜딩 페이지가 공개된 뒤 시작됐습니다.
 - **B** Good. / What about conversion?
   - 좋네요. 전환율은요?
 - **A** Conversion stayed flat at about three percent. / Mobile conversion dipped slightly. / We'll need more data to tell if it's a trend.
@@ -24,7 +24,7 @@ A는 데이터 분석가 Jisoo이고 B는 매니저 Daniel입니다. Jisoo가 �
 - **B** Any idea why?
   - 왜 그런지 짐작가는 게 있나요?
 - **A** The mobile checkout takes one extra step. / That may be the cause, / but we can't say for sure from this data. / I'd test a shorter checkout before we change the whole flow.
-  - 모바일 결제는 단계가 하나 더 필요합니다. 그것이 원인일 수 있지만, 이 데이터만으로 확정할 수는 없어요. 전체 흐름을 바꾸기 전에 더 짧은 결제를 시험해 보는 게 좋겠습니다.
+  - 모바일 결제는 단계가 하나 더 필요합니다. 그것이 원인일 수 있지만, 이 데이터만으로 확정할 수는 없습니다. 전체 흐름을 바꾸기 전에 더 짧은 결제를 시험해 보는 게 좋겠습니다.
 - **B** That sounds reasonable. / Let's run the test next month.
   - 타당하게 들리네요. 다음 달에 시험해 봅시다.
 
@@ -197,7 +197,7 @@ A는 고객지원 분석가 Jisoo이고 B는 운영 매니저 Daniel입니다. �
 - **B** Can we say the FAQ solved it?
   - FAQ가 문제를 해결했다고 말할 수 있나요?
 - **A** Not yet. / We only have two weeks of data since the FAQ change. / I'd keep monitoring for another month before we call it a success.
-  - 아직은요. 데이터가 2주치밖에 없습니다. 성공이라고 부르기 전에 한 달 더 지켜보는 게 좋겠어요.
+  - 아직은요. 데이터가 2주치밖에 없습니다. 성공이라고 부르기 전에 한 달 더 지켜보는 게 좋겠습니다.
 - **B** Agreed. / Send me the next update in two weeks.
   - 동의합니다. 2주 뒤에 다음 업데이트를 보내 주세요.
 

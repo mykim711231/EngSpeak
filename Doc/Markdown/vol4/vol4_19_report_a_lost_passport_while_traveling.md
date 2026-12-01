@@ -16,7 +16,7 @@
 - **B** I've lost my passport.
   - 여권을 잃어버렸어요.
 - **A** When did you last see it?
-  - 마지막으로 본 게 언제인가요?
+  - 마지막으로 언제 보셨어요?
 - **B** This morning. I think I had it in the lobby.
   - 오늘 아침이에요. 로비에서 가지고 있었던 것 같아요.
 - **A** I'll check with lost and found.
@@ -59,7 +59,6 @@
   - 여권용 사진을 새로 준비해야 하나요?
 - How long does a replacement take?
   - 재발급은 얼마나 걸리나요?
-  - 다음에는 뭘 해야 하나요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -145,7 +144,7 @@
 - 발음 (미국식 IPA) · /nekst step/
 - 뜻 · 앞으로 해야 하는 다음 절차
 - 예문 · What's the next step?
-- 번역 · 다음에는 뭘 해야 하나요?
+- 번역 · 다음 절차는 무엇인가요?
 
 ### police report
 
@@ -181,7 +180,7 @@
 
 ## 응용 대화
 
-B가 영사관에 연락하고, A가 상황을 확인합니다. B는 귀국편 날짜를 알려 주고 실제 방문 절차를 문의합니다.
+B가 영사관에 연락하는 방법을 묻고, A가 필요한 절차를 확인합니다. B는 귀국편 날짜를 알려 주고 실제 방문 절차를 문의합니다.
 
 - **A** What happened to your passport?
   - 여권에 어떤 일이 있었나요?

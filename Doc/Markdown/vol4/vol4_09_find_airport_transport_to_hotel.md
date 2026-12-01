@@ -16,15 +16,15 @@ B는 공항 안내 데스크에서 호텔 셔틀을 찾습니다.
 - **B** To the Park Hotel. Is there a hotel shuttle?
   - 파크 호텔이요. 호텔 셔틀이 있나요?
 - **A** Yes. It picks up outside Door Four.
-  - 네. 사 번 문 밖에서 탈 수 있어요.
+  - 네. 4번 문 밖에서 탈 수 있어요.
 - **B** How often does it run?
   - 얼마나 자주 운행하나요?
 - **A** Every thirty minutes.
-  - 삼십 분에 한 번씩이요.
+  - 30분에 한 번씩이요.
 - **B** Do I need to call the hotel first?
   - 호텔에 먼저 전화해야 하나요?
 - **A** Call your hotel to confirm the pickup.
-  - 호텔에 전화해서 타는 곳과 시간을 확인하세요.
+  - 호텔에 전화해서 픽업을 확인하세요.
 - **B** Okay, I will. Thank you.
   - 알겠습니다. 감사합니다.
 
@@ -44,7 +44,7 @@ B는 공항 안내 데스크에서 호텔 셔틀을 찾습니다.
 ### 확장 표현
 
 - It picks up outside Door Four.
-  - 사 번 문 밖에서 탈 수 있어요.
+  - 4번 문 밖에서 탈 수 있어요.
 - Do I need to call the hotel first?
   - 호텔에 먼저 전화해야 하나요?
 - The last shuttle has already left.
@@ -59,7 +59,6 @@ B는 공항 안내 데스크에서 호텔 셔틀을 찾습니다.
   - 함께 타는 셔틀이 있나요?
 - The train is cheaper than a taxi.
   - 기차가 택시보다 저렴해요.
-  - 여기서 차로 멀어요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -90,21 +89,21 @@ B는 공항 안내 데스크에서 호텔 셔틀을 찾습니다.
 - 발음 (미국식 IPA) · /pɪks ʌp/
 - 뜻 · 정해진 지점에서 승객을 태운다
 - 예문 · It picks up outside Door Four.
-- 번역 · 사 번 문 밖에서 탈 수 있어요.
+- 번역 · 4번 문 밖에서 탈 수 있어요.
 
 ### outside
 
 - 발음 (미국식 IPA) · /ˌaʊtˈsaɪd/
 - 뜻 · 건물이나 문 바깥쪽에
 - 예문 · It picks up outside Door Four.
-- 번역 · 사 번 문 밖에서 탈 수 있어요.
+- 번역 · 4번 문 밖에서 탈 수 있어요.
 
 ### door four
 
 - 발음 (미국식 IPA) · /dɔɹ fɔɹ/
-- 뜻 · 공항의 사 번 출입문
+- 뜻 · 공항의 4번 출입문
 - 예문 · It picks up outside Door Four.
-- 번역 · 사 번 문 밖에서 탈 수 있어요.
+- 번역 · 4번 문 밖에서 탈 수 있어요.
 
 ### how often
 
@@ -118,7 +117,7 @@ B는 공항 안내 데스크에서 호텔 셔틀을 찾습니다.
 - 발음 (미국식 IPA) · /kənˈfɝm/
 - 뜻 · 정보가 맞는지 확인하다
 - 예문 · Call your hotel to confirm the pickup.
-- 번역 · 호텔에 전화해서 타는 곳과 시간을 확인하세요.
+- 번역 · 호텔에 전화해서 픽업을 확인하세요.
 
 ### last shuttle
 
@@ -158,9 +157,9 @@ B는 공항 안내 데스크에서 호텔 셔틀을 찾습니다.
 ### thirty dollars
 
 - 발음 (미국식 IPA) · /ˈθɝ.ti ˈdɑ.lɚz/
-- 뜻 · 삼십 달러
+- 뜻 · 30달러
 - 예문 · It's usually about thirty dollars.
-- 번역 · 보통 삼십 달러 정도예요.
+- 번역 · 보통 30달러 정도예요.
 
 ### shared shuttle
 
@@ -197,7 +196,7 @@ B는 공항 안내 데스크에서 호텔 셔틀을 찾습니다.
 - **B** How much is the taxi to downtown?
   - 시내까지 택시 요금이 얼마예요?
 - **A** It's usually about thirty dollars.
-  - 보통 삼십 달러 정도예요.
+  - 보통 30달러 정도예요.
 - **B** Got it. Thank you.
   - 알겠습니다. 감사합니다.
 
@@ -206,10 +205,10 @@ B는 공항 안내 데스크에서 호텔 셔틀을 찾습니다.
 ## 복습
 
 1. `It picks up outside Door Four.`는 어떤 정보인가요?
-   - A. 셔틀이 네 시에 마지막으로 옵니다.
-   - B. 셔틀을 사 번 문 밖에서 탑니다.
-   - C. 택시가 네 대 남아 있습니다.
-   - D. 호텔은 네 번째 도시에 있습니다.
+   - A. 셔틀이 4시에 마지막으로 옵니다.
+   - B. 셔틀을 4번 문 밖에서 탑니다.
+   - C. 택시가 4대 남아 있습니다.
+   - D. 호텔은 4번째 도시에 있습니다.
 2. 호텔 셔틀이 있는지 물으세요.
 3. 응용 대화에서는 셔틀 대신 무엇을 탈 수 있나요?
 4. 숙소가 차로 먼지 확인하세요.

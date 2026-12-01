@@ -20,7 +20,7 @@ B는 행사장으로 차를 몰고 가기 전에 직원 A에게 주차 위치를
 - **B** How much does it cost to park?
   - 주차 요금은 얼마예요?
 - **A** It's three dollars an hour.
-  - 시간당 삼 달러예요.
+  - 시간당 3달러예요.
 - **B** Where's the garage entrance?
   - 주차장 입구는 어디예요?
 - **A** It's on Oak Street. Look for the blue sign.
@@ -46,27 +46,26 @@ B는 행사장으로 차를 몰고 가기 전에 직원 A에게 주차 위치를
 - There's a parking garage behind the building.
   - 건물 뒤에 주차장이 있어요.
 - It's three dollars an hour.
-  - 시간당 삼 달러예요.
+  - 시간당 3달러예요.
 - Look for the blue sign.
   - 파란 표지판을 찾으세요.
 - Bring your parking ticket with you.
   - 주차권을 가지고 오세요.
 - The first hour is free with validation.
-  - 주차 확인을 받으면 첫 한 시간은 무료예요.
+  - 주차 확인을 받으면 첫 1시간은 무료예요.
 - Where do I pay when I leave?
   - 나갈 때 어디서 결제하나요?
 - Park on the third level.
-  - 삼 층에 주차하세요.
+  - 3층에 주차하세요.
 - Keep your ticket with you at all times.
   - 주차권을 항상 가지고 다니세요.
-  - 나갈 때 어디서 결제하나요?
 
 ## 문장 구조와 바꿔 말하기
 
 - 대화 문장 · It's three dollars an hour.
 - 문장 구조 · `It`(요금을 가리키는 주어) + `is`(be동사) + `three dollars`(요금) + `an hour`(요금 단위)
-- 뜻과 어순 · `an hour`는 이 문장에서 한 시간당이라는 뜻입니다. `hour`의 첫 소리가 모음이므로 `an`을 씁니다.
-- 바꿔 말하기 · 요금이 시간당 오 달러라고 말하세요. `It's five dollars an hour.`
+- 뜻과 어순 · `an hour`는 이 문장에서 1시간당이라는 뜻입니다. `hour`의 첫 소리가 모음이므로 `an`을 씁니다.
+- 바꿔 말하기 · 요금이 시간당 5달러라고 말하세요. `It's five dollars an hour.`
 
 ## 주요 단어와 표현
 
@@ -94,9 +93,9 @@ B는 행사장으로 차를 몰고 가기 전에 직원 A에게 주차 위치를
 ### three dollars an hour
 
 - 발음 (미국식 IPA) · /θɹi ˈdɑ.lɚz ən aʊɹ/
-- 뜻 · 시간당 삼 달러
+- 뜻 · 시간당 3달러
 - 예문 · It's three dollars an hour.
-- 번역 · 시간당 삼 달러예요.
+- 번역 · 시간당 3달러예요.
 
 ### garage entrance
 
@@ -136,9 +135,9 @@ B는 행사장으로 차를 몰고 가기 전에 직원 A에게 주차 위치를
 ### first hour
 
 - 발음 (미국식 IPA) · /fɝst aʊɹ/
-- 뜻 · 입차 후 첫 한 시간
+- 뜻 · 입차 후 첫 1시간
 - 예문 · The first hour is free with validation.
-- 번역 · 주차 확인을 받으면 첫 한 시간은 무료예요.
+- 번역 · 주차 확인을 받으면 첫 1시간은 무료예요.
 
 ### pay
 
@@ -152,14 +151,14 @@ B는 행사장으로 차를 몰고 가기 전에 직원 A에게 주차 위치를
 - 발음 (미국식 IPA) · /ˈlev.əl/
 - 뜻 · 주차장의 층
 - 예문 · Park on the third level.
-- 번역 · 삼 층에 주차하세요.
+- 번역 · 3층에 주차하세요.
 
 ### twenty-four hours
 
 - 발음 (미국식 IPA) · /ˌtwen.ti fɔɹ aʊɹz/
-- 뜻 · 이십사 시간 내내
+- 뜻 · 24시간 내내
 - 예문 · The garage is open twenty-four hours.
-- 번역 · 주차장은 이십사 시간 열려 있어요.
+- 번역 · 주차장은 24시간 열려 있어요.
 
 ### space
 
@@ -192,7 +191,7 @@ B는 입차한 뒤 안내 데스크에서 주차 할인과 결제 장소를 묻�
 - **B** How much is it with validation?
   - 주차 확인을 받으면 요금이 얼마예요?
 - **A** The first hour is free with validation.
-  - 주차 확인을 받으면 첫 한 시간은 무료예요.
+  - 주차 확인을 받으면 첫 1시간은 무료예요.
 - **B** Where do I pay when I leave?
   - 나갈 때 어디서 결제하나요?
 - **A** At the machine by the exit.
@@ -206,8 +205,8 @@ B는 입차한 뒤 안내 데스크에서 주차 할인과 결제 장소를 묻�
 
 1. `The first hour is free with validation.`의 뜻은 무엇인가요?
    - A. 시간에 관계없이 주차는 항상 무료입니다.
-   - B. 주차 확인을 받으면 첫 한 시간이 무료입니다.
-   - C. 입구에서 첫 한 시간 요금을 선납합니다.
+   - B. 주차 확인을 받으면 첫 1시간이 무료입니다.
+   - C. 입구에서 첫 1시간 요금을 선납합니다.
    - D. 주차 등록이 불가능합니다.
 2. 어디에 주차할 수 있는지 물으세요.
 3. 기본 대화에서 주차장 입구는 어느 길에 있나요?

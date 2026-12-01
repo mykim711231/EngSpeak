@@ -20,11 +20,11 @@ A는 동네 가정의학과 접수 직원이고 B는 일주일째 목이 아픈 
 - **B** No fever, / but I've been coughing at night, / so I'd like to see a doctor soon.
   - 열은 없는데 밤에 계속 기침이 나서 빨리 진료를 받고 싶어요.
 - **A** We have an opening today at three / or tomorrow at nine.
-  - 오늘 세 시나 내일 아홉 시에 가능한 시간이 있어요.
+  - 오늘 3시나 내일 9시에 가능한 시간이 있어요.
 - **B** Today at three works. / Is that the earliest you have?
-  - 오늘 세 시 괜찮아요. 그게 가장 빠른 시간인가요?
+  - 오늘 3시 괜찮아요. 그게 가장 빠른 시간인가요?
 - **A** Yes, three is the earliest today. / Please bring your insurance card and an ID.
-  - 네, 오늘은 세 시가 가장 빨라요. 보험 카드와 신분증을 가져와 주세요.
+  - 네, 오늘은 3시가 가장 빨라요. 보험 카드와 신분증을 가져와 주세요.
 - **B** Okay. / Should I come early / in case I need to fill out forms?
   - 알겠습니다. 서류를 작성해야 할 경우를 대비해 일찍 가야 하나요?
 
@@ -39,14 +39,14 @@ A는 동네 가정의학과 접수 직원이고 B는 일주일째 목이 아픈 
 - I've been coughing at night, so I'd like to see a doctor soon.
   - 밤에 계속 기침이 나서 빨리 진료를 받고 싶어요.
 - Is today at three the earliest you have?
-  - 오늘 세 시가 가장 빠른 시간인가요?
+  - 오늘 3시가 가장 빠른 시간인가요?
 
 ### 확장 표현
 
 - Have you had a fever?
   - 열이 있었나요?
 - We have an opening today at three or tomorrow at nine.
-  - 오늘 세 시나 내일 아홉 시에 가능한 시간이 있어요.
+  - 오늘 3시나 내일 9시에 가능한 시간이 있어요.
 - Please bring your insurance card and an ID.
   - 보험 카드와 신분증을 가져와 주세요.
 - Should I come early in case I need to fill out forms?
@@ -54,9 +54,9 @@ A는 동네 가정의학과 접수 직원이고 B는 일주일째 목이 아픈 
 - If my symptoms get worse, should I call you?
   - 증상이 심해지면 전화드려야 하나요?
 - Please arrive fifteen minutes early.
-  - 십오 분 일찍 도착해 주세요.
+  - 15분 일찍 도착해 주세요.
 - The doctor will see you at three.
-  - 의사 선생님이 세 시에 진료하실 거예요.
+  - 의사 선생님이 3시에 진료하실 거예요.
 - Can I request a specific doctor?
   - 특정 의사를 지정할 수 있나요?
 
@@ -81,7 +81,7 @@ A는 동네 가정의학과 접수 직원이고 B는 일주일째 목이 아픈 
 - 발음 (미국식 IPA) · /ˈklɪn.ɪk/
 - 뜻 · 외래 진료를 하는 동네 의원
 - 예문 · The clinic opens at eight thirty.
-- 번역 · 그 의원은 여덟 시 삼십 분에 문을 열어요.
+- 번역 · 그 의원은 8시 30분에 문을 열어요.
 
 ### symptom
 
@@ -116,7 +116,7 @@ A는 동네 가정의학과 접수 직원이고 B는 일주일째 목이 아픈 
 - 발음 (미국식 IPA) · /ˈoʊ.pə.nɪŋ/
 - 뜻 · 예약을 받을 수 있는 비어 있는 시간
 - 예문 · We have an opening at three today.
-- 번역 · 오늘 세 시에 가능한 시간이 있어요.
+- 번역 · 오늘 3시에 가능한 시간이 있어요.
 
 ### earliest
 
@@ -187,17 +187,17 @@ B는 다음 날 열이 올라 같은 날 진료를 다시 요청합니다. A는 
 - **B** Hi, I called earlier about a sore throat. / I've had a fever since last night, / so I'd like to come in today if possible.
   - 안녕하세요, 아까 목이 아파서 전화했어요. 어젯밤부터 열이 나서 가능하면 오늘 진료를 받고 싶어요.
 - **A** Let me check. / The three o'clock slot is taken, / but we can fit you in at five forty.
-  - 확인해 볼게요. 세 시는 예약이 찼는데, 다섯 시 사십 분에 넣어 드릴 수 있어요.
+  - 확인해 볼게요. 3시는 예약이 찼는데, 5시 40분에 넣어 드릴 수 있어요.
 - **B** Five forty is fine. / If my fever gets higher before then, / should I go to urgent care?
-  - 다섯 시 사십 분 괜찮아요. 그 전에 열이 더 오르면 응급 진료를 가야 하나요?
+  - 5시 40분 괜찮아요. 그 전에 열이 더 오르면 응급 진료를 가야 하나요?
 - **A** If it goes above 103, yes. / Otherwise, come here at five forty / and wear a mask at the entrance.
-  - 화씨 103도가 넘으면 그러세요. 그렇지 않으면 다섯 시 사십 분에 오시고, 입구에서 마스크를 써 주세요.
+  - 화씨 103도가 넘으면 그러세요. 그렇지 않으면 5시 40분에 오시고, 입구에서 마스크를 써 주세요.
 - **B** Okay. / Do I need to bring anything besides my insurance card?
   - 알겠습니다. 보험 카드 외에 다른 것도 가져가야 하나요?
 - **A** Just your ID / and a list of any medications you're taking.
   - 신분증과, 복용 중인 약 목록만 가져오시면 돼요.
 - **B** Got it. / I'll be there at five forty. / Thanks.
-  - 알겠습니다. 다섯 시 사십 분에 갈게요. 감사합니다.
+  - 알겠습니다. 5시 40분에 갈게요. 감사합니다.
 
 진료를 당일로 바꿀 때는 새 시간만이 아니라 응급 진료를 받아야 하는 기준과 입구 안내까지 함께 확인하세요. 고열이 계속되면 전화로 기다리지 말고 바로 진료를 받는 편이 안전합니다.
 
@@ -208,7 +208,7 @@ B는 다음 날 열이 올라 같은 날 진료를 다시 요청합니다. A는 
    - B. 일주일째 계속되는 인후통
    - C. 예방접종
    - D. 진단서 발급
-2. 오늘 세 시가 가장 빠른 시간인지 정중하게 물어보세요.
+2. 오늘 3시가 가장 빠른 시간인지 정중하게 물어보세요.
 3. 방문할 때 가져가야 하는 것을 두 가지 말해 보세요.
 4. 응용 대화에서 열이 얼마나 높으면 응급 진료를 권하나요?
 
@@ -231,7 +231,7 @@ B는 다음 날 열이 올라 같은 날 진료를 다시 요청합니다. A는 
 ### 2. 가장 빠른 시간 확인하기
 
 - 상대 음성 · We have an opening today at three or tomorrow at nine.
-- 힌트 · 오늘 세 시로 하겠다고 하고 그보다 빠른 시간이 있는지 물으세요.
+- 힌트 · 오늘 3시로 하겠다고 하고 그보다 빠른 시간이 있는지 물으세요.
 - 예시 답변 · Today at three works. Is that the earliest you have?
 - 확인 · 예약 시간을 정하고 가장 빠른 시간인지 확인했나요?
 

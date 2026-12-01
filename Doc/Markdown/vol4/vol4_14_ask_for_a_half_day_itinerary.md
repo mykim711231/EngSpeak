@@ -9,7 +9,7 @@
 
 ## 기본 대화
 
-A는 관광 안내소 직원입니다. B는 저녁까지 약 네 시간만 자유 시간이 있습니다.
+A는 관광 안내소 직원입니다. B는 저녁까지 약 4시간만 자유 시간이 있습니다.
 
 - **A** What are you hoping to see?
   - 어떤 곳을 보고 싶으세요?
@@ -24,7 +24,7 @@ A는 관광 안내소 직원입니다. B는 저녁까지 약 네 시간만 자�
 - **B** Are they within walking distance?
   - 두 곳은 걸을 만한 거리에 있나요?
 - **A** Yes. It's about ten minutes from the waterfront to the market.
-  - 네. 물가에서 시장까지 약 십 분이에요.
+  - 네. 물가에서 시장까지 약 10분이에요.
 - **B** Great. I'll start at the waterfront.
   - 좋아요. 물가에서 시작할게요.
 
@@ -48,18 +48,17 @@ A는 관광 안내소 직원입니다. B는 저녁까지 약 네 시간만 자�
 - Start at the waterfront, then visit the market.
   - 물가에서 시작해서 시장에 들르세요.
 - It's about ten minutes to the market.
-  - 시장까지 약 십 분이에요.
+  - 시장까지 약 10분이에요.
 - The museum is a good indoor option.
   - 박물관은 좋은 실내 선택지예요.
 - Can I fit both places into three hours?
-  - 세 시간 안에 두 곳 다 볼 수 있을까요?
+  - 3시간 안에 두 곳 다 볼 수 있을까요?
 - I'll save the park for another day.
-  - 공원은 다음 날에 가려고요.
+  - 공원은 다음에 갈게요.
 - Is the market open in the evening?
   - 시장은 저녁에도 열어요?
 - I'd like a route with fewer crowds.
   - 사람이 덜 붐비는 코스로 부탁해요.
-  - 공원은 다음에 갈게요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -110,7 +109,7 @@ A는 관광 안내소 직원입니다. B는 저녁까지 약 네 시간만 자�
 - 발음 (미국식 IPA) · /ˈmɑɹ.kɪt/
 - 뜻 · 여러 판매자와 가게가 모이는 시장
 - 예문 · It's about ten minutes to the market.
-- 번역 · 시장까지 약 십 분이에요.
+- 번역 · 시장까지 약 10분이에요.
 
 ### within walking distance
 
@@ -190,9 +189,9 @@ B가 날씨가 변할 경우를 대비해 실내에서 즐길 일정을 묻습�
 - **A** The museum is a good indoor option, and the market is covered.
   - 박물관이 좋은 실내 선택지고 시장은 지붕이 있어요.
 - **B** Can I fit both places into three hours?
-  - 세 시간 안에 두 곳 다 볼 수 있을까요?
+  - 3시간 안에 두 곳 다 볼 수 있을까요?
 - **A** Yes, if you spend about an hour at each place.
-  - 네, 각 장소에서 한 시간 정도씩 보내면요.
+  - 네, 각 장소에서 1시간 정도씩 보내면요.
 - **B** Should I take a bus or walk?
   - 버스를 타야 하나요, 걸어야 하나요?
 - **A** Walking is easy between those two stops.

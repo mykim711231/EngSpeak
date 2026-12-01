@@ -50,7 +50,7 @@ A는 시장의 과일 판매자이고 B는 무게로 파는 사과를 삽니다.
 - Is that the price for the whole bag?
   - 봉투 하나 전체 가격인가요?
 - It's two dollars each.
-  - 한 개에 이 달러예요.
+  - 한 개에 2달러예요.
 - I'll take three, then.
   - 그럼 세 개 살게요.
 - Could you weigh these for me?
@@ -64,7 +64,7 @@ A는 시장의 과일 판매자이고 B는 무게로 파는 사과를 삽니다.
 
 - 대화 문장 · They're three dollars a pound.
 - 문장 구조 · `They`(주어) + `are`(be동사) + `three dollars`(가격) + `a pound`(가격의 기준 단위)
-- 뜻과 어순 · `three dollars a pound`는 한 파운드마다 삼 달러라는 뜻입니다. `two dollars each`는 한 개마다 이 달러입니다. 무엇을 기준으로 한 가격인지 확인하세요.
+- 뜻과 어순 · `three dollars a pound`는 한 파운드마다 삼 달러라는 뜻입니다. `two dollars each`는 한 개마다 2달러입니다. 무엇을 기준으로 한 가격인지 확인하세요.
 - 바꿔 말하기 · `three dollars a pound`를 `four dollars a pound`로 바꿔 단가를 말하고, 원하는 양을 `I'd like two pounds.`로 답합니다.
 
 ## 주요 단어와 표현
@@ -137,7 +137,7 @@ A는 시장의 과일 판매자이고 B는 무게로 파는 사과를 삽니다.
 - 발음 (미국식 IPA) · /itʃ/
 - 뜻 · 가격 뒤에서 ‘개당’
 - 예문 · It's two dollars each.
-- 번역 · 한 개에 이 달러예요.
+- 번역 · 한 개에 2달러예요.
 
 ### weigh
 
@@ -183,9 +183,9 @@ A는 시장의 과일 판매자이고 B는 무게로 파는 사과를 삽니다.
 A가 진열대의 가격 표시가 봉투 전체 가격인지 개당 가격인지 확인합니다.
 
 - **A** Are these peaches two dollars?
-  - 이 복숭아는 이 달러인가요?
+  - 이 복숭아는 2달러인가요?
 - **B** Yes, it's two dollars each.
-  - 네, 개당 이 달러예요.
+  - 네, 개당 2달러예요.
 - **A** Oh, I thought it was the price for the whole bag.
   - 아, 한 봉투 전체 가격인 줄 알았어요.
 - **B** No, that sign is for each peach.
@@ -204,10 +204,10 @@ A가 진열대의 가격 표시가 봉투 전체 가격인지 개당 가격인�
 ## 복습
 
 1. `It's two dollars each.`에서 가격 기준을 고르세요.
-   - A. 봉투 하나에 이 달러
-   - B. 한 파운드에 이 달러
-   - C. 복숭아 한 개에 이 달러
-   - D. 전체를 다 합해 이 달러
+   - A. 봉투 하나에 2달러
+   - B. 한 파운드에 2달러
+   - C. 복숭아 한 개에 2달러
+   - D. 전체를 다 합해 2달러
 2. 사과 2파운드를 달라고 하세요.
 3. 응용 대화에서 A가 복숭아 세 개에 내는 금액은 얼마인가요?
 4. 표시가 봉투 전체 가격인지 물으세요.

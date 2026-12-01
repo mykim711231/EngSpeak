@@ -54,18 +54,17 @@ B가 호텔에 도착해 A에게 예약을 확인합니다.
 - When will the hold be released?
   - 가승인은 언제 풀리나요?
 - Can I get a copy of that information?
-  - 그 정보를 복사해 받을 수 있나요?
+  - 그 안내 사본을 받을 수 있나요?
 - Could I get a receipt for the deposit?
   - 보증금 영수증을 받을 수 있을까요?
 - Is there a safe in the room?
   - 객실에 금고가 있나요?
-  - 그 안내를 받아볼 수 있을까요?
 
 ## 문장 구조와 바꿔 말하기
 
 - 대화 문장 · I'm staying for two nights.
 - 문장 구조 · `I`(주어) + `am staying`(머물 예정이다) + `for two nights`(얼마나 묵는지)
-- 뜻과 어순 · `for two nights`는 이틀 밤을 묵겠다는 뜻입니다. 밤을 한 번만 묵으면 `for one night`, 두 번 이상이면 `nights`라고 합니다. 예약 이름은 `under Mina Park`처럼 말합니다.
+- 뜻과 어순 · `for two nights`는 2박을 묵겠다는 뜻입니다. 밤을 한 번만 묵으면 `for one night`, 두 번 이상이면 `nights`라고 합니다. 예약 이름은 `under Mina Park`처럼 말합니다.
 - 바꿔 말하기 · 3박으로 바꿔 `I'm staying for three nights.`라고 알려 주세요.
 
 ## 주요 단어와 표현
@@ -173,7 +172,7 @@ B가 호텔에 도착해 A에게 예약을 확인합니다.
 - 발음 (미국식 IPA) · /ˈkɑ.pi/
 - 뜻 · 문서나 안내의 사본
 - 예문 · Can I get a copy of that information?
-- 번역 · 그 안내를 받아볼 수 있을까요?
+- 번역 · 그 안내 사본을 받을 수 있을까요?
 
 ## 발음 포인트
 
@@ -188,13 +187,13 @@ B는 카드에 잡힐 금액과 언제 풀리는지 확인합니다. A는 호텔
 - **B** How much is the hold?
   - 가승인 금액은 얼마인가요?
 - **A** It's fifty dollars for this stay.
-  - 이번 숙박에는 오십 달러입니다.
+  - 이번 숙박에는 50달러입니다.
 - **B** When will the hold be released?
   - 가승인은 언제 풀리나요?
 - **A** We release it after checkout. Your card issuer may take longer to show it.
   - 저희는 체크아웃 뒤에 풀어요. 카드 내역에 반영되기까지는 더 걸릴 수 있어요.
 - **B** Can I get a copy of that information?
-  - 그 안내를 받아볼 수 있을까요?
+  - 그 안내 사본을 받을 수 있을까요?
 - **A** Of course. I'll print a summary for you.
   - 물론이죠. 요약본을 인쇄해 드릴게요.
 - **B** Thanks. That's helpful.
@@ -217,7 +216,7 @@ B는 카드에 잡힐 금액과 언제 풀리는지 확인합니다. A는 호텔
 
 - 1번 · C
 - 2번 · `I have a reservation under Mina Park.`
-- 3번 · 그 숙박에는 오십 달러라고 안내합니다.
+- 3번 · 그 숙박에는 50달러라고 안내합니다.
 - 4번 · `Is breakfast included?`
 
 ## 듣고 답하기

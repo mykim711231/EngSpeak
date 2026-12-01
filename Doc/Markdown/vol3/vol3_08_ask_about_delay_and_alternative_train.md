@@ -16,13 +16,13 @@ B는 전광판에 지연 표시가 떠서 역 직원 A에게 물어봅니다.
 - **B** Is the train to Riverton delayed?
   - 리버턴행 열차가 지연됐나요?
 - **A** Yes, it's about twenty minutes late.
-  - 네, 약 이십 분 늦어지고 있어요.
+  - 네, 약 20분 늦어지고 있어요.
 - **B** What time is it expected to leave?
   - 몇 시에 출발할 예정인가요?
 - **A** Right now, it looks like two fifty.
-  - 지금으로서는 두 시 오십 분으로 보여요.
+  - 지금으로서는 2시 50분으로 보여요.
 - **B** Does it still leave from Platform Four?
-  - 여전히 사 번 승강장에서 출발하나요?
+  - 여전히 4번 승강장에서 출발하나요?
 - **A** Yes. Check the board for updates.
   - 네. 변경 사항은 전광판을 확인하세요.
 - **B** I'll do that. Thanks.
@@ -44,9 +44,9 @@ B는 전광판에 지연 표시가 떠서 역 직원 A에게 물어봅니다.
 ### 확장 표현
 
 - It's about twenty minutes late.
-  - 약 이십 분 늦어지고 있어요.
+  - 약 20분 늦어지고 있어요.
 - Does it still leave from Platform Four?
-  - 여전히 사 번 승강장에서 출발하나요?
+  - 여전히 4번 승강장에서 출발하나요?
 - Check the board for updates.
   - 변경 사항은 전광판을 확인하세요.
 - Your connecting train is canceled.
@@ -58,15 +58,14 @@ B는 전광판에 지연 표시가 떠서 역 직원 A에게 물어봅니다.
 - Let me check the departure board.
   - 출발 안내판을 확인해 볼게요.
 - The next train leaves in half an hour.
-  - 다음 열차는 삼십 분 뒤에 출발해요.
-  - 그 열차는 새 표가 필요해요.
+  - 다음 열차는 30분 뒤에 출발해요.
 
 ## 문장 구조와 바꿔 말하기
 
 - 대화 문장 · Does it still leave from Platform Four?
 - 문장 구조 · `Does`(질문 조동사) + `it`(열차) + `still`(여전히) + `leave`(출발하다) + `from Platform Four`(출발 지점)
 - 뜻과 어순 · `from` 뒤에 출발하는 곳이 옵니다. `still`을 넣으면 시간이 바뀌어도 출발 장소는 그대로인지 확인할 수 있습니다.
-- 바꿔 말하기 · 사 번 승강장이 아니라 육 번 승강장에서 출발하는지 물어보세요.
+- 바꿔 말하기 · 4번 승강장이 아니라 6번 승강장에서 출발하는지 물어보세요.
 - 확인 예문 · `Does it still leave from Platform Six?`
 
 ## 주요 단어와 표현
@@ -81,9 +80,9 @@ B는 전광판에 지연 표시가 떠서 역 직원 A에게 물어봅니다.
 ### twenty minutes late
 
 - 발음 (미국식 IPA) · /ˈtwen.t̬i ˈmɪn.ɪts leɪt/
-- 뜻 · 예정된 시각보다 이십 분 늦은
+- 뜻 · 예정된 시각보다 20분 늦은
 - 예문 · It's about twenty minutes late.
-- 번역 · 약 이십 분 늦어지고 있어요.
+- 번역 · 약 20분 늦어지고 있어요.
 
 ### expected to leave
 
@@ -97,7 +96,7 @@ B는 전광판에 지연 표시가 떠서 역 직원 A에게 물어봅니다.
 - 발음 (미국식 IPA) · /ˈplæt.fɔɹm/
 - 뜻 · 열차에 타고 내리는 승강장
 - 예문 · Does it still leave from Platform Four?
-- 번역 · 여전히 사 번 승강장에서 출발하나요?
+- 번역 · 여전히 4번 승강장에서 출발하나요?
 
 ### board
 
@@ -158,9 +157,9 @@ B는 전광판에 지연 표시가 떠서 역 직원 A에게 물어봅니다.
 ### half an hour
 
 - 발음 (미국식 IPA) · /hæf ən aʊɹ/
-- 뜻 · 삼십 분
+- 뜻 · 30분
 - 예문 · The next train leaves in half an hour.
-- 번역 · 다음 열차는 삼십 분 뒤에 출발해요.
+- 번역 · 다음 열차는 30분 뒤에 출발해요.
 
 ### another
 

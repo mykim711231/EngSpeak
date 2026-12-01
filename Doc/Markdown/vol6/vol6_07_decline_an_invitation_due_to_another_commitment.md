@@ -9,7 +9,7 @@
 
 ## 기본 대화
 
-A는 토요일 저녁에 친구 몇 명과 모이려는 사람이고, B는 초대를 받은 친구입니다. B는 같은 날 할머니의 여든 번째 생신 가족 모임이 있어 초대를 정중히 거절합니다.
+A는 토요일 저녁에 친구 몇 명과 모이려는 사람이고, B는 초대를 받은 친구입니다. B는 같은 날 할머니의 80번째 생신 가족 모임이 있어 초대를 정중히 거절합니다.
 
 - **A** Hey Mina, a few of us are getting together for dinner on Saturday. / Want to join us?
   - 미나, 토요일에 몇 명이 모여서 저녁 먹기로 했어. 같이 할래?
@@ -18,7 +18,7 @@ A는 토요일 저녁에 친구 몇 명과 모이려는 사람이고, B는 초�
 - **A** Just a casual get-together. / It's been a while since we all saw each other.
   - 그냥 가벼운 모임이야. 다 같이 못 본 지 꽤 됐거든.
 - **B** I'd really like to, / but I can't make it this Saturday / because it's my grandmother's eightieth birthday. / The whole family is getting together.
-  - 정말 가고 싶은데, 이번 토요일에는 못 가겠어. 할머니의 여든 번째 생신이라 온 가족이 모이거든.
+  - 정말 가고 싶은데, 이번 토요일에는 못 가겠어. 할머니의 80번째 생신이라 온 가족이 모이거든.
 - **A** Oh, that's important. / Don't worry about us.
   - 아, 중요한 일이네. 우리는 신경 쓰지 마.
 - **B** Thanks for understanding. / I'm sorry to miss it, though.
@@ -35,7 +35,7 @@ A는 토요일 저녁에 친구 몇 명과 모이려는 사람이고, B는 초�
 - I'd really like to, but I can't make it this Saturday.
   - 정말 가고 싶은데, 이번 토요일에는 못 가겠어.
 - It's my grandmother's eightieth birthday.
-  - 할머니의 여든 번째 생신이야.
+  - 할머니의 80번째 생신이야.
 - I'm sorry to miss it.
   - 못 가서 아쉬워.
 - How about Sunday brunch next weekend?
@@ -102,9 +102,9 @@ A는 토요일 저녁에 친구 몇 명과 모이려는 사람이고, B는 초�
 ### eightieth
 
 - 발음 (미국식 IPA) · /ˈeɪ.t̬i.əθ/
-- 뜻 · 여든 번째의
+- 뜻 · 80번째의
 - 예문 · It's my grandmother's eightieth birthday.
-- 번역 · 할머니의 여든 번째 생신이야.
+- 번역 · 할머니의 80번째 생신이야.
 
 ### whole
 
@@ -207,7 +207,7 @@ A가 모임을 일요일로 옮기자고 제안하지만, B는 일요일 아침 
 
 1. B가 토요일 모임에 갈 수 없는 이유는 무엇인가요?
    - A. 회사 야근
-   - B. 할머니의 여든 번째 생신
+   - B. 할머니의 80번째 생신
    - C. 친구 결혼식
    - D. 갑작스러운 출장
 2. 할머니 생신 때문에 토요일에 못 간다고 정중하게 말해 보세요.

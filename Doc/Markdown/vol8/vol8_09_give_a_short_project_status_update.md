@@ -20,7 +20,7 @@ A는 프로젝트 리드 Maya이고 B는 매니저 Daniel입니다. Maya가 결�
 - **B** Nice. / What's in progress?
   - 좋네요. 진행 중인 건 무엇인가요?
 - **A** We're testing the refund flow now. / It's about seventy percent complete.
-  - 지금 환불 절차를 테스트하고 있습니다. 약 70퍼센트 완료됐어요.
+  - 지금 환불 절차를 테스트하고 있습니다. 약 70퍼센트 완료됐습니다.
 - **B** Any blockers?
   - 막힌 부분이 있나요?
 - **A** One thing. / The refund API is still waiting for security approval, / so testing can't move to production yet. / Next, we'll finish the test plan. / Could you help me get the approval moved up?

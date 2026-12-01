@@ -9,12 +9,12 @@
 
 ## 기본 대화
 
-B는 공공시설의 이층에 가려고 합니다. A는 계단을 쓰지 않는 입구와 엘리베이터를 안내합니다.
+B는 공공시설의 2층에 가려고 합니다. A는 계단을 쓰지 않는 입구와 엘리베이터를 안내합니다.
 
 - **A** Which floor are you going to?
   - 몇 층에 가시나요?
 - **B** The second floor. I need a step-free route.
-  - 이층이요. 계단 없는 길이 필요해요.
+  - 2층이요. 계단 없는 길이 필요해요.
 - **A** There's an accessible entrance on the east side.
   - 동쪽에 접근 가능한 입구가 있어요.
 - **B** Is there a ramp up to the door?
@@ -22,7 +22,7 @@ B는 공공시설의 이층에 가려고 합니다. A는 계단을 쓰지 않는
 - **A** Yes. Once you're inside, the elevator is on your right.
   - 네. 안에 들어가면 엘리베이터는 오른쪽에 있어요.
 - **B** Does it go to the second floor?
-  - 그 엘리베이터가 이층까지 가나요?
+  - 그 엘리베이터가 2층까지 가나요?
 - **A** Yes, it does.
   - 네, 갑니다.
 - **B** Great. Thanks for the directions.
@@ -39,7 +39,7 @@ B는 공공시설의 이층에 가려고 합니다. A는 계단을 쓰지 않는
 - Where's the elevator?
   - 엘리베이터는 어디인가요?
 - Does it go to the second floor?
-  - 이층까지 가나요?
+  - 2층까지 가나요?
 
 ### 확장 표현
 
@@ -58,8 +58,7 @@ B는 공공시설의 이층에 가려고 합니다. A는 계단을 쓰지 않는
 - The ramp is around the corner.
   - 경사로는 모퉁이를 돌면 있어요.
 - Press two for the second floor.
-  - 이층은 2번 버튼을 누르세요.
-  - 안내 표지를 따라 로비로 가세요.
+  - 2층은 2번 버튼을 누르세요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -73,9 +72,9 @@ B는 공공시설의 이층에 가려고 합니다. A는 계단을 쓰지 않는
 ### second floor
 
 - 발음 (미국식 IPA) · /ˈsek.ənd flɔɹ/
-- 뜻 · 건물의 이층
+- 뜻 · 건물의 2층
 - 예문 · Does it go to the second floor?
-- 번역 · 이층까지 가나요?
+- 번역 · 2층까지 가나요?
 
 ### step-free route
 
@@ -159,14 +158,14 @@ B는 공공시설의 이층에 가려고 합니다. A는 계단을 쓰지 않는
 - 발음 (미국식 IPA) · /pɹes/
 - 뜻 · 버튼을 누르다
 - 예문 · Press two for the second floor.
-- 번역 · 이층은 2번 버튼을 누르세요.
+- 번역 · 2층은 2번 버튼을 누르세요.
 
 ### button
 
 - 발음 (미국식 IPA) · /ˈbʌt.ən/
 - 뜻 · 엘리베이터의 층 버튼
 - 예문 · Press the button for the second floor.
-- 번역 · 이층 버튼을 누르세요.
+- 번역 · 2층 버튼을 누르세요.
 
 ### level
 
@@ -194,9 +193,9 @@ B는 공공시설의 이층에 가려고 합니다. A는 계단을 쓰지 않는
 - **A** Yes. Stay on this level and follow the signs to the lobby.
   - 네. 이 층에서 안내 표지를 따라 로비로 가세요.
 - **B** Okay. Does that elevator go to the second floor?
-  - 알겠습니다. 그 엘리베이터가 이층까지 가나요?
+  - 알겠습니다. 그 엘리베이터가 2층까지 가나요?
 - **A** Yes. It stops there.
-  - 네, 이층에 서요.
+  - 네, 2층에 서요.
 - **B** Great. I'll use that one.
   - 좋아요. 그걸 이용할게요.
 
@@ -211,7 +210,7 @@ B는 공공시설의 이층에 가려고 합니다. A는 계단을 쓰지 않는
    - D. 이 엘리베이터는 현재 사용할 수 없습니다.
 2. 계단 없는 길이 필요하다고 말하세요.
 3. 응용 대화에서 다른 엘리베이터는 어디에 있나요?
-4. 엘리베이터가 이층에 가는지 물으세요.
+4. 엘리베이터가 2층에 가는지 물으세요.
 
 ### 정답과 예시 답변
 
@@ -225,7 +224,7 @@ B는 공공시설의 이층에 가려고 합니다. A는 계단을 쓰지 않는
 ### 1. 계단 없는 입구 묻기
 
 - 상대 음성 · Which floor are you going to?
-- 힌트 · 이층에 가며 계단 없는 길이 필요하다고 말하세요.
+- 힌트 · 2층에 가며 계단 없는 길이 필요하다고 말하세요.
 - 예시 답변 · The second floor. I need a step-free route.
 - 확인 · 목적 층과 필요한 이동 조건을 모두 말했나요?
 

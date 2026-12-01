@@ -26,7 +26,7 @@ B는 박물관에서 가방을 잃어버려 안내 데스크의 A에게 문의�
 - **A** About what time was that?
   - 대략 몇 시였어요?
 - **B** Around two this afternoon.
-  - 오늘 오후 두 시쯤이었어요.
+  - 오늘 오후 2시쯤이었어요.
 
 ## 핵심 문장
 
@@ -59,7 +59,6 @@ B는 박물관에서 가방을 잃어버려 안내 데스크의 A에게 문의�
   - 어깨끈에 제 이니셜이 있어요.
 - Can I check back tomorrow?
   - 내일 다시 확인해 봐도 될까요?
-  - 그 내용을 신고 기록에 적을게요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -188,7 +187,7 @@ B는 박물관에서 가방을 잃어버려 안내 데스크의 A에게 문의�
 - **B** There's a blue patch on the front pocket.
   - 앞 주머니에 파란색 천 조각이 붙어 있어요.
 - **A** Okay. I'll note that on the report.
-  - 알겠습니다. 그 내용을 신고 기록에 적을게요.
+  - 알겠습니다. 그 내용을 신고서에 적어 둘게요.
 - **B** Can I leave my contact information?
   - 연락처를 남겨도 될까요?
 - **A** Yes. We'll contact you if it turns up.
@@ -196,7 +195,7 @@ B는 박물관에서 가방을 잃어버려 안내 데스크의 A에게 문의�
 - **B** What are your hours?
   - 운영 시간은 어떻게 되나요?
 - **A** We're open until six today.
-  - 오늘은 여섯 시까지 문을 열어요.
+  - 오늘은 6시까지 문을 열어요.
 - **B** Thank you. I'll write down my email address.
   - 감사합니다. 이메일 주소를 적을게요.
 

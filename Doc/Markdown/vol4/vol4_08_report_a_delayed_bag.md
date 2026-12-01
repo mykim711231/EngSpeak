@@ -54,12 +54,11 @@ B의 여행 가방이 수하물 벨트에 나오지 않았습니다. A는 항공
 - What's the best number to reach you?
   - 연락받기 좋은 전화번호가 어떻게 되나요?
 - How can I check the status?
-  - 상태는 어떻게 확인할 수 있나요?
+  - 진행 상태는 어떻게 확인할 수 있나요?
 - Please call me as soon as it arrives.
   - 짐이 도착하는 대로 전화해 주세요.
 - Can I claim expenses for essentials?
   - 생필품 비용을 청구할 수 있나요?
-  - 진행 상태를 어떻게 확인하나요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -145,7 +144,7 @@ B의 여행 가방이 수하물 벨트에 나오지 않았습니다. A는 항공
 - 발음 (미국식 IPA) · /ˈsteɪ.t̬əs/
 - 뜻 · 처리의 진행 상태
 - 예문 · How can I check the status?
-- 번역 · 진행 상태를 어떻게 확인하나요?
+- 번역 · 진행 상태는 어떻게 확인할 수 있나요?
 
 ### turn up
 
@@ -190,7 +189,7 @@ B는 신고한 뒤 짐을 찾으면 어디로 보내는지와 진행 확인 방�
 - **A** We can note the hotel address on the report.
   - 신고서에 호텔 주소를 적을 수 있어요.
 - **B** I'll write down the address. How can I check the status?
-  - 주소를 적을게요. 진행 상태를 어떻게 확인하나요?
+  - 주소를 적을게요. 진행 상태는 어떻게 확인할 수 있나요?
 - **A** Use the reference number when you contact us.
   - 문의할 때 접수 번호를 사용하세요.
 - **B** How soon will you find it?

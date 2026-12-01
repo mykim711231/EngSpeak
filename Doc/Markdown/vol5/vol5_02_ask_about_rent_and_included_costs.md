@@ -12,7 +12,7 @@
 A는 임대 매물을 관리하는 사람이고 B는 입주를 알아보는 사람입니다. 두 사람은 매물에서 만나 비용을 확인합니다.
 
 - **A** The rent is twelve hundred a month, / as listed.
-  - 월세는 매물에 나온 대로 한 달에 천이백 달러입니다.
+  - 월세는 매물에 나온 대로 한 달에 1,200달러입니다.
 - **B** Could you tell me / what's included in the rent?
   - 월세에 무엇이 포함되는지 알려 주시겠어요?
 - **A** Water and trash are included. / You pay electricity and internet.
@@ -20,9 +20,9 @@ A는 임대 매물을 관리하는 사람이고 B는 입주를 알아보는 사�
 - **B** What about the security deposit?
   - 보증금은 어떻게 되나요?
 - **A** It's one month's rent, / plus a fifty-dollar application fee.
-  - 한 달 치 월세이고, 신청비 오십 달러가 따로 있어요.
+  - 한 달 치 월세이고, 신청비 50달러가 따로 있어요.
 - **B** So the move-in cost is / two thousand four hundred fifty?
-  - 그러면 입주 비용은 이천사백오십 달러인가요?
+  - 그러면 입주 비용은 2,450달러인가요?
 - **A** That's right. / If you move in mid-month, / rent is prorated.
   - 맞아요. 월 중순에 입주하면 월세는 일할 계산합니다.
 - **B** Understood. / Could I get that in writing?
@@ -33,7 +33,7 @@ A는 임대 매물을 관리하는 사람이고 B는 입주를 알아보는 사�
 ### 필수 표현
 
 - The rent is twelve hundred a month.
-  - 월세는 한 달에 천이백 달러입니다.
+  - 월세는 한 달에 1,200달러입니다.
 - Could you tell me what's included in the rent?
   - 월세에 무엇이 포함되는지 알려 주시겠어요?
 - Water and trash are included.
@@ -48,9 +48,9 @@ A는 임대 매물을 관리하는 사람이고 B는 입주를 알아보는 사�
 - It's one month's rent.
   - 한 달 치 월세입니다.
 - There's a fifty-dollar application fee.
-  - 신청비 오십 달러가 있습니다.
+  - 신청비 50달러가 있습니다.
 - So the move-in cost is two thousand four hundred fifty?
-  - 그러면 입주 비용은 이천사백오십 달러인가요?
+  - 그러면 입주 비용은 2,450달러인가요?
 - If you move in mid-month, rent is prorated.
   - 월 중순에 입주하면 월세는 일할 계산합니다.
 - Could I get that in writing?
@@ -74,7 +74,7 @@ A는 임대 매물을 관리하는 사람이고 B는 입주를 알아보는 사�
 - 발음 (미국식 IPA) · /ɹent/
 - 뜻 · 집을 빌려 쓰는 대가로 매달 내는 돈
 - 예문 · The rent is twelve hundred a month.
-- 번역 · 월세는 한 달에 천이백 달러입니다.
+- 번역 · 월세는 한 달에 1,200달러입니다.
 
 ### utilities
 
@@ -102,14 +102,14 @@ A는 임대 매물을 관리하는 사람이고 B는 입주를 알아보는 사�
 - 발음 (미국식 IPA) · /ˌæp.ləˈkeɪ.ʃən fi/
 - 뜻 · 입주 신청서를 낼 때 내는 수수료
 - 예문 · There's a fifty-dollar application fee.
-- 번역 · 신청비 오십 달러가 있습니다.
+- 번역 · 신청비 50달러가 있습니다.
 
 ### move-in cost
 
 - 발음 (미국식 IPA) · /ˈmuv.ɪn kɔst/
 - 뜻 · 입주할 때 처음 내야 하는 전체 비용
 - 예문 · The move-in cost is two thousand four hundred fifty dollars.
-- 번역 · 입주 비용은 이천사백오십 달러입니다.
+- 번역 · 입주 비용은 2,450달러입니다.
 
 ### prorated
 
@@ -187,15 +187,15 @@ B는 반려동물과 주차 비용까지 확인합니다. A는 추가 비용과 
 - **B** What about pets? / Is there a pet rent?
   - 반려동물은요? 반려동물 월세가 있나요?
 - **A** Yes. / It's thirty dollars a month / per pet.
-  - 네. 반려동물 한 마리당 한 달에 삼십 달러입니다.
+  - 네. 반려동물 한 마리당 한 달에 30달러입니다.
 - **B** And parking?
   - 주차는요?
 - **A** Parking is twenty-five dollars a month. / The first month is free.
-  - 주차는 한 달에 이십오 달러입니다. 첫 달은 무료예요.
+  - 주차는 한 달에 25달러입니다. 첫 달은 무료예요.
 - **B** How much is the average electricity bill?
   - 전기 요금은 평균 얼마인가요?
 - **A** About sixty to eighty dollars / in the summer.
-  - 여름에는 육십에서 팔십 달러 정도입니다.
+  - 여름에는 60~80달러 정도입니다.
 - **B** Thanks. / Could you add those costs / to the written estimate?
   - 감사합니다. 그 비용들을 서면 견적에 추가해 주시겠어요?
 
@@ -216,7 +216,7 @@ B는 반려동물과 주차 비용까지 확인합니다. A는 추가 비용과 
 
 - 1번 · C
 - 2번 · `Could you tell me what's included in the rent?`
-- 3번 · 한 달에 삼십 달러입니다.
+- 3번 · 한 달에 30달러입니다.
 - 4번 · `Could I get the move-in costs in writing?`
 
 ## 듣고 답하기

@@ -9,7 +9,7 @@
 
 ## 기본 대화
 
-A는 음악을 크게 듣던 이웃이고 B는 벽이 얇은 옆집 세입자입니다. B가 밤 열한 시에 문을 두드려 조용히 부탁합니다.
+A는 음악을 크게 듣던 이웃이고 B는 벽이 얇은 옆집 세입자입니다. B가 밤 11시에 문을 두드려 조용히 부탁합니다.
 
 - **A** Oh, hi. / Is everything okay?
   - 아, 안녕하세요. 무슨 일이에요?
@@ -22,9 +22,9 @@ A는 음악을 크게 듣던 이웃이고 B는 벽이 얇은 옆집 세입자입
 - **A** Sure, I can turn the volume down. / I usually stop around midnight.
   - 네, 소리를 줄일게요. 보통 자정쯤 멈춰요.
 - **B** Thanks. / If you could keep it lower after ten, / that would really help. / I have an early shift.
-  - 감사합니다. 열 시 이후에 조금만 낮춰 주시면 정말 도움이 될 거예요. 아침 일찍 출근해야 하거든요.
+  - 감사합니다. 10시 이후에 조금만 낮춰 주시면 정말 도움이 될 거예요. 아침 일찍 출근해야 하거든요.
 - **A** No problem. / I'll use headphones after ten. / Weekends might be a little later, though.
-  - 문제없어요. 열 시 이후에는 헤드폰을 쓸게요. 다만 주말에는 조금 늦을 수도 있어요.
+  - 문제없어요. 10시 이후에는 헤드폰을 쓸게요. 다만 주말에는 조금 늦을 수도 있어요.
 - **B** That's fair. / Thanks for understanding. / Have a good night.
   - 그건 괜찮아요. 이해해 주셔서 감사합니다. 좋은 밤 보내세요.
 
@@ -37,9 +37,9 @@ A는 음악을 크게 듣던 이웃이고 B는 벽이 얇은 옆집 세입자입
 - The bass is the main issue, so could you turn it down a little?
   - 저음이 주된 문제라서 조금만 줄여 주시겠어요?
 - If you could keep it lower after ten, that would really help.
-  - 열 시 이후에 조금만 낮춰 주시면 정말 도움이 될 거예요.
+  - 10시 이후에 조금만 낮춰 주시면 정말 도움이 될 거예요.
 - I'll use headphones after ten.
-  - 열 시 이후에는 헤드폰을 쓸게요.
+  - 10시 이후에는 헤드폰을 쓸게요.
 
 ### 확장 표현
 
@@ -63,7 +63,7 @@ A는 음악을 크게 듣던 이웃이고 B는 벽이 얇은 옆집 세입자입
 ## 문장 구조와 바꿔 말하기
 
 - 대화 문장 · If you could keep it lower after ten, that would really help.
-- 문장 구조 · `If`(조건) + `you could keep it lower`(조금 낮춰 주실 수 있다면) + `after ten`(열 시 이후에) + `,` + `that would really help`(정말 도움이 될 것이다)
+- 문장 구조 · `If`(조건) + `you could keep it lower`(조금 낮춰 주실 수 있다면) + `after ten`(10시 이후에) + `,` + `that would really help`(정말 도움이 될 것이다)
 - 뜻과 어순 · G09에서 `if`와 `could`를 함께 쓰면 상대의 부담을 낮춘 조건 부탁이 됩니다. 주절의 `would`는 공손한 결과를 나타냅니다.
 - 바꿔 말하기 · 이유를 먼저 말하려면 `The bass comes through my wall, so could you turn it down after ten?`처럼 `so`로 이어 보세요.
 
@@ -74,7 +74,7 @@ A는 음악을 크게 듣던 이웃이고 B는 벽이 얇은 옆집 세입자입
 - 발음 (미국식 IPA) · /nɔɪz/
 - 뜻 · 시끄럽게 들리는 소리
 - 예문 · The noise usually starts around eleven.
-- 번역 · 소음은 보통 열한 시쯤 시작돼요.
+- 번역 · 소음은 보통 11시쯤 시작돼요.
 
 ### volume
 
@@ -130,7 +130,7 @@ A는 음악을 크게 듣던 이웃이고 B는 벽이 얇은 옆집 세입자입
 - 발음 (미국식 IPA) · /ˈkwaɪ.ət ˌaʊ.ɚz/
 - 뜻 · 건물에서 조용히 해야 하는 시간대
 - 예문 · Quiet hours start at ten.
-- 번역 · 조용히 해야 하는 시간은 열 시부터예요.
+- 번역 · 조용히 해야 하는 시간은 10시부터예요.
 
 ### compromise
 
@@ -172,7 +172,7 @@ A는 음악을 크게 듣던 이웃이고 B는 벽이 얇은 옆집 세입자입
 - 발음 (미국식 IPA) · /əˈɡɹi ɑn/
 - 뜻 · 여러 사람이 같은 기준에 합의하다
 - 예문 · Could we agree on quiet hours after ten?
-- 번역 · 열 시 이후를 조용한 시간으로 정하는 데 합의할 수 있을까요?
+- 번역 · 10시 이후를 조용한 시간으로 정하는 데 합의할 수 있을까요?
 
 ## 발음 포인트
 
@@ -189,7 +189,7 @@ A는 음악을 크게 듣던 이웃이고 B는 벽이 얇은 옆집 세입자입
 - **A** Sorry about that. / My cousin is staying with us, / and he likes it loud.
   - 죄송해요. 사촌이 우리 집에 머무는데 소리를 크게 듣는 걸 좋아하거든요.
 - **B** I get it. / Could we agree on quiet hours / after ten on weeknights?
-  - 이해해요. 평일에는 열 시 이후를 조용한 시간으로 정할 수 있을까요?
+  - 이해해요. 평일에는 10시 이후를 조용한 시간으로 정할 수 있을까요?
 - **A** That's fair. / On weekends, / can we keep the music on until midnight?
   - 그건 괜찮아요. 주말에는 자정까지 음악을 틀어도 될까요?
 - **B** Midnight works on weekends. / If the bass is lower, / we can find a compromise.
@@ -210,13 +210,13 @@ A는 음악을 크게 듣던 이웃이고 B는 벽이 얇은 옆집 세입자입
    - D. 수도가 새서
 2. 음악 소리가 벽을 통해 들려서 잠을 못 자겠다고 정중하게 말해 보세요.
 3. 이웃이 제안한 타협안 두 가지는 무엇인가요?
-4. 열 시 이후에 조금만 낮춰 주면 도움이 될 것 같다고 조건을 붙여 부탁하세요.
+4. 10시 이후에 조금만 낮춰 주면 도움이 될 것 같다고 조건을 붙여 부탁하세요.
 
 ### 정답과 예시 답변
 
 - 1번 · B
 - 2번 · `The music is coming through my wall, so I can't sleep.`
-- 3번 · 평일 열 시 이후에는 헤드폰을 쓰고, 주말에는 조금 늦게까지 음악을 들어도 됩니다.
+- 3번 · 평일 10시 이후에는 헤드폰을 쓰고, 주말에는 조금 늦게까지 음악을 들어도 됩니다.
 - 4번 · `If you could keep it lower after ten, that would really help.`
 
 ## 듣고 답하기
@@ -231,7 +231,7 @@ A는 음악을 크게 듣던 이웃이고 B는 벽이 얇은 옆집 세입자입
 ### 2. 조건을 붙여 부탁하기
 
 - 상대 음성 · I usually stop around midnight.
-- 힌트 · 열 시 이후에는 조금 낮춰 달라고 조건을 붙여 부탁하세요.
+- 힌트 · 10시 이후에는 조금 낮춰 달라고 조건을 붙여 부탁하세요.
 - 예시 답변 · If you could keep it lower after ten, that would really help.
 - 확인 · 시간과 부탁을 한 문장으로 이었나요?
 

@@ -20,7 +20,7 @@ B의 방은 에어컨이 작동하지 않습니다. B가 프런트 직원 A에�
 - **B** Room 412. Could I move to another room?
   - 412호예요. 다른 방으로 옮길 수 있나요?
 - **A** Let me check. We have a room on the fifth floor.
-  - 확인해 볼게요. 오층에 방이 하나 있어요.
+  - 확인해 볼게요. 5층에 방이 하나 있어요.
 - **B** Is it the same room type?
   - 같은 종류의 방인가요?
 - **A** Yes. You can pick up a new key at the front desk.
@@ -46,7 +46,7 @@ B의 방은 에어컨이 작동하지 않습니다. B가 프런트 직원 A에�
 - What's your room number?
   - 방 번호가 어떻게 되세요?
 - We have a room on the fifth floor.
-  - 오층에 방이 하나 있어요.
+  - 5층에 방이 하나 있어요.
 - It's very noisy near the elevator.
   - 엘리베이터 근처가 너무 시끄러워요.
 - Do you have a quieter room?
@@ -54,12 +54,11 @@ B의 방은 에어컨이 작동하지 않습니다. B가 프런트 직원 A에�
 - We can move you tomorrow morning.
   - 내일 아침에 방을 바꿔 드릴 수 있어요.
 - Could you let me know when it's ready?
-  - 준비되면 알려 주시겠어요?
+  - 준비되면 알려 주실래요?
 - Could someone bring me a fan tonight?
   - 오늘 밤에 선풍기를 가져다주실 수 있나요?
 - I'd like a room away from the street.
   - 길에서 떨어진 방으로 주세요.
-  - 준비되면 알려 주실래요?
 
 ## 문장 구조와 바꿔 말하기
 
@@ -157,9 +156,9 @@ B의 방은 에어컨이 작동하지 않습니다. B가 프런트 직원 A에�
 ### ten in the morning
 
 - 발음 (미국식 IPA) · /ten ɪn ðə ˈmɔɹ.nɪŋ/
-- 뜻 · 오전 열 시
+- 뜻 · 오전 10시
 - 예문 · By ten in the morning.
-- 번역 · 오전 열 시까지 준비될 거예요.
+- 번역 · 오전 10시까지 준비될 거예요.
 
 ### fix
 
@@ -173,7 +172,7 @@ B의 방은 에어컨이 작동하지 않습니다. B가 프런트 직원 A에�
 - 발음 (미국식 IPA) · /flɔɹ/
 - 뜻 · 건물의 층
 - 예문 · We have a room on the fifth floor.
-- 번역 · 오층에 방이 하나 있어요.
+- 번역 · 5층에 방이 하나 있어요.
 
 ## 발음 포인트
 
@@ -196,7 +195,7 @@ B는 엘리베이터 근처 소음 때문에 방을 바꾸고 싶습니다. 같�
 - **B** What time will the new room be ready?
   - 새 방은 몇 시에 준비되나요?
 - **A** By ten in the morning.
-  - 오전 열 시까지 준비될 거예요.
+  - 오전 10시까지 준비될 거예요.
 - **B** Thank you. That would help.
   - 감사합니다. 그러면 도움이 되겠어요.
 

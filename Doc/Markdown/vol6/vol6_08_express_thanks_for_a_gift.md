@@ -14,7 +14,7 @@ A는 사정상 B의 집들이에 가지 못하고 선물만 보낸 친한 직장
 - **A** Hey, how's the new place coming along?
   - 저기, 새집은 좀 꾸며지고 있어?
 - **B** Slowly but surely. / I'm actually calling to thank you / for the olive tree.
-  - 천천히지만 잘 되어 가. 사실 올리브 나무 때문에 고맙다고 말하려고 전화했어.
+  - 천천히지만 잘 되어 가. 사실 올리브 나무를 보내 줘서 고맙다고 말하려고 전화했어.
 - **A** Oh, you're welcome. / I wasn't sure if it would fit your space.
   - 아, 별말을. 네 집에 맞을지 확신이 없었어.
 - **B** It's perfect. / I put it by the living room window, / and it gets great light there.
@@ -33,7 +33,7 @@ A는 사정상 B의 집들이에 가지 못하고 선물만 보낸 친한 직장
 ### 필수 표현
 
 - I'm calling to thank you for the olive tree.
-  - 올리브 나무 때문에 고맙다고 말하려고 전화했어.
+  - 올리브 나무를 보내 줘서 고맙다고 말하려고 전화했어.
 - It's perfect.
   - 딱 맞아.
 - I put it by the living room window.
@@ -90,7 +90,7 @@ A는 사정상 B의 집들이에 가지 못하고 선물만 보낸 친한 직장
 - 발음 (미국식 IPA) · /ˈɑ.lɪv tɹi/
 - 뜻 · 올리브 열매가 열리는 나무
 - 예문 · I'm calling to thank you for the olive tree.
-- 번역 · 올리브 나무 때문에 고맙다고 말하려고 전화했어.
+- 번역 · 올리브 나무를 보내 줘서 고맙다고 말하려고 전화했어.
 
 ### fit
 

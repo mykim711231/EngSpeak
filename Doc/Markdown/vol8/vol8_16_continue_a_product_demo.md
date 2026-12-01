@@ -26,7 +26,7 @@ A는 제품 매니저 Maya이고 B는 고객 Daniel입니다. Maya가 승인 흐
 - **A** Approvals are now completed on one screen. / We've already tested this with three teams, / and it cut approval time by about thirty percent. / To summarize, I've shown you how requests and approvals work. / The main benefit is faster approvals.
   - 이제 한 화면에서 승인을 마칠 수 있습니다. 세 팀에서 시험해 보니 승인 시간이 약 30퍼센트 줄었습니다. 지금까지 요청과 승인 과정을 보여 드렸고, 가장 큰 장점은 승인 시간이 짧아진다는 점입니다.
 - **B** That's helpful. / The speed is what we need. / Let's come back to the request screen at the end.
-  - 도움이 됐습니다. 우리에게 필요한 게 속도예요. 마지막에 요청 화면으로 다시 돌아오죠.
+  - 도움이 됐습니다. 우리에게 필요한 게 속도입니다. 마지막에 요청 화면으로 다시 돌아오죠.
 
 ## 핵심 문장
 
@@ -193,7 +193,7 @@ A는 제품 매니저 Jisoo이고 B는 운영 책임자 Daniel입니다. 남은 
 - **B** Good. / How much faster is it?
   - 좋습니다. 얼마나 빨라졌나요?
 - **A** It's about twenty seconds faster per order. / That's a fifteen percent improvement.
-  - 주문당 약 20초 빨라졌습니다. 15퍼센트 개선된 거예요.
+  - 주문당 약 20초 빨라졌습니다. 15퍼센트 개선된 것입니다.
 - **B** And does it work on mobile?
   - 모바일에서도 작동하나요?
 - **A** Yes. / The mobile version is already live, / and we've had no major issues in two weeks. / To summarize, I've shown the one-page checkout and the mobile result, and the value is speed without extra errors.

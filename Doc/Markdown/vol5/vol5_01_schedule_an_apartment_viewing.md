@@ -20,11 +20,11 @@ A는 부동산 관리자이고 B는 집을 보러 갈 사람입니다. B가 매�
 - **B** Next month. / Could you tell me / when I can see the apartment?
   - 다음 달이요. 아파트를 언제 볼 수 있는지 알려 주시겠어요?
 - **A** We have an opening / tomorrow at four. / Does that work for you?
-  - 내일 네 시에 가능한 시간이 있어요. 괜찮으세요?
+  - 내일 4시에 가능한 시간이 있어요. 괜찮으세요?
 - **B** Tomorrow at four is good. / How long does the viewing take?
-  - 내일 네 시 좋아요. 집을 보는 데 얼마나 걸리나요?
+  - 내일 4시 좋아요. 집을 보는 데 얼마나 걸리나요?
 - **A** About twenty minutes. / Please bring an ID.
-  - 이십 분 정도 걸려요. 신분증을 가져와 주세요.
+  - 20분 정도 걸려요. 신분증을 가져와 주세요.
 - **B** Great. / I'll be there. / Thanks.
   - 좋아요. 그때 뵙겠습니다. 감사합니다.
 
@@ -39,14 +39,14 @@ A는 부동산 관리자이고 B는 집을 보러 갈 사람입니다. B가 매�
 - Could you tell me when I can see the apartment?
   - 아파트를 언제 볼 수 있는지 알려 주시겠어요?
 - Does tomorrow at four work for you?
-  - 내일 네 시 괜찮으세요?
+  - 내일 4시 괜찮으세요?
 
 ### 확장 표현
 
 - Are you looking to move in soon?
   - 곧 이사하실 예정인가요?
 - We have an opening tomorrow at four.
-  - 내일 네 시에 가능한 시간이 있어요.
+  - 내일 4시에 가능한 시간이 있어요.
 - How long does the viewing take?
   - 집을 보는 데 얼마나 걸리나요?
 - Please bring an ID.
@@ -74,7 +74,7 @@ A는 부동산 관리자이고 B는 집을 보러 갈 사람입니다. B가 매�
 - 발음 (미국식 IPA) · /ˈvju.ɪŋ/
 - 뜻 · 집을 직접 보러 가서 살펴보는 일
 - 예문 · The viewing takes about twenty minutes.
-- 번역 · 집을 보는 데 이십 분 정도 걸려요.
+- 번역 · 집을 보는 데 20분 정도 걸려요.
 
 ### available
 
@@ -102,14 +102,14 @@ A는 부동산 관리자이고 B는 집을 보러 갈 사람입니다. B가 매�
 - 발음 (미국식 IPA) · /ˈoʊ.pə.nɪŋ/
 - 뜻 · 예약이나 방문을 받을 수 있는 빈 시간
 - 예문 · We have an opening tomorrow at four.
-- 번역 · 내일 네 시에 가능한 시간이 있어요.
+- 번역 · 내일 4시에 가능한 시간이 있어요.
 
 ### work for you
 
 - 발음 (미국식 IPA) · /wɝk fɚ ju/
 - 뜻 · 상대의 일정에 괜찮다
 - 예문 · Does tomorrow at four work for you?
-- 번역 · 내일 네 시 괜찮으세요?
+- 번역 · 내일 4시 괜찮으세요?
 
 ### address
 
@@ -137,7 +137,7 @@ A는 부동산 관리자이고 B는 집을 보러 갈 사람입니다. B가 매�
 - 발음 (미국식 IPA) · /ˈju.nɪt/
 - 뜻 · 건물 안의 개별 집
 - 예문 · The unit is on the second floor.
-- 번역 · 그 집은 이층에 있어요.
+- 번역 · 그 집은 2층에 있어요.
 
 ### property manager
 
@@ -151,7 +151,7 @@ A는 부동산 관리자이고 B는 집을 보러 갈 사람입니다. B가 매�
 - 발음 (미국식 IPA) · /ˈlɪs.tɪŋ/
 - 뜻 · 임대 사이트에 올라온 매물 정보
 - 예문 · The listing says the rent is twelve hundred dollars.
-- 번역 · 매물 정보에는 월세가 천이백 달러라고 나와 있어요.
+- 번역 · 매물 정보에는 월세가 1,200달러라고 나와 있어요.
 
 ### schedule
 
@@ -172,7 +172,7 @@ A는 부동산 관리자이고 B는 집을 보러 갈 사람입니다. B가 매�
 - 발음 (미국식 IPA) · /əˈpɔɪnt.mənt/
 - 뜻 · 정해진 시간에 만나기로 한 약속
 - 예문 · I have an appointment at four.
-- 번역 · 네 시에 약속이 있어요.
+- 번역 · 4시에 약속이 있어요.
 
 ## 발음 포인트
 
@@ -185,17 +185,17 @@ B는 원래 약속한 시간에 갈 수 없게 되어 일정을 바꿉니다. A�
 - **A** Cedar Realty. / How can I help?
   - 시더 부동산입니다. 무엇을 도와드릴까요?
 - **B** Hi, I have a viewing / tomorrow at four, / but something came up. / Could I move it to Saturday?
-  - 안녕하세요, 내일 네 시에 집을 보기로 했는데 일이 생겼어요. 토요일로 옮길 수 있을까요?
+  - 안녕하세요, 내일 4시에 집을 보기로 했는데 일이 생겼어요. 토요일로 옮길 수 있을까요?
 - **A** Let me check. / I have ten thirty / or two o'clock.
-  - 확인해 볼게요. 열 시 삼십 분이나 두 시가 가능해요.
+  - 확인해 볼게요. 10시 30분이나 2시가 가능해요.
 - **B** Ten thirty works. / Could you tell me where to park?
-  - 열 시 삼십 분이 좋아요. 어디에 주차하면 되는지 알려 주시겠어요?
+  - 10시 30분이 좋아요. 어디에 주차하면 되는지 알려 주시겠어요?
 - **A** There's visitor parking / behind the building.
   - 건물 뒤쪽에 방문객 주차장이 있어요.
 - **B** Great. / Do I need to bring anything else?
   - 좋아요. 다른 준비물도 필요한가요?
 - **A** Just an ID. / The unit is on the second floor.
-  - 신분증만 가져오시면 돼요. 집은 이층에 있어요.
+  - 신분증만 가져오시면 돼요. 집은 2층에 있어요.
 - **B** Thanks. / See you Saturday.
   - 감사합니다. 토요일에 뵙겠습니다.
 
@@ -216,7 +216,7 @@ B는 원래 약속한 시간에 갈 수 없게 되어 일정을 바꿉니다. A�
 
 - 1번 · B
 - 2번 · `Could you tell me when I can see the apartment?`
-- 3번 · 열 시 삼십 분입니다.
+- 3번 · 10시 30분입니다.
 - 4번 · 건물 뒤쪽에 있습니다.
 
 ## 듣고 답하기
@@ -231,7 +231,7 @@ B는 원래 약속한 시간에 갈 수 없게 되어 일정을 바꿉니다. A�
 ### 2. 방문 시간 정하기
 
 - 상대 음성 · We have an opening tomorrow at four. Does that work for you?
-- 힌트 · 내일 네 시는 어렵고 토요일 오전을 원한다고 말하세요.
+- 힌트 · 내일 4시는 어렵고 토요일 오전을 원한다고 말하세요.
 - 예시 답변 · Tomorrow at four is difficult for me. Is Saturday morning available?
 - 확인 · 어려운 시간을 말하고 대안을 물었나요?
 

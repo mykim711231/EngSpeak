@@ -24,7 +24,7 @@ A는 Leila, B는 Tom입니다. 두 사람은 물류 창고 자동화에 관한 �
 - **B** And the researchers?
   - 연구자들은?
 - **A** They say the effect depends on the task— / some jobs shrink, others grow. / Nobody has a clean number for our region.
-  - 과업에 따라 효과가 다르다고 해. 줄어드는 일도 있고 늘어나는 일도 있어. 우리 지역에 대한 깔끔한 수치는 아무도 없어.
+  - 과업에 따라 효과가 다르다고 해. 줄어드는 일도 있고 늘어나는 일도 있어. 우리 지역에 대한 정확한 수치는 아무도 없어.
 - **B** Then we should brief that uncertainty, not a headline.
   - 그럼 헤드라인이 아니라 그 불확실성을 브리핑해야겠네.
 
@@ -39,7 +39,7 @@ A는 Leila, B는 Tom입니다. 두 사람은 물류 창고 자동화에 관한 �
 - The effect depends on the task.
   - 효과는 과업에 따라 다릅니다.
 - Nobody has a clean number for our region.
-  - 우리 지역에 대한 깔끔한 수치는 아무도 없습니다.
+  - 우리 지역에 대한 정확한 수치는 아무도 없습니다.
 
 ### 확장 표현
 

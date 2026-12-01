@@ -165,7 +165,7 @@ A는 프로젝트 리드 Maya이고 B는 동료 Daniel입니다. Maya가 회의 
 ### training session
 
 - 발음 (미국식 IPA) · /ˈtɹeɪ.nɪŋ ˈseʃ.ən/
-- 뜻 · 교육을 진행하는 한 번의 시간
+- 뜻 · 교육을 한 번 진행하는 시간
 - 예문 · Whether the client wants a separate training session.
 - 번역 · 고객이 별도 교육 세션을 원하는지 여부입니다.
 

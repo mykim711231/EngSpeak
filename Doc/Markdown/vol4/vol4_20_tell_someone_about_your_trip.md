@@ -14,7 +14,7 @@ A가 돌아온 여행자 B에게 여행은 어땠는지 묻습니다.
 - **A** How was your trip?
   - 여행은 어땠어요?
 - **B** It was great. We spent four days in Seattle.
-  - 좋았어요. 시애틀에서 나흘을 보냈어요.
+  - 좋았어요. 시애틀에서 4일을 보냈어요.
 - **A** What did you do first?
   - 처음에 뭐 했어요?
 - **B** First, we visited the market. Then we walked along the waterfront.
@@ -33,7 +33,7 @@ A가 돌아온 여행자 B에게 여행은 어땠는지 묻습니다.
 ### 필수 표현
 
 - It was great. We spent four days in Seattle.
-  - 좋았어요. 시애틀에서 나흘을 보냈어요.
+  - 좋았어요. 시애틀에서 4일을 보냈어요.
 - First, we visited the market.
   - 먼저 시장에 갔어요.
 - Then we walked along the waterfront.
@@ -54,12 +54,11 @@ A가 돌아온 여행자 B에게 여행은 어땠는지 묻습니다.
 - It turned out to be my favorite part.
   - 알고 보니 그게 제일 좋았어요.
 - I'd make a backup plan.
-  - 대비책을 세울 거예요.
+  - 대체 계획을 세울 거예요.
 - The food was better than I expected.
   - 음식이 기대보다 좋았어요.
 - I'd go again in a heartbeat.
   - 망설임 없이 다시 갈 거예요.
-  - 저는 대체 계획도 세워 둘 것 같아요.
 
 ## 문장 구조와 바꿔 말하기
 
@@ -82,14 +81,14 @@ A가 돌아온 여행자 B에게 여행은 어땠는지 묻습니다.
 - 발음 (미국식 IPA) · /spent/
 - 뜻 · 얼마 동안을 보냈다
 - 예문 · It was great. We spent four days in Seattle.
-- 번역 · 좋았어요. 시애틀에서 나흘을 보냈어요.
+- 번역 · 좋았어요. 시애틀에서 4일을 보냈어요.
 
 ### four days
 
 - 발음 (미국식 IPA) · /fɔɹ deɪz/
-- 뜻 · 나흘
+- 뜻 · 4일
 - 예문 · It was great. We spent four days in Seattle.
-- 번역 · 좋았어요. 시애틀에서 나흘을 보냈어요.
+- 번역 · 좋았어요. 시애틀에서 4일을 보냈어요.
 
 ### first
 
@@ -209,7 +208,7 @@ B는 비 때문에 바꾼 일정이 오히려 기억에 남았다고 이야기�
    - B. 박물관을 취소하고 시장에 갔습니다.
    - C. 시장과 박물관을 둘 다 취소했습니다.
    - D. 박물관에 가려고 하지만 아직 못 갔습니다.
-2. 시애틀에서 나흘을 보냈다고 말하세요.
+2. 시애틀에서 4일을 보냈다고 말하세요.
 3. 응용 대화에서 무엇 때문에 계획이 바뀌었나요?
 4. 시장에 먼저 갔고 그다음 물가를 걸었다고 말하세요.
 

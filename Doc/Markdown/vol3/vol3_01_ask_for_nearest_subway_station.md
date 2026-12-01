@@ -16,7 +16,7 @@
 - **B** Yes. Where's the nearest subway station?
   - 네. 가장 가까운 지하철역이 어디예요?
 - **A** Go straight for two blocks.
-  - 두 블록 직진하세요.
+  - 2블록 직진하세요.
 - **B** Do I turn when I get to the bank?
   - 은행에 도착하면 방향을 바꾸나요?
 - **A** Yes, turn right at the bank. The station entrance is on your left.
@@ -24,7 +24,7 @@
 - **B** Is it far from here?
   - 여기서 멀어요?
 - **A** It's about a five-minute walk.
-  - 걸어서 오 분 정도예요.
+  - 걸어서 5분 정도예요.
 - **B** Great. Thank you!
   - 좋네요. 감사합니다!
 
@@ -35,7 +35,7 @@
 - Where's the nearest subway station?
   - 가장 가까운 지하철역이 어디예요?
 - Go straight for two blocks.
-  - 두 블록 직진하세요.
+  - 2블록 직진하세요.
 - Turn right at the bank.
   - 은행에서 오른쪽으로 도세요.
 - Is it far from here?
@@ -46,7 +46,7 @@
 - The station entrance is on your left.
   - 역 입구는 왼쪽에 있어요.
 - It's about a five-minute walk.
-  - 걸어서 오 분 정도예요.
+  - 걸어서 5분 정도예요.
 - This entrance is closed.
   - 이 입구는 닫혀 있어요.
 - Where's the other entrance?
@@ -59,14 +59,13 @@
   - 계단으로 내려가 승강장으로 가세요.
 - The station is just around the corner.
   - 역은 바로 모퉁이를 돌면 있어요.
-  - 커피숍 옆에 있어요.
 
 ## 문장 구조와 바꿔 말하기
 
 - 대화 문장 · Go straight for two blocks.
 - 문장 구조 · `Go`(동사원형) + `straight`(방향) + `for two blocks`(이동할 거리)
 - 뜻과 어순 · 길 안내에서 `Go straight.`나 `Turn right.`처럼 동사원형을 첫머리에 두고 해야 할 일을 알려 줍니다. `at the bank`는 방향을 바꿀 지점입니다.
-- 바꿔 말하기 · 직진하는 거리를 세 블록으로, 방향을 바꾸는 쪽을 왼쪽으로 바꿔 안내하세요.
+- 바꿔 말하기 · 직진하는 거리를 3블록으로, 방향을 바꾸는 쪽을 왼쪽으로 바꿔 안내하세요.
 - 확인 예문 · `Go straight for three blocks.` `Turn left.`
 
 ## 주요 단어와 표현
@@ -90,14 +89,14 @@
 - 발음 (미국식 IPA) · /ɡoʊ stɹeɪt/
 - 뜻 · 직진하다
 - 예문 · Go straight for two blocks.
-- 번역 · 두 블록 직진하세요.
+- 번역 · 2블록 직진하세요.
 
 ### blocks
 
 - 발음 (미국식 IPA) · /blɑks/
 - 뜻 · 길과 길 사이의 구획들
 - 예문 · Go straight for two blocks.
-- 번역 · 두 블록 직진하세요.
+- 번역 · 2블록 직진하세요.
 
 ### turn right
 
@@ -130,9 +129,9 @@
 ### five-minute walk
 
 - 발음 (미국식 IPA) · /faɪv ˈmɪn.ɪt wɔk/
-- 뜻 · 걸어서 오 분 걸리는 거리
+- 뜻 · 걸어서 5분 걸리는 거리
 - 예문 · It's about a five-minute walk.
-- 번역 · 걸어서 오 분 정도예요.
+- 번역 · 걸어서 5분 정도예요.
 
 ### cross the street
 
@@ -206,10 +205,10 @@
 ## 복습
 
 1. `It's about a five-minute walk.`는 어떤 정보인가요?
-   - A. 걸어서 오 분 정도 걸립니다.
-   - B. 열차가 오 분 뒤 출발합니다.
-   - C. 오 블록을 직진해야 합니다.
-   - D. 역에서 오 분 기다려야 합니다.
+   - A. 걸어서 5분 정도 걸립니다.
+   - B. 열차가 5분 뒤 출발합니다.
+    - C. 5블록을 직진해야 합니다.
+   - D. 역에서 5분 기다려야 합니다.
 2. 가장 가까운 역이 어디인지 물으세요.
 3. 응용 대화의 다른 입구는 어디인가요?
 4. 신호등에서 길을 건너라고 안내하세요.

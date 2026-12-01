@@ -16,7 +16,7 @@ A는 업체 지원 담당자이고 B는 결제 시스템 장애를 겪는 Jisoo�
 - **A** I'm sorry to hear that. / When did the outage start?
   - 안타깝네요. 장애가 언제 시작됐나요?
 - **B** About twenty minutes ago. / We're losing orders right now.
-  - 약 20분 전부터요. 지금 주문을 놓치고 있어요.
+  - 약 20분 전이에요. 지금 주문을 놓치고 있어요.
 - **A** Okay. / I'm checking the logs now. / We're working to resolve it.
   - 알겠습니다. 지금 로그를 확인하고 있어요. 해결하려고 작업 중입니다.
 - **B** Thanks. / Could you tell me how long a fix will take?

@@ -65,7 +65,7 @@ A는 학교 출석 사무실 직원이고 B는 아이가 하루 결석한 학부
 - 대화 문장 · She had a fever Monday night, so I kept her home.
 - 문장 구조 · `She`(주어) + `had`(과거형 동사) + `a fever`(목적어) + `Monday night`(때) + `so`(그래서) + `I kept`(과거형 동사) + `her`(목적어) + `home`(장소를 나타내는 부사)
 - 뜻과 어순 · G07 과거형은 이미 끝난 일을 말합니다. `have`는 `had`, `keep`은 `kept`처럼 불규칙으로 바뀌고, `so` 뒤에 그 결과로 한 일을 이어 말합니다.
-- 바꿔 말하기 · 아이가 기침이 심해서 이틀 쉬었다고 `She had a bad cough, so I kept her home for two days.`라고 말해 보세요.
+- 바꿔 말하기 · 아이가 기침이 심해서 2일 쉬었다고 `She had a bad cough, so I kept her home for two days.`라고 말해 보세요.
 
 ## 주요 단어와 표현
 
@@ -81,14 +81,14 @@ A는 학교 출석 사무실 직원이고 B는 아이가 하루 결석한 학부
 - 발음 (미국식 IPA) · /ˈæb.sənt/
 - 뜻 · 수업이나 모임에 나오지 않은
 - 예문 · He was absent for two days.
-- 번역 · 그는 이틀 결석했어요.
+- 번역 · 그는 2일 결석했어요.
 
 ### attendance office
 
 - 발음 (미국식 IPA) · /əˈten.dəns ˈɑ.fɪs/
 - 뜻 · 학생의 출석과 결석을 관리하는 학교 사무실
 - 예문 · Call the attendance office before nine.
-- 번역 · 아홉 시 전에 출석 사무실로 전화하세요.
+- 번역 · 9시 전에 출석 사무실로 전화하세요.
 
 ### fever
 
@@ -123,7 +123,7 @@ A는 학교 출석 사무실 직원이고 B는 아이가 하루 결석한 학부
 - 발음 (미국식 IPA) · /mɪs/
 - 뜻 · 수업이나 시험에 참석하지 못하다
 - 예문 · She missed two days of school.
-- 번역 · 아이가 이틀 수업을 빠졌어요.
+- 번역 · 아이가 2일 수업을 빠졌어요.
 
 ### report
 
@@ -180,22 +180,22 @@ A는 학교 출석 사무실 직원이고 B는 아이가 하루 결석한 학부
 
 ## 응용 대화
 
-아이의 기침이 계속되어 이틀 더 쉬게 됩니다. B는 의사 소견서와 인정 결석 처리, 과제 수령 방법을 확인합니다.
+아이의 기침이 계속되어 2일 더 쉬게 됩니다. B는 의사 소견서와 인정 결석 처리, 과제 수령 방법을 확인합니다.
 
 - **A** Attendance office. / How can I help?
   - 출석 사무실입니다. 무엇을 도와드릴까요?
 - **B** Hi, this is Mina Park's mother again. / She still has a bad cough, / so the doctor said to keep her home / for two more days.
-  - 안녕하세요, 다시 박미나의 어머니예요. 기침이 계속 심해서 의사 선생님이 이틀 더 집에 있으라고 했어요.
+  - 안녕하세요, 다시 박미나의 어머니예요. 기침이 계속 심해서 의사 선생님이 2일 더 집에 있으라고 했어요.
 - **A** Thanks for letting us know. / Did the doctor write a note?
   - 알려 주셔서 감사합니다. 의사 선생님이 소견서를 써 주셨나요?
 - **B** Yes, I can bring it in tomorrow. / Will those days be excused?
-  - 네, 내일 가져갈 수 있어요. 그 이틀도 인정 결석이 되나요?
+  - 네, 내일 가져갈 수 있어요. 그 2일도 인정 결석이 되나요?
 - **A** They will, / once we have the note. / I'll also tell her teachers / to prepare the work.
   - 소견서를 받으면 인정됩니다. 선생님들께 과제를 준비하라고도 전할게요.
 - **B** Thank you. / Could I pick up the assignments / after school today?
   - 감사합니다. 오늘 방과 후에 과제를 받아 갈 수 있을까요?
 - **A** Sure. / Stop by the office at three, / and we'll have a folder ready.
-  - 물론이죠. 세 시에 사무실에 들르시면 폴더를 준비해 둘게요.
+  - 물론이죠. 3시에 사무실에 들르시면 폴더를 준비해 둘게요.
 - **B** That's great. / Thanks for your help.
   - 좋습니다. 도와주셔서 감사합니다.
 

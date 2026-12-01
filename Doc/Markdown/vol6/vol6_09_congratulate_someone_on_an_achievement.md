@@ -18,7 +18,7 @@ A는 B의 게시물을 보고 하프 마라톤 완주 소식을 알게 된 친�
 - **A** Congratulations. / That's a huge accomplishment.
   - 축하해. 정말 대단한 성과야.
 - **B** Thanks. / I've been training since January, / so it feels surreal.
-  - 고마워. 일월부터 훈련했더니 아직도 믿기지 않아.
+  - 고마워. 1월부터 훈련했더니 아직도 믿기지 않아.
 - **A** I can imagine. / How was the course?
   - 그럴 만하네. 코스는 어땠어?
 - **B** Hilly for the first few miles, / but the view along the river was worth it.
@@ -48,7 +48,7 @@ A는 B의 게시물을 보고 하프 마라톤 완주 소식을 알게 된 친�
 - I'm still sore, but I'm really happy.
   - 아직 몸이 뻐근한데 정말 기뻐.
 - I've been training since January.
-  - 일월부터 훈련해 왔어.
+  - 1월부터 훈련해 왔어.
 - It feels surreal.
   - 아직도 믿기지 않아.
 - How was the course?
@@ -104,7 +104,7 @@ A는 B의 게시물을 보고 하프 마라톤 완주 소식을 알게 된 친�
 - 발음 (미국식 IPA) · /tɹeɪn/
 - 뜻 · 목표를 위해 몸이나 기술을 단련하다
 - 예문 · I've been training since January.
-- 번역 · 일월부터 훈련해 왔어.
+- 번역 · 1월부터 훈련해 왔어.
 
 ### surreal
 
@@ -189,13 +189,13 @@ A는 B의 승진 소식을 듣고 축하 인사를 전합니다. B는 기쁘면�
 - **B** Thanks. / It still doesn't feel real.
   - 고마워. 아직도 실감이 안 나.
 - **A** You've been leading that project for two years. / You earned it.
-  - 그 프로젝트를 이 년 동안 이끌었잖아. 네가 받을 자격이 있어.
+  - 그 프로젝트를 2년 동안 이끌었잖아. 네가 받을 자격이 있어.
 - **B** That's kind of you to say. / I'm excited, / but I'm also a little nervous.
   - 그렇게 말해 주니 고맙다. 기대되지만 조금 긴장도 돼.
 - **A** That makes sense. / It's a bigger team, right?
   - 그럴 만해. 팀이 더 커지는 거지?
 - **B** Yes. / I'll have eight people instead of three, / so I'm going to need to delegate more.
-  - 응. 세 명 대신 여덟 명을 맡게 돼서 더 많이 업무를 나눠 맡겨야 할 것 같아.
+  - 응. 3명 대신 8명을 맡게 돼서 업무를 더 많이 나눠 맡겨야 할 것 같아.
 - **A** You'll figure it out. / How about dinner next week to celebrate? / My treat.
   - 잘 해낼 거야. 다음 주에 저녁 먹으면서 축하할까? 내가 살게.
 - **B** That sounds great. / And thanks for not making it weird. / Some people have been a little cold about it.

@@ -16,7 +16,7 @@ A는 엔지니어 Ryan이고 B는 기획자 Jisoo입니다. Ryan이 두 시스�
 - **B** Okay. / Let me make sure I understand. / So the same data is stored in two places?
   - 알겠습니다. 제가 이해한 게 맞는지 확인해 볼게요. 그러니까 같은 데이터가 두 곳에 저장된다는 거죠?
 - **A** Right. / One copy is in the CRM, / and the other is in the billing tool.
-  - 맞습니다. 한 사본은 CRM에, 다른 사본은 청구 도구에 있어요.
+  - 맞습니다. 한 사본은 CRM에, 다른 사본은 청구 도구에 있습니다.
 - **B** Got it. / And the two copies aren't updated at the same time?
   - 알겠습니다. 그리고 두 사본이 동시에 업데이트되지는 않는 거죠?
 - **A** Exactly. / The billing copy is updated overnight, / so it can be a day behind.

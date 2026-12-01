@@ -187,7 +187,7 @@ B가 실수로 카드를 잘못된 열로 옮겼습니다. A는 같은 팀 동�
 - **A** Hi, Jisoo. / Everything okay with the board?
   - 지수 씨, 안녕하세요. 보드는 괜찮아요?
 - **B** Not quite. / I moved a card to the wrong column by mistake.
-  - 그게 아니에요. 실수로 카드를 잘못된 열로 옮겼어요.
+  - 꼭 그렇진 않아요. 실수로 카드를 잘못된 열로 옮겼어요.
 - **A** No problem. / Could you tell me which card it was?
   - 괜찮아요. 어떤 카드였는지 알려 주시겠어요?
 - **B** The one called "Q3 launch." / I meant to move it to "In progress."

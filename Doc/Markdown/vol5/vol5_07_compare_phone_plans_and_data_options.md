@@ -16,7 +16,7 @@ A는 통신사 매장 직원이고 B는 새 요금제를 고르는 손님입니�
 - **B** Could you tell me / how much data / the middle plan includes?
   - 중간 요금제에 데이터가 얼마나 포함되는지 알려 주시겠어요?
 - **A** It includes twenty gigabytes. / The unlimited plan is ten dollars more.
-  - 이십 기가바이트가 포함됩니다. 무제한 요금제는 십 달러 더 비싸요.
+  - 20기가바이트가 포함됩니다. 무제한 요금제는 10달러 더 비싸요.
 - **B** Does the middle plan support hotspot use?
   - 중간 요금제도 핫스팟을 쓸 수 있나요?
 - **A** Yes, but only at slower speeds. / The unlimited plan has faster hotspot data.
@@ -35,7 +35,7 @@ A는 통신사 매장 직원이고 B는 새 요금제를 고르는 손님입니�
 - Could you tell me how much data the middle plan includes?
   - 중간 요금제에 데이터가 얼마나 포함되는지 알려 주시겠어요?
 - It includes twenty gigabytes.
-  - 이십 기가바이트가 포함됩니다.
+  - 20기가바이트가 포함됩니다.
 - Does the middle plan support hotspot use?
   - 중간 요금제도 핫스팟을 쓸 수 있나요?
 - Is there a contract?
@@ -44,7 +44,7 @@ A는 통신사 매장 직원이고 B는 새 요금제를 고르는 손님입니�
 ### 확장 표현
 
 - The unlimited plan is ten dollars more.
-  - 무제한 요금제는 십 달러 더 비싸요.
+  - 무제한 요금제는 10달러 더 비싸요.
 - The middle plan is month-to-month.
   - 중간 요금제는 월 단위입니다.
 - The unlimited plan requires a twelve-month contract.
@@ -81,14 +81,14 @@ A는 통신사 매장 직원이고 B는 새 요금제를 고르는 손님입니�
 - 발음 (미국식 IPA) · /ˈɡɪɡ.ə.baɪt/
 - 뜻 · 데이터 양을 나타내는 단위
 - 예문 · It includes twenty gigabytes.
-- 번역 · 이십 기가바이트가 포함됩니다.
+- 번역 · 20기가바이트가 포함됩니다.
 
 ### unlimited
 
 - 발음 (미국식 IPA) · /ʌnˈlɪm.ɪ.t̬ɪd/
 - 뜻 · 사용량 제한이 없는
 - 예문 · The unlimited plan is ten dollars more.
-- 번역 · 무제한 요금제는 십 달러 더 비싸요.
+- 번역 · 무제한 요금제는 10달러 더 비싸요.
 
 ### hotspot
 
@@ -144,7 +144,7 @@ A는 통신사 매장 직원이고 B는 새 요금제를 고르는 손님입니�
 - 발음 (미국식 IPA) · /ˈdɪs.kaʊnt/
 - 뜻 · 정가에서 깎아 주는 금액
 - 예문 · Autopay gives you a five-dollar discount.
-- 번역 · 자동 결제를 하면 오 달러 할인됩니다.
+- 번역 · 자동 결제를 하면 5달러 할인됩니다.
 
 ### coverage
 
@@ -187,7 +187,7 @@ B는 가족 요금제와 해외 데이터 옵션까지 확인합니다. A는 회
 - **B** Yes. / My partner and I need two lines. / Is there a family discount?
   - 네. 배우자와 저, 두 회선이 필요해요. 가족 할인이 있나요?
 - **A** Yes. / The second line is fifteen dollars a month.
-  - 네. 두 번째 회선은 한 달에 십오 달러입니다.
+  - 네. 두 번째 회선은 한 달에 15달러입니다.
 - **B** Does that include the same data?
   - 같은 데이터가 포함되나요?
 - **A** It shares the data on the main plan. / You can also add international data for trips.
@@ -195,7 +195,7 @@ B는 가족 요금제와 해외 데이터 옵션까지 확인합니다. A는 회
 - **B** How much is the international add-on?
   - 해외 데이터 추가 요금은 얼마인가요?
 - **A** It's twenty dollars for ten days.
-  - 10일 동안 이십 달러입니다.
+  - 10일 동안 20달러입니다.
 - **B** Good. / Could you show me the total for two lines / with autopay?
   - 좋아요. 자동 결제를 포함한 두 회선 총액을 보여 주시겠어요?
 
@@ -204,10 +204,10 @@ B는 가족 요금제와 해외 데이터 옵션까지 확인합니다. A는 회
 ## 복습
 
 1. B가 중간 요금제에서 확인한 데이터량은 얼마인가요?
-   - A. 십 기가바이트
-   - B. 이십 기가바이트
+   - A. 10기가바이트
+   - B. 20기가바이트
    - C. 무제한
-   - D. 오 기가바이트
+   - D. 5기가바이트
 2. 중간 요금제에 데이터가 얼마나 포함되는지 정중하게 물어보세요.
 3. 무제한 요금제에 필요한 약정 기간은 얼마인가요?
 4. 자동 결제 할인이 있는지 물어보세요.

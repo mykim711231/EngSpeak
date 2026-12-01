@@ -22,7 +22,7 @@ A는 항공사 체크인 직원이고 B는 여행 가방 한 개를 부칩니다
 - **A** Yes. You're flying to Seattle, right?
   - 네. 시애틀에 가시는 거 맞죠?
 - **B** That's right. Is the bag tagged to Seattle?
-  - 맞아요. 가방표에 시애틀이 최종 목적지로 되어 있나요?
+  - 맞아요. 가방표에 시애틀이 목적지로 되어 있나요?
 - **A** Yes. Here's your baggage receipt.
   - 네. 여기 수하물 접수표입니다.
 - **B** Thank you. I'll keep it with my boarding pass.
@@ -59,7 +59,6 @@ A는 항공사 체크인 직원이고 B는 여행 가방 한 개를 부칩니다
   - 추가 짐 요금을 여기서 낼 수 있나요?
 - Your bag will arrive at baggage claim.
   - 짐은 수하물 찾는 곳에 도착할 거예요.
-  - 경유할 때 이 짐을 찾아야 하나요?
 
 ## 문장 구조와 바꿔 말하기
 

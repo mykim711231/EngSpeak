@@ -189,7 +189,7 @@ A는 Priya, B는 Mr. Hall입니다. 사고 이후 팀의 상황을 묻자 Hall �
 - **B** I'd rather not get into that.
   - 그 부분은 말하고 싶지 않습니다.
 - **A** Of course. / Thank you for telling me where the line is.
-  - 물론입니다. 어디까지가 어려운지 알려 주셔서 감사합니다.
+  - 물론입니다. 어디에 선을 그으셨는지 알려 주셔서 감사합니다.
 - **B** It's not that I don't want to help. / It's just not my story to tell.
   - 돕고 싶지 않은 게 아니에요. 다만 제가 말할 이야기가 아닌 것뿐입니다.
 - **A** That makes sense. / Would it help if we talked about the policy changes instead?

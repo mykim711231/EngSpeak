@@ -20,11 +20,11 @@ A는 장애 대응 리드 Maya이고 B는 고객지원 리드 Daniel입니다. �
 - **B** And what was the impact?
   - 영향은 무엇이었나요?
 - **A** The checkout page was down for about twenty-five minutes. / Customer accounts were not affected.
-  - 결제 페이지가 약 25분간 멈췄습니다. 고객 계정은 영향을 받지 않았어요.
+  - 결제 페이지가 약 25분간 멈췄습니다. 고객 계정은 영향을 받지 않았습니다.
 - **B** Do we know how many orders were lost?
   - 주문이 얼마나 유실됐는지 아나요?
 - **A** Not yet. / The order data is still being checked. / We should have a number by tomorrow.
-  - 아직 모릅니다. 주문 데이터를 아직 확인 중입니다. 내일까지는 수치가 나올 거예요.
+  - 아직 모릅니다. 주문 데이터를 아직 확인 중입니다. 내일까지는 수치가 나올 겁니다.
 - **B** Understood. / So the cause is confirmed, but the impact is still being measured.
   - 알겠습니다. 그러면 원인은 확인됐지만 영향은 아직 측정 중이군요.
 
@@ -189,7 +189,7 @@ A는 데이터 운영 리드 Jisoo이고 B는 재무 담당 Daniel입니다. 아
 - **B** Agreed. / What's the confirmed cause?
   - 동의합니다. 확인된 원인은 무엇인가요?
 - **A** The daily sync was stopped by a permissions error. / It's been fixed.
-  - 일일 동기화가 권한 오류로 멈췄습니다. 수정은 끝났어요.
+  - 일일 동기화가 권한 오류로 멈췄습니다. 수정은 끝났습니다.
 - **B** Was any customer data affected?
   - 고객 데이터가 영향을 받았나요?
 - **A** No. / The issue was limited to internal reports, / and no customer records were changed.

@@ -18,7 +18,7 @@ B는 가까운 지하철역에서 처음 교통카드를 삽니다.
 - **A** You can buy one at this machine.
   - 이 기계에서 살 수 있어요.
 - **B** Can I add ten dollars to the card?
-  - 카드에 십 달러를 충전할 수 있나요?
+  - 카드에 10달러를 충전할 수 있나요?
 - **A** Yes. Choose the amount on the screen.
   - 네. 화면에서 금액을 고르세요.
 - **B** Okay. How do I use it at the gate?
@@ -35,7 +35,7 @@ B는 가까운 지하철역에서 처음 교통카드를 삽니다.
 - Where can I buy a transit card?
   - 교통카드는 어디에서 살 수 있나요?
 - Can I add ten dollars to the card?
-  - 카드에 십 달러를 충전할 수 있나요?
+  - 카드에 10달러를 충전할 수 있나요?
 - How can I check my balance?
   - 잔액은 어떻게 확인할 수 있나요?
 - Tap your card on the reader.
@@ -59,14 +59,13 @@ B는 가까운 지하철역에서 처음 교통카드를 삽니다.
   - 확인하려면 초록색 버튼을 누르세요.
 - You can also reload it online.
   - 온라인으로도 충전할 수 있어요.
-  - 새 잔액이 표시돼요.
 
 ## 문장 구조와 바꿔 말하기
 
 - 대화 문장 · Can I add ten dollars to the card?
 - 문장 구조 · `Can`(조동사) + `I`(주어) + `add`(동사원형) + `ten dollars`(충전 금액) + `to the card`(충전할 대상)
-- 뜻과 어순 · `add ten dollars`는 십 달러를 더한다는 뜻입니다. 바로 뒤에 `to the card`를 붙이면 어디에 채울지 분명해집니다.
-- 바꿔 말하기 · 금액을 오 달러로 바꿔 `Can I add five dollars to the card?`라고 물으세요.
+- 뜻과 어순 · `add ten dollars`는 10달러를 더한다는 뜻입니다. 바로 뒤에 `to the card`를 붙이면 어디에 채울지 분명해집니다.
+- 바꿔 말하기 · 금액을 5달러로 바꿔 `Can I add five dollars to the card?`라고 물으세요.
 
 ## 주요 단어와 표현
 
@@ -89,14 +88,14 @@ B는 가까운 지하철역에서 처음 교통카드를 삽니다.
 - 발음 (미국식 IPA) · /æd/
 - 뜻 · 잔액을 더하다, 충전하다
 - 예문 · Can I add ten dollars to the card?
-- 번역 · 카드에 십 달러를 충전할 수 있나요?
+- 번역 · 카드에 10달러를 충전할 수 있나요?
 
 ### dollars
 
 - 발음 (미국식 IPA) · /ˈdɑ.lɚz/
 - 뜻 · 금액을 나타내는 달러
 - 예문 · Can I add ten dollars to the card?
-- 번역 · 카드에 십 달러를 충전할 수 있나요?
+- 번역 · 카드에 10달러를 충전할 수 있나요?
 
 ### amount
 
@@ -211,7 +210,7 @@ B는 가까운 지하철역에서 처음 교통카드를 삽니다.
    - D. 이미 있는 카드를 다시 충전합니다.
 2. 교통카드 사는 곳을 물으세요.
 3. 응용 대화에서 다른 기계는 어디에 있나요?
-4. 카드에 십 달러 충전할 수 있는지 물으세요.
+4. 카드에 10달러 충전할 수 있는지 물으세요.
 
 ### 정답과 예시 답변
 
@@ -225,7 +224,7 @@ B는 가까운 지하철역에서 처음 교통카드를 삽니다.
 ### 1. 충전 금액 말하기
 
 - 상대 음성 · How much would you like to add?
-- 힌트 · 십 달러를 충전해 달라고 하세요.
+- 힌트 · 10달러를 충전해 달라고 하세요.
 - 예시 답변 · Ten dollars, please.
 - 확인 · 원하는 금액을 명확히 말했나요?
 

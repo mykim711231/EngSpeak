@@ -14,13 +14,13 @@ A는 건물 정비 사무실 직원이고 B는 밤사이 난방이 멈춘 세입
 - **A** Maintenance office. / What's the problem?
   - 정비 사무실입니다. 어떤 문제인가요?
 - **B** Hi, our heat stopped working / around nine last night.
-  - 안녕하세요, 저희 집 난방이 어젯밤 아홉 시쯤부터 안 됐어요.
+  - 안녕하세요, 저희 집 난방이 어젯밤 9시쯤부터 안 됐어요.
 - **A** Is the thermostat on?
   - 온도 조절기는 켜져 있나요?
 - **B** Yes, / it's set to seventy, / but the radiators are cold.
   - 네, 화씨 70도로 맞춰져 있는데 라디에이터가 차가워요.
 - **A** It may be the pilot light. / We can send someone / between one and three.
-  - 파일럿 불이 꺼진 것 같아요. 한 시에서 세 시 사이에 사람을 보낼 수 있어요.
+  - 파일럿 불이 꺼진 것 같아요. 1시에서 3시 사이에 사람을 보낼 수 있어요.
 - **B** That works. / The bedrooms are the coldest, / so please check those first.
   - 괜찮아요. 침실이 가장 추워서 그쪽부터 확인해 주세요.
 - **A** Got it. / If it gets colder tonight, / you can use a space heater.
@@ -33,7 +33,7 @@ A는 건물 정비 사무실 직원이고 B는 밤사이 난방이 멈춘 세입
 ### 필수 표현
 
 - Our heat stopped working around nine last night.
-  - 우리 집 난방이 어젯밤 아홉 시쯤부터 안 됐어요.
+  - 우리 집 난방이 어젯밤 9시쯤부터 안 됐어요.
 - The thermostat is set to seventy, but the radiators are cold.
   - 온도 조절기는 화씨 70도로 맞춰져 있는데 라디에이터가 차가워요.
 - The bedrooms are the coldest, so please check those first.
@@ -52,7 +52,7 @@ A는 건물 정비 사무실 직원이고 B는 밤사이 난방이 멈춘 세입
 - It may be the pilot light.
   - 파일럿 불이 꺼진 것 같아요.
 - We can send someone between one and three.
-  - 한 시에서 세 시 사이에 사람을 보낼 수 있어요.
+  - 1시에서 3시 사이에 사람을 보낼 수 있어요.
 - Keep the space heater away from curtains.
   - 전기 히터는 커튼에서 떨어뜨려 두세요.
 - Could you text me when the technician is on the way?
@@ -74,7 +74,7 @@ A는 건물 정비 사무실 직원이고 B는 밤사이 난방이 멈춘 세입
 - 발음 (미국식 IPA) · /ˈhi.t̬ɪŋ/
 - 뜻 · 집 안을 따뜻하게 유지하는 난방
 - 예문 · The heat comes on at six in the morning.
-- 번역 · 난방은 아침 여섯 시에 켜져요.
+- 번역 · 난방은 아침 6시에 켜져요.
 
 ### thermostat
 
@@ -183,9 +183,9 @@ A는 건물 정비 사무실 직원이고 B는 밤사이 난방이 멈춘 세입
 B는 수리 후 난방이 다시 멈춰 저녁에 다시 전화합니다. A는 야간 기사와 임시 히터, 빈집 이동까지 안내합니다.
 
 - **A** Maintenance office. / It's after five, / but I can still help.
-  - 정비 사무실입니다. 다섯 시가 지났지만 도와드릴 수 있어요.
+  - 정비 사무실입니다. 5시가 지났지만 도와드릴 수 있어요.
 - **B** Hi, it's unit 3B again. / The heat stopped again / about an hour ago.
-  - 안녕하세요, 다시 3B호예요. 한 시간쯤 전에 난방이 또 멈췄어요.
+  - 안녕하세요, 다시 3B호예요. 1시간쯤 전에 난방이 또 멈췄어요.
 - **A** I'm sorry about that. / Is the thermostat still set to seventy?
   - 죄송합니다. 온도 조절기는 아직 화씨 70도로 맞춰져 있나요?
 - **B** Yes, / but the bedroom window is drafty, / and the temperature inside / has dropped to sixty-two.
@@ -208,7 +208,7 @@ B는 수리 후 난방이 다시 멈춰 저녁에 다시 전화합니다. A는 �
    - B. 난방이 멈췄다
    - C. 창문이 깨졌다
    - D. 월세가 올랐다
-2. 우리 집 난방이 어젯밤 아홉 시쯤부터 안 됐다고 말해 보세요.
+2. 우리 집 난방이 어젯밤 9시쯤부터 안 됐다고 말해 보세요.
 3. 기사 방문 가능 시간은 언제인가요?
 4. 침실이 가장 추우니 먼저 확인해 달라고 이유를 붙여 요청하세요.
 
@@ -216,7 +216,7 @@ B는 수리 후 난방이 다시 멈춰 저녁에 다시 전화합니다. A는 �
 
 - 1번 · B
 - 2번 · `Our heat stopped working around nine last night.`
-- 3번 · 한 시에서 세 시 사이입니다.
+- 3번 · 1시에서 3시 사이입니다.
 - 4번 · `The bedrooms are the coldest, so please check those first.`
 
 ## 듣고 답하기
@@ -224,7 +224,7 @@ B는 수리 후 난방이 다시 멈춰 저녁에 다시 전화합니다. A는 �
 ### 1. 난방 고장 신고하기
 
 - 상대 음성 · Maintenance office. How can I help?
-- 힌트 · 어젯밤 아홉 시쯤부터 난방이 안 됐고 라디에이터가 차갑다고 말하세요.
+- 힌트 · 어젯밤 9시쯤부터 난방이 안 됐고 라디에이터가 차갑다고 말하세요.
 - 예시 답변 · Hi, our heat stopped working around nine last night, and the radiators are cold.
 - 확인 · 문제와 시작 시각을 함께 말했나요?
 

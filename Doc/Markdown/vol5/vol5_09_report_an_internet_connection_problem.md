@@ -187,7 +187,7 @@ B는 재택근무 중이라 당일 수리가 필요합니다. A는 장애 여부
 - **B** I work from home, / so I need this fixed today.
   - 재택근무 중이라 오늘 꼭 고쳐야 해요.
 - **A** I understand. / I can send a technician / between four and six today.
-  - 이해합니다. 오늘 네 시에서 여섯 시 사이에 기사를 보낼 수 있어요.
+  - 이해합니다. 오늘 4시에서 6시 사이에 기사를 보낼 수 있어요.
 - **B** That works. / Will I be charged for the visit?
   - 괜찮아요. 방문 비용이 청구되나요?
 - **A** No. / There's no charge if the problem is with our equipment.

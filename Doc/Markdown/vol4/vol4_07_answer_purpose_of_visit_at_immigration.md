@@ -54,19 +54,18 @@ A는 입국 심사 직원이고 B는 시애틀에서 일주일 동안 관광할 
 - This is my return ticket.
   - 여기 돌아가는 항공권이 있어요.
 - Could you repeat the question, please?
-  - 질문을 다시 한번 말씀해 주시겠어요?
+  - 질문을 다시 말씀해 주실래요?
 - I'm traveling with my family.
   - 가족과 함께 여행하고 있어요.
 - My flight back is already booked.
   - 돌아가는 항공편은 이미 예약했어요.
-  - 질문을 다시 말씀해 주실래요?
 
 ## 문장 구조와 바꿔 말하기
 
 - 대화 문장 · I'm staying for one week.
 - 문장 구조 · `I`(주어) + `am staying`(머물 예정이다) + `for one week`(체류 기간)
 - 뜻과 어순 · 체류 기간은 `for one week`처럼 `for`로, 숙소는 `at a hotel`이나 `with my sister`로 말할 수 있습니다.
-- 바꿔 말하기 · 머무를 기간을 열흘로 바꾸면 `I'm staying for ten days.`이고, 숙소 질문에는 실제 숙소를 답합니다.
+- 바꿔 말하기 · 머무를 기간을 10일로 바꾸면 `I'm staying for ten days.`이고, 숙소 질문에는 실제 숙소를 답합니다.
 
 ## 주요 단어와 표현
 
@@ -194,7 +193,7 @@ A는 입국 심사 직원이고 B는 시애틀에서 일주일 동안 관광할 
 - **A** How long will you be here?
   - 얼마나 머무를 예정인가요?
 - **B** Ten days. This is my return ticket.
-  - 열흘입니다. 여기 돌아가는 항공권이 있어요.
+  - 10일입니다. 여기 돌아가는 항공권이 있어요.
 - **A** Do you have a hotel booking?
   - 호텔 예약이 있나요?
 - **B** Yes, I can show it on my phone.
@@ -217,7 +216,7 @@ A는 입국 심사 직원이고 B는 시애틀에서 일주일 동안 관광할 
 
 - 1번 · D
 - 2번 · `I'm here on vacation.`
-- 3번 · 열흘입니다.
+- 3번 · 10일입니다.
 - 4번 · `Could you repeat the question, please?`
 
 ## 듣고 답하기

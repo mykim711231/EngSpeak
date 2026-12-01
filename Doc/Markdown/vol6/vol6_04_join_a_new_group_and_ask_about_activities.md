@@ -24,7 +24,7 @@ A는 도예 모임을 운영하는 사람이고 B는 도서관에서 전단을 �
 - **B** Good. / How much is the membership fee, / and could I try one session before I join?
   - 좋네요. 회비는 얼마이고, 가입 전에 한 번 체험해 볼 수 있을까요?
 - **A** Forty dollars a month. / That covers clay and tools, / and your first session is free.
-  - 한 달에 사십 달러예요. 점토와 도구가 포함되고, 첫 수업은 무료예요.
+  - 한 달에 40달러예요. 점토와 도구가 포함되고, 첫 수업은 무료예요.
 - **B** That's reasonable. / I'll try one session before I join.
   - 합리적이네요. 가입 전에 한 번 체험해 볼게요.
 

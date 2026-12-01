@@ -187,7 +187,7 @@ A는 CFO, B는 Maya입니다. 발표 뒤 CFO가 "쇼핑몰이라면 누가 주�
 - **A** Let's come back to the mall analogy. / If we're the mall, who pays for the parking?
   - 쇼핑몰 비유로 돌아가죠. 우리가 쇼핑몰이라면 주차비는 누가 내나요?
 - **B** In our case, the partners do—through fees. / We fund the common areas: search, checkout, and trust.
-  - 우리 경우에는 파트너가 수수료로 냅니다. 우리는 검색, 결제, 신뢰 같은 공용 공간을 운영합니다.
+  - 우리 경우에는 파트너가 수수료로 냅니다. 우리는 검색, 결제, 신뢰 같은 공용 공간을 운영하는 비용을 댑니다.
 - **A** And if partners stop paying?
   - 파트너가 돈을 안 내면요?
 - **B** Then the mall loses its anchor tenants. / That's why the rules have to be fair and predictable.

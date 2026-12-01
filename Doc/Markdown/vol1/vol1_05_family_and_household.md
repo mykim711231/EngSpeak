@@ -12,7 +12,7 @@
 A와 B는 새로 알게 된 이웃입니다. 반려견 사진을 보며 대화를 시작합니다.
 
 - **A** Is that your dog?
-  - 그 강아지 집에서 키우세요?
+  - 그 강아지, 키우시는 거예요?
 - **B** Yes. I live with my sister, and we have a dog.
   - 네. 언니랑 같이 살고 강아지 한 마리를 키워요.
 - **A** Oh, nice. Do your parents live nearby?

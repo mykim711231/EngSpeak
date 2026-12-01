@@ -183,7 +183,7 @@ A는 건물 관리자이고 B는 새로 입주한 세입자입니다. A가 열�
 B는 택배 기사 출입 방법과 추가 열쇠, 출입 카드 분실 정책을 확인합니다. A는 개인 코드를 공유하지 말라고 당부합니다.
 
 - **A** The office is open / from nine to five.
-  - 사무실은 아홉 시부터 다섯 시까지 열어요.
+  - 사무실은 9시부터 5시까지 열어요.
 - **B** I'm expecting a delivery. / How can the driver get in?
   - 택배를 기다리고 있어요. 기사님이 어떻게 들어올 수 있나요?
 - **A** You can give them / a one-time entry code.
@@ -195,7 +195,7 @@ B는 택배 기사 출입 방법과 추가 열쇠, 출입 카드 분실 정책�
 - **B** Understood. / Can I get an extra key / for my roommate?
   - 알겠습니다. 룸메이트를 위한 추가 열쇠를 받을 수 있나요?
 - **A** Yes. / There's a twenty-dollar fee / for each extra key. / If you lose a fob, / report it right away.
-  - 네. 추가 열쇠마다 이십 달러가 있어요. 출입 카드를 잃어버리면 바로 신고하세요.
+  - 네. 추가 열쇠마다 20달러가 있어요. 출입 카드를 잃어버리면 바로 신고하세요.
 - **B** Got it. / I'll do that.
   - 알겠습니다. 그렇게 할게요.
 
@@ -217,7 +217,7 @@ B는 택배 기사 출입 방법과 추가 열쇠, 출입 카드 분실 정책�
 - 1번 · B
 - 2번 · `What should I do if I lose a key?`
 - 3번 · 일회용 출입 코드입니다.
-- 4번 · 이십 달러입니다.
+- 4번 · 20달러입니다.
 
 ## 듣고 답하기
 
