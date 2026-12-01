@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { loadLesson, loadMeta } from '../lib/contentLoader';
-import { speak, speakAsync, speakKorean, stopSpeak } from '../lib/tts';
+import { speak, speakAsync, stopSpeak } from '../lib/tts';
 import { onPlaybackExit } from '../lib/playbackLifecycle';
 import { useProgressStore } from '../stores/useProgressStore';
 import { useReviewStore } from '../stores/useReviewStore';
@@ -21,7 +21,7 @@ const shuffle = <T,>(a: T[]) => {
   return b;
 };
 
-/** 선택한 대화의 모든 문장을 순서대로 재생한다. 순서 설정(원문→한국어/한국어→원문)을 따른다. */
+/** 선택한 대화의 모든 문장을 순서대로 재생한다. */
 function usePlayAll(turns: ListeningItem[]) {
   const [playing, setPlaying] = useState(-1);
   const token = useRef(0);
@@ -29,26 +29,12 @@ function usePlayAll(turns: ListeningItem[]) {
   const play = useCallback(async () => {
     if (!turns.length) return;
     const my = ++token.current;
-    const { koOrder, readKoreanInPractice } = useSettingsStore.getState();
     for (let i = 0; i < turns.length; i++) {
       if (token.current !== my) return;
       setPlaying(i);
       const t = turns[i];
-      const doKo = readKoreanInPractice && !!t.ko;
-      if (doKo && koOrder === 'before') {
-        await speakKorean(t.ko);
-        if (token.current !== my) return;
-        await new Promise((r) => setTimeout(r, 300));
-        if (token.current !== my) return;
-      }
       await speakAsync(t.en);
       if (token.current !== my) return;
-      if (doKo && koOrder === 'after') {
-        await new Promise((r) => setTimeout(r, 300));
-        if (token.current !== my) return;
-        await speakKorean(t.ko);
-        if (token.current !== my) return;
-      }
       await new Promise((r) => setTimeout(r, 400));
     }
     if (token.current === my) setPlaying(-1);

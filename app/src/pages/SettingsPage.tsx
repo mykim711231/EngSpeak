@@ -228,7 +228,7 @@ export default function SettingsPage() {
           <Row label="교재 전체 듣기" description="대화·핵심 문장·단어를 전체 듣기할 때 한국어 뜻을 읽어요.">
             <Toggle label="교재 전체 듣기 한국어 뜻 읽기" on={s.readKoreanInLessons} onClick={() => s.toggle('readKoreanInLessons')} />
           </Row>
-          <Row label="10분 데일리·편하게 듣기·심화 학습" description="원문과 한국어 뜻을 읽어요. 심화 학습은 3단계 ‘따라 말하기’에서만 한국어를 읽어요.">
+          <Row label="10분 데일리·편하게 듣기" description="원문과 한국어 뜻을 읽어요. 데일리의 따라 말하기 단계에서는 원문만 나와요.">
             <Toggle label="학습 중 한국어 뜻 읽기" on={s.readKoreanInPractice} onClick={() => s.toggle('readKoreanInPractice')} />
           </Row>
           <Row label="읽기 순서" description="원문과 한국어 뜻을 읽는 순서예요. 한국어 뜻 읽기가 켜져 있을 때만 적용됩니다.">
