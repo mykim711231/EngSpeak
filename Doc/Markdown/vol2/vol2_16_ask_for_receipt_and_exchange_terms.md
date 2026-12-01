@@ -28,6 +28,21 @@ B는 옷을 사면서 나중에 다른 사이즈로 교환할 수 있는지 묻�
 - **B** No, thanks. / I'll wear it out.
   - 아니요, 괜찮아요. 그냥 입고 갈게요.
 
+### 2. 자녀 옷 교환 조건 확인
+
+- **A** Would you like the receipt in the bag?
+  - 영수증을 봉투에 넣어 드릴까요?
+- **B** Yes, please. What if my daughter needs a different size?
+  - 네. 딸이 다른 사이즈를 필요로 하면 어떻게 하죠?
+- **A** You can exchange it within thirty days with the receipt.
+  - 영수증이 있으면 30일 이내에 교환할 수 있어요.
+- **B** Does she need to keep the original packaging?
+  - 원래 포장도 보관해야 하나요?
+- **A** Just keep the tags attached and the item unworn.
+  - 태그를 그대로 두고, 안 입은 상태면 돼요.
+- **B** Good to know. Thank you.
+  - 알아 두면 좋겠네요. 감사합니다.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 옷을 사면서 나중에 다른 사이즈로 교환할 수 있는지 묻�
   - 네, 부탁해요. 그러면 좋겠어요.
 
 판매 조건은 상품이나 매장에 따라 다를 수 있으므로 그 자리에서 기한과 영수증, 태그 등 필요한 것을 확인합니다. `exchange only`를 들으면 환불과 교환을 구별하세요.
+
+### 2. 영수증을 잃어버렸을 때
+
+- **A** Do you have your receipt with you?
+  - 영수증 가지고 계세요?
+- **B** I'm afraid I lost it. Can I still exchange this?
+  - 아쉽게도 잃어버렸어요. 그래도 교환할 수 있나요?
+- **A** We can look it up if you paid by card.
+  - 카드로 결제하셨다면 조회할 수 있어요.
+- **B** I did. It was about two weeks ago.
+  - 카드로 했어요. 2주쯤 전이에요.
+- **A** I found it. You're still within the return window.
+  - 찾았어요. 아직 반품 기한 안이에요.
+- **B** That's a relief. Thanks for checking.
+  - 다행이네요. 확인해 주셔서 고마워요.
 
 ## 복습
 

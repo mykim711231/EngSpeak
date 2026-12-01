@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — T
 
-단어 수: 297
+단어 수: 298
 
 ### t | ti
 - 어원: 알파벳 스무째 글자, ton·time 등 약자
@@ -168,6 +168,10 @@
 ### tap your card | tæp jʊɹ kɑɹd
 - 어원: tap(두드리다)+card(라틴어 charta 종이)
 1. 결제 단말기에 카드를 대다
+
+### tape | teɪp
+- 출처: vol2-11
+1. [명사 (n.)] 테이프
 
 ### target | ˈtɑɹ.ɡət
 - 어원: 프랑스어 targe '작은 방패'

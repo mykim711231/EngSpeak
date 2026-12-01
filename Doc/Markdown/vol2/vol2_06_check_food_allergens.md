@@ -28,6 +28,21 @@ B는 땅콩 알레르기가 있다고 말한 뒤 주문 전에 수프 재료를 
 - **B** Yes, please.
   - 네, 부탁해요.
 
+### 2. 조개류 알레르기가 있는 손님
+
+- **A** Good evening. What can I get started for you?
+  - 안녕하세요. 무엇부터 준비해 드릴까요?
+- **B** I have a shellfish allergy. Does the seafood pasta contain shellfish?
+  - 조개류 알레르기가 있어요. 해산물 파스타에 조개류가 들어가나요?
+- **A** Yes, it does. I'd avoid that one.
+  - 네, 들어가요. 그 메뉴는 피하시는 게 좋겠어요.
+- **B** Thanks for telling me. What about the chicken pasta?
+  - 알려 주셔서 감사해요. 치킨 파스타는 어떤가요?
+- **A** It doesn't contain shellfish, but it's made in the same kitchen.
+  - 조개류는 안 들어가지만 같은 주방에서 만들어요.
+- **B** I understand. I'll have the chicken pasta.
+  - 알겠어요. 치킨 파스타로 할게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 땅콩 알레르기가 있다고 말한 뒤 주문 전에 수프 재료를 
   - 네, 샐러드로 할게요.
 
 `Does it contain peanuts?`는 요리에 넣는 재료를, `Is it made with the same equipment?`는 조리 과정에서 닿을 가능성을 묻습니다. 직원이 `I can't confirm that.`이라고 하면 아직 확실한 답을 얻지 못했다는 뜻입니다.
+
+### 2. 유제품 알레르기가 있어 디저트를 고를 때
+
+- **A** Would you like dessert?
+  - 디저트 드릴까요?
+- **B** I'd love some, but I'm allergic to dairy. Does the chocolate cake contain milk?
+  - 먹고 싶은데 유제품 알레르기가 있어요. 초콜릿 케이크에 우유가 들어가나요?
+- **A** Yes, it does. The fruit cup is dairy-free.
+  - 네, 들어가요. 과일 컵은 유제품이 없어요.
+- **B** Is it made in the same area as the cakes?
+  - 케이크와 같은 곳에서 만드나요?
+- **A** It's prepared separately.
+  - 따로 준비해요.
+- **B** Then I'll have the fruit cup.
+  - 그럼 과일 컵으로 할게요.
 
 ## 복습
 

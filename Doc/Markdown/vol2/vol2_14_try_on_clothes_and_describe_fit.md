@@ -28,6 +28,21 @@ B는 재킷을 사기 전에 탈의실에서 입어 봅니다. 직원 A가 어�
 - **B** Yes, I'd like to try that.
   - 네, 그것도 입어 보고 싶어요.
 
+### 2. 코트 품이 클 때
+
+- **A** How's the coat feeling?
+  - 코트는 어떠세요?
+- **B** The shoulders are fine, but the body is too roomy.
+  - 어깨는 괜찮은데 품이 너무 넉넉해요.
+- **A** Would you like to try a smaller size?
+  - 더 작은 사이즈를 입어 보시겠어요?
+- **B** Yes, please. Does it come in navy?
+  - 네. 남색으로도 있나요?
+- **A** It does. I'll grab one for you.
+  - 있어요. 하나 가져다드릴게요.
+- **B** Thanks. I'll wait by the mirror.
+  - 고마워요. 거울 옆에서 기다릴게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 바지 허리가 끼어서 한 단계 큰 사이즈를 입어 보고 비교
   - 고마워요. 정말 친절하시네요.
 
 `How does it fit?`을 들으면 편한 부분이나 불편한 부분을 하나 골라 설명합니다. `too tight`는 불편할 만큼 끼고, `a little loose`는 조금 넉넉하다는 뜻입니다.
+
+### 2. 소매와 단추가 맞지 않을 때
+
+- **A** How did the shirt work out?
+  - 셔츠는 어떠셨어요?
+- **B** The sleeves are a bit short, and the buttons feel tight.
+  - 소매가 조금 짧고 단추가 껴요.
+- **A** We can let out the sides, but we can't lengthen the sleeves.
+  - 옆선은 늘릴 수 있지만 소매는 길게 못 해요.
+- **B** Then could I try the next size up?
+  - 그럼 바로 위 사이즈를 입어 볼 수 있을까요?
+- **A** Sure. Here's a large. The fitting room is free now.
+  - 네. 여기 큰 사이즈요. 지금 탈의실 비었어요.
+- **B** Great. I'll try this one on.
+  - 좋아요. 이걸 입어 볼게요.
 
 ## 복습
 

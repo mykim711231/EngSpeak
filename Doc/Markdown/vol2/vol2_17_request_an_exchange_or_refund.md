@@ -28,6 +28,21 @@ B는 집에서 신어 본 신발이 작아 영수증과 함께 매장에 가져�
 - **B** Thank you for your help.
   - 도와주셔서 감사합니다.
 
+### 2. 다른 색으로 교환
+
+- **A** What can I do for you today?
+  - 오늘 무엇을 도와드릴까요?
+- **B** I'd like to exchange this jacket for a different color.
+  - 이 재킷을 다른 색으로 교환하고 싶어요.
+- **A** Sure. Do you see the color you want?
+  - 네. 원하시는 색이 보이세요?
+- **B** Yes, the olive one on the rack.
+  - 네, 진열대에 있는 올리브색이요.
+- **A** I'll swap it for you. Do you have the receipt?
+  - 교환해 드릴게요. 영수증 있으세요?
+- **B** It's in the pocket. Here you go.
+  - 주머니에 있어요. 여기요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B가 받은 선물은 선물용 영수증만 있습니다. 직원 A가 이 상�
   - 감사합니다. 정말 친절하셨어요.
 
 `refund`는 결제한 돈을 돌려받는 것이고 `store credit`은 매장에서 다시 사용할 수 있는 금액입니다. 어느 방식이 가능한지는 직원에게 확인하세요.
+
+### 2. 세일 상품 환불이 안 될 때
+
+- **A** I should mention that this item was on sale.
+  - 이 상품은 세일 상품이었다는 점을 말씀드려야겠어요.
+- **B** Does that mean I can't get a refund?
+  - 그럼 환불은 안 된다는 뜻인가요?
+- **A** Right. Sale items are exchange only.
+  - 맞아요. 세일 상품은 교환만 가능해요.
+- **B** Then I'll exchange it for a larger size.
+  - 그럼 더 큰 사이즈로 교환할게요.
+- **A** Let me check the stock. We have one left.
+  - 재고를 확인해 볼게요. 하나 남았어요.
+- **B** Perfect. I'll take that one.
+  - 좋아요. 그걸로 할게요.
 
 ## 복습
 

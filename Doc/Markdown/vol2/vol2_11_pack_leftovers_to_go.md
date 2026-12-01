@@ -28,6 +28,21 @@ B는 식사를 마친 뒤 남은 파스타를 가져갈 용기를 부탁합니�
 - **B** No, I'm all set. / Thanks.
   - 아니요, 다 됐어요. 감사합니다.
 
+### 2. 친구와 나눠 먹은 국수 포장
+
+- **A** Are you all finished with these?
+  - 이것들은 다 드셨어요?
+- **B** Yes, we are. Could we take the noodles home?
+  - 네. 국수는 집에 가져가도 될까요?
+- **A** Of course. Do you want the broth packed, too?
+  - 그럼요. 국물도 포장해 드릴까요?
+- **B** Yes, but please drain the noodles first.
+  - 네, 그런데 국수는 먼저 물을 빼 주세요.
+- **A** Got it. I'll put the broth in a separate cup.
+  - 알겠습니다. 국물은 따로 컵에 담아 드릴게요.
+- **B** That's perfect. Thanks a lot.
+  - 완벽해요. 정말 고마워요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 식사를 마친 뒤 남은 파스타를 가져갈 용기를 부탁합니�
   - 아니요, 이게 전부예요. 좋은 밤 보내세요.
 
 직원이 용기만 건네줄 수도 있습니다. 그럴 때는 `I'll pack it myself.`처럼 직접 담겠다고 답하고 필요한 작은 용기나 봉투를 부탁합니다.
+
+### 2. 작은 용기가 없을 때
+
+- **A** I'm sorry, we're out of small containers tonight.
+  - 죄송해요, 오늘은 작은 용기가 다 떨어졌어요.
+- **B** That's okay. Could you use one large box for everything?
+  - 괜찮아요. 큰 용기 하나에 다 담아 주실래요?
+- **A** Sure, but the sauce might leak into the rice.
+  - 네, 그런데 소스가 밥으로 새어 나올 수 있어요.
+- **B** Good point. Could you wrap the sauce cup in plastic?
+  - 그렇네요. 소스 컵을 비닐로 싸 주실래요?
+- **A** I'll seal it with tape so it won't spill.
+  - 쏟아지지 않게 테이프로 봉해 드릴게요.
+- **B** That works. I appreciate it.
+  - 그거면 되겠네요. 고마워요.
 
 ## 복습
 

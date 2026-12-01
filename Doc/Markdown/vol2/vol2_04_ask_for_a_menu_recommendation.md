@@ -28,6 +28,21 @@ A는 직원이고 B는 점심으로 가볍게 먹을 메뉴를 찾는 손님입�
 - **B** Sounds good. I'll have that.
   - 좋아요. 그걸로 주세요.
 
+### 2. 채식하는 친구와 함께 온 손님
+
+- **A** Good evening. Are you ready to order?
+  - 안녕하세요. 주문하시겠어요?
+- **B** Not yet. One of my friends is vegetarian. What do you recommend for her?
+  - 아직이요. 친구 한 명이 채식주의자예요. 그 친구에게 뭘 추천하세요?
+- **A** Our mushroom pasta is popular and completely vegetarian.
+  - 버섯 파스타가 인기 있고 완전히 채식이에요.
+- **B** Does it have any dairy?
+  - 유제품이 들어가나요?
+- **A** It has a little cream, but we can leave it out.
+  - 크림이 조금 들어가는데 빼 드릴 수 있어요.
+- **B** Great. We'll take two of those.
+  - 좋아요. 그걸 두 개 주세요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 인기 메뉴와 비슷한 음식을 찾지만 인기 메뉴인 생선 요�
   - 좋습니다. 주문 넣어 드릴게요.
 
 추천을 받을 때 ‘가벼운 것’처럼 기준 한 가지를 알려 주면 선택이 쉬워집니다. 추천 메뉴가 다 팔렸다면 비슷한 메뉴나 같은 곁들임이 나오는 메뉴를 물어보세요.
+
+### 2. 칼로리를 줄이고 싶은 손님
+
+- **A** What can I get for you today?
+  - 오늘 무엇을 드릴까요?
+- **B** I'm watching my calories. What do you suggest for a light lunch?
+  - 칼로리를 신경 쓰고 있어요. 가볍게 먹기 좋은 메뉴로 뭘 추천하세요?
+- **A** The grilled chicken salad is a good choice.
+  - 그릴드 치킨 샐러드가 좋은 선택이에요.
+- **B** Does it come with dressing?
+  - 드레싱이 같이 나오나요?
+- **A** Yes, but I can put it on the side.
+  - 네, 그런데 따로 드릴 수 있어요.
+- **B** Perfect. I'll take the salad.
+  - 좋아요. 샐러드로 할게요.
 
 ## 복습
 

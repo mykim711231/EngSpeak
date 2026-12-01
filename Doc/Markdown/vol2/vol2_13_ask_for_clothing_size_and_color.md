@@ -28,6 +28,21 @@ B는 매장에 진열된 셔츠에서 파란색 중간 사이즈를 찾고 있�
 - **B** Great. / I'll try it on.
   - 좋아요. 한번 입어 볼게요.
 
+### 2. 가족 옷을 대신 사는 손님
+
+- **A** Are you shopping for yourself today?
+  - 오늘 본인 옷을 사러 오셨어요?
+- **B** No, for my husband. I'm not sure of his size.
+  - 아니요, 남편 옷이에요. 사이즈를 잘 모르겠어요.
+- **A** What size does he usually wear?
+  - 보통 어떤 사이즈를 입으세요?
+- **B** He's usually a large. Do you have this jacket in a large?
+  - 보통 큰 사이즈를 입어요. 이 재킷 큰 사이즈 있나요?
+- **A** Yes, and it also comes in navy and brown.
+  - 네, 남색과 갈색으로도 있어요.
+- **B** I'll take the navy one. He likes that color.
+  - 남색으로 할게요. 그 색을 좋아하거든요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 매장에 진열된 셔츠에서 파란색 중간 사이즈를 찾고 있�
   - 네, 부탁해요. 금방 다시 올게요.
 
 `Do you have this in a medium?`처럼 물건을 가리키면서 크기를 말할 수 있습니다. 색도 중요하면 두 조건을 순서대로 말해 주세요.
+
+### 2. 매장에 없는 색 주문하기
+
+- **A** The blue one is only available online.
+  - 파란색은 온라인에서만 구매할 수 있어요.
+- **B** Can I order it here and pick it up in the store?
+  - 여기서 주문하고 매장에서 받을 수 있나요?
+- **A** Yes. It usually takes two days to arrive.
+  - 네. 보통 이틀 걸려요.
+- **B** That's fine. Could you help me place the order?
+  - 괜찮아요. 주문하는 것 좀 도와주실래요?
+- **A** Of course. What size should I put in?
+  - 그럼요. 어떤 사이즈로 넣을까요?
+- **B** A medium, please. I'll pick it up on Friday.
+  - 중간 사이즈로요. 금요일에 찾으러 올게요.
 
 ## 복습
 

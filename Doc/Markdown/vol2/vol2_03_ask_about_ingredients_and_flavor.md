@@ -28,6 +28,21 @@ A는 직원이고 B는 처음 보는 곡물 볼에 어떤 재료가 들어가는
 - **B** Okay. I'll try the grain bowl.
   - 알겠어요. 곡물 볼로 할게요.
 
+### 2. 아이와 함께 온 손님의 메뉴 확인
+
+- **A** Hi there. What can I get for you?
+  - 안녕하세요. 무엇을 드릴까요?
+- **B** Do you have a kids' menu? My son wants the noodle soup.
+  - 어린이 메뉴가 있나요? 아들이 국수 수프를 먹고 싶어 해요.
+- **A** Yes, we do. The kids' noodle soup is mild.
+  - 네, 있어요. 어린이 국수 수프는 순한 맛이에요.
+- **B** Does it have any nuts in it?
+  - 견과류가 들어 있나요?
+- **A** No, it doesn't. It has chicken broth and vegetables.
+  - 아니요, 안 들어가요. 닭 육수와 채소가 들어가요.
+- **B** Perfect. He'll have that, please.
+  - 좋아요. 그걸로 주세요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 사진에서 색이 진한 소스를 보고 매울지 판단하기 어려�
   - 물만 주세요.
 
 재료 이름을 모르겠다면 메뉴를 가리키면서 `What's in this?`라고 묻습니다. `mild`는 여기서 매운맛이 강하지 않다는 뜻입니다.
+
+### 2. 매운맛을 줄일 수 있는지 물을 때
+
+- **A** Are you ready to order, or do you need a minute?
+  - 주문하시겠어요, 아니면 조금 더 보시겠어요?
+- **B** I'd like the spicy chicken, but can you make it less spicy?
+  - 매운 닭고기 요리를 먹고 싶은데 덜 맵게 만들어 주실 수 있나요?
+- **A** We can put the spicy sauce on the side.
+  - 매운 소스는 따로 드릴 수 있어요.
+- **B** That sounds good. Is the sauce very hot?
+  - 좋네요. 그 소스는 아주 매운가요?
+- **A** It has a kick, but it's not too bad.
+  - 좀 얼얼하지만 그렇게 심하지는 않아요.
+- **B** Okay, I'll take it with the sauce on the side.
+  - 알겠어요. 소스는 따로 주세요.
 
 ## 복습
 

@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — M
 
-단어 수: 206
+단어 수: 207
 
 ### m | ɛm
 - 어원: 알파벳 열셋째 글자, meter·minute 등 약자
@@ -821,6 +821,10 @@
 ### museums | mjuˈzi.əmz
 - 어원: museum(그리스어 mouseion)의 복수.
 1. 박물관이나 미술관
+
+### mushroom | ˈmʌʃɹum
+- 출처: vol2-03
+1. [명사 (n.)] 버섯
 
 ### mushrooms | ˈmʌʃɹumz
 - 어원: 고대 프랑스어 mousseron; 어원 불확실

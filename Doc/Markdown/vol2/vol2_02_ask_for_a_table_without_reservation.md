@@ -28,6 +28,21 @@ A는 식당 입구 직원이고 B는 예약 없이 두 명이 함께 온 손님�
 - **B** Great. We'll wait outside.
   - 좋아요. 밖에서 기다릴게요.
 
+### 2. 유아 의자가 필요한 가족 손님
+
+- **A** Good afternoon. How many in your party?
+  - 안녕하세요. 일행이 몇 분이세요?
+- **B** Four, plus a baby. Do you have a table with space for a stroller?
+  - 네 명이고 아기도 있어요. 유모차를 둘 수 있는 자리가 있나요?
+- **A** Let me check. We have a corner table that should work.
+  - 확인해 볼게요. 구석자리면 괜찮을 것 같아요.
+- **B** Great. Do you have a high chair, too?
+  - 좋아요. 유아용 의자도 있나요?
+- **A** Yes, we do. I'll bring one over.
+  - 네, 있어요. 하나 가져다드릴게요.
+- **B** Thank you. That helps a lot.
+  - 감사합니다. 큰 도움이 되네요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 식당 입구 직원이고 B는 예약 없이 두 명이 함께 온 손님�
   - 감사합니다.
 
 직원이 말한 대기 시간을 먼저 확인하세요. 바로 가능한 자리가 있는지 묻고, 일행이 다른 자리를 괜찮아하는지도 확인할 수 있습니다.
+
+### 2. 야외 자리를 원하지만 비가 올 때
+
+- **A** Do you have a reservation?
+  - 예약하셨나요?
+- **B** No, but we'd like to sit outside if possible.
+  - 아니요, 하지만 가능하면 밖에 앉고 싶어요.
+- **A** It might rain soon. We can seat you inside by the window.
+  - 곧 비가 올 것 같아요. 안쪽 창가 자리로 안내해 드릴 수 있어요.
+- **B** Is the window table available now?
+  - 창가 자리 지금 앉을 수 있나요?
+- **A** Yes, it's ready. Would that work for you?
+  - 네, 준비됐어요. 괜찮으세요?
+- **B** That works. Thanks for the suggestion.
+  - 좋아요. 제안해 주셔서 감사합니다.
 
 ## 복습
 

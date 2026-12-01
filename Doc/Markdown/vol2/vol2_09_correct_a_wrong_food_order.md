@@ -28,6 +28,21 @@ A는 음식을 가져온 직원이고 B는 주문한 것과 다른 샌드위치�
 - **B** Okay. Thanks for fixing it.
   - 알겠습니다. 바로잡아 주셔서 고마워요.
 
+### 2. 음료가 다르게 나왔을 때
+
+- **A** Here's your iced coffee.
+  - 아이스 커피 나왔습니다.
+- **B** Sorry, I ordered a hot coffee, but this one is iced.
+  - 죄송한데, 저는 뜨거운 커피를 주문했는데 이건 아이스예요.
+- **A** My mistake. I'll make a hot one right away.
+  - 제 실수예요. 바로 뜨거운 걸로 만들어 드릴게요.
+- **B** Thank you. Could you make it with oat milk?
+  - 감사합니다. 귀리 우유로 만들어 주실래요?
+- **A** Sure. Sorry about that.
+  - 그럼요. 죄송합니다.
+- **B** No worries. Thanks for fixing it.
+  - 괜찮아요. 바로잡아 주셔서 감사합니다.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ B가 포장 주문을 열어 보니 빼 달라고 했던 양파가 들어 있습
   - 감사합니다.
 
 받은 것이 다르다는 말만 하면 무엇을 바꾸어야 할지 알기 어렵습니다. `I ordered …, but I got …`에 두 가지를 넣고, 원하는 수정 방식을 덧붙입니다.
+
+### 2. 포장 주문에서 메뉴가 빠졌을 때
+
+- **A** Here's your to-go bag.
+  - 포장 봉투 여기 있습니다.
+- **B** Thanks. I think the fries are missing.
+  - 감사합니다. 감자튀김이 빠진 것 같아요.
+- **A** Let me look at the receipt. You're right, I forgot them.
+  - 영수증을 확인해 볼게요. 맞네요, 제가 빠뜨렸어요.
+- **B** Could you add them, please?
+  - 감자튀김을 넣어 주실래요?
+- **A** Sure. Give me one minute.
+  - 그럼요. 일 분만 기다려 주세요.
+- **B** That's okay. Thanks.
+  - 괜찮아요. 감사합니다.
 
 ## 복습
 

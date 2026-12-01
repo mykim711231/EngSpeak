@@ -28,6 +28,21 @@ A는 시장의 과일 판매자이고 B는 무게로 파는 사과를 삽니다.
 - **B** Here you go. Thank you.
   - 여기요. 감사합니다.
 
+### 2. 바구니 단위로 파는 토마토
+
+- **A** These tomatoes are sold by the basket.
+  - 이 토마토는 바구니 단위로 팔아요.
+- **B** How much is one basket?
+  - 한 바구니에 얼마예요?
+- **A** Four dollars, and it's about two pounds.
+  - 4달러이고, 대략 2파운드 정도예요.
+- **B** Can I get a smaller basket?
+  - 더 작은 바구니로 살 수 있나요?
+- **A** Yes. A half basket is two dollars.
+  - 네. 반 바구니는 2달러예요.
+- **B** I'll take one half basket, then.
+  - 그럼 반 바구니 하나로 할게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A가 진열대의 가격 표시가 봉투 전체 가격인지 개당 가격인�
   - 네. 여기요.
 
 가격 숫자만 보이면 `Is that per pound?`나 `Is that the price for the whole bag?`으로 가격의 기준을 확인할 수 있습니다.
+
+### 2. 저울이 고장 났을 때
+
+- **A** Sorry, the scale isn't working right now.
+  - 죄송해요, 지금 저울이 작동하지 않아요.
+- **B** No problem. Can you charge me by the piece instead?
+  - 괜찮아요. 대신 개수로 계산해 주실 수 있나요?
+- **A** Sure. It's fifty cents each.
+  - 네. 개당 50센트예요.
+- **B** Okay, I'll take eight.
+  - 좋아요, 여덟 개로 할게요.
+- **A** That comes to four dollars.
+  - 모두 4달러 나왔어요.
+- **B** Here's five dollars. Keep the change.
+  - 여기 5달러요. 거스름돈은 가지세요.
 
 ## 복습
 

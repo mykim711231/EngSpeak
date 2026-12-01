@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — L
 
-단어 수: 178
+단어 수: 180
 
 ### lab | læb
 - 어원: laboratory(라틴어 laborare 일하다)의 줄임
@@ -359,6 +359,10 @@
 - 어원: 고대 영어 lengþu ← lang(긴)
 1. 머리카락을 남기거나 자를 길이
 
+### lengthen | ˈlɛŋθən
+- 출처: vol2-14
+1. [동사 (v.)] 길게 하다, 늘이다
+
 ### lens | lɛnz
 - 어원: 라틴어 lens(렌즈콩)에서, 모양이 비슷해
 1. 카메라에 끼우는 렌즈
@@ -534,6 +538,10 @@
 ### local time | ˈloʊ.kəl taɪm
 - 어원: local(현지의)+time(시간)
 1. 해당 지역의 현지 시각
+
+### locate | ˈloʊ.keɪt
+- 출처: vol2-18
+1. [동사 (v.)] 찾다, 위치를 확인하다
 
 ### location | loʊˈkeɪ.ʃən
 - 어원: 라틴어 locatio(배치)에서, locus(장소) 파생

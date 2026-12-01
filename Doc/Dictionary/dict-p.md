@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — P
 
-단어 수: 308
+단어 수: 310
 
 ### p | pi
 - 어원: p.m.(post meridiem)의 머리글자 p; 라틴 post '후'
@@ -443,6 +443,10 @@
 ### photos | ˈfoʊtoʊz
 - 어원: 그리스어 phōs(빛)+-graph(그림)
 1. 사진, 사진들
+
+### physical | ˈfɪzɪkəl
+- 출처: vol2-19
+1. [형용사 (adj.)] 물리적인, 신체의
 
 ### phrasal | ˈfɹeɪ.zəl
 - 출처: vol10-09
@@ -1023,6 +1027,10 @@
 ### process | ˈpɹɑ.sɛs
 - 어원: 라틴어 procedere(나아가다)에서
 1. 결제나 신청을 실제로 처리하다
+
+### processor | ˈpɹɑ.sɛs.ɚ
+- 출처: vol2-19
+1. [명사 (n.)] 프로세서, 처리 장치
 
 ### product | ˈpɹɑdəkt
 - 어원: 라틴어 producere ← pro(앞)+ducere(이끌다)

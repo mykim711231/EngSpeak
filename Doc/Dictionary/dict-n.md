@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — N
 
-단어 수: 84
+단어 수: 86
 
 ### name | neɪm
 - 어원: 고대영어 nama, 게르만어 공통 조어에서
@@ -21,6 +21,10 @@
 ### natural | ˈnætʃ.ɚ.əl
 - 어원: 라틴어 naturalis, natura(본성)에서
 1. 자연스러운
+
+### navy | ˈneɪvi
+- 출처: vol2-13
+1. [형용사 (adj.)] 남색의, 네이비색의
 
 ### near | nɪɹ
 - 어원: 고대영어 nēar(nēah의 비교급 '더 가까이')
@@ -242,6 +246,10 @@
 ### nonstop flight | ˈnɑn.stɑp flaɪt
 - 어원: non-(부정)+stop(멈춤)+flight(고대영어 flyht 비행)
 1. 중간 공항에 들르지 않는 항공편
+
+### noodle | ˈnudəl
+- 출처: vol2-03
+1. [명사 (n.)] 국수
 
 ### noon | nun
 - 어원: 라틴 nona hora '아홉째 시', 오후 3시에서 변화

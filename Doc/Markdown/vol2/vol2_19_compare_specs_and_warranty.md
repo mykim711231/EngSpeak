@@ -28,6 +28,21 @@ B는 출퇴근에 사용할 무선 헤드폰 두 종류를 비교합니다. A는
 - **B** Okay. I'll compare the weight and battery life.
   - 알겠습니다. 무게와 배터리 사용 시간을 비교해 볼게요.
 
+### 2. 자녀용 노트북 비교
+
+- **A** Is this laptop for school or work?
+  - 이 노트북은 학교용인가요, 업무용인가요?
+- **B** For my son. He carries it to class every day.
+  - 아들 거예요. 매일 수업에 들고 다녀요.
+- **A** Then the lighter model might suit him better.
+  - 그럼 더 가벼운 모델이 더 나을 거예요.
+- **B** How much does each one weigh?
+  - 각각 무게가 얼마나 나가나요?
+- **A** This one is three pounds, and that one is four.
+  - 이건 3파운드, 저건 4파운드예요.
+- **B** The lighter one sounds good. What about the processor?
+  - 가벼운 쪽이 좋겠네요. 프로세서는 어떤가요?
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 출퇴근에 사용할 무선 헤드폰 두 종류를 비교합니다. A는
   - 상자 안에 있는 소책자에 있습니다.
 
 `How long …?`은 시간을, `What does it cover?`는 어떤 종류의 문제가 포함되는지 묻습니다. 제품마다 조건이 다를 수 있으니 실제 구매에서는 보증 내용을 확인하세요.
+
+### 2. 리퍼 제품의 보증 기간
+
+- **A** Just so you know, this unit is refurbished.
+  - 미리 말씀드리면, 이 제품은 리퍼 제품이에요.
+- **B** Does that change the warranty?
+  - 그러면 보증이 달라지나요?
+- **A** Yes. Refurbished items come with a ninety-day warranty.
+  - 네. 리퍼 제품은 90일 보증이에요.
+- **B** Does it still cover battery problems?
+  - 배터리 문제도 여전히 보증되나요?
+- **A** It does, as long as there's no physical damage.
+  - 네, 물리적 손상만 없으면요.
+- **B** Understood. I'll think it over.
+  - 알겠습니다. 좀 더 생각해 볼게요.
 
 ## 복습
 

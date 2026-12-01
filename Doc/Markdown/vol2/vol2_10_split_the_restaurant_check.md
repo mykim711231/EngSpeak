@@ -28,6 +28,21 @@ A는 직원이고 B는 친구와 식사한 손님입니다. 두 사람은 자기
 - **B** Perfect. Thank you.
   - 좋아요. 감사합니다.
 
+### 2. 직장 동료들과 각자 카드로 계산할 때
+
+- **A** How would you like to pay today?
+  - 오늘 어떻게 계산하시겠어요?
+- **B** We'd like to pay separately. Could we use three cards?
+  - 따로 계산하고 싶어요. 카드 세 장으로 할 수 있을까요?
+- **A** Sure. I'll split the total three ways.
+  - 네. 총액을 셋으로 나눌게요.
+- **B** One person only had a salad. Could you charge her less?
+  - 한 명은 샐러드만 먹었어요. 그분은 덜 청구해 주실래요?
+- **A** I can do that. I'll adjust the amounts.
+  - 그렇게 해 드릴 수 있어요. 금액을 조정할게요.
+- **B** Thank you. That's fair.
+  - 감사합니다. 그게 공평하네요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 직원이고 B는 친구와 식사한 손님입니다. 두 사람은 자기
   - 고마워요. 감사합니다.
 
 `split the check`만으로는 품목별인지 같은 금액인지 모호할 수 있습니다. `evenly`나 `half to each card`를 붙여 정확히 어떤 방식인지 말하세요.
+
+### 2. 팁을 현금으로 따로 낼 때
+
+- **A** Here's your check.
+  - 계산서 여기 있습니다.
+- **B** Thanks. Could we put the meal on the card and leave the tip in cash?
+  - 감사합니다. 식사는 카드로 하고 팁은 현금으로 낼 수 있을까요?
+- **A** Sure. The tip isn't included.
+  - 그럼요. 팁은 포함되어 있지 않아요.
+- **B** Great. How much is the total without the tip?
+  - 좋아요. 팁을 빼면 총액이 얼마인가요?
+- **A** It's forty-two dollars.
+  - 42달러입니다.
+- **B** Okay. Here's the card, and here's the cash for the tip.
+  - 알겠습니다. 여기 카드요, 그리고 팁은 현금으로 여기 있어요.
 
 ## 복습
 

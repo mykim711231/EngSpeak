@@ -28,6 +28,21 @@ B는 버거와 함께 나오는 소스와 곁들임을 자기 취향에 맞게 �
 - **B** That's right. Thanks.
   - 맞아요. 감사합니다.
 
+### 2. 아침 메뉴의 곁들임을 바꿀 때
+
+- **A** What would you like this morning?
+  - 오늘 아침은 무엇으로 하시겠어요?
+- **B** The pancake plate, please. Does it come with bacon?
+  - 팬케이크 플레이트로 주세요. 베이컨이 같이 나오나요?
+- **A** Yes, it comes with bacon and eggs.
+  - 네, 베이컨과 달걀이 같이 나와요.
+- **B** Could I get fruit instead of bacon?
+  - 베이컨 대신 과일로 바꿔 주실래요?
+- **A** Sure. There's no extra charge for that.
+  - 네. 추가 요금은 없어요.
+- **B** Great. And could I get the syrup on the side?
+  - 좋아요. 그리고 시럽은 따로 주실래요?
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 버거와 함께 나오는 소스와 곁들임을 자기 취향에 맞게 �
   - 아니요, 그게 다예요. 고마워요.
 
 주문을 되짚을 때 `Sauce on the side, please.`처럼 핵심만 짧게 말할 수 있습니다. 대안이 마음에 들지 않으면 원래 나오는 것을 그대로 달라고 답하세요.
+
+### 2. 추가 요청에 요금이 붙는지 확인할 때
+
+- **A** Is there anything else I can bring you?
+  - 더 가져다드릴 게 있을까요?
+- **B** Could I get extra pickles and extra cheese?
+  - 피클을 더 주시고 치즈도 더 주실래요?
+- **A** Extra pickles are free, but extra cheese is a dollar.
+  - 피클 추가는 무료지만 치즈 추가는 1달러예요.
+- **B** Okay. Just the pickles, then.
+  - 알겠어요. 그럼 피클만 주세요.
+- **A** No problem. Anything to drink?
+  - 알겠습니다. 음료는 필요 없으세요?
+- **B** No, thanks. That's all.
+  - 아니요, 괜찮아요. 그게 다예요.
 
 ## 복습
 

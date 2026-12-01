@@ -28,6 +28,21 @@ A는 식당 직원이고 B는 토요일 저녁 자리를 예약하려고 전화�
 - **B** That's right. Thanks!
   - 맞아요. 감사합니다!
 
+### 2. 회사 저녁 모임 자리 예약
+
+- **A** Thank you for calling Blue Harbor. How may I help you?
+  - 블루 하버입니다. 무엇을 도와드릴까요?
+- **B** Hi, I'd like to book a table for eight on Thursday.
+  - 안녕하세요, 목요일에 여덟 명 자리를 예약하고 싶어요.
+- **A** Sure. What time works best for you?
+  - 네. 몇 시가 가장 좋으세요?
+- **B** Six thirty, if that's available.
+  - 가능하다면 여섯 시 반으로요.
+- **A** We can do six thirty. What name should I put it under?
+  - 여섯 시 반 가능합니다. 어떤 이름으로 예약할까요?
+- **B** Under James Lee. It's for a company dinner.
+  - 제임스 리로 해 주세요. 회사 저녁 모임이에요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 두 명으로 잡아 둔 자리를 네 명으로 변경합니다. 같은 �
   - 좋습니다. 감사해요.
 
 변경을 요청할 때는 직원이 기존 예약을 찾을 수 있게 이름과 기존 시각을 먼저 알려 주세요. 변경이 끝나면 새 인원과 시각을 다시 듣습니다.
+
+### 2. 예약이 확인되지 않을 때
+
+- **A** Hi, do you have a reservation with us tonight?
+  - 안녕하세요, 오늘 예약하셨나요?
+- **B** Yes, I booked a table for two at eight under Alex Kim.
+  - 네, 여덟 시에 두 명으로 알렉스 김 이름으로 예약했어요.
+- **A** Let me check. I don't see that name for eight.
+  - 확인해 볼게요. 여덟 시에 그 이름이 보이지 않네요.
+- **B** I booked it online this morning. Could you check again?
+  - 오늘 아침에 온라인으로 예약했어요. 다시 확인해 주실래요?
+- **A** Oh, I see it now. It was under Kim, Alex.
+  - 아, 이제 보이네요. 김, 알렉스로 되어 있었어요.
+- **B** Great. So we're all set for eight?
+  - 다행이네요. 그럼 여덟 시 예약이 확인된 거죠?
 
 ## 복습
 

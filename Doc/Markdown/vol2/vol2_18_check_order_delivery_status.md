@@ -28,6 +28,21 @@ B는 온라인에서 주문한 물건이 언제 오는지 고객 지원에 문�
 - **B** Great. Thank you.
   - 좋아요. 감사합니다.
 
+### 2. 생일 전 도착 여부 확인
+
+- **A** Thanks for calling. What's your order number?
+  - 전화 주셔서 감사합니다. 주문 번호가 어떻게 되세요?
+- **B** It's 5830. I need it by Saturday for a birthday.
+  - 5830이요. 토요일 생일이라 그때까지 필요해요.
+- **A** It's out for delivery now and should arrive tomorrow.
+  - 지금 배송 중이고 내일 도착할 거예요.
+- **B** Will someone need to sign for it?
+  - 누군가 서명해야 하나요?
+- **A** Yes, so please make sure someone is home.
+  - 네, 그래서 누군가 집에 있도록 해 주세요.
+- **B** I'll be home all morning. Thanks.
+  - 오전 내내 집에 있을게요. 감사합니다.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 온라인에서 주문한 물건이 언제 오는지 고객 지원에 문�
   - 좋아요. 이메일이 오면 확인할게요.
 
 배송이 안 왔다고 문의할 때 화면에 보이는 상태와 실제로 받은 상태를 구분해 설명합니다. 나중에 다시 문의해야 한다면 접수 번호를 받아 둡니다.
+
+### 2. 배송 사진이 다른 집일 때
+
+- **A** The driver left a photo of the delivery.
+  - 기사님이 배송 사진을 남겼어요.
+- **B** That's not my front door. It looks like a different unit.
+  - 그건 우리 집 현관이 아니에요. 다른 세대 같아요.
+- **A** I'll contact the carrier and ask them to locate it.
+  - 배송 업체에 연락해서 찾아보게 할게요.
+- **B** How long will that take?
+  - 얼마나 걸릴까요?
+- **A** Usually one to two business days.
+  - 보통 영업일 기준 하루나 이틀이요.
+- **B** Okay. Please email me any update.
+  - 알겠습니다. 업데이트가 있으면 이메일로 알려 주세요.
 
 ## 복습
 

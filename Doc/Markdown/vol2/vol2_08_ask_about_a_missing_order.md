@@ -28,6 +28,21 @@ A가 거의 모든 접시를 가져왔지만 B 일행이 주문한 수프가 아
 - **B** Sounds good. Thank you for checking.
   - 좋아요. 확인해 주셔서 감사합니다.
 
+### 2. 카페에서 음료가 아직 나오지 않았을 때
+
+- **A** Here are your sandwiches. Sorry for the wait.
+  - 샌드위치는 여기 있습니다. 기다리게 해서 죄송합니다.
+- **B** Thanks, but we haven't gotten our drinks yet.
+  - 감사합니다. 그런데 음료가 아직 안 나왔어요.
+- **A** Oh, I'm sorry. Which drinks did you order?
+  - 아, 죄송합니다. 어떤 음료를 주문하셨어요?
+- **B** Two iced lattes. Could you check on them?
+  - 아이스 라떼 두 잔이요. 확인해 주실래요?
+- **A** They're being made now. It'll be just a minute.
+  - 지금 만들고 있어요. 곧 나옵니다.
+- **B** Okay, thank you.
+  - 알겠습니다. 감사합니다.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A가 거의 모든 접시를 가져왔지만 B 일행이 주문한 수프가 아
   - 감사합니다.
 
 안 나온 음식 이름을 먼저 알려 주면 주문을 찾기 쉽습니다. 주문이 들어갔지만 늦는 상황과 아예 들어가지 않은 상황에서는 답이 다르므로 직원의 확인을 듣고 기다릴지 정합니다.
+
+### 2. 포장 주문이 아직 준비되지 않았을 때
+
+- **A** Picking up an order?
+  - 포장 주문 찾으러 오셨어요?
+- **B** Yes, I ordered a salad and a soup about twenty minutes ago.
+  - 네, 이십 분쯤 전에 샐러드와 수프를 주문했어요.
+- **A** May I have your name?
+  - 성함이 어떻게 되세요?
+- **B** It's under Jenny. I haven't gotten a text yet.
+  - 제니로 했어요. 아직 문자를 못 받았어요.
+- **A** Let me check. It's almost ready.
+  - 확인해 볼게요. 거의 다 됐어요.
+- **B** Great. I'll wait by the counter.
+  - 좋아요. 카운터 옆에서 기다릴게요.
 
 ## 복습
 

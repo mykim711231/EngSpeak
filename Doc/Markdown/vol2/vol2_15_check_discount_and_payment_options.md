@@ -28,6 +28,21 @@ B는 매장의 할인 표시를 보고 고른 상품에도 적용되는지 계�
 - **B** Thank you.
   - 감사합니다.
 
+### 2. 회원 할인 안내
+
+- **A** Are you a member of our rewards program?
+  - 저희 적립 프로그램 회원이세요?
+- **B** No, I'm not. Does it save me anything today?
+  - 아니요. 오늘 뭐 할인받을 수 있나요?
+- **A** Yes, members get ten percent off.
+  - 네, 회원은 10퍼센트 할인받아요.
+- **B** Can I sign up at the register?
+  - 계산대에서 가입할 수 있나요?
+- **A** Sure. It only takes a minute.
+  - 그럼요. 1분이면 돼요.
+- **B** Okay, let's do that.
+  - 좋아요, 그렇게 해요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B가 휴대전화에서 찾은 쿠폰을 보여 줍니다. A는 매장에서 쓸
   - 아니요, 괜찮아요. 들고 갈게요.
 
 할인율을 들은 뒤 상품이 할인 대상인지 확인합니다. 결제 수단을 묻는 `by card`와 `with my phone`을 구분해 말해 보세요.
+
+### 2. 카드가 승인되지 않을 때
+
+- **A** I'm sorry, your card was declined.
+  - 죄송해요, 카드가 승인되지 않았어요.
+- **B** Oh no. Could there be a problem with the machine?
+  - 이런. 단말기 문제일 수도 있나요?
+- **A** Let me try it once more. It still won't go through.
+  - 한 번 더 해 볼게요. 그래도 안 되네요.
+- **B** Do you take cash?
+  - 현금도 받으시나요?
+- **A** Yes, we do. The total is forty-two dollars.
+  - 네, 받아요. 총 42달러예요.
+- **B** Here you are. Sorry for the trouble.
+  - 여기요. 번거롭게 해서 죄송해요.
 
 ## 복습
 

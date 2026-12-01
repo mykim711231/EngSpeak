@@ -1,10 +1,14 @@
 # EngSpeak 공통 단어장 — R
 
-단어 수: 272
+단어 수: 276
 
 ### rabies | ˈɹeɪ.biz
 - 어원: 라틴어 rabies(미침) ← rabere(미치다)
 1. 동물에게서 옮을 수 있는 치명적인 바이러스 병
+
+### rack | ɹæk
+- 출처: vol2-17
+1. [명사 (n.)] 진열대, 걸이
 
 ### radiator | ˈɹeɪ.di.eɪ.t̬ɚ
 - 어원: 라틴어 radiare(빛나다)에서 파생
@@ -336,6 +340,10 @@
 ### refundable | ɹɪˈfʌn.də.bəl
 - 어원: refund(라틴어 refundere 되돌리다)+-able 결합
 1. 요금을 돌려받을 수 있는
+
+### refurbish | ˌɹiˈfɝ.bɪʃ
+- 출처: vol2-19
+1. [동사 (v.)] 재정비하다, 새로 손보다
 
 ### refuses | ɹɪˈfjuzɪz
 - 어원: refuse(라틴어 refusare 거절하다)+-s(3인칭) 결합
@@ -873,6 +881,10 @@
 - 어원: re-(다시)+visit(라틴어 visitare 찾아가다) 결합
 1. 나중에 다시 논의하다
 
+### reward | ɹɪˈwɔɹd
+- 출처: vol2-15
+1. [명사 (n.)] 보상, 적립
+
 ### rework | ˌɹiˈwɝk
 - 어원: re(다시)+work(작업)의 결합
 1. 재작업
@@ -1019,6 +1031,10 @@
 ### roommate | ˈɹum.meɪt
 - 어원: room(고대 영어 rūm)+mate(중세 네덜란드어 maat)
 1. 같은 집이나 방을 함께 쓰는 사람
+
+### roomy | ˈɹumi
+- 출처: vol2-14
+1. [형용사 (adj.)] 넉넉한, 여유 있는
 
 ### root | ɹut
 - 출처: vol7-16

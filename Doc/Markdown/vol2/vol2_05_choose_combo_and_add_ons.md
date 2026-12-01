@@ -28,6 +28,21 @@ A는 샌드위치 가게 직원이고 B는 단품과 세트 중 하나를 고릅
 - **B** No, thanks. Just the combo.
   - 괜찮아요. 세트만 주세요.
 
+### 2. 아이용 세트를 주문할 때
+
+- **A** Hi. What can I get for you?
+  - 안녕하세요. 무엇을 드릴까요?
+- **B** Do you have a kids' combo?
+  - 어린이 세트가 있나요?
+- **A** Yes. It comes with a small sandwich, a side, and a juice box.
+  - 네. 작은 샌드위치와 곁들임, 주스 팩이 나와요.
+- **B** Can I choose the side?
+  - 곁들임을 고를 수 있나요?
+- **A** Yes. You can pick fruit or chips.
+  - 네. 과일이나 감자칩 중에 고르실 수 있어요.
+- **B** Fruit, please. And is the juice box included?
+  - 과일로 주세요. 주스 팩도 포함인가요?
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 주문한 세트의 음료를 크게 바꾸고 아보카도를 추가할지
   - 맞아요. 감사합니다.
 
 `included`라는 답을 들으면 구성이나 가격에 들어 있다는 뜻입니다. 추가 요금이 있는 경우 `a dollar extra`처럼 금액을 다시 확인하고 선택합니다.
+
+### 2. 세트 음료를 우유로 바꿀 때
+
+- **A** Your combo comes with a soft drink.
+  - 세트에는 탄산음료가 포함되어 있어요.
+- **B** Can I get milk instead?
+  - 대신 우유로 받을 수 있나요?
+- **A** Yes, but milk is fifty cents extra.
+  - 네, 하지만 우유는 50센트가 더 붙어요.
+- **B** That's fine. Is it whole milk?
+  - 괜찮아요. 일반 우유인가요?
+- **A** Yes, it is. Would you like it cold?
+  - 네, 그렇습니다. 차갑게 드릴까요?
+- **B** Cold, please. Thanks.
+  - 차갑게 주세요. 감사합니다.
 
 ## 복습
 

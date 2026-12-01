@@ -28,6 +28,21 @@ B는 매장에 전시된 조명을 사고 싶습니다. 직원 A가 포장된 �
 - **B** Thanks. I'll wait here.
   - 감사합니다. 여기서 기다릴게요.
 
+### 2. 추천받은 스피커 재고
+
+- **A** What are you looking for today?
+  - 오늘 뭘 찾으세요?
+- **B** A friend recommended this speaker. Is it in stock?
+  - 친구가 이 스피커를 추천했어요. 재고 있나요?
+- **A** Let me scan it. We have three left.
+  - 스캔해 볼게요. 세 개 남았어요.
+- **B** Do you have it in white?
+  - 흰색으로도 있나요?
+- **A** Only black is left, I'm afraid.
+  - 아쉽게도 검은색만 남았어요.
+- **B** Black is fine. I'll take one.
+  - 검은색도 괜찮아요. 하나 살게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A가 확인한 결과 이 매장에는 재고가 없습니다. B는 다른 매�
   - 알겠습니다. 가기 전에 전화해 볼게요.
 
 `We expect …`는 예상일을 알려 주는 말입니다. 당일에 꼭 필요하다면 다른 매장에 전화해 실제로 상품을 받을 수 있는지 확인할 수 있습니다.
+
+### 2. 품절 상품 알림 신청
+
+- **A** This model has been sold out for weeks.
+  - 이 모델은 몇 주째 품절이에요.
+- **B** Is there a waiting list I can join?
+  - 제가 이름을 올릴 대기 명단이 있나요?
+- **A** Yes. We can text you when it arrives.
+  - 네. 입고되면 문자로 알려 드릴 수 있어요.
+- **B** Great. How many are coming in?
+  - 좋아요. 몇 개 들어오나요?
+- **A** We're expecting ten on Monday.
+  - 월요일에 열 개 들어올 예정이에요.
+- **B** Please add me to the list. Thanks.
+  - 명단에 올려 주세요. 감사합니다.
 
 ## 복습
 
