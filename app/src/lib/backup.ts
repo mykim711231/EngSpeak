@@ -92,6 +92,7 @@ function readReview(value: unknown): ReviewItem[] {
 function readSettings(value: unknown): SettingsData {
   const {
     showEn, showKo, showChunks, fontSize, rate, voiceMode, voiceUri,
+    voiceUriB = null,
     showIpa = STUDY_SETTING_DEFAULTS.showIpa,
     theme = STUDY_SETTING_DEFAULTS.theme,
     autoDownload = STUDY_SETTING_DEFAULTS.autoDownload,
@@ -120,11 +121,12 @@ function readSettings(value: unknown): SettingsData {
   if (!isPlaybackRate(rate)) invalid();
   if (voiceMode !== 'device' && voiceMode !== 'recorded') invalid();
   if (voiceUri !== null && typeof voiceUri !== 'string') invalid();
+  if (voiceUriB !== null && typeof voiceUriB !== 'string') invalid();
   if (typeof readKoreanInLessons !== 'boolean' || typeof readKoreanInPractice !== 'boolean') invalid();
   if (koreanVoiceUri !== null && typeof koreanVoiceUri !== 'string') invalid();
   if (!isPlaybackRate(koreanRate)) invalid();
   if (koOrder !== 'after' && koOrder !== 'before') invalid();
-  return { showEn, showKo, showChunks, showIpa, theme: theme as SettingsData['theme'], keepAwake, ttsVolume, wifiOnlyDownloads, autoDownload, onboarded, installDismissedAt, fontSize, blueLight: blueLight as SettingsData['blueLight'], level: level as SettingsData['level'], flashcardAutoPlay, rate, voiceMode, voiceUri, readKoreanInLessons, readKoreanInPractice, koreanVoiceUri, koreanRate, koOrder };
+  return { showEn, showKo, showChunks, showIpa, theme: theme as SettingsData['theme'], keepAwake, ttsVolume, wifiOnlyDownloads, autoDownload, onboarded, installDismissedAt, fontSize, blueLight: blueLight as SettingsData['blueLight'], level: level as SettingsData['level'], flashcardAutoPlay, rate, voiceMode, voiceUri, voiceUriB, readKoreanInLessons, readKoreanInPractice, koreanVoiceUri, koreanRate, koOrder };
 }
 
 function readFlashcards(value: unknown) {

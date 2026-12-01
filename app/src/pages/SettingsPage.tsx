@@ -29,8 +29,10 @@ export default function SettingsPage() {
   const koreanVoices = cleanVoices(deviceVoiceList, 'ko-KR');
   const savedEnVoice = findVoice(voices, s.voiceUri);
   const savedKoVoice = findVoice(koreanVoices, s.koreanVoiceUri);
+  const savedBEnVoice = findVoice(voices, s.voiceUriB);
   const savedEnMissing = !!s.voiceUri && !savedEnVoice;
   const savedKoMissing = !!s.koreanVoiceUri && !savedKoVoice;
+  const savedBEnMissing = !!s.voiceUriB && !savedBEnVoice;
   const refreshVoices = () => setDeviceVoiceList(window.speechSynthesis.getVoices());
   const externalUrl = openInChromeUrl(window.location.href);
   const [previewNotice, setPreviewNotice] = useState('');
@@ -180,7 +182,7 @@ export default function SettingsPage() {
 
       <section>
         <SectionHeader title="음성 재생 방식" subtitle="기기 음성과 녹음 음성 중에서 고릅니다." />
-        <Card>
+        <Card className="divide-y divide-slate-200">
           <Row label="재생 방식" description="기기 음성을 오프라인에서 쓰려면 스마트폰에 영어 음성팩이 설치되어 있어야 해요." stack>
             <Segmented<'device' | 'recorded'>
               value={s.voiceMode}
@@ -188,8 +190,23 @@ export default function SettingsPage() {
               onChange={(mode) => { stopSpeak(); s.setVoiceMode(mode); }}
             />
           </Row>
+          {s.voiceMode === 'device' && (voices.length > 1 ? (
+            <Row label="대화 B 화자 음성" stack description="대화의 B 화자에게 A와 다른 기기 음성을 배정해요. 자동은 A와 다른 음성을 고릅니다.">
+              <select aria-label="대화 B 화자 음성 선택" value={s.voiceUriB ?? ''}
+                onChange={(event) => { clearPreview(); s.setVoiceUriB(event.target.value || null); }}
+                className="w-full max-w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm sm:max-w-64">
+                <option value="">자동(다른 음성)</option>
+                {savedBEnMissing && <option value={s.voiceUriB ?? ''}>선택한 음성(기기에서 감지 안 됨)</option>}
+                {voices.map((voice) => <option key={voice.voiceURI} value={voice.voiceURI}>{voiceLabel(voice)}</option>)}
+              </select>
+            </Row>
+          ) : (
+            <Row label="대화 B 화자 음성" description="이 기기에서는 한 목소리만 제공됩니다.">
+              <span className="text-sm text-slate-500">한 목소리만 제공</span>
+            </Row>
+          ))}
         </Card>
-        <p className="mt-2 px-1 text-xs text-slate-500">대화 A/B 화자 음성은 녹음 음성에서만 적용돼요. 기기 음성(특히 iPhone)은 한 목소리로 재생됩니다.</p>
+        <p className="mt-2 px-1 text-xs text-slate-500">기기 음성은 A와 다른 영어 음성을 B에 자동 배정하고, 다른 음성이 없으면 A로 재생해요. 녹음 음성은 준비된 A/B 음원을 사용합니다.</p>
       </section>
 
       <section>

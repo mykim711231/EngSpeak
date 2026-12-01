@@ -28,6 +28,7 @@ export type SettingsData = {
   rate: number;
   voiceMode: 'device' | 'recorded';
   voiceUri: string | null;
+  voiceUriB: string | null;
   readKoreanInLessons: boolean;
   readKoreanInPractice: boolean;
   koreanVoiceUri: string | null;
@@ -69,6 +70,7 @@ export function isPlaybackRate(value: unknown): value is number {
 type S = SettingsData & {
   setVoiceMode: (v: 'device' | 'recorded') => void;
   setVoiceUri: (v: string | null) => void;
+  setVoiceUriB: (v: string | null) => void;
   setKoreanVoiceUri: (v: string | null) => void;
   setKoreanRate: (v: number) => void;
   setKoOrder: (v: 'after' | 'before') => void;
@@ -101,6 +103,8 @@ export const useSettingsStore = create<S>()(
       setVoiceMode: (voiceMode) => set({ voiceMode }),
       voiceUri: null,
       setVoiceUri: (voiceUri) => set({ voiceUri }),
+      voiceUriB: null,
+      setVoiceUriB: (voiceUriB) => set({ voiceUriB }),
       setKoreanVoiceUri: (koreanVoiceUri) => set({ koreanVoiceUri }),
       setKoreanRate: (koreanRate) => set({ koreanRate }),
       setKoOrder: (koOrder) => set({ koOrder }),
@@ -115,15 +119,19 @@ export const useSettingsStore = create<S>()(
       setAutoDownload: (autoDownload) => set({ autoDownload }),
       setOnboarded: (onboarded) => set({ onboarded }),
       dismissInstall: () => set({ installDismissedAt: Date.now() }),
-      resetSettings: () => set((state) => ({ showEn: true, showKo: true, showChunks: false, fontSize: 'md', ...STUDY_SETTING_DEFAULTS, ...KOREAN_AUDIO_DEFAULTS, rate: 1, voiceMode: 'device', voiceUri: null, onboarded: state.onboarded, installDismissedAt: state.installDismissedAt, autoDownload: state.autoDownload })),
+      resetSettings: () => set((state) => ({ showEn: true, showKo: true, showChunks: false, fontSize: 'md', ...STUDY_SETTING_DEFAULTS, ...KOREAN_AUDIO_DEFAULTS, rate: 1, voiceMode: 'device', voiceUri: null, voiceUriB: null, onboarded: state.onboarded, installDismissedAt: state.installDismissedAt, autoDownload: state.autoDownload })),
       setRate: (rate) => set({ rate }),
     }),
     {
       name: 'engspeak-settings',
-      version: 1,
+      version: 2,
       migrate: (persisted) => {
         const state = (persisted ?? {}) as Partial<S>;
-        return { ...state, theme: state.theme === 'system' || !state.theme ? 'light' : state.theme } as S;
+        return {
+          ...state,
+          theme: state.theme === 'system' || !state.theme ? 'light' : state.theme,
+          voiceUriB: state.voiceUriB ?? null,
+        } as S;
       },
     },
   ),

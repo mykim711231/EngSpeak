@@ -1,6 +1,6 @@
 import { useSettingsStore } from '../stores/useSettingsStore';
 import { readStoredAudio } from './offlineAudio';
-import { cleanVoices, pickVoice } from './voiceList';
+import { cleanVoices, findVoice, pickAlternateVoice, pickVoice } from './voiceList';
 
 const B = import.meta.env.BASE_URL;
 const normalize = (s: string) => s.replace(/\s+/g, ' ').trim();
@@ -192,8 +192,15 @@ export function speakAsync(text: string, rate = useSettingsStore.getState().rate
 }
 
 export function speakDialogueB(text: string, rate = useSettingsStore.getState().rate): Promise<void> {
-  if (useSettingsStore.getState().voiceMode === 'device') return speakAsync(text, rate);
-  return speakResolved(text, rate, useSettingsStore.getState().voiceUri, async () => (await enBMp3Url(text)) ?? (await enMp3Url(text)));
+  const { voiceMode, voiceUri, voiceUriB } = useSettingsStore.getState();
+  if (voiceMode === 'device') {
+    const voices = ttsSupported() ? window.speechSynthesis.getVoices() : [];
+    const bUri = findVoice(cleanVoices(voices, 'en-US'), voiceUriB)?.voiceURI
+      ?? pickAlternateVoice(voices, 'en-US', voiceUri)?.voiceURI
+      ?? voiceUri;
+    return speakAsync(text, rate, bUri);
+  }
+  return speakResolved(text, rate, voiceUri, async () => (await enBMp3Url(text)) ?? (await enMp3Url(text)));
 }
 export function speak(text: string, rate = useSettingsStore.getState().rate, voiceUri: string | null = useSettingsStore.getState().voiceUri) {
   void speakAsync(text, rate, voiceUri);
