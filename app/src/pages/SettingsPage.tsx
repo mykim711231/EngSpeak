@@ -190,36 +190,23 @@ export default function SettingsPage() {
               onChange={(mode) => { stopSpeak(); s.setVoiceMode(mode); }}
             />
           </Row>
-          {s.voiceMode === 'device' && (voices.length > 1 ? (
-            <>
-              <Row label="대화 B 화자 재생" description="대화의 B 화자를 A와 다른 음성으로 나누어 읽을지, A 음성 하나로 읽을지 고릅니다." stack>
-                <Segmented<'split' | 'single'>
-                  value={s.deviceAB ? 'split' : 'single'}
-                  options={[{ v: 'split', l: '화자 분리(권장)' }, { v: 'single', l: '단일 음성' }]}
-                  onChange={(value) => { clearPreview(); s.setDeviceAB(value === 'split'); }}
-                />
-              </Row>
-              {s.deviceAB ? (
-                <Row label="대화 B 화자 음성" stack description="대화의 B 화자에게 A와 다른 기기 음성을 배정해요. 자동은 A와 다른 음성을 고릅니다.">
-                  <select aria-label="대화 B 화자 음성 선택" value={s.voiceUriB ?? ''}
-                    onChange={(event) => { clearPreview(); s.setVoiceUriB(event.target.value || null); }}
-                    className="w-full max-w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm sm:max-w-64">
-                    <option value="">자동(다른 음성)</option>
-                    {savedBEnMissing && <option value={s.voiceUriB ?? ''}>선택한 음성(기기에서 감지 안 됨)</option>}
-                    {voices.map((voice) => <option key={voice.voiceURI} value={voice.voiceURI}>{voiceLabel(voice)}</option>)}
-                  </select>
-                </Row>
-              ) : (
-                <Row label="대화 B 화자 음성" description="B도 A 음성으로 재생합니다.">
-                  <span className="text-sm text-slate-500">B도 A 음성으로 재생</span>
-                </Row>
-              )}
-            </>
-          ) : (
-            <Row label="대화 B 화자 음성" description="이 기기에서는 한 목소리만 제공됩니다.">
-              <span className="text-sm text-slate-500">한 목소리만 제공</span>
+          {s.voiceMode === 'recorded' ? (
+            <Row label="A/B 화자 음성" description="녹음 음성은 준비된 A/B 음원을 사용해요.">
+              <span className="text-sm text-slate-500">녹음 음원</span>
             </Row>
-          ))}
+          ) : voices.length > 1 ? (
+            <Row label="A/B 화자 음성" description="B 대사를 A와 다른 목소리로 재생해요. 단일 음성을 고르면 B도 A 음성으로 재생해요." stack>
+              <Segmented<'split' | 'single'>
+                value={s.deviceAB ? 'split' : 'single'}
+                options={[{ v: 'split', l: '화자 분리(권장)' }, { v: 'single', l: '단일 음성' }]}
+                onChange={(value) => { clearPreview(); s.setDeviceAB(value === 'split'); }}
+              />
+            </Row>
+          ) : (
+            <Row label="A/B 화자 음성" description="이 기기에서는 영어 음성이 1개뿐이라 B도 A와 같은 음성으로 재생해요.">
+              <span className="text-sm text-slate-500">A 음성으로 재생</span>
+            </Row>
+          )}
         </Card>
         <p className="mt-2 px-1 text-xs text-slate-500">기기 음성은 화자 분리를 고르면 A와 다른 영어 음성을 B에 자동 배정하고, 다른 음성이 없으면 A로 재생해요. 단일 음성을 고르면 B도 A 음성으로 재생합니다. 녹음 음성은 준비된 A/B 음원을 사용합니다.</p>
       </section>
@@ -249,6 +236,21 @@ export default function SettingsPage() {
               {voices.map((voice) => <option key={voice.voiceURI} value={voice.voiceURI}>{voiceLabel(voice)}</option>)}
             </select>
           </Row>
+          {s.voiceMode === 'device' && (!s.deviceAB || voices.length <= 1 ? (
+            <Row label="대화 B 화자 음성" description={voices.length <= 1 ? '이 기기에서는 영어 음성이 1개뿐이라 B도 A와 같은 음성으로 재생해요.' : '단일 음성 모드라 B 대사도 A와 같은 영어 음성으로 재생해요.'}>
+              <span className="text-sm text-slate-500">A 음성으로 재생</span>
+            </Row>
+          ) : (
+            <Row label="대화 B 화자 음성" stack description="B 화자에게 A와 다른 영어 기기 음성을 배정해요. 자동은 A와 다른 음성을 고르고, 없으면 A로 재생해요.">
+              <select aria-label="대화 B 화자 음성 선택" value={s.voiceUriB ?? ''}
+                onChange={(event) => { clearPreview(); s.setVoiceUriB(event.target.value || null); }}
+                className="w-full max-w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm sm:max-w-64">
+                <option value="">자동(다른 음성)</option>
+                {savedBEnMissing && <option value={s.voiceUriB ?? ''}>선택한 음성(기기에서 감지 안 됨)</option>}
+                {voices.map((voice) => <option key={voice.voiceURI} value={voice.voiceURI}>{voiceLabel(voice)}</option>)}
+              </select>
+            </Row>
+          ))}
         </Card>
         <div className="mt-2"><VoiceSetupCard voices={voices} locale="en-US" languageLabel="영어" externalUrl={externalUrl} onRefresh={refreshVoices} /></div>
       </section>
