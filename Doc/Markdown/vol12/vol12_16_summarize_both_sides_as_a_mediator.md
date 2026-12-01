@@ -28,6 +28,21 @@ A는 Nadia(중재자), B는 Sam(제품 책임자)입니다. 제품팀은 주간 
 - **B** If the dashboard shows ticket load, we can review it together. / That works for me.
   - 대시보드에 티켓 부담이 보인다면 함께 검토할 수 있죠. 저는 좋습니다.
 
+### 2. 디자인과 개발의 범위 갈등
+
+- **A** Before we meet engineering, what does design need from this release?
+  - 개발팀을 만나기 전에, 디자인팀이 이번 릴리스에서 필요한 게 뭔가요?
+- **B** A complete flow, not a partial screen. / Half a flow confuses users more than no update.
+  - 일부 화면이 아니라 완성된 흐름입니다. 흐름이 반쪽이면 업데이트를 안 하는 것보다 사용자가 더 혼란스럽습니다.
+- **A** So your interest is coherence, not extra features.
+  - 그럼 핵심 이해관계는 일관성이지 기능 추가가 아니군요.
+- **B** Yes. / Engineering thinks we keep adding scope, but we're cutting features to finish the flow.
+  - 맞아요. 개발팀은 우리가 계속 범위를 늘린다고 생각하지만, 우리는 흐름을 끝내려고 기능을 줄이고 있어요.
+- **A** I heard they need the API stable before they build screens. / Is that compatible?
+  - 개발팀은 화면을 만들기 전에 API가 안정적이어야 한다고 하던데, 양립 가능한가요?
+- **B** If the API freezes first, we can design against it. / That's a fair order.
+  - API가 먼저 고정되면 그에 맞춰 디자인할 수 있습니다. 그건 공정한 순서예요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Nadia, B는 지원팀 책임자 Priya입니다. Priya가 주간 배포에 �
   - 그럼 해 볼 의향이 있어요. 계속 다투기보다 시험해 보는 편이 낫죠.
 
 상대가 강하게 반대할 때는 `It's not the releases themselves`처럼 진짜 원인을 듣고, `So the issue is ..., not ...`으로 요약합니다. `Only if the changes are listed`처럼 조건을 붙이면 수용 가능한 범위가 드러납니다. 중재자는 `I'll propose ... reviewed after two weeks`로 절차와 검토 시점을 함께 제시합니다.
+
+### 2. 출시일 갈등 중재하기
+
+- **A** Marketing wants to launch in June; engineering says July. / What's behind the June date?
+  - 마케팅은 6월 출시를 원하고 개발팀은 7월이라고 합니다. 6월 날짜의 배경이 뭔가요?
+- **B** A trade show, not the product. / We'd lose the press window if we miss it.
+  - 제품이 아니라 무역 박람회입니다. 놓치면 언론 노출 기회를 잃습니다.
+- **A** So the real need is press coverage, not June itself.
+  - 그럼 진짜 필요는 6월 자체가 아니라 언론 보도군요.
+- **B** Right. / We could brief press under embargo in June and launch in July.
+  - 맞아요. 6월에 엠바고로 언론에 미리 브리핑하고 7월에 출시할 수 있습니다.
+- **A** Would engineering accept a July date with a June brief?
+  - 6월 브리핑과 7월 출시를 개발팀이 받아들일까요?
+- **B** If the build is ready by mid-June, yes. / I'd rather share facts than fight over a month.
+  - 6월 중순까지 빌드가 준비되면요. 한 달을 두고 다투기보다 사실을 나누고 싶습니다.
 
 ## 복습
 

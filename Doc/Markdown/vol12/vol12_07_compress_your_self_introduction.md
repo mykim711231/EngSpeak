@@ -28,6 +28,21 @@ A는 Alex(지원자), B는 Dana(면접 코치)입니다. 네트워킹 행사 전
 - **B** That's it. / Under thirty seconds, and every sentence earns its place.
   - 바로 그거야. 30초 안이고, 모든 문장이 제 역할을 하네.
 
+### 2. 디자이너의 30초 소개 다듬기
+
+- **A** I get thirty seconds at the job fair. / Is this too long? "I'm a UX designer who has worked on mobile apps, design systems, and research."
+  - 채용 박람회에서 30초가 있어. 이거 너무 길어? "저는 모바일 앱, 디자인 시스템, 리서치를 해 온 UX 디자이너입니다."
+- **B** Yes. / That's a list of skills, not a result.
+  - 응. 그건 결과가 아니라 기술 목록이야.
+- **A** Fair. / What should I lead with?
+  - 맞아. 뭘 먼저 말해야 해?
+- **B** The result that proves you can do it. / Then tie it to the job.
+  - 할 수 있다는 걸 증명하는 결과야. 그다음 직무와 연결해.
+- **A** "I redesigned checkout and cut drop-off by a third. / I'm looking to do that on a product team that ships fast."
+  - "결제 화면을 다시 설계해서 이탈률을 3분의 1로 줄였습니다. 빠르게 출시하는 제품 팀에서 그 일을 하고 싶습니다."
+- **B** That's a strong thirty seconds. / One result, clear scope, and a target.
+  - 훌륭한 30초야. 결과 하나, 분명한 범위, 그리고 목표가 있네.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 채용 담당자 Ms. Chen, B는 Alex입니다. 행사장에서 Alex가 30�
   - 가능하면 중견 규모요. 팀과 가까이 일하면서 제 분석이 실제로 어떻게 쓰이는지 볼 수 있는 곳이 좋습니다.
 
 30초 소개 뒤에 질문이 오면 소개를 처음부터 다시 하지 않습니다. `What made it work?`에는 `We stopped ... and did ...`로 행동을, `Was that over a year?`에는 `Over two quarters`로 기간을 짧게 답합니다. 소개는 문을 여는 열쇠이고, 대화는 그다음 질문에서 깊어집니다.
+
+### 2. 전직 교사의 30초 소개
+
+- **A** Tell me about yourself in about thirty seconds.
+  - 30초 정도로 자기소개를 해 주세요.
+- **B** I'm a former teacher who now builds training programs. / I cut onboarding time from ten days to four at my last school.
+  - 저는 교사 출신으로 지금은 교육 프로그램을 만듭니다. 전 직장 학교에서 온보딩 기간을 10일에서 4일로 줄였습니다.
+- **A** That's a strong pitch. / How did you cut it that fast?
+  - 탄탄한 소개네요. 어떻게 그렇게 빠르게 줄였나요?
+- **B** I turned one long session into short modules people could do between classes. / Most of it was scheduling, not content.
+  - 긴 교육 한 번을 수업 사이에 할 수 있는 짧은 모듈로 나눴습니다. 대부분은 내용이 아니라 일정의 문제였어요.
+- **A** And what role are you looking for now?
+  - 지금은 어떤 역할을 찾고 계신가요?
+- **B** A training team where I can build the whole program, not just deliver it. / That's the part I miss.
+  - 프로그램 전체를 만드는 교육 팀이요, 전달만 하는 게 아니라요. 그 부분이 그립습니다.
 
 ## 복습
 

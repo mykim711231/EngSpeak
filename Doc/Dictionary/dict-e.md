@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — E
 
-단어 수: 181
+단어 수: 186
 
 ### E-5023 | ˈiˌfaɪvˌoʊˌtuˌθɹi
 - 어원: 제품·모델 코드(E 약자+숫자), 어원 불확실
@@ -194,6 +194,9 @@
 - 어원: 라틴어 eligere(골라내다)에서 파생
 1. 지원을 받을 수 있는 자격
 
+### eligible | ˈɛl.ə.dʒə.bəl
+1. [형용사] 자격이 있는, 대상이 되는
+
 ### else | ɛls
 - 어원: 고대영어 elles(다른 데서, 그 밖에)
 1. 그 밖에, 다른
@@ -215,6 +218,9 @@
 ### email receipt | ˈi.meɪl ɹɪˈsit
 - 어원: email(전자우편)+receipt(영수증)의 결합
 1. 이메일로 보내는 영수증
+
+### embargo | ɪmˈbɑɹ.ɡoʊ
+1. [명사] (보도) 엠바고, 보도 금지
 
 ### embarrass | ɪmˈbɛɹ.əs
 - 어원: 프랑스어 embarrasser(막다)에서
@@ -389,6 +395,9 @@
 ### equipment | ɪˈkwɪp.mənt
 - 어원: 고대 프랑스어 esquiper('갖추다').
 1. 여기서는 조리에 쓰는 도구나 장비
+
+### equity | ˈɛk.wə.t̬i
+1. [명사] 형평성; (브랜드) 가치
 
 ### ER | ˌiˈɑɹ
 - 어원: emergency room의 약자, '응급실'.
@@ -663,6 +672,9 @@
 - 어원: 라틴 experientia(experiri 시험하다)+프랑스어
 1. 어떤 일을 해 본 경험
 
+### expert | ˈɛk.spɝt
+1. [명사] 전문가
+
 ### expiration | ˌɛk.spəˈɹeɪ.ʃən
 - 출처: vol9-13
 1. [명사] 만료
@@ -688,6 +700,9 @@
 
 ### explore | ɪkˈsplɔɹ
 1. [동사] 탐험하다, 살펴보다
+
+### export | ɪkˈspɔɹt
+1. [동사] 내보내다, 수출하다
 
 ### exposed | ɪkˈspoʊzd
 - 어원: expose(드러내다)의 과거분사, 라틴어 exponere

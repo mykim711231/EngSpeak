@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — F
 
-단어 수: 225
+단어 수: 228
 
 ### face | feɪs
 - 어원: 라틴어 facies(모양)에서 프랑스어 거쳐 유래
@@ -193,6 +193,9 @@
 - 어원: favor(라틴 favere)+-ite+-s
 1. 즐겨찾기, 단골 목록
 
+### fear | fɪɹ
+1. [명사] 두려움, 공포
+
 ### feature | ˈfi.tʃɚ
 - 어원: 라틴어 factura(facere '만들다').
 1. 제품이 제공하는 기능
@@ -315,6 +318,9 @@
 ### fifty-four | ˈfɪfti ˈfɔɹ
 - 어원: fifty(50)+four(4)의 결합, 고대 영어에서
 1. 쉰넷, 54
+
+### fight | faɪt
+1. [동사] 싸우다, 다투다
 
 ### figure | ˈfɪɡ.jɚ
 - 어원: 라틴 figura '형태', fingere(만들다)
@@ -536,6 +542,9 @@
 ### fleet | flit
 - 어원: 고대영어 fleot(배들의 무리), fleotan(떠다니다)에서
 1. 차량단, 선단
+
+### flexibility | ˌflɛk.səˈbɪl.ə.t̬i
+1. [명사] 유연성, 융통성
 
 ### flexible | ˈflɛk.sə.bəl
 - 어원: 라틴 flectere(굽히다)+-ible

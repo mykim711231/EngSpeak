@@ -28,6 +28,21 @@ A는 Lena, B는 교육구의 IT 코디네이터 Mr. Whitman입니다. Lena는 �
 - **B** Substitute teachers did. / They didn't get the training.
   - 대체 교사들이요. 그분들은 교육을 받지 못했어요.
 
+### 2. 카페 계산대 시스템에 대한 예상 밖 반응
+
+- **A** I expected the staff to hate the new register system. / But you're saying they prefer it?
+  - 직원들이 새 계산대 시스템을 싫어할 거라고 생각했어요. 그런데 더 좋아한다고요?
+- **B** They do. / It cut the line at lunch.
+  - 그래요. 점심시간 줄을 줄여 줬거든요.
+- **A** I didn't expect that. / Can you help me understand what changed?
+  - 그건 예상 못 했네요. 무엇이 달라졌는지 이해하게 설명해 주시겠어요?
+- **B** The old system crashed twice a day. / The new one just works.
+  - 예전 시스템은 하루에 두 번씩 다운됐어요. 새 건 그냥 잘 돌아가요.
+- **A** So the problem before wasn't the staff, it was the tool?
+  - 그럼 예전 문제는 직원이 아니라 도구였던 건가요?
+- **B** Exactly. / We blamed the wrong thing for a year.
+  - 정확해요. 우리는 1년 동안 엉뚱한 걸 탓한 거죠.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Lena, B는 매장 관리자 Ms. Cole입니다. Lena의 조사에서는 직�
   - 정확해요. 근무 시간을 고치면 앱 불만은 사라질 거예요.
 
 예상과 다른 답이 나오면 `I may have misread the survey`처럼 내 쪽 오해 가능성을 먼저 인정합니다. `Am I getting that right?`로 이해를 확인하고, `Why do you think ...?`로 상대의 해석을 들으면, 원래 가정을 방어하지 않고 더 정확한 문제로 이동할 수 있습니다.
+
+### 2. 재택근무 생산성에 대한 예상 밖 답
+
+- **A** I assumed remote work hurt our output last year. / But you're saying it went up?
+  - 작년에 재택근무가 생산성을 떨어뜨렸다고 생각했어요. 그런데 올라갔다고요?
+- **B** It did. / Not because of the location, though.
+  - 올랐어요. 다만 장소 때문은 아니었죠.
+- **A** Then I may have misread the report. / What actually changed?
+  - 그럼 제가 보고서를 잘못 읽었을 수 있겠네요. 실제로 무엇이 달라졌나요?
+- **B** We stopped the daily status meeting. / People got two hours back.
+  - 매일 하던 현황 회의를 없앴어요. 사람들이 두 시간을 돌려받았죠.
+- **A** So the gain came from the meeting change, not remote work itself. / Am I getting that right?
+  - 그럼 성과는 회의를 바꾼 데서 나온 거고, 재택 자체 때문은 아니군요. 제가 맞게 이해한 건가요?
+- **B** That's right. / The location just made the change easier to try.
+  - 정확해요. 장소는 그 변화를 시도하기 쉽게 해 줬을 뿐이에요.
 
 ## 복습
 

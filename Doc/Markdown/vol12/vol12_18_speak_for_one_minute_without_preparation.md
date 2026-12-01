@@ -28,6 +28,21 @@ A는 팀 회의 진행자, B는 팀원입니다. 다음 세션 전 5분이 남�
 - **B** Keep the demo, cap it at fifteen minutes, and end with one decision. / That's it.
   - 데모는 유지하고 15분으로 제한하며, 결정 하나로 끝내자는 것입니다. 그게 전부입니다.
 
+### 2. 계약직 채용 즉석 발언
+
+- **A** One minute—should we hire a contractor for the launch?
+  - 1분 있습니다. 출시를 위해 계약직을 채용해야 할까요?
+- **B** Let me think for a second. / Short version: yes, but only for testing.
+  - 잠깐 생각해 보겠습니다. 짧게 말하면, 네, 하지만 테스트만 맡겨야 합니다.
+- **A** Why only testing?
+  - 왜 테스트만인가요?
+- **B** Because that work is bounded and easy to hand off. / A contractor on the main product would slow us down.
+  - 그 업무는 범위가 정해져 있고 넘기기 쉽기 때문입니다. 계약직이 주 제품을 맡으면 우리가 느려집니다.
+- **A** Can you give an example?
+  - 예를 하나 들어 주시겠어요?
+- **B** Last launch, a contractor wrote our test suite and left clean docs. / That's the model I'd repeat.
+  - 지난 출시 때 계약직이 테스트 묶음을 작성하고 깔끔한 문서를 남겼습니다. 그 방식을 다시 쓰고 싶습니다.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 회의 진행자, B는 팀원입니다. 갑자기 레거시 도구 전환�
   - 청구와 지원 워크플로를 먼저 옮기고, 나머지는 다음 분기에 옮기는 게 좋겠습니다. 그게 전부입니다.
 
 즉석 질문에는 `That's a good question—let me think for a second`로 잠깐 시간을 법니다. 이어서 `Short version`으로 요점을 말하고, 이유와 사례를 하나씩만 붙인 뒤, `That's the whole case`로 멈춥니다. 1분 발언에서 중요한 것은 많이 말하는 것이 아니라 요점이 끝까지 유지되는 것입니다.
+
+### 2. 사무실 복귀 즉석 발언
+
+- **A** One minute—should the team come back to the office?
+  - 1분 있습니다. 팀이 사무실로 돌아와야 할까요?
+- **B** Good question—let me collect my thoughts. / My view: two days a week, not five.
+  - 좋은 질문입니다. 생각을 좀 모아 보겠습니다. 제 생각은 주 5일이 아니라 주 2일입니다.
+- **A** Why two?
+  - 왜 이틀인가요?
+- **B** Enough for planning, not enough to punish commuters. / The pilot showed no output loss on remote days.
+  - 기획하기에는 충분하고 통근자를 벌하기에는 부족한 정도입니다. 시범 운영에서 원격 근무일에 생산성 저하가 없었습니다.
+- **A** What about new hires?
+  - 신규 입사자는요?
+- **B** They'd come in three days for the first month. / After that, they choose with their manager.
+  - 첫 달은 주 3일 출근합니다. 그 뒤로는 관리자와 함께 정합니다.
 
 ## 복습
 

@@ -28,6 +28,21 @@ A는 VP, B는 Jordan(지원 도구 통합 사업 책임자)입니다. Jordan이 
 - **B** The reporting migration. / I haven't tested the custom dashboards yet.
   - 보고 기능 이전입니다. 사용자 정의 대시보드는 아직 테스트하지 못했습니다.
 
+### 2. CRM 교체 반론 다루기
+
+- **A** Switching CRM systems mid-year worries me. / What's the biggest objection you expect?
+  - 연중에 CRM 시스템을 바꾸는 게 걱정됩니다. 가장 큰 반론이 뭐라고 예상하나요?
+- **B** Data loss during migration. / We'd export and verify every record before we switch off the old system.
+  - 이전 중 데이터 손실입니다. 기존 시스템을 끄기 전에 모든 기록을 내보내고 검증하겠습니다.
+- **A** And the cost of running both?
+  - 두 시스템을 함께 운영하는 비용은요?
+- **B** About twenty thousand for the quarter. / Staying costs us more in missed renewals.
+  - 분기 기준 약 2만 달러입니다. 그대로 두면 놓친 갱신으로 더 많이 잃습니다.
+- **A** What if the sales team resists the new interface?
+  - 영업팀이 새 화면을 거부하면요?
+- **B** We'd train small groups and keep a read-only copy for a month. / If adoption stalls, we pause.
+  - 소그룹으로 교육하고 한 달 동안 읽기 전용 사본을 두겠습니다. 도입이 멈추면 중단합니다.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 보안 책임자, B는 Jordan입니다. 예상하지 못한 데이터 보�
   - 맞습니다. 법무가 막을 수 있는 약속을 하기보다 정확한 부분 계획을 드리는 편이 낫습니다.
 
 모르는 질문에는 `I don't have a final answer`로 바로 인정합니다. 이어서 `If we can't confirm ... by the pilot date`처럼 조건과 결과를 붙이고, `Then we'd keep ... and migrate ...`로 대안을 제시합니다. `I'd rather give you an accurate partial plan than promise something legal may block`은 방어가 아니라 신뢰를 쌓는 문장입니다.
+
+### 2. 접근성 기준 질문에 답하기
+
+- **A** You didn't mention accessibility. / Does the new tool meet our screen-reader standard?
+  - 접근성은 언급하지 않으셨네요. 새 도구가 우리 화면 낭독기 기준을 충족하나요?
+- **B** I don't have that answer yet. / I know it supports keyboard use, but I haven't tested screen readers.
+  - 아직 답이 없습니다. 키보드 사용은 지원한다고 알지만 화면 낭독기는 시험하지 못했습니다.
+- **A** That's a compliance risk.
+  - 그건 규정 준수 위험입니다.
+- **B** Understood. / If it fails the audit, we'd keep the old tool for public-facing staff and migrate the rest.
+  - 이해합니다. 감사에서 떨어지면 대민 직원은 기존 도구를 유지하고 나머지만 이전하겠습니다.
+- **A** And if only a few screens fail?
+  - 일부 화면만 떨어지면요?
+- **B** Then we'd fix those screens before rollout, not the whole system. / I'd rather ship late than ship inaccessible.
+  - 그럼 전체 시스템이 아니라 그 화면들을 출시 전에 고치겠습니다. 접근성 없는 채로 내보내느니 늦게 내보내겠습니다.
 
 ## 복습
 

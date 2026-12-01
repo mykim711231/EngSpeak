@@ -28,6 +28,21 @@ A는 분석가, B는 운영 관리자입니다. A가 한 리테일 고객의 반
 - **B** Good. / Bring the review to this group.
   - 좋습니다. 검토 결과를 이 그룹에 가져오세요.
 
+### 2. 온보딩 기간 단축 사례
+
+- **A** A SaaS firm cut onboarding from three weeks to nine days by pre-filling forms. / The drop was measured across all new accounts.
+  - 한 SaaS 기업이 양식을 미리 채우게 해서 온보딩을 3주에서 9일로 줄였습니다. 감소는 전체 신규 계정에서 측정됐습니다.
+- **B** So the effect was broad, not one segment?
+  - 그럼 효과가 한 부분이 아니라 넓게 나타난 건가요?
+- **A** Broad, but the design changed at the same time. / We can't fully separate the form from the redesign.
+  - 넓지만 디자인도 동시에 바뀌었습니다. 양식과 재디자인의 효과를 완전히 분리할 수는 없습니다.
+- **B** What's the cautious reading?
+  - 신중한 해석은 무엇인가요?
+- **A** Forms likely helped, redesign may have helped more. / I'd test forms alone in one region.
+  - 양식이 도움이 됐을 가능성이 크고 재디자인이 더 도왔을 수 있습니다. 한 지역에서 양식만 시험해 보겠습니다.
+- **B** Then propose the next step.
+  - 그럼 다음 단계를 제안하세요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 운영 관리자, B는 분석가입니다. 관리자가 "18퍼센트 감소
   - Mei가 테스트를 진행하고, 제가 결과 보고를 맡고, 8주 뒤 검토합니다. 효과가 유지되면 확대합니다.
 
 인과관계를 물으면 `We don't—not from this data`로 한계를 바로 인정합니다. `It's a measured result, not proof`로 증거와 해석을 나누고, `A store-level test`로 검증 방법을 구체화합니다. 마지막은 `Mei runs ... I own ... we review ...`로 담당자와 시점을 분명히 합니다.
+
+### 2. 표본 크기 문제 다루기
+
+- **A** Nine days sounds great, but how many accounts was that?
+  - 9일은 좋아 보이지만 계정이 몇 개였나요?
+- **B** Two hundred, over one quarter. / That's enough to show a trend, not to prove a cause.
+  - 한 분기에 걸쳐 200개입니다. 추세를 보이기에는 충분하지만 원인을 증명하기에는 부족합니다.
+- **A** So we shouldn't promise nine days to leadership.
+  - 그럼 경영진에게 9일을 약속하면 안 되겠네요.
+- **B** Right. / I'd say "up to a third faster" and label it a pilot result.
+  - 맞습니다. "최대 3분의 1 더 빠르다"고 말하고 시범 결과라고 표시하겠습니다.
+- **A** What would make it proof?
+  - 무엇이 그것을 증명으로 만들까요?
+- **B** A controlled test in two regions, with the old process kept in one. / I'd write the summary.
+  - 두 지역에서 통제 실험을 하고 한 곳은 기존 절차를 유지합니다. 요약은 제가 작성하겠습니다.
 
 ## 복습
 

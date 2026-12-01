@@ -28,6 +28,21 @@ A는 Hana, B는 Daniel입니다. 두 사람은 지역 배송 회사의 운영 �
 - **B** Absolutely. / I'll say, "We'd like to cover staffing toward the end—is that okay?" / That's her chance to set a limit.
   - 당연하지. "인력 문제는 마지막쯤 다루고 싶은데, 괜찮으세요?"라고 말할 거야. 그게 그녀가 선을 정할 수 있는 기회야.
 
+### 2. 병원 수간호사 인터뷰 순서
+
+- **A** We only have half an hour with the head nurse. / How should we order the questions?
+  - 수간호사님과 30분밖에 없어. 질문 순서를 어떻게 짜야 할까?
+- **B** Start with her daily routine, then the staffing shortage. / Don't open with the complaint.
+  - 일상 업무부터 시작하고, 그다음 인력 부족으로 가자. 불만부터 꺼내지 마.
+- **A** Could you tell me why the order matters that much?
+  - 왜 순서가 그렇게 중요한지 말해 줄래?
+- **B** Trust has to come before pressure. / Once she's described a normal day, the hard question sounds like context.
+  - 신뢰가 압박보다 먼저 와야 해. 평범한 하루를 설명한 뒤면 어려운 질문도 맥락처럼 들려.
+- **A** And when do we ask about the incident?
+  - 사건에 대해서는 언제 물어?
+- **B** At the end, and only after we ask if she's willing. / If she says no, we move on.
+  - 마지막에, 그것도 의향을 물은 뒤에만. 싫다고 하면 넘어가.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Hana, B는 Daniel입니다. 두 사람은 지역 배송 회사의 운영 �
   - 좋아요. 그럼 쉬운 부분부터 시작하죠.
 
 인터뷰 중에도 순서는 고정된 것이 아닙니다. 상대가 민감한 주제를 먼저 꺼내면 `I'd like to know that now`처럼 요구할 수 있고, 진행자는 `Does that order work for you?`로 다시 합의합니다. `pass`라는 한마디를 미리 정해 두면 거절이 실례가 아니라 규칙이 됩니다.
+
+### 2. 교장 선생님과 순서 다시 맞추기
+
+- **A** Before we begin, is there a topic you'd rather handle first?
+  - 시작하기 전에, 먼저 다뤘으면 하는 주제가 있으신가요?
+- **B** Yes—the budget cut. / I'd like to explain it before anything else.
+  - 네, 예산 삭감이요. 다른 무엇보다 먼저 설명하고 싶습니다.
+- **A** That works. / We can start there and come back to the classroom changes later.
+  - 좋습니다. 거기서 시작하고 교실 변화는 나중에 돌아오죠.
+- **B** Good. / But I won't discuss individual teachers by name.
+  - 좋아요. 다만 개별 교사 이름은 밝히지 않겠습니다.
+- **A** Understood. / If a question crosses that line, just say "pass."
+  - 알겠습니다. 질문이 그 선을 넘으면 "패스"라고만 하세요.
+- **B** Thank you. / Then let's start with the budget.
+  - 감사합니다. 그럼 예산부터 시작하죠.
 
 ## 복습
 

@@ -28,6 +28,21 @@ A는 Nora, B는 푸드뱅크 물류 관리자 Mr. Fitz입니다. Nora는 창고 
 - **B** About three weeks. / We paired new pickers with experienced ones, and by week four the route was paying off.
   - 3주 정도요. 새 피커를 경력자와 짝지어 일하게 했고, 4주 차에는 동선 효과가 나타났어요.
 
+### 2. 새 배송 일정의 핵심 짚기
+
+- **A** You said the new delivery schedule helped the stores. / Can you tell me what the biggest change was?
+  - 새 배송 일정이 매장에 도움이 됐다고 하셨는데, 가장 큰 변화가 무엇이었는지 말씀해 주시겠어요?
+- **B** Several things—routes, timing, the app, the drivers. / The app took the longest because...
+  - 여러 가지요. 경로, 시간, 앱, 기사님들이요. 앱이 가장 오래 걸렸는데...
+- **A** I want to be sure I have the main point. / Was the app the biggest issue, or the routes?
+  - 요점을 제대로 잡았는지 확인하겠습니다. 가장 큰 문제가 앱이었나요, 경로였나요?
+- **B** The routes. / The app was fine once drivers learned it.
+  - 경로요. 앱은 기사들이 익히고 나니 괜찮았어요.
+- **A** So the key point is that the new routes added time until drivers learned them. / Is that right?
+  - 그럼 요점은 기사들이 익힐 때까지 새 경로가 시간을 더 잡아먹었다는 거네요. 맞나요?
+- **B** Yes. / By week three they were faster than before.
+  - 맞아요. 3주 차에는 예전보다 빨라졌어요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Nora, B는 자원봉사 프로그램 책임자 Ms. Ellis입니다. "자원�
   - 정확해요. 바쁜 시간대 인력 배치도 쉬워졌고요.
 
 긴 답이 이어지면 `Sorry to jump in`으로 양해를 구하고, `Was it A or B?`로 선택지를 좁힙니다. 요약한 뒤에는 `Is that the key point?`와 `Did I get that right?`로 확인하고, 상대가 덧붙일 내용이 있으면 그대로 받아 줍니다.
+
+### 2. 도서관 프로그램 참석률 답변 정리하기
+
+- **A** You said attendance at the library program grew. / What made the biggest difference?
+  - 도서관 프로그램 참석률이 늘었다고 하셨는데, 가장 큰 차이가 무엇이었나요?
+- **B** A lot—times, reminders, room size, the sign-up. / The sign-up used to be paper, and...
+  - 여러 가지요. 시간, 알림, 공간 크기, 신청 방식이요. 신청이 예전엔 종이였는데...
+- **A** May I jump in? / Was the main change the sign-up or the times?
+  - 끼어들어도 될까요? 주요 변화가 신청 방식이었나요, 시간이었나요?
+- **B** The sign-up. / Online sign-up brought in the younger families.
+  - 신청 방식이요. 온라인 신청이 젊은 가정을 끌어들였어요.
+- **A** So the key point is that online sign-up was the real driver. / Is that fair?
+  - 그럼 요점은 온라인 신청이 실제 원동력이었다는 거네요. 그렇게 봐도 될까요?
+- **B** Yes. / The other changes helped, but that one did the most.
+  - 맞아요. 다른 변화도 도움이 됐지만, 그게 가장 컸어요.
 
 ## 복습
 

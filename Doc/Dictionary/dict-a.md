@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — A
 
-단어 수: 296
+단어 수: 298
 
 ### a | ə
 - 어원: 고대 영어 ān(하나)의 약화형에서 유래
@@ -112,6 +112,9 @@
 ### access level | ˈæk.sɛs ˌlɛv.əl
 - 어원: access(라틴어 accedere 접근)+level(라틴어 libella 수준)
 1. 자료를 어디까지 다룰 수 있는지 정한 권한 단계
+
+### accessibility | əkˌsɛs.əˈbɪl.ə.t̬i
+1. [명사] 접근성, 이용 편의성
 
 ### accessible | əkˈsɛs.ə.bəl
 - 어원: access(접근)+-ible(가능한)의 결합
@@ -1197,6 +1200,9 @@
 ### avoid | əˈvɔɪd
 - 어원: 고대 프랑스어 esvuidier('비우다')에서, a+void.
 1. 비용 등을 피하다
+
+### awareness | əˈwɛɹ.nəs
+1. [명사] 인식, 자각
 
 ### away | əˈweɪ
 - 어원: 고대 영어 onweg(a-+way 길)에서 유래

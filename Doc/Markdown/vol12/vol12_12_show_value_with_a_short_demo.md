@@ -28,6 +28,21 @@ A는 Priya(시연자), B는 Marcus(잠재 고객)입니다. Priya가 회계 팀�
 - **B** That's a compelling number. / I'd like to see the exception report.
   - 설득력 있는 숫자네요. 예외 보고서도 보고 싶습니다.
 
+### 2. 예약 노쇼 줄이는 시연
+
+- **A** No-shows cost clinics about one slot a day. / Let me show one action: I'll send this reminder by text, and the patient confirms with one tap.
+  - 노쇼는 병원에 하루 한 자리 정도 손실을 줍니다. 핵심 동작 하나만 보여 드리죠. 이 알림을 문자로 보내면 환자가 한 번 누르는 것으로 확정합니다.
+- **B** That's it—just a text?
+  - 그게 전부예요? 문자 하나로요?
+- **A** Yes. / In the pilot, confirmed appointments rose from seventy to eighty-six percent.
+  - 네. 시범 운영에서 확정 예약이 70퍼센트에서 86퍼센트로 올랐습니다.
+- **B** And what happens if they don't tap?
+  - 누르지 않으면 어떻게 되나요?
+- **A** The slot frees up automatically, and we offer it to the waitlist. / One action, two results.
+  - 그 자리는 자동으로 풀리고 대기 명단에 제안합니다. 동작 하나로 결과 두 개입니다.
+- **B** Can I see it with our own appointment list?
+  - 저희 실제 예약 목록으로도 볼 수 있나요?
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 잠재 고객 Dana, B는 Priya입니다. Dana가 "우리 형식도 처리�
   - 그랬습니다. 월 38시간 정도요. 여기서 멈추겠습니다. 설정 세부 사항은 부록에 있습니다.
 
 질문이 예상과 다르면 `I won't demo all three`처럼 범위를 먼저 정합니다. `Let me show the exception path`로 핵심 동작 하나를 고르고, `four invoices out of two hundred`처럼 비율로 가치를 보여 준 뒤, `I'll stop there`로 끝냅니다. 설정 이야기는 부록으로 넘겨 시연의 초점을 지킵니다.
+
+### 2. 문자를 못 쓰는 환자 처리하기
+
+- **A** Half of our patients are over seventy. / They won't confirm by text.
+  - 저희 환자 절반이 70세가 넘습니다. 문자로 확정하지 않을 거예요.
+- **B** Fair. / Then I'll show the fallback, not the main path.
+  - 타당합니다. 그럼 주 경로가 아니라 대체 경로를 보여 드리죠.
+- **A** Okay—what happens for them?
+  - 좋아요. 그분들은 어떻게 되나요?
+- **B** The system calls and confirms with a keypad press. / Same result, no smartphone needed.
+  - 시스템이 전화를 걸어 키패드 입력으로 확정합니다. 같은 결과이고 스마트폰이 필요 없습니다.
+- **A** Does that cost more per call?
+  - 통화당 비용이 더 드나요?
+- **B** About eight cents, and it still beats an empty slot. / I'll stop there; the setup is in the appendix.
+  - 약 8센트이고, 빈자리보다는 여전히 낫습니다. 여기서 멈추겠습니다. 설정은 부록에 있습니다.
 
 ## 복습
 

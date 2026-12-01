@@ -28,6 +28,21 @@ A는 Grace(면접관), B는 Marcus(지원자)입니다. Grace가 도전 경험�
 - **B** We kept the customer, hit the date, and closed the next quarter eleven percent above plan.
   - 고객을 유지하고 일정도 지켰으며, 다음 분기 목표를 11퍼센트 초과 달성했습니다.
 
+### 2. 고객 문의 폭증을 해결한 이야기
+
+- **A** Tell me about a problem you solved under pressure.
+  - 압박 속에서 해결한 문제 하나를 말씀해 주세요.
+- **B** Last winter our complaint volume doubled in a week. / I was the support lead, and we had only four agents.
+  - 지난겨울 한 주 만에 불만 접수량이 두 배가 됐습니다. 제가 지원 팀 리드였고, 상담원은 네 명뿐이었죠.
+- **A** So the task was to clear the backlog without new hires?
+  - 그럼 신규 채용 없이 밀린 문의를 처리하는 게 과업이었나요?
+- **B** Yes. / I grouped the complaints by cause and wrote one reply for each group.
+  - 네. 불만을 원인별로 묶고, 묶음마다 답변 하나를 작성했습니다.
+- **A** What was the result?
+  - 결과는 어땠나요?
+- **B** We cleared the backlog in five days, and the repeat rate fell by half. / The template is still in use.
+  - 5일 만에 밀린 문의를 처리했고, 재문의율이 절반으로 줄었습니다. 그 템플릿은 아직도 쓰고 있어요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Grace, B는 Marcus입니다. Grace가 "팀 성과 아니냐"고 되묻자, 
   - 3주 뒤 고객 항의 없이 출시됐습니다. 다음 출시에도 같은 분할 방식을 썼어요.
 
 면접관이 `That sounds like a team win`이라고 하면 `I made the scope call`처럼 자신의 결정을 구체적으로 밝힙니다. 반발을 숨기지 않고 `The contract made the choice for us`처럼 판단 근거를 설명하면, 갈등을 해결한 능력이 드러납니다. 마지막에는 `We used the same split on the next launch`로 결과가 재현됐음을 보여 줍니다.
+
+### 2. 팀 성과에서 개인 기여 밝히기
+
+- **A** That sounds like a team success. / What part was yours?
+  - 팀의 성공처럼 들리네요. 본인 몫은 무엇이었나요?
+- **B** I built the model the team used. / I cleaned the data and set the rules for the forecast.
+  - 팀이 쓴 모델을 제가 만들었습니다. 데이터를 정리하고 예측 규칙을 정했어요.
+- **A** Did anyone disagree with your approach?
+  - 접근 방식에 반대한 사람이 있었나요?
+- **B** One analyst wanted to keep the old method. / I ran both on last year's data and showed the gap.
+  - 한 분석가는 예전 방식을 유지하고 싶어 했어요. 작년 데이터로 둘 다 돌려 격차를 보여 줬습니다.
+- **A** And after that?
+  - 그 뒤에는요?
+- **B** We switched, and the forecast error dropped by a fifth. / The same method is now the team standard.
+  - 방식을 바꿨고, 예측 오류가 5분의 1로 줄었습니다. 이제 그 방식이 팀 표준입니다.
 
 ## 복습
 

@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — C
 
-단어 수: 435
+단어 수: 442
 
 ### C | si
 - 어원: 알파벳 세 번째 글자, 라틴어 C에서
@@ -276,6 +276,9 @@
 ### cause | kɔz
 - 어원: 라틴어 causa(원인)에서 유래
 1. 어떤 결과를 일으킨 원인
+
+### cautious | ˈkɔ.ʃəs
+1. [형용사] 신중한, 조심스러운
 
 ### cautiously | ˈkɔʃəsli
 - 어원: caution(라틴어 cautio 주의)+-ous+-ly 결합
@@ -773,6 +776,9 @@
 - 어원: 아랍어 qahwa에서 터키어 거쳐 유래
 1. 커피
 
+### coherence | koʊˈhɪɹ.əns
+1. [명사] 일관성, 정합성
+
 ### coin | kɔɪn
 1. [명사 (n.)] 동전
 
@@ -863,6 +869,9 @@
 ### comes with | kʌmz wɪð
 - 어원: come(오다)+with(함께)의 결합
 1. 다른 음식이 함께 나온다
+
+### comfort | ˈkʌm.fɚt
+1. [명사] 편안함, 안락
 
 ### comfortable | ˈkʌm.fɚ.t̬ə.bəl
 - 어원: comfort(라틴 confortare 강하게)+-able
@@ -958,6 +967,9 @@
 - 어원: 라틴 comparatio(comparare 같게 하다)+프랑스어
 1. 비교
 
+### compatible | kəmˈpæt̬.ə.bəl
+1. [형용사] 호환되는, 양립할 수 있는
+
 ### compelling | kəmˈpɛlɪŋ
 - 어원: 라틴어 compellere(몰아대다)에서
 1. 설득력 있는, 강력한
@@ -1003,9 +1015,15 @@
 1. 완료, 완수
 2. 이수
 
+### complex | kəmˈplɛks
+1. [형용사] 복잡한
+
 ### compliance | kəmˈplaɪ.əns
 - 어원: comply(라틴 complere 채우다)+-ance
 1. 규칙을 지키는 상태
+
+### complicate | ˈkɑm.plə.keɪt
+1. [동사] 복잡하게 만들다
 
 ### compliment | ˈkɑm.plə.mənt
 1. [명사] 칭찬
@@ -1526,6 +1544,9 @@
 
 ### crack | kɹæk
 1. [동사 (v.)] 갈라지다, 금이 가다
+
+### craft | kɹæft
+1. [명사] 솜씨, 전문 기술
 
 ### crash | kɹæʃ
 - 어원: 중세 영어 crasschen '부수다', 의성어 기원

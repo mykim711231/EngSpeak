@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — M
 
-단어 수: 226
+단어 수: 227
 
 ### m | ɛm
 - 어원: 알파벳 열셋째 글자, meter·minute 등 약자
@@ -774,6 +774,9 @@
 ### monthly review | ˈmʌnθ.li ɹɪˈvju
 - 어원: monthly(month+-ly)+review(프랑스어 revoir 다시 보다)
 1. 매달 진행 상황을 검토하는 자리
+
+### morale | məˈɹæl
+1. [명사] 사기, 의욕
 
 ### more | mɔɹ
 - 어원: 고대 영어 māra에서 유래, 게르만조어 *maizô와 관련

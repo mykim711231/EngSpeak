@@ -28,6 +28,21 @@ A는 Nadia, B는 시설 관리 회사의 운영 관리자 Mr. Reyes입니다. Na
 - **B** We stopped repeating the same repairs. / Last month we had zero repeat calls.
   - 같은 수리를 반복하지 않게 됐어요. 지난달에는 재방문 요청이 하나도 없었습니다.
 
+### 2. 콜센터 사기 향상 사례
+
+- **A** You said team morale improved last quarter. / Could you give me one example of that?
+  - 지난 분기에 팀 사기가 올랐다고 하셨는데, 그 사례를 하나 들어 주시겠어요?
+- **B** Sure. / We started a five-minute huddle every morning.
+  - 물론이죠. 매일 아침 5분짜리 회의를 시작했어요.
+- **A** When did that start, and who suggested it?
+  - 언제 시작됐고 누가 제안했나요?
+- **B** In April. / One of the newer agents asked for it.
+  - 4월이요. 비교적 최근에 들어온 상담원이 요청했어요.
+- **A** What difference did that make?
+  - 그것이 어떤 차이를 만들었나요?
+- **B** Sick calls dropped, and people started asking each other for help. / Last month we had our fewest absences in a year.
+  - 병가 전화가 줄고, 서로 도움을 청하기 시작했어요. 지난달에는 1년 중 결근이 가장 적었습니다.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Nadia, B는 신입 온보딩을 담당하는 이사 Ms. Park입니다. "온
   - 점검이 한 번이 아니라 두 번 있었고, IT에 가는 질문이 줄었어요. 관리자가 접근 권한 문제를 고치는 데 쓰는 시간이 줄었습니다.
 
 기억이 나지 않는다고 할 때는 `That's fine`으로 부담을 낮추고, 기록이나 동료처럼 확인 가능한 출처를 제안합니다. 이름을 밝히고 싶지 않다는 요청에는 `no names`로 바로 동의하고, 대신 `What did the notes show?`처럼 자료가 말해 주는 결과로 초점을 옮깁니다.
+
+### 2. 안전 교육 성과 구체화하기
+
+- **A** You said safety improved after the new training. / What would I have seen on the floor?
+  - 새 교육 이후 안전이 좋아졌다고 하셨는데, 현장에서 제가 무엇을 보게 됐을까요?
+- **B** Fewer near-misses, I think. / People report more now.
+  - 아차사고가 줄었죠. 요즘은 사람들이 더 많이 보고해요.
+- **A** Can you think of a recent example?
+  - 최근 사례가 하나 떠오르시나요?
+- **B** Last week someone tagged a loose cable before anyone tripped.
+  - 지난주에 누군가가 넘어지기 전에 느슨한 케이블을 표시했어요.
+- **A** That's helpful. / Would it be okay to look at the safety log for that week?
+  - 도움이 되네요. 그 주 안전 기록을 함께 봐도 될까요?
+- **B** Sure. / But leave out the employee's name.
+  - 그럼요. 다만 그 직원 이름은 빼 주세요.
 
 ## 복습
 

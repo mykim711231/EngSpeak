@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — Q
 
-단어 수: 24
+단어 수: 26
 
 ### Q | kju
 - 어원: 알파벳 글자, 라틴어 Q에서
@@ -17,6 +17,12 @@
 ### qualifies | ˈkwɑləfaɪz
 - 어원: 라틴어 qualis(어떤)+facere(만들다)
 1. 자격이 되다, 해당되다
+
+### qualify | ˈkwɑl.ə.faɪ
+1. [동사] 자격을 얻다, 해당되다
+
+### quality | ˈkwɑl.ə.t̬i
+1. [명사] 품질, 질
 
 ### quantity | ˈkwɑntəti
 - 어원: 라틴어 quantitas(양)에서, quantus(얼마나)

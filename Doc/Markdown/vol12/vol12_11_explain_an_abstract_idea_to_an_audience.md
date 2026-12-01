@@ -28,6 +28,21 @@ A는 Maya(전략 책임자)이고, B는 Daniel(제품 관리자)입니다. Maya�
 - **B** That's a bigger shift than I expected. / It changes how we prioritize the roadmap.
   - 예상보다 큰 변화네요. 로드맵 우선순위를 정하는 방식이 달라지겠어요.
 
+### 2. 심리적 안전감 설명하기
+
+- **A** Let's talk about psychological safety. / It doesn't mean being nice; it means people can speak up without fear.
+  - 심리적 안전감에 대해 이야기해 봅시다. 친절하게 대하는 것이 아니라, 사람들이 두려움 없이 의견을 말할 수 있다는 뜻입니다.
+- **B** So it's not about comfort—it's about honesty?
+  - 그럼 편안함이 아니라 솔직함에 관한 거군요?
+- **A** Right. / On a safe team, someone can say "I think we're wrong" and still be respected.
+  - 맞습니다. 안전한 팀에서는 누군가 "우리가 틀린 것 같아요"라고 말해도 여전히 존중받습니다.
+- **B** Can you give an example from a meeting?
+  - 회의에서 예를 하나 들어 주시겠어요?
+- **A** Sure. / Last week an intern questioned our launch date, and we changed it. / That's safety in action.
+  - 물론입니다. 지난주에 인턴이 우리 출시일을 문제 삼았고, 우리는 일정을 바꿨습니다. 그게 실제로 작동하는 안전감입니다.
+- **B** And what does that mean for how I run my team?
+  - 그럼 제가 팀을 운영하는 방식에는 어떤 의미인가요?
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 CFO, B는 Maya입니다. 발표 뒤 CFO가 "쇼핑몰이라면 누가 주�
   - 규모를 키우기 전에 규칙을 공개하겠습니다. 그래야 약속이 구체적으로 보입니다.
 
 청중이 비유의 약점을 찌르면 방어하지 말고 `In our case`로 실제 구조를 설명합니다. `If we favor our own products, partners will leave`처럼 가정과 결과를 붙이고, 마지막은 `I'd publish the rules before we scale`로 실행 가능한 약속을 제시합니다.
+
+### 2. 브랜드 자산을 수치로 답하기
+
+- **A** Let's try another abstract one—brand equity. / How do I put a number on that?
+  - 또 다른 추상적인 것도 해 봅시다. 브랜드 자산이요. 그걸 어떻게 숫자로 만들죠?
+- **B** Start with what it changes: pricing power and repeat purchase. / We track both quarterly.
+  - 무엇을 바꾸는지부터 봅니다. 가격 결정력과 재구매입니다. 둘 다 분기마다 추적합니다.
+- **A** And if a campaign lifts awareness but not sales?
+  - 캠페인이 인지도는 올리는데 매출은 안 올리면요?
+- **B** Then it hasn't built equity yet; it built attention. / We'd test a second message before scaling spend.
+  - 그럼 아직 자산을 쌓은 게 아니라 관심만 얻은 겁니다. 지출을 늘리기 전에 두 번째 메시지를 시험하겠습니다.
+- **A** What would make you kill the campaign?
+  - 언제 캠페인을 중단하시겠어요?
+- **B** If repeat purchase stays flat after two quarters. / I'd rather stop early than defend a slogan.
+  - 두 분기 뒤에도 재구매가 그대로면요. 구호를 변호하느니 일찍 멈추겠습니다.
 
 ## 복습
 

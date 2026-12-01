@@ -28,6 +28,21 @@ A는 Maya, B는 Mr. Okafor입니다. Maya는 동네 빵집의 오랜 직원인 O
 - **B** I moved the delicate bread to the lower shelf. / It sounds simple, but it saved the whole menu.
   - 섬세한 빵을 아래 선반으로 옮겼어요. 단순해 보이지만 메뉴 전체를 살렸죠.
 
+### 2. 창고 스캐너 도입 경험
+
+- **A** You've used the new scanner for a month now. / Can you tell me what a normal day with it is like?
+  - 새 스캐너를 이제 한 달 써 오셨는데, 그것과 함께하는 평범한 하루가 어떤지 말씀해 주시겠어요?
+- **B** Busy, but smoother. / The hard part was the first week.
+  - 바쁘지만 더 매끄러워요. 힘든 건 첫 주였죠.
+- **A** What happened in that first week?
+  - 그 첫 주에 무슨 일이 있었나요?
+- **B** It kept losing the signal near the metal shelves. / We didn't know why.
+  - 금속 선반 근처에서 신호를 자꾸 놓쳤어요. 이유를 몰랐죠.
+- **A** How did you figure out the cause?
+  - 원인을 어떻게 알아내셨어요?
+- **B** A coworker moved a router, and the drops stopped. / Now the whole team uses that spot.
+  - 동료가 라우터 하나를 옮겼더니 끊김이 멈췄어요. 이제 팀 전체가 그 자리를 씁니다.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Maya, B는 스타트업 고객 지원팀의 Dan입니다. Maya는 제품 �
   - 정오까지 확인해 주겠다고 했어요. 그러고는 우리끼리 급하게 알아봤죠.
 
 `It was busy`처럼 짧은 답이 나오면 `What did a typical morning look like?`로 구체적인 장면을 요청합니다. `A lot of calls`는 `When you say a lot of calls, what were people asking for?`처럼 상대의 표현을 그대로 받아 되물으면, 유도하지 않고도 디테일을 얻을 수 있습니다.
+
+### 2. 예약 시스템 변경 경험 듣기
+
+- **A** The clinic switched reservation systems last month. / Can you tell me how the change went from your side?
+  - 병원이 지난달 예약 시스템을 바꿨는데, 그쪽에서는 변화가 어떻게 진행됐는지 말씀해 주시겠어요?
+- **B** It was rough at first. / Now it's fine.
+  - 처음엔 힘들었어요. 지금은 괜찮고요.
+- **A** When you say rough, what did a normal morning look like?
+  - 힘들었다고 하셨는데, 평범한 아침은 어땠나요?
+- **B** Long lines, and people double-booking by mistake.
+  - 줄이 길었고, 사람들이 실수로 이중 예약을 했어요.
+- **A** How did you and the staff handle that?
+  - 선생님과 직원분들은 그걸 어떻게 처리하셨어요?
+- **B** We added a confirmation text and one person at the front desk. / No-shows dropped after that.
+  - 확인 문자를 넣고 접수 데스크에 한 명을 두었어요. 그 뒤로 노쇼가 줄었습니다.
 
 ## 복습
 

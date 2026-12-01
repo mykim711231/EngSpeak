@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — R
 
-단어 수: 315
+단어 수: 317
 
 ### rabies | ˈɹeɪ.biz
 - 어원: 라틴어 rabies(미침) ← rabere(미치다)
@@ -610,6 +610,9 @@
 - 어원: rent(프랑스어 rente 되돌려줌)+-er(사람) 결합
 1. 집을 빌려 사는 사람
 
+### reopen | ˌɹiˈoʊ.pən
+1. [동사] 다시 열다, 재개하다
+
 ### reorder | ɹiˈɔɹdɚ
 - 어원: re-(다시)+order(주문)
 1. 다시 주문하다
@@ -790,6 +793,9 @@
 ### residents | ˈɹɛzɪdənts
 - 어원: 라틴어 residere(머물다)에서
 1. 주민들
+
+### resist | ɹɪˈzɪst
+1. [동사] 저항하다, 반대하다
 
 ### resize | ˌɹiˈsaɪz
 - 출처: vol9-11

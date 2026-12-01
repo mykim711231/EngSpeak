@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — P
 
-단어 수: 351
+단어 수: 354
 
 ### p | pi
 - 어원: p.m.(post meridiem)의 머리글자 p; 라틴 post '후'
@@ -323,6 +323,9 @@
 ### peaches | ˈpitʃɪz
 - 어원: peach(라틴어 persica 페르시아 과일)+-es(복수)
 1. 복숭아들
+
+### peak | pik
+1. [명사] 최고조, 피크
 
 ### peanut | ˈpi.nʌt
 - 출처: vol2-06
@@ -1316,6 +1319,9 @@
 ### pry | pɹaɪ
 1. [동사 (v.)] 비집어 열다, 캐묻다
 
+### psychological | ˌsaɪ.kəˈlɑ.dʒɪ.kəl
+1. [형용사] 심리적인, 심리의
+
 ### public | ˈpʌblɪk
 - 어원: 라틴 publicus(poplicus, populus 사람들)→프랑스어
 1. 공공의, 공용의
@@ -1345,6 +1351,9 @@
 ### pull up | pʊl ʌp
 - 어원: pull(당기다)+up(위로) 차를 세우다
 1. 차가 장소에 다가와 멈추다
+
+### punish | ˈpʌn.ɪʃ
+1. [동사] 처벌하다, 불이익을 주다
 
 ### puppy | ˈpʌpi
 1. [명사 (n.)] 강아지

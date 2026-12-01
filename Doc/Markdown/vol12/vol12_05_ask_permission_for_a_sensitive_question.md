@@ -28,6 +28,21 @@ A는 Priya, B는 화학 공장의 전 야간 관리자 Mr. Hall입니다. Priya�
 - **B** I called the control room to report the alarm.
   - 제어실에 전화해서 경보가 울렸다고 알렸습니다.
 
+### 2. 간호사의 투약 오류 이야기
+
+- **A** I'd like to ask about the night of the medication error. / Is that okay to discuss?
+  - 투약 오류가 있던 밤에 대해 여쭤보고 싶습니다. 이야기해도 괜찮을까요?
+- **B** I can talk about the process. / I won't discuss the patient.
+  - 절차에 관해서는 말할 수 있어요. 환자에 대해서는 말하지 않겠습니다.
+- **A** Understood. / Nothing about the patient will be in my notes.
+  - 알겠습니다. 환자에 관한 내용은 제 기록에 남기지 않겠습니다.
+- **B** Then go ahead. / Ask what you need.
+  - 그럼 물어보세요. 필요한 걸 물으세요.
+- **A** Thank you. / Would you be comfortable walking me through what you did first?
+  - 감사합니다. 처음에 무엇을 하셨는지 차근차근 말씀해 주실 수 있으실까요?
+- **B** I checked the label twice, then called the doctor. / The error was caught before it reached the patient.
+  - 라벨을 두 번 확인하고 의사에게 전화했어요. 오류는 환자에게 가기 전에 발견됐습니다.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Priya, B는 Mr. Hall입니다. 사고 이후 팀의 상황을 묻자 Hall �
   - 배려해 주셔서 감사합니다. 정책 부분을 하죠.
 
 거절을 들으면 `Of course`와 `Thank you for telling me where the line is`로 먼저 받아들입니다. `It's not my story to tell`처럼 이유를 밝히면 `That makes sense`로 인정하고, `Would it help if ...?`로 다른 주제를 제안합니다. `Nothing has to be decided today`는 결정을 미룰 권리를 남겨 줍니다.
+
+### 2. 동료에 관한 질문에서 선 긋기
+
+- **A** I'd like to ask about the coworker who left. / Is that something you can discuss?
+  - 그만둔 동료에 대해 여쭤보고 싶습니다. 이야기하실 수 있는 부분인가요?
+- **B** I can describe the role, not the person. / His reasons aren't mine to share.
+  - 역할은 설명할 수 있지만 그 사람에 대해서는 아니에요. 그가 그만둔 이유는 제가 말할 게 아니에요.
+- **A** That's fair. / I won't ask you to guess his reasons.
+  - 타당합니다. 그분 이유를 짐작해 달라고 하지는 않겠습니다.
+- **B** Thank you. / I can tell you what the handover looked like.
+  - 감사합니다. 인수인계가 어땠는지는 말씀드릴 수 있어요.
+- **A** That would help. / Would you be comfortable describing the first week after he left?
+  - 도움이 되겠습니다. 그분이 떠난 뒤 첫 주를 설명해 주실 수 있으실까요?
+- **B** Yes. / Two of us split his tasks, and it took a month to settle.
+  - 네. 우리 둘이 그의 업무를 나눠 맡았고, 자리 잡는 데 한 달이 걸렸어요.
 
 ## 복습
 

@@ -28,6 +28,21 @@ A는 사회자, B는 패널 Dr. Chen입니다. 채용 자동화에 관한 세션
 - **B** Happy to follow up in writing. / Thank you for having us.
   - 서면으로 후속 답변을 드리겠습니다. 초대해 주셔서 감사합니다.
 
+### 2. 원격 근무 질문 진행하기
+
+- **A** Next question: "Will the company allow remote work after the pilot?"
+  - 다음 질문입니다. "시범 운영 후에도 회사가 원격 근무를 허용하나요?"
+- **B** Yes, for roles that don't need to be on site. / The pilot showed no drop in output.
+  - 네, 현장에 있을 필요가 없는 역할에 한해서요. 시범 운영에서 생산성 저하가 없었습니다.
+- **A** Let me restate— / remote is approved for eligible roles, not for everyone.
+  - 다시 말하겠습니다. 모두가 아니라 자격을 갖춘 역할에 원격이 승인된 겁니다.
+- **B** Correct. / Eligibility is based on the task, not the person's preference.
+  - 맞습니다. 자격은 사람의 선호가 아니라 업무로 정합니다.
+- **A** We have time for one more from the front. / "Who decides eligibility?"
+  - 앞쪽에서 한 질문 더 받을 시간이 있습니다. "자격은 누가 정하나요?"
+- **B** Each manager, with an HR review. / We'll publish the criteria this month.
+  - 각 관리자가 인사 검토와 함께 정합니다. 이번 달에 기준을 공개하겠습니다.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 사회자, B는 패널입니다. 적대적인 질문이 나오자 사회자
   - 10월 다음 감사에서요. 결과는 어느 쪽이든 공개하겠습니다.
 
 적대적인 질문은 `This next one is pointed`로 성격을 알리고, `Let me restate that for the room`으로 감정적 표현을 사실로 바꿉니다. `We're almost out of time`과 `One last question`으로 시간을 관리하고, `We'll publish the result either way`처럼 마무리 약속을 남깁니다.
+
+### 2. 긴 질문 정리하고 넘기기
+
+- **A** The question is long, so let me pull out the core. / You're asking whether the budget covers training, correct?
+  - 질문이 길어서 핵심을 뽑겠습니다. 예산에 교육비가 포함되는지 묻는 거죠?
+- **B** Yes—training, not new hardware.
+  - 네, 새 하드웨어가 아니라 교육입니다.
+- **A** We'll answer the training part now and take the rest offline. / Does that work?
+  - 교육 부분은 지금 답하고 나머지는 따로 받겠습니다. 괜찮으신가요?
+- **B** It does. / Training is funded for the first year; hardware is a separate request.
+  - 괜찮습니다. 교육은 첫해 예산이 있고, 하드웨어는 별도 요청입니다.
+- **A** Thank you. / We'll post the hardware answer with the slides.
+  - 감사합니다. 하드웨어 답변은 슬라이드와 함께 올리겠습니다.
+- **B** And I'm happy to take written follow-ups.
+  - 서면 후속 질문도 기꺼이 받겠습니다.
 
 ## 복습
 

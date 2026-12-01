@@ -28,6 +28,21 @@ A는 운영 책임자, B는 재무 분석가 Ms. Rivera입니다. 배송 차량 
 - **B** So it's approval for the lease, not a commitment to electric.
   - 그럼 전기차를 확정하는 게 아니라 리스 승인을 요청하는 거군요.
 
+### 2. 포장 공급업체 비교하기
+
+- **A** We have two packaging suppliers. / I'd recommend the local one at a higher unit price.
+  - 포장 공급업체가 두 곳 있습니다. 단가가 더 높은 현지 업체를 추천합니다.
+- **B** Why pay more per box?
+  - 상자당 더 내야 하는 이유가 뭔가요?
+- **A** The imported option adds four weeks of lead time. / If a design changes, we'd be stuck with six months of stock.
+  - 수입안은 리드 타임이 4주 더 듭니다. 디자인이 바뀌면 6개월치 재고를 떠안게 됩니다.
+- **B** What's the break-even if we order in bulk?
+  - 대량 주문하면 손익분기점은 어떻게 되나요?
+- **A** Imported is cheaper only above ten thousand boxes a quarter. / We use six thousand.
+  - 수입안은 분기 1만 상자 이상일 때만 더 쌉니다. 우리는 6천 상자를 씁니다.
+- **B** So local wins on flexibility, not price. / What do you need approved?
+  - 그럼 현지안이 가격이 아니라 유연성에서 이기네요. 무엇을 승인받으시겠어요?
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 CFO, B는 Rivera입니다. CFO가 유가와 재판매 가정을 흔들자, 
   - 2년 리스, 12개월 검토, 그리고 별도 예산의 충전 타당성 조사입니다.
 
 유가나 재판매 가정이 흔들리면 `Then the saving shrinks by ...`로 민감도를 숫자로 보여 줍니다. `but the charging cost still dominates`처럼 조건이 결론을 바꾸는지 확인하고, 마지막에는 `The two-year lease, with ...`로 결정 요청을 한 문장에 정리합니다.
+
+### 2. 공급업체 가격 인상 대비하기
+
+- **A** What if the local supplier raises prices ten percent?
+  - 현지 업체가 가격을 10퍼센트 올리면요?
+- **B** Then the gap narrows to about four thousand a year. / Flexibility still covers that in one avoided redesign.
+  - 그럼 차이가 연간 약 4천 달러로 줄어듭니다. 유연성이면 디자인 변경 한 번만 피해도 그 비용을 덮습니다.
+- **A** And if they raise it twenty?
+  - 20퍼센트 올리면요?
+- **B** At twenty, we'd split the volume and keep both suppliers. / That protects us if either one fails.
+  - 20퍼센트면 물량을 나눠 두 업체를 모두 유지하겠습니다. 둘 중 하나가 문제가 생겨도 보호됩니다.
+- **A** What are you asking for now?
+  - 지금 무엇을 요청하시나요?
+- **B** A two-year local contract with a price cap. / If they exceed the cap, we can reopen.
+  - 가격 상한이 있는 2년 현지 계약입니다. 상한을 넘으면 다시 협상할 수 있게요.
 
 ## 복습
 

@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — O
 
-단어 수: 187
+단어 수: 188
 
 ### o'clock | əˈklɑk
 - 어원: of the clock의 축약, '시계의'
@@ -656,6 +656,9 @@
 ### outside | ˌaʊtˈsaɪd
 - 어원: out(밖)+side(쪽), 고대 영어 ūtsīde
 1. 건물이나 문 바깥쪽에
+
+### outsource | ˈaʊt.sɔɹs
+1. [동사] 외부에 맡기다, 아웃소싱하다
 
 ### outweigh | ˌaʊtˈweɪ
 - 어원: out(넘어)+weigh(무게): ~보다 무겁다

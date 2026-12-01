@@ -28,6 +28,21 @@ A는 Priya(면접관), B는 Jonah(지원자)입니다. Priya가 강점과 개선
 - **B** I used to over-explain when I was nervous. / I've been practicing a conclusion-first format and asking for feedback—my last review said my updates were clearer.
   - 긴장하면 설명을 지나치게 늘어놓곤 했습니다. 결론부터 말하는 형식을 연습하고 피드백을 요청하고 있어요. 지난 평가에서 제 업데이트가 더 명확해졌다고 하더군요.
 
+### 2. 교육 담당자의 강점 설명하기
+
+- **A** What strength would you bring to this training role?
+  - 이 교육 역할에 어떤 강점을 가져오시겠어요?
+- **B** I'm good at making complicated topics easy to follow.
+  - 저는 복잡한 주제를 따라가기 쉽게 만드는 데 강합니다.
+- **A** Could you give me a concrete example?
+  - 구체적인 사례를 하나 들어 주시겠어요?
+- **B** Our safety training used to be ninety slides. / I cut it to twenty and added short practice tasks.
+  - 저희 안전 교육은 예전에 슬라이드가 90장이었어요. 20장으로 줄이고 짧은 실습 과제를 넣었습니다.
+- **A** What was the effect?
+  - 어떤 효과가 있었나요?
+- **B** Test scores went up, and people stopped asking the same questions. / Completion time also dropped.
+  - 시험 점수가 올랐고, 같은 질문을 반복하는 사람이 줄었습니다. 교육 완료 시간도 줄었어요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Priya, B는 Jonah입니다. Priya가 "이미 고친 약점 아니냐"고 �
   - 같은 고객이 회의에서 다음 단계를 승인했습니다. 전에는 없던 일이라, 변화는 작지만 측정 가능합니다.
 
 약점을 "이미 해결했다"고 포장하면 신뢰를 잃기 쉽습니다. `When did that show up recently?`에는 최근 사례를 들고, `That was the signal`로 자신이 알아차린 계기를 설명합니다. `small but measurable`처럼 발전의 크기를 정직하게 말하면, 개선이 진행 중이라는 점이 오히려 강점이 됩니다.
+
+### 2. 위임 습관이라는 약점 설명하기
+
+- **A** You said you used to take on too much yourself. / When did that show up recently?
+  - 혼자 너무 많이 떠맡곤 했다고 하셨는데, 최근에는 언제 나타났나요?
+- **B** On a launch last month. / I rewrote a teammate's section instead of giving feedback.
+  - 지난달 출시 때요. 동료 파트를 피드백 대신 제가 다시 썼습니다.
+- **A** What tipped you off?
+  - 무엇을 보고 알아차리셨나요?
+- **B** She stopped offering ideas for the rest of the week. / That was the sign.
+  - 그 주 남은 기간 동안 그 동료가 아이디어를 내지 않았어요. 그게 신호였죠.
+- **A** How did you handle it the next time?
+  - 다음에는 어떻게 처리하셨나요?
+- **B** I asked questions and let her revise it herself. / Her next draft was better than mine, so it's working.
+  - 질문을 던지고 그녀가 직접 고치게 했습니다. 다음 초안이 제 것보다 나았으니 효과가 있는 거죠.
 
 ## 복습
 

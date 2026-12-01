@@ -28,6 +28,21 @@ A는 Elena(면접관), B는 Sam(지원자)입니다. Elena가 지원 동기를 �
 - **B** A clear decision lane and early feedback. / That's it.
   - 명확한 의사결정 권한과 이른 피드백입니다. 그게 전부입니다.
 
+### 2. 촉박한 마감일에 결론부터 답하기
+
+- **A** How would you handle a deadline that's too tight?
+  - 너무 촉박한 마감일은 어떻게 처리하시겠어요?
+- **B** Short answer: I'd cut scope, not quality. / Two ways to do it.
+  - 짧게 말하면, 품질이 아니라 범위를 줄이겠습니다. 방법은 두 가지입니다.
+- **A** Go on.
+  - 계속 말씀하세요.
+- **B** First, I'd confirm what's truly required. / Second, I'd move anything optional to a later release.
+  - 먼저 정말 필요한 것이 무엇인지 확인합니다. 다음으로 선택 사항은 나중 릴리스로 옮깁니다.
+- **A** And if the client refuses to cut anything?
+  - 고객이 아무것도 줄이지 않겠다고 하면요?
+- **B** Then I'd show them the trade-off in writing. / They can choose more time or less scope—not both.
+  - 그럼 그 맞바꿈을 서면으로 보여 주겠습니다. 시간을 더 주거나 범위를 줄이거나, 둘 다는 안 된다고요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Elena, B는 Sam입니다. "왜 우리 회사에 와야 하느냐"는 질문
   - 하나만요. 계정 계획을 중앙에서 얼마나 정하나요? 그에 따라 1분기 접근법이 달라집니다.
 
 `Two reasons`라고 먼저 약속하면 답의 길이가 정해집니다. 추가 질문에는 `I led the joint forecast and cut stockouts by twelve percent`처럼 한 가지 근거만 덧붙이고, `That's the work I'd be doing here`로 결론에 다시 연결합니다. 마지막에는 답을 늘어놓지 않고 질문으로 바꿔 대화를 이어 갑니다.
+
+### 2. 5년 후 계획을 결론부터 답하기
+
+- **A** Where do you see yourself in five years?
+  - 5년 뒤 자신이 어떤 모습이길 바라시나요?
+- **B** Short answer: running a small team, still close to the work. / Two reasons.
+  - 짧게 말하면, 작은 팀을 이끌면서도 현장 가까이에 있고 싶습니다. 이유는 두 가지입니다.
+- **A** I'm listening.
+  - 듣고 있겠습니다.
+- **B** I like developing people, and I don't want to lose the craft. / A team lead role fits both.
+  - 사람을 키우는 걸 좋아하고, 실무 감각도 잃고 싶지 않습니다. 팀 리드 역할이 둘 다에 맞습니다.
+- **A** Some people would rather stay an expert. / Why the team path?
+  - 어떤 사람들은 전문가로 남고 싶어 하죠. 왜 팀 쪽인가요?
+- **B** Because my best results came from helping others get better. / That's the part I want more of.
+  - 제 최고 성과는 다른 사람이 나아지도록 도왔을 때 나왔기 때문입니다. 그 부분을 더 하고 싶습니다.
 
 ## 복습
 

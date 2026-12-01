@@ -28,6 +28,21 @@ A는 CFO Maya, B는 Sam(고객 환불 정책 책임자)입니다. Sam이 200달�
 - **B** No—leakage rises faster than savings. / I'd keep the threshold at two hundred and review in six months.
   - 아닙니다. 누수가 절감보다 빠르게 늘어납니다. 기준액을 200달러로 유지하고 6개월 뒤 검토하겠습니다.
 
+### 2. 고객 우려에 답하기
+
+- **A** Our support inbox shows customers waiting six days for refunds. / How does the automation answer that?
+  - 지원 메일함을 보면 고객이 환불을 6일씩 기다립니다. 자동화가 그 문제에 어떻게 답하나요?
+- **B** Six days is the manual queue, not the automated one. / Automated refunds clear in about an hour.
+  - 6일은 수동 대기열이고 자동화 대기열이 아닙니다. 자동 환불은 약 1시간 안에 처리됩니다.
+- **A** And customers who don't qualify for automation?
+  - 자동화 대상이 아닌 고객은요?
+- **B** They get a clear reason and an estimated date. / If the date slips, we message them before they ask.
+  - 명확한 사유와 예상 날짜를 받습니다. 날짜가 밀리면 고객이 묻기 전에 먼저 알립니다.
+- **A** So the concern is communication, not the policy itself.
+  - 그럼 우려는 정책 자체가 아니라 소통이군요.
+- **B** Exactly. / Same rule, but we tell people where they stand.
+  - 정확합니다. 같은 규칙이지만 사람들이 자기 상황을 알게 합니다.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -203,6 +218,21 @@ A는 법무 담당자, B는 Sam입니다. 법무가 채널별 답변이 달라�
   - 누수 곡선과 업무량 곡선을 함께 보여 줍니다. 200달러가 두 곡선이 교차하는 지점이고, 그게 일관된 답입니다.
 
 법무의 우려에는 `That's the consistency risk, and it's real`로 인정하고, `The app applies the published rule`로 같은 사실을 설명합니다. 운영 우려에는 `If overrides exceed five percent, we pause`라는 중단 조건을, 재무와 운영의 충돌에는 `Two hundred is where they cross`라는 공통 근거를 제시합니다.
+
+### 2. 운영 우려에 답하기
+
+- **A** Your automation may spike our workload at month end. / Can you guarantee it won't?
+  - 자동화 때문에 월말에 업무량이 급증할 수 있습니다. 안 그럴 거라고 보장할 수 있나요?
+- **B** I can't guarantee zero spikes, but I can cap them. / We'd throttle batch refunds during peak hours.
+  - 급증이 전혀 없다고 보장할 수는 없지만 상한은 둘 수 있습니다. 피크 시간에는 일괄 환불을 조절하겠습니다.
+- **A** And if a spike still hits?
+  - 그래도 급증이 오면요?
+- **B** Ops can pause the batch with one switch. / Every pause is logged and reviewed the next day.
+  - 운영팀이 스위치 하나로 일괄 처리를 멈출 수 있습니다. 모든 중단은 기록되고 다음 날 검토됩니다.
+- **A** Who decides when to resume?
+  - 언제 재개할지는 누가 정하나요?
+- **B** The ops lead on duty. / Same rule for everyone; I just make it visible.
+  - 당직 운영 리드가 정합니다. 모두에게 같은 규칙이고, 저는 그걸 보이게 할 뿐입니다.
 
 ## 복습
 

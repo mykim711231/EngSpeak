@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — D
 
-단어 수: 233
+단어 수: 235
 
 ### D | di
 - 어원: 알파벳 넷째 글자, 그리스어 delta에서
@@ -434,6 +434,9 @@
 
 ### detour | ˈdi.tʊɹ
 1. [명사 (n.)] 우회로
+
+### develop | dɪˈvɛl.əp
+1. [동사] 개발하다, 발전시키다; (사람을) 성장시키다
 
 ### developer | dɪˈvɛl.ə.pɚ
 - 어원: develop(프랑스어 desveloper 풀다)+-er(사람) 결합
@@ -940,6 +943,9 @@
 ### duties | ˈdutiz
 - 어원: 앵글로프랑스어 duete(라틴어 debere '빚지다').
 1. 업무, 임무
+
+### duty | ˈdu.t̬i
+1. [명사] 직무, 임무; 근무 (on duty = 근무 중)
 
 ### DVD | ˌdiviˈdi
 - 어원: Digital Versatile Disc의 약자

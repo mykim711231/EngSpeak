@@ -28,6 +28,21 @@ A는 발표자, B는 경영진입니다. 고객 온보딩 지연을 주제로 �
 - **B** That's a clear ask. / I'd want the fallback tested before we start.
   - 명확한 요청이네요. 시작 전에 대체 경로를 시험해 보길 원합니다.
 
+### 2. 지원 티켓 적체 발표
+
+- **A** Our support backlog doubled in six months. / I'll cover the cause, the options, and the ask.
+  - 지원 적체가 6개월 만에 두 배가 됐습니다. 원인, 대안, 요청 순서로 말씀드리겠습니다.
+- **B** What's the evidence for the cause?
+  - 원인에 대한 근거가 뭔가요?
+- **A** Ticket volume grew fifteen percent, but staffing stayed flat. / The gap is capacity, not demand alone.
+  - 티켓 양은 15퍼센트 늘었는데 인력은 그대로였습니다. 격차는 수요만이 아니라 처리 능력입니다.
+- **B** What do you recommend?
+  - 무엇을 권하시나요?
+- **A** Hire two agents now and automate password resets. / If backlog halves in eight weeks, we stop hiring.
+  - 상담원 두 명을 지금 채용하고 비밀번호 재설정을 자동화합니다. 8주 안에 적체가 절반이 되면 채용을 멈춥니다.
+- **B** And the risk?
+  - 위험은 무엇인가요?
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 경영진, B는 발표자입니다. "경쟁사 도구를 사면 되지 않�
   - 그러겠습니다. 대체 경로 시험도 같은 결과 보고에 포함하겠습니다.
 
 질문이 예상과 다르면 `Short answer`로 결론을 먼저 말하고, `buying is faster, but ...`로 절충을 밝힙니다. `If the build slips`에는 `delay the launch, not the decision`처럼 영향을 한정하고, `If our upload volume triples`처럼 조건이 바뀌면 권고가 달라진다는 점을 인정합니다. 마지막은 `I'd revisit at the six-week review`로 검토 시점을 남깁니다.
+
+### 2. 외주 전환 질문에 답하기
+
+- **A** Why not outsource support instead of hiring?
+  - 채용 대신 지원 업무를 외주로 돌리면 안 되나요?
+- **B** Short answer: outsourcing is cheaper, but it loses product context. / Complex tickets would bounce back to us.
+  - 짧게 답하면 외주가 더 싸지만 제품 맥락을 잃습니다. 복잡한 티켓은 결국 우리에게 돌아옵니다.
+- **A** What if we outsource only the simple ones?
+  - 단순한 것만 외주로 돌리면요?
+- **B** That's the better version. / Tier-one tickets go out; complex ones stay in-house.
+  - 그게 더 나은 방식입니다. 1차 티켓은 외부로, 복잡한 티켓은 사내에 남깁니다.
+- **A** What does that cost?
+  - 비용은 얼마인가요?
+- **B** About the same as two hires, with faster ramp. / If quality drops, we bring it back in-house.
+  - 채용 두 명과 비슷하고 적응은 더 빠릅니다. 품질이 떨어지면 다시 사내로 가져오겠습니다.
 
 ## 복습
 
