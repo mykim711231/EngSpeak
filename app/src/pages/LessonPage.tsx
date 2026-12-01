@@ -331,6 +331,7 @@ export default function LessonPage() {
           <section className="card">
             <h2 className="text-sm font-bold text-brand">학습 목표</h2>
             <p className="mt-1 text-sm text-slate-700">{lesson.goals['말하기 목표']}</p>
+            {lesson.goals['상황 검색어'] && <p className="mt-1 text-xs text-slate-500">상황 · {lesson.goals['상황 검색어']}</p>}
             <p className="mt-1 text-xs text-slate-500">{lesson.goals['핵심 문법']}</p>
           </section>
           <div key={tab} className="space-y-2">
@@ -374,6 +375,33 @@ export default function LessonPage() {
             </section>
           )}
         </div>
+      )}
+
+      {!isVocabulary && tab === 'basic' && lesson.studyPractice && (
+        <details className="card text-sm text-slate-700">
+          <summary className="cursor-pointer font-semibold text-brand">추가 연습 · 문장 구조와 발음</summary>
+          <div className="mt-2 space-y-1">
+            <p>모범 · {lesson.studyPractice.model}</p>
+            {lesson.studyPractice.answers.map((a, i) => <p key={i} className="text-slate-700">· {a}</p>)}
+            <p className="text-xs text-slate-500">발음 대상 · {lesson.studyPractice.pronunciationTargets.join(' · ')}</p>
+          </div>
+        </details>
+      )}
+      {!isVocabulary && tab === 'applied' && lesson.roleplays.length > 0 && (
+        <section className="space-y-2">
+          <h2 className="text-sm font-bold text-brand">미니 역할극</h2>
+          {lesson.roleplays.map((r, i) => (
+            <details key={i} className="card text-sm">
+              <summary className="cursor-pointer font-semibold text-brand">{r.title}</summary>
+              <div className="mt-2 space-y-1 text-slate-700">
+                <p><b>상대</b> · {r.partner}</p>
+                <p><b>힌트</b> · {r.hint}</p>
+                <p><b>예시 답변</b> · {r.example}</p>
+                <p className="text-xs text-slate-500"><b>확인</b> · {r.check}</p>
+              </div>
+            </details>
+          ))}
+        </section>
       )}
 
       {tab === 'vocab' && <div {...panelProps}>{renderVocabulary(lesson.vocab, 0, '주요 단어')}</div>}
