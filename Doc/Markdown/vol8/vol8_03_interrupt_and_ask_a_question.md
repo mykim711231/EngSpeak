@@ -28,6 +28,21 @@ A는 파일럿 결과를 발표하는 매니저 Daniel이고 B는 참석자 Jiso
 - **B** Thanks, that helps. / Go ahead.
   - 감사합니다. 이해됐어요. 계속 말씀하세요.
 
+### 2. 웨비나에서 채팅으로 질문하기
+
+- **A** We'll take questions at the end. / Please add yours to the chat.
+  - 질문은 마지막에 받겠습니다. 채팅에 남겨 주세요.
+- **B** Sorry to jump in, / but I have a quick one now.
+  - 끼어들어 죄송한데, 지금 짧게 하나만 여쭤봐도 될까요?
+- **A** Yes, please. / We have a minute.
+  - 네, 말씀하세요. 1분 정도 있습니다.
+- **B** Could you tell us if the recording will be shared?
+  - 녹화본이 공유될지 알려 주시겠어요?
+- **A** Yes. / We'll send the link tomorrow.
+  - 네. 내일 링크를 보내 드릴게요.
+- **B** Great. / Then I'll save my other question for the end.
+  - 좋습니다. 그럼 다른 질문은 마지막까지 아껴 둘게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 시스템 개선안을 발표하는 리드 Daniel이고 B는 책임자 Mina
   - 감사합니다. 계속 말씀하세요.
 
 발표 중 끼어들 때는 `Sorry to jump in`으로 시작하고, 질문이 끝나면 `Please continue`나 `Please go on`으로 발표자에게 발언권을 돌려줍니다.
+
+### 2. 신제품 발표 중 일정 확인하기
+
+- **A** The new dashboard will ship in the third quarter.
+  - 새 대시보드는 3분기에 출시됩니다.
+- **B** Sorry to interrupt— / does that include the mobile version?
+  - 끼어들어 죄송합니다. 모바일 버전도 포함되나요?
+- **A** That's right. / The mobile version comes later, in the fourth quarter.
+  - 맞습니다. 모바일 버전은 그다음인 4분기에 나옵니다.
+- **B** Thanks. / And will the old dashboard still work until then?
+  - 감사합니다. 그때까지 기존 대시보드는 계속 작동하나요?
+- **A** It will. / We won't turn it off before the new one is ready.
+  - 그럴 겁니다. 새것이 준비되기 전에는 끄지 않을 거예요.
+- **B** That's a relief. / Thanks for clarifying.
+  - 다행이네요. 명확히 설명해 주셔서 감사합니다.
 
 ## 복습
 

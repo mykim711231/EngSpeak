@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — W
 
-단어 수: 175
+단어 수: 177
 
 ### wage | weɪdʒ
 - 어원: 앵글로프랑스어 wage(고대 프랑스어 wagier '서약하다').
@@ -81,6 +81,10 @@
 - 어원: 고대 노르드어 vanta(부족하다)에서 유래
 - 출처: common-words
 1. 원하다, ~하고 싶다
+
+### warehouse | ˈwɛɹ.haʊs
+- 출처: vol8-20
+1. [명사] 창고, 데이터 웨어하우스
 
 ### warehousing | ˈwɛɹhaʊzɪŋ
 - 어원: warehouse(창고)+-ing; ware(물품)+house
@@ -180,6 +184,10 @@
 ### weak | wik
 - 어원: 고대 노르드어 veikr(약한)에서 유래
 1. 약한, 빈약한
+
+### weaken | ˈwi.kən
+- 출처: vol8-12
+1. [동사] 약화시키다, 약해지다
 
 ### weakens | ˈwikənz
 - 어원: weaken(약해지다, weak+-en)의 3인칭

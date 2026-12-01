@@ -28,6 +28,21 @@ A는 엔지니어 Ryan이고 B는 기획자 Jisoo입니다. Ryan이 두 시스�
 - **B** Great. / Then the fix is to connect the two systems.
   - 좋습니다. 그러면 해결책은 두 시스템을 연결하는 것이네요.
 
+### 2. 고객에게 장애 원인을 쉬운 말로 설명하기
+
+- **A** The login failures were caused by an expired security certificate.
+  - 로그인 실패는 보안 인증서가 만료돼서 생겼습니다.
+- **B** Let me put that in simple terms. / The site's ID card had run out, / so browsers blocked it?
+  - 쉽게 말해 볼게요. 사이트의 신분증이 만료돼서 브라우저가 막은 건가요?
+- **A** That's exactly right.
+  - 정확합니다.
+- **B** Good. / And is it fixed now?
+  - 좋습니다. 그런데 지금은 해결됐나요?
+- **A** Yes. / We renewed the certificate, / and logins are working again.
+  - 네. 인증서를 갱신했고, 로그인이 다시 됩니다.
+- **B** Great. / I'll explain it to the customer the same way.
+  - 좋습니다. 고객에게도 같은 방식으로 설명할게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 재무 리드 Daniel이고 B는 프로젝트 매니저 Jisoo입니다. Dani
   - 좋습니다. 그러면 새 비용은 확정하기 전에 승인을 받아야 하겠네요.
 
 상대의 말을 다시 할 때는 `So you're saying ...`으로 시작하고, 끝에 `Is that accurate?`나 `Am I getting that right?`를 붙이면 오해를 줄일 수 있습니다.
+
+### 2. 계약 조항을 쉬운 말로 확인하기
+
+- **A** The contract says the vendor isn't liable for delays caused by third parties.
+  - 계약서에는 제3자 때문에 생긴 지연에 공급업체가 책임지지 않는다고 되어 있습니다.
+- **B** Let me make sure I've got it. / If another company causes a delay, / the vendor isn't responsible?
+  - 제가 이해한 게 맞는지 확인할게요. 다른 회사가 지연을 일으키면 공급업체는 책임이 없다는 거죠?
+- **A** Correct.
+  - 맞습니다.
+- **B** And what counts as a third party?
+  - 그러면 제3자는 어디까지를 말하나요?
+- **A** Suppliers, shippers, / anyone outside the vendor's own team.
+  - 공급업체, 운송업체처럼 그 회사 팀 밖의 사람 모두입니다.
+- **B** Understood. / So we should list the shippers in the contract.
+  - 알겠습니다. 그러면 계약서에 운송업체를 명시해야겠네요.
 
 ## 복습
 

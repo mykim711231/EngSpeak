@@ -28,6 +28,21 @@ A는 프로젝트 리드 Maya이고 B는 팀원 Daniel입니다. 두 사람은 �
 - **B** Perfect. / I'll send the plan by Friday and flag any risk.
   - 좋습니다. 금요일까지 계획을 보내고, 위험 요소가 있으면 알릴게요.
 
+### 2. 채용 면접 일정 확정하기
+
+- **A** Let's confirm the interview plan before we wrap up.
+  - 마무리하기 전에 면접 계획을 확인하죠.
+- **B** Of course. / The interviews are set for Tuesday, right?
+  - 물론입니다. 면접은 화요일로 정해진 거죠?
+- **A** Yes. / Three candidates have been scheduled, / and the panel is confirmed.
+  - 네. 지원자 세 명의 일정이 잡혔고, 면접관도 확정됐습니다.
+- **B** Great. / Who's sending the calendar invites?
+  - 좋습니다. 일정 초대는 누가 보내나요?
+- **A** You are. / They need to go out by Friday.
+  - 다니엘 씨가 보내요. 금요일까지 나가야 합니다.
+- **B** Fine. / I'll also book the meeting rooms.
+  - 알겠습니다. 회의실도 예약할게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 HR 리드 Jisoo이고 B는 운영 책임자 Daniel입니다. 두 사람은 
   - 알겠습니다. 법무 팀에 후속 확인을 하고 진행 표를 업데이트할게요.
 
 회의 마무리에서는 결정을 다시 말한 뒤 담당자와 마감일을 붙여 확인합니다. `has been approved`처럼 결과가 확정된 상태와 `is being reviewed`처럼 아직 진행 중인 상태를 구분하면 남은 위험을 놓치지 않습니다.
+
+### 2. 분기 목표 회의에서 후속 조치 정리하기
+
+- **A** Before we close out, / let's lock in the quarterly goals.
+  - 마치기 전에 분기 목표를 확정하죠.
+- **B** Okay. / The revenue target was raised to two million, correct?
+  - 좋습니다. 매출 목표가 200만으로 올라간 거죠?
+- **A** Yes. / It's been approved by finance, / and we report on it monthly.
+  - 맞습니다. 재무팀의 승인을 받았고, 매달 보고합니다.
+- **B** Who's tracking the numbers?
+  - 수치는 누가 추적하나요?
+- **A** The analytics team. / They'll share a short report every Monday.
+  - 분석 팀이요. 매주 월요일 짧은 보고서를 공유할 겁니다.
+- **B** I see. / Are there any dependencies I should know about?
+  - 알겠습니다. 제가 알아야 할 의존 관계가 있나요?
 
 ## 복습
 

@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — O
 
-단어 수: 172
+단어 수: 178
 
 ### o'clock | əˈklɑk
 - 어원: of the clock의 축약, '시계의'
@@ -38,6 +38,10 @@
 ### October | ɑkˈtoʊbɚ
 - 어원: 라틴어 octo(여덟)에서, 로마력 8월
 1. 10월
+
+### odds | ɑdz
+- 출처: vol8-12
+1. [명사] 가능성, 확률
 
 ### of | əv
 - 어원: 고대 영어 of(…에서 떨어져)에서 유래, off와 같은 어원
@@ -86,6 +90,10 @@
 ### official | əˈfɪʃ.əl
 - 어원: 라틴어 officialis, officium(직무)에서
 1. 모두가 인정한 공식적인
+
+### offline | ˌɔfˈlaɪn
+- 출처: vol8-16
+1. [형용사] 오프라인의, 연결되지 않은
 
 ### offset | ˌɔfˈsɛt
 - 어원: off(떨어져)+set(놓다) 결합, 상쇄
@@ -617,6 +625,10 @@
 - 어원: out(고대 영어 ūt) + put(고대 영어 putian).
 1. 일정 기간에 만들어 낸 결과나 산출
 
+### outreach | ˈaʊt.ɹitʃ
+- 출처: vol8-14
+1. [명사] 적극적인 접촉, 홍보 활동
+
 ### outside | ˌaʊtˈsaɪd
 - 어원: out(밖)+side(쪽), 고대 영어 ūtsīde
 1. 건물이나 문 바깥쪽에
@@ -652,6 +664,10 @@
 - 어원: over(위로)+all(모두)의 결합
 1. 전체를 놓고 볼 때
 
+### overlap | ˌoʊ.vɚˈlæp
+- 출처: vol8-18
+1. [동사] 겹치다, 중복되다
+
 ### overnight | ˌoʊ.vɚˈnaɪt
 - 어원: over(고대 영어 ofer) + night(고대 영어 niht).
 1. 밤새도록
@@ -670,6 +686,10 @@
 1. 예외 처리, 재정의
 2. 덮어쓰기
 
+### overrun | ˈoʊ.vɚ.ɹʌn
+- 출처: vol8-17
+1. [명사] 초과, 초과 비용
+
 ### overseas | ˌoʊvɚˈsiz
 - 어원: over(너머)+seas(바다들): 해외
 1. 해외에, 해외의
@@ -685,6 +705,10 @@
 
 ### oversleep | ˌoʊ.vɚˈslip
 1. [동사] 늦잠을 자다
+
+### overspend | ˌoʊ.vɚˈspɛnd
+- 출처: vol8-17
+1. [동사] 과다 지출하다
 
 ### overtime | ˈoʊ.vɚ.taɪm
 - 어원: over(고대 영어 ofer) + time(고대 영어 tīma).

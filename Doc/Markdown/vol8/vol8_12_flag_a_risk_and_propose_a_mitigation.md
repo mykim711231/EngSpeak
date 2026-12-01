@@ -28,6 +28,21 @@ A는 보안 리드 Maya이고 B는 책임자 Daniel입니다. 두 사람은 공�
 - **B** Yes. / Let's do that, / and we'll review the timeline again on Friday.
   - 네. 그렇게 하죠. 금요일에 일정을 다시 검토합시다.
 
+### 2. 보안 리드와 책임자 / 상황: 싱글 사인온 인증서 갱신 위험과 대책
+
+- **A** There's a risk with the single sign-on certificate renewal. / I'd like to propose a fallback.
+  - 싱글 사인온 인증서 갱신에 위험이 있습니다. 대체 방안을 제안하고 싶습니다.
+- **B** How likely is a problem?
+  - 문제가 생길 가능성은 얼마나 되나요?
+- **A** Based on the vendor's queue, / there's a twenty-five percent chance the renewal slips past the deadline.
+  - 공급업체 대기열을 보면 갱신이 마감일을 넘길 확률이 25퍼센트입니다.
+- **B** What happens if it slips?
+  - 넘어가면 어떻게 되나요?
+- **A** Every employee would lose single sign-on for a day. / Given that, / I recommend registering a backup certificate authority now.
+  - 전 직원이 하루 동안 싱글 사인온을 못 쓰게 됩니다. 그걸 고려하면 지금 예비 인증 기관을 등록하는 걸 추천합니다.
+- **B** Approved. / Please set it up, / and we'll confirm the renewal date on Monday.
+  - 승인합니다. 준비해 주시고, 월요일에 갱신 날짜를 확인하죠.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 마케팅 리드 Jisoo이고 B는 재무 책임자 Daniel입니다. 가을 
   - 네. 그 조합을 시험하고 다음 달에 결과를 검토하죠.
 
 위험을 말할 때는 `there's a ... percent chance`로 가능성을, `we'd have to ...`로 영향을, `Given ..., I recommend ...`로 대책을 연결하면 결정권자가 판단하기 쉽습니다.
+
+### 2. 마케팅 리드와 재무 책임자 / 상황: 매체 재고 부족 위험과 채널 분산 대책
+
+- **A** I need to flag a media risk for the fall campaign.
+  - 가을 캠페인에 매체 위험이 있어 알려 드립니다.
+- **B** What are the odds?
+  - 가능성은 어느 정도인가요?
+- **A** Based on the booking trend, / there's a thirty percent chance our main channel sells out.
+  - 예약 추세를 보면 주요 채널이 매진될 확률이 30퍼센트입니다.
+- **B** What would that cost us?
+  - 그러면 우리에게 어떤 손실이 있나요?
+- **A** We'd lose about twenty percent of our reach, / which would weaken the launch week. / Given the timing, / I recommend reserving space in a second channel now.
+  - 도달 범위가 약 20퍼센트 줄어들고, 출시 주간의 효과가 약해집니다. 시점을 고려하면 지금 두 번째 채널에 지면을 예약하는 걸 추천합니다.
+- **B** Okay. / Let's reserve it, / and we'll compare performance after the first month.
+  - 좋습니다. 예약하죠. 첫 달이 지나면 성과를 비교해 봅시다.
 
 ## 복습
 

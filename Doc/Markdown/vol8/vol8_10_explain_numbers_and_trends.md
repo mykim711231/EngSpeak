@@ -28,6 +28,21 @@ A는 데이터 분석가 Jisoo이고 B는 매니저 Daniel입니다. Jisoo가 �
 - **B** That sounds reasonable. / Let's run the test next month.
   - 타당하게 들리네요. 다음 달에 시험해 봅시다.
 
+### 2. 앱 다운로드 수치 설명하기
+
+- **A** Let me show you the download numbers for the app.
+  - 앱 다운로드 수치를 보여 드릴게요.
+- **B** Thanks. / How did they change?
+  - 고맙습니다. 어떻게 변했나요?
+- **A** Downloads rose sharply in June, / then leveled off in July.
+  - 다운로드는 6월에 급격히 늘었다가 7월에 평평해졌습니다.
+- **B** What drove the change?
+  - 무엇이 변화를 이끌었나요?
+- **A** The June campaign likely drove the jump, / but we can't prove it yet.
+  - 6월 캠페인이 급증을 이끌었을 가능성이 크지만, 아직 증명할 수는 없습니다.
+- **B** Then let's wait two months / before we change the forecast.
+  - 그러면 두 달을 기다린 뒤 예측을 바꿉시다.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 고객지원 분석가 Jisoo이고 B는 운영 매니저 Daniel입니다. �
   - 동의합니다. 2주 뒤에 다음 업데이트를 보내 주세요.
 
 숫자를 말할 때는 `rose`, `dropped`, `stayed flat`으로 변화를 먼저 말하고, `may`, `suggests`, `can't say for sure`로 해석의 확신도를 조절하면 과장하지 않는 보고가 됩니다.
+
+### 2. 구독 취소율 추세 설명하기
+
+- **A** The cancellation rate went up last quarter.
+  - 지난 분기에 구독 취소율이 올랐습니다.
+- **B** How much?
+  - 얼마나요?
+- **A** From two percent to three and a half. / It's been rising for three months.
+  - 2퍼센트에서 3.5퍼센트로요. 석 달째 오르고 있습니다.
+- **B** What's driving it?
+  - 무엇이 원인인가요?
+- **A** It may be the recent price change, / but we've also changed the app. / We can't tell the two apart from this data.
+  - 최근 가격 변경 때문일 수 있지만, 앱도 바꿨습니다. 이 데이터만으로는 둘을 구분할 수 없어요.
+- **B** Then let's ask the people who left. / That might tell us the main reason.
+  - 그러면 떠난 고객들에게 물어봅시다. 주된 이유를 알 수 있을 거예요.
 
 ## 복습
 

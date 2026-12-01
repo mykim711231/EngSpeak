@@ -28,6 +28,21 @@ A는 회의 진행자 Maya이고 B는 참석자 Jisoo입니다. Maya가 아직 �
 - **B** One thing—could we get the test data earlier? / That would help a lot.
   - 하나만요. 테스트 데이터를 더 일찍 받을 수 있을까요? 그러면 큰 도움이 될 거예요.
 
+### 2. 새 팀원에게 먼저 의견 묻기
+
+- **A** Let's go around the table. / Sam, you're new here—what do you think?
+  - 둘러가며 의견을 들어 봅시다. 샘, 여기 온 지 얼마 안 됐는데 어떻게 생각하나요?
+- **B** Thanks. / I might be missing some context.
+  - 감사합니다. 제가 맥락을 좀 놓치고 있을 수 있어요.
+- **A** That's fine. / Could you tell us how this looks from your side?
+  - 괜찮습니다. 그쪽에서는 어떻게 보이는지 알려 주시겠어요?
+- **B** From what I've seen, / the plan is clear, / but the roles aren't.
+  - 제가 본 바로는 계획은 명확한데, 역할이 불분명해요.
+- **A** That's useful. / Could you say more about the roles?
+  - 유용한 의견입니다. 역할에 대해 더 말씀해 주시겠어요?
+- **B** Right. / I'm not sure who approves the final design.
+  - 맞아요. 최종 디자인을 누가 승인하는지 모르겠어요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 회의 진행자 Maya이고 B는 참석자 Jisoo입니다. Maya가 아직 �
   - 조정된 수치를 본 뒤에 결정해야 한다는 것뿐이에요. 물어봐 주셔서 감사합니다.
 
 조용한 참석자에게는 `We haven't heard from you`보다 `I'd like to hear from you`처럼 초대하는 표현이 부담을 덜 줍니다.
+
+### 2. 결정 전에 반대 의견 확인하기
+
+- **A** Before we decide, / I want to check for any disagreement.
+  - 결정하기 전에 반대 의견이 있는지 확인하고 싶습니다.
+- **B** I have a small one. / I'm not sure the deadline is realistic.
+  - 작은 의견이 하나 있어요. 마감일이 현실적인지 잘 모르겠습니다.
+- **A** Thanks for saying that. / Could you tell us what would make it realistic?
+  - 말씀해 주셔서 감사합니다. 어떻게 하면 현실적이 될지 알려 주시겠어요?
+- **B** One more week, / or one fewer feature.
+  - 일주일이 더 있거나, 기능을 하나 줄이면 됩니다.
+- **A** Okay. / Does anyone else share that concern?
+  - 알겠습니다. 다른 분도 같은 걱정을 하시나요?
+- **B** I think so. / Two people mentioned it to me earlier.
+  - 그런 것 같아요. 아까 두 분이 저에게 말씀하셨어요.
 
 ## 복습
 

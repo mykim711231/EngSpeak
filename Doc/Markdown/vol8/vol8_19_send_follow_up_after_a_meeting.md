@@ -28,6 +28,21 @@ A는 프로젝트 리드 Maya이고 B는 동료 Daniel입니다. Maya가 회의 
 - **B** That looks right. / Add a line asking people to reply with corrections by tomorrow. / Then send it by noon.
   - 맞게 정리됐네요. 내일까지 정정 사항을 회신해 달라는 문구를 추가하세요. 그다음 정오까지 보내세요.
 
+### 2. 프로젝트 리드와 동료 / 상황: 공급업체 선정 회의 후속 메일 확인
+
+- **A** I've written the follow-up from the vendor selection meeting. / Could you review it?
+  - 공급업체 선정 회의 후속 메일을 작성했습니다. 검토해 주시겠어요?
+- **B** Sure. / What did we decide?
+  - 물론입니다. 무엇을 결정했나요?
+- **A** We've selected the new vendor, / and the contract terms were approved.
+  - 새 업체를 선정했고 계약 조건이 승인됐습니다.
+- **B** Who's handling the next steps?
+  - 다음 단계는 누가 처리하나요?
+- **A** Jisoo is drafting the contract, / and you're checking the references. / Both are due Thursday, / and the open question is whether legal must sign the final contract. / Our next meeting is Monday at ten.
+  - 지수 씨가 계약서를 작성하고, 다니엘 씨가 참고 자료를 확인합니다. 둘 다 목요일 마감이고, 법무가 최종 계약서에 서명해야 하는지가 열린 질문입니다. 다음 회의는 월요일 10시입니다.
+- **B** Looks good. / Ask everyone to send corrections by Wednesday, / then send it.
+  - 좋아 보입니다. 수요일까지 정정 사항을 보내 달라고 하고, 그다음 발송하세요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 고객 담당 Jisoo이고 B는 영업 리드 Daniel입니다. 고객 발표
   - 좋습니다. 보내기 전에 회의 링크를 추가하세요.
 
 후속 메일은 `decisions → owners → deadlines → open questions → next meeting` 순서로 쓰고, 마지막에 `reply with corrections by ...`를 넣으면 받는 사람이 바로 확인하고 고칠 수 있습니다.
+
+### 2. 고객 담당과 영업 리드 / 상황: 예산 회의 후속 메일 확인
+
+- **A** I've put together the follow-up from the budget meeting.
+  - 예산 회의 후속 메일을 정리했습니다.
+- **B** Good. / What did we agree on?
+  - 좋습니다. 무엇에 합의했나요?
+- **A** We've agreed to cut travel spend by fifteen percent, / and the vendor review has been moved to next month.
+  - 출장비를 15퍼센트 줄이기로 했고, 업체 검토는 다음 달로 옮겼습니다.
+- **B** Who's taking the vendor review?
+  - 업체 검토는 누가 맡나요?
+- **A** Maya is renegotiating the contract, / and finance will confirm the savings by Friday. / The open question is whether we freeze hiring this quarter. / We'll settle it at Monday's meeting.
+  - 마야 씨가 계약을 재협상하고, 재무팀이 금요일까지 절감액을 확인합니다. 이번 분기 채용을 동결할지가 열린 질문입니다. 월요일 회의에서 정할 겁니다.
+- **B** Fine. / Add a note asking for corrections by Thursday.
+  - 좋습니다. 목요일까지 정정 사항을 달라는 문구를 넣으세요.
 
 ## 복습
 

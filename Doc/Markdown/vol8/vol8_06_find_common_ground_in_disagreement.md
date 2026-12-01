@@ -28,6 +28,21 @@ A는 제품 매니저 Maya이고 B는 엔지니어링 리드 Daniel입니다. �
 - **B** That could work. / We share the same goal—a stable launch. / Let's test with ten percent of users. / We'll review the crash rate Friday.
   - 그건 괜찮을 것 같아요. 우리는 안정적인 출시라는 같은 목표를 가지고 있어요. 10퍼센트 사용자로 시험하고, 금요일에 충돌률을 검토하죠.
 
+### 2. 두 팀이 다른 도구를 원할 때
+
+- **A** Design wants the new tool, / but support prefers the old one.
+  - 디자인 팀은 새 도구를 원하지만, 지원 팀은 기존 도구를 더 좋아합니다.
+- **B** I see both sides. / What matters most to each team?
+  - 양쪽 다 이해가 됩니다. 각 팀에 가장 중요한 게 무엇인가요?
+- **A** Design wants faster mockups. / Support wants stable files.
+  - 디자인은 더 빠른 시안을, 지원은 안정적인 파일을 원합니다.
+- **B** Then maybe we can test the new tool with one project.
+  - 그러면 한 프로젝트에서만 새 도구를 시험해 보면 어떨까요?
+- **A** That's a fair compromise. / It gives design speed without risking every file.
+  - 공정한 절충안이네요. 모든 파일을 위험에 빠뜨리지 않고 디자인 속도를 높일 수 있습니다.
+- **B** Exactly. / We share the goal of delivering good work on time.
+  - 맞습니다. 우리는 좋은 결과물을 제때 내보내는 같은 목표를 가지고 있어요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 운영 리드 Jisoo이고 B는 재무 담당 Daniel입니다. 외부 계약
   - 동의합니다. 우리는 제때 납품한다는 같은 목표를 가지고 있어요. 4주 뒤에 시험 결과를 검토하죠.
 
 의견이 다를 때는 상대의 결론을 바로 반박하기보다 `Given ...`이나 `Based on ...`으로 근거를 먼저 꺼내면 대화가 방어적으로 흐르지 않습니다.
+
+### 2. 재택근무 일수를 두고 의견 맞추기
+
+- **A** I'd like everyone back in the office three days a week.
+  - 모두 주 3일은 사무실로 돌아왔으면 합니다.
+- **B** I understand the reason, / but some of the team moved far away.
+  - 이유는 이해하지만, 팀원 중 몇 명은 멀리 이사했어요.
+- **A** That's a fair point. / Based on last month's survey, / how many want to stay remote?
+  - 타당한 지적입니다. 지난달 설문을 보면, 몇 명이 계속 재택을 원하나요?
+- **B** About half. / The other half miss the office.
+  - 절반 정도요. 나머지 절반은 사무실을 그리워합니다.
+- **A** Then let's start with two days / and review it in a month.
+  - 그러면 주 2일로 시작하고 한 달 뒤에 검토하죠.
+- **B** That's a plan I can support.
+  - 그 정도면 지지할 수 있습니다.
 
 ## 복습
 

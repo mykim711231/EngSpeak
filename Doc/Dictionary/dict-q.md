@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — Q
 
-단어 수: 23
+단어 수: 24
 
 ### Q | kju
 - 어원: 알파벳 글자, 라틴어 Q에서
@@ -40,6 +40,10 @@
 
 ### queen | kwin
 1. [명사] 여왕
+
+### query | ˈkwɪɹ.i
+- 출처: vol8-20
+1. [명사] 질의, 쿼리
 
 ### question | ˈkwɛstʃən
 - 어원: 라틴어 quaestio(질문)에서 온 고대 프랑스어 question에서 유래

@@ -28,6 +28,21 @@ A는 고객 유지 발표를 맡은 Maya이고 B는 경영진 Daniel입니다. M
 - **B** Good. / That's a strong hook. / Let's hear the data.
   - 좋습니다. 시선을 끄는 도입이네요. 데이터를 들어 봅시다.
 
+### 2. 발표자와 경영진 / 상황: 영업 승률 하락으로 발표 열기
+
+- **A** Our win rate fell from thirty-two to twenty-four percent this year. / That's the figure I'll open with.
+  - 올해 영업 승률이 32퍼센트에서 24퍼센트로 떨어졌습니다. 그 수치로 시작하겠습니다.
+- **B** Why is that urgent now?
+  - 왜 지금 급한가요?
+- **A** Given that our deal size has grown, / each loss now costs far more than it did last year.
+  - 거래 규모가 커졌기 때문에, 이제 실패 하나하나가 작년보다 훨씬 큰 손실입니다.
+- **B** So what's your main message?
+  - 그래서 핵심 메시지는 무엇인가요?
+- **A** Based on the deal reviews, / my takeaway is that a shorter demo handoff can lift the win rate. / I'll walk through the data and the two changes we tested.
+  - 거래 검토를 보면 데모 인계를 줄이면 승률을 높일 수 있다는 게 핵심입니다. 데이터와 시험한 두 가지 변경을 차례로 말씀드리겠습니다.
+- **B** Good. / That's a fresh angle. / Let's see the data.
+  - 좋습니다. 신선한 접근이네요. 데이터를 봅시다.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 고객지원 개선 발표를 맡은 Jisoo이고 B는 운영 책임자 Dani
   - 좋습니다. 명확한 시작이네요. 반품 규정으로 넘어가죠.
 
 발표 도입에서는 `숫자 → 왜 중요한가 → 핵심 메시지 → 순서` 순으로 말하면 청중이 발표 내내 무엇을 들어야 할지 알 수 있습니다.
+
+### 2. 발표자와 운영 책임자 / 상황: 4분기 갱신 위험으로 발표 열기
+
+- **A** Eighteen percent of our accounts come up for renewal in the fourth quarter. / That number frames my talk.
+  - 4분기에 전체 계정의 18퍼센트가 갱신 대상입니다. 그 숫자로 발표를 시작하겠습니다.
+- **B** Why should we act now?
+  - 왜 지금 움직여야 하나요?
+- **A** Given that a competitor just cut prices, / waiting until renewal month will cost us leverage.
+  - 경쟁사가 방금 가격을 내렸기 때문에, 갱신 달까지 기다리면 협상력이 떨어집니다.
+- **B** What's the main idea?
+  - 핵심 아이디어는 무엇인가요?
+- **A** Based on last year's saves, / my takeaway is that proactive outreach can protect most of those accounts. / I'll show the risk list first, then the outreach plan.
+  - 작년 유지 실적을 보면 선제 접촉으로 그 계정 대부분을 지킬 수 있다는 게 핵심입니다. 위험 목록부터 보여 드리고 접촉 계획을 말씀드리겠습니다.
+- **B** Nice setup. / Let's go to the risk list.
+  - 좋은 구성이네요. 위험 목록으로 넘어가죠.
 
 ## 복습
 

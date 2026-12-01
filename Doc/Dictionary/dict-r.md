@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — R
 
-단어 수: 302
+단어 수: 308
 
 ### rabies | ˈɹeɪ.biz
 - 어원: 라틴어 rabies(미침) ← rabere(미치다)
@@ -155,6 +155,10 @@
 - 어원: real(라틴 realis)+time(고대영어 tīma) 결합
 1. 실시간의
 
+### realistic | ˌɹi.əˈlɪs.tɪk
+- 출처: vol8-02
+1. [형용사] 현실적인, 실현 가능한
+
 ### realize | ˈɹi.ə.laɪz
 - 어원: 프랑스어 réaliser(실현하다)에서 유래
 1. 깨닫다, 알아차리다
@@ -291,6 +295,10 @@
 - 어원: 라틴어 recuperare('되찾다').
 1. 장애에서 정상 상태로 돌아오는 과정
 
+### recur | ɹɪˈkɝ
+- 출처: vol8-15
+1. [동사] 다시 일어나다, 반복되다
+
 ### recycle | ˌɹiˈsaɪkəl
 - 어원: re-(다시)+cycle(그리스어 kyklos 순환)
 1. 재활용하다
@@ -355,6 +363,10 @@
 ### reflect | ɹɪˈflɛkt
 - 어원: 라틴어 reflectere(뒤로 굽히다)에서
 1. 반영하다, 나타내다
+
+### refresh | ɹɪˈfɹɛʃ
+- 출처: vol8-16
+1. [동사] 새로 고치다, 갱신하다
 
 ### refrigerator | ɹɪˈfɹɪdʒ.ə.ɹeɪ.tɚ
 - 출처: vol5-04
@@ -485,6 +497,10 @@
 - 어원: 라틴 relevare, re+levare(들다)
 1. 지금 이야기와 직접 관련 있는
 
+### reliability | ɹɪˌlaɪ.əˈbɪl.ə.ti
+- 출처: vol8-16
+1. [명사] 신뢰성, 믿을 수 있음
+
 ### reliable | ɹɪˈlaɪ.ə.bəl
 - 어원: rely(의지하다)+-able; 라틴어 religare
 1. 믿을 만한
@@ -552,6 +568,10 @@
 ### removes | ɹɪˈmuvz
 - 어원: 라틴어 removēre(re+movere '움직이다').
 1. 제거하다, 없애다
+
+### renegotiate | ˌɹi.nɪˈɡoʊ.ʃi.eɪt
+- 출처: vol8-19
+1. [동사] 재협상하다
 
 ### renew | ɹɪˈnu
 - 어원: 라틴어 renovare(새롭게 하다)에서
@@ -710,6 +730,10 @@
 ### requires | ɹɪˈkwaɪɚz
 - 어원: require(라틴 requirere)+-s 3인칭 단수
 1. 필요로 하다, 요구하다
+
+### reroute | ˌɹiˈɹaʊt
+- 출처: vol8-13
+1. [동사] 경로를 바꾸다
 
 ### resale | ˈɹiˌseɪl
 - 어원: re-(다시)+sale(고대 영어 sala)

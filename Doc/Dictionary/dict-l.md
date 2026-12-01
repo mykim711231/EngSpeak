@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — L
 
-단어 수: 185
+단어 수: 188
 
 ### lab | læb
 - 어원: laboratory(라틴어 laborare 일하다)의 줄임
@@ -413,6 +413,14 @@
 1. 지렛대
 2. 수단, 지렛대
 
+### leverage | ˈlɛv.ɚ.ɪdʒ
+- 출처: vol8-14
+1. [명사] 협상력, 영향력
+
+### liable | ˈlaɪ.ə.bəl
+- 출처: vol8-04
+1. [형용사] 법적 책임이 있는
+
 ### library | ˈlaɪ.bɹɛɹ.i
 - 어원: 라틴어 librarium ← liber(책)
 1. 도서관
@@ -441,6 +449,10 @@
 ### lifesaver | ˈlaɪfˌseɪ.vɚ
 - 어원: life(고대 영어 līf) + saver(라틴어 salvare '구하다').
 1. 큰 도움을 준 사람을 고맙게 부르는 말
+
+### lift | lɪft
+- 출처: vol8-14
+1. [동사] 올리다, 높이다
 
 ### light | laɪt
 - 어원: 고대 영어 lēoht(빛)와 lēoht(가벼운)에서 유래, 어원이 다른 두 단어

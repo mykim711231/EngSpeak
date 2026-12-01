@@ -28,6 +28,21 @@ A는 데이터 분석가 Maya이고 B는 매니저 Daniel입니다. Maya가 주�
 - **B** Got it. / That's the number I'll take to the leadership meeting.
   - 알겠습니다. 그 숫자를 경영진 회의에 가져가겠습니다.
 
+### 2. 데이터 분석가와 매니저 / 상황: 월별 매출 그래프의 하락 지점 설명
+
+- **A** This chart tracks monthly revenue from January through June. / The vertical axis is in thousands of dollars.
+  - 이 그래프는 1월부터 6월까지 월별 매출을 보여 줍니다. 세로축은 천 달러 단위입니다.
+- **B** Where's the sharpest drop?
+  - 가장 급격한 하락은 어디인가요?
+- **A** In March. / Revenue fell from ninety thousand to seventy-two thousand, / mostly because of a one-time refund.
+  - 3월입니다. 매출이 9만 달러에서 7만 2천 달러로 떨어졌고, 대부분 일회성 환불 때문이었습니다.
+- **B** Can we treat that as a trend?
+  - 그걸 추세로 봐도 될까요?
+- **A** Not really. / The refund and a seasonal slowdown happened together, / so the two are hard to tell apart. / Still, recurring revenue has held steady, / which suggests the base is stable.
+  - 그렇지는 않습니다. 환불과 계절적 둔화가 함께 일어나서 두 요인을 구분하기 어렵습니다. 그래도 반복 매출은 꾸준히 유지돼서 기본 고객층은 안정적이라는 걸 보여 줍니다.
+- **B** Understood. / I'll use the recurring number in the board update.
+  - 알겠습니다. 이사회 보고에는 반복 매출 수치를 쓰겠습니다.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 고객지원 분석가 Jisoo이고 B는 운영 책임자 Daniel입니다. J
   - 알겠습니다. 그러면 APAC에 한 명 더 채용할 계획을 세워야겠네요.
 
 그래프를 설명할 때는 `축 → 단위 → 핵심 변화 → 한계 → 시사점` 순서로 말하면 청중이 숫자를 업무 판단으로 연결하기 쉽습니다.
+
+### 2. 고객지원 분석가와 운영 책임자 / 상황: 채널별 만족도 그래프의 변화 설명
+
+- **A** The bars here compare customer satisfaction by support channel. / The values are percentages.
+  - 여기 막대는 지원 채널별 고객 만족도를 비교합니다. 값은 퍼센트입니다.
+- **B** Which channel changed the most?
+  - 어느 채널이 가장 많이 바뀌었나요?
+- **A** Chat. / Satisfaction rose from seventy to eighty-four percent in one quarter.
+  - 채팅입니다. 만족도가 한 분기 만에 70퍼센트에서 84퍼센트로 올랐습니다.
+- **B** What caused the jump?
+  - 그 상승은 무엇 때문인가요?
+- **A** We added two chat agents at the same time we shortened replies. / The two changes rolled out together, / so neither one can take all the credit.
+  - 응답 시간을 줄인 것과 동시에 채팅 상담원 두 명을 추가했습니다. 두 변경이 함께 적용돼서 어느 하나에만 공을 돌릴 수는 없습니다.
+- **B** Makes sense. / The takeaway is that chat is worth expanding.
+  - 이해됩니다. 핵심은 채팅을 확대할 가치가 있다는 것이군요.
 
 ## 복습
 

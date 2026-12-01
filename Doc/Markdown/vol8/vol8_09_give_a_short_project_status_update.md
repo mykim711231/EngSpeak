@@ -28,6 +28,21 @@ A는 프로젝트 리드 Maya이고 B는 매니저 Daniel입니다. Maya가 결�
 - **B** Yes. / I'll raise it with security today. / Thanks for the clear update.
   - 네. 오늘 보안 팀에 이야기할게요. 명확하게 업데이트해 줘서 고마워요.
 
+### 2. 채용 진행 상황 주간 보고하기
+
+- **A** Quick update on the hiring plan.
+  - 채용 계획에 대한 짧은 업데이트입니다.
+- **B** Go ahead. / Where are we?
+  - 말씀하세요. 어디까지 진행됐나요?
+- **A** We've posted the job ads, / and we're screening applications now.
+  - 채용 공고를 올렸고, 지금 지원서를 검토하고 있습니다.
+- **B** Anything blocking the process?
+  - 진행을 막는 게 있나요?
+- **A** One. / The salary range hasn't been approved, / so we can't make offers yet. / Could you help push that through?
+  - 하나 있습니다. 급여 범위가 아직 승인되지 않아서 채용 제안을 할 수 없습니다. 승인을 밀어붙일 수 있게 도와주시겠어요?
+- **B** Yes. / I'll talk to finance today.
+  - 네. 오늘 재무팀과 이야기할게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 HR 프로젝트 리드 Jisoo이고 B는 운영 책임자 Daniel입니다. J
   - 물론입니다. 오늘 법무 팀에 연락할게요. 짧게 정리해 줘서 고마워요.
 
 주간 보고는 길게 설명하기보다 `done`, `in progress`, `blocked`, `next` 순서로 네 문장 안에 정리하면 상대가 바로 도울 부분을 찾을 수 있습니다.
+
+### 2. 웹사이트 리뉴얼 상태 보고하기
+
+- **A** Here's the update on the website redesign.
+  - 웹사이트 개편 관련 업데이트입니다.
+- **B** Thanks. / What's done, and what's left?
+  - 고맙습니다. 끝난 것과 남은 것이 무엇인가요?
+- **A** The homepage is live, / and the product pages are in review. / The blog section is still in progress.
+  - 홈페이지는 공개됐고, 제품 페이지는 검토 중입니다. 블로그 섹션은 아직 진행 중이에요.
+- **B** Is anything falling behind?
+  - 일정이 밀리는 게 있나요?
+- **A** Yes. / We're waiting on legal to approve the privacy policy, / so the blog can't launch yet. / Could you ask them for a quick answer?
+  - 네. 법무팀의 개인정보 처리방침 승인을 기다리고 있어서 블로그를 아직 열 수 없습니다. 빠른 답변을 요청해 주시겠어요?
+- **B** Sure. / I'll follow up today.
+  - 물론입니다. 오늘 후속 확인을 할게요.
 
 ## 복습
 

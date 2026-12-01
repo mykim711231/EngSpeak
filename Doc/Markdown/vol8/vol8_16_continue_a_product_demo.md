@@ -28,6 +28,21 @@ A는 제품 매니저 Maya이고 B는 고객 Daniel입니다. Maya가 승인 흐
 - **B** That's helpful. / The speed is what we need. / Let's come back to the request screen at the end.
   - 도움이 됐습니다. 우리에게 필요한 게 속도입니다. 마지막에 요청 화면으로 다시 돌아오죠.
 
+### 2. 제품 매니저와 고객 / 상황: 리포트 대시보드 데모의 로딩 지연
+
+- **A** Today I'll walk you through the new reporting dashboard.
+  - 오늘은 새 리포트 대시보드를 보여 드리겠습니다.
+- **B** Sounds good. / Can we see the sales view first?
+  - 좋습니다. 매출 화면부터 볼 수 있을까요?
+- **A** Sure. / I'm loading the sales view now. / Sorry, the data refresh is slower than usual.
+  - 네. 지금 매출 화면을 불러오고 있습니다. 죄송합니다. 데이터 새로 고침이 평소보다 느리네요.
+- **B** That's fine. / We can skip ahead.
+  - 괜찮습니다. 건너뛰어도 됩니다.
+- **A** Thanks. / In the meantime, / I'll show the filter panel, / which is the part we redesigned. / Filters now apply in one click, / and the main benefit is faster insight.
+  - 감사합니다. 그동안 다시 설계한 부분인 필터 패널을 보여 드리겠습니다. 이제 필터가 한 번의 클릭으로 적용되고, 가장 큰 장점은 더 빠른 인사이트입니다.
+- **B** Nice. / Let's check the sales view again at the end.
+  - 좋네요. 마지막에 매출 화면을 다시 확인하죠.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 제품 매니저 Jisoo이고 B는 운영 책임자 Daniel입니다. 남은 
   - 명확합니다. 팀을 위한 더 자세한 데모를 잡죠.
 
 데모가 막히면 사과만 길게 하기보다 `While that loads, I'll move to ...`로 다음 단계를 바로 보여 주고, 마지막에 `To summarize ... the value is ...`로 돌아오면 발표 흐름이 끊기지 않습니다.
+
+### 2. 제품 매니저와 운영 책임자 / 상황: 모바일 앱 오프라인 데모의 연결 끊김
+
+- **A** We have about eight minutes, / so I'll show the mobile app's offline mode.
+  - 8분 정도 남아서 모바일 앱의 오프라인 모드를 보여 드리겠습니다.
+- **B** Great. / Does it need a connection to start?
+  - 좋습니다. 시작하는 데 연결이 필요한가요?
+- **A** Usually not. / I'm opening the order list now. / Sorry, the office Wi-Fi just dropped.
+  - 보통은 필요 없습니다. 지금 주문 목록을 열고 있습니다. 죄송합니다. 사무실 와이파이가 방금 끊겼네요.
+- **B** No worries. / Does the demo still work?
+  - 괜찮습니다. 데모는 계속 작동하나요?
+- **A** Yes. / As it reconnects, / I'll switch to the sync settings, / which control what happens offline. / Orders are saved locally, / and the value is reliability without a connection.
+  - 네. 다시 연결되는 동안 오프라인 동작을 관리하는 동기화 설정으로 넘어가겠습니다. 주문은 기기에 저장되고, 핵심 가치는 연결 없이도 믿고 쓸 수 있다는 점입니다.
+- **B** That's useful. / Please send me the offline test results.
+  - 유용하네요. 오프라인 테스트 결과를 보내 주세요.
 
 ## 복습
 

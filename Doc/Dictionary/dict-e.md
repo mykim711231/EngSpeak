@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — E
 
-단어 수: 177
+단어 수: 178
 
 ### E-5023 | ˈiˌfaɪvˌoʊˌtuˌθɹi
 - 어원: 제품·모델 코드(E 약자+숫자), 어원 불확실
@@ -273,6 +273,10 @@
 ### encouraging | ɪnˈkɝɪdʒɪŋ
 - 어원: encourage(프랑스어 encoragier)+-ing
 1. 고무적인, 격려하는
+
+### encrypt | ɪnˈkɹɪpt
+- 출처: vol8-17
+1. [동사] 암호화하다
 
 ### end | ɛnd
 - 어원: 고대 영어 ende(끝)에서 유래

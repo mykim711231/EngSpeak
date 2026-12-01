@@ -28,6 +28,21 @@ A는 프로젝트 리드 Maya이고 B는 팀원 Jisoo입니다. Maya가 출시 �
 - **B** That's all from me. / This keeps us on schedule.
   - 저는 그게 전부입니다. 이러면 일정에 맞출 수 있겠네요.
 
+### 2. 프로젝트 킥오프에서 목표와 순서 정하기
+
+- **A** Thanks for making time. / This kickoff is about agreeing on the first release.
+  - 시간 내 주셔서 감사합니다. 이 킥오프는 첫 출시 범위를 합의하는 자리입니다.
+- **B** Sounds good. / Could you tell us what we need to decide today?
+  - 좋습니다. 오늘 우리가 정해야 할 게 무엇인지 알려 주시겠어요?
+- **A** Two things—the scope / and the launch window. / Everything else can wait.
+  - 두 가지입니다. 범위와 출시 시기요. 나머지는 나중에 다뤄도 됩니다.
+- **B** Okay. / How much time do we have for each?
+  - 알겠습니다. 각각 시간이 얼마나 있나요?
+- **A** Fifteen minutes for scope, / ten for the launch window. / Is there anything missing?
+  - 범위에 15분, 출시 시기에 10분입니다. 빠진 게 있을까요?
+- **B** One request— / can we add a short review of the budget?
+  - 하나만요. 예산 검토를 짧게 추가할 수 있을까요?
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 프로젝트 리드 Maya이고 B는 팀원 Jisoo입니다. Maya가 출시 �
   - 저는 괜찮습니다. 그러면 출시일을 다룰 시간이 충분하겠네요.
 
 회의 시간이 짧을 때는 어떤 안건을 줄이는지보다 왜 줄이는지를 먼저 말하면 참석자가 우선순위를 이해하기 쉽습니다.
+
+### 2. 하이브리드 회의에서 원격 참석자 배려하기
+
+- **A** We have three people joining online today. / Let's make sure they can hear us.
+  - 오늘 온라인으로 세 분이 참여합니다. 그분들이 우리 말을 들을 수 있게 합시다.
+- **B** That's a good idea. / Should we ask them to speak first?
+  - 좋은 생각입니다. 그분들에게 먼저 발언하게 할까요?
+- **A** Yes. / And I'll repeat any questions from the room. / Does that work for everyone?
+  - 네. 그리고 회의실에서 나온 질문은 제가 다시 말할게요. 다들 괜찮으신가요?
+- **B** It does. / Can we also send the slides in the chat?
+  - 괜찮습니다. 슬라이드도 채팅으로 보낼 수 있을까요?
+- **A** Of course. / I'll share them now, / and we'll pause after each item.
+  - 물론입니다. 지금 공유하고, 안건마다 잠시 멈추겠습니다.
+- **B** Thanks. / That should keep the remote team with us.
+  - 감사합니다. 그러면 원격 팀도 계속 따라올 수 있겠네요.
 
 ## 복습
 

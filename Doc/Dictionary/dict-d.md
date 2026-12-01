@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — D
 
-단어 수: 227
+단어 수: 228
 
 ### D | di
 - 어원: 알파벳 넷째 글자, 그리스어 delta에서
@@ -767,6 +767,10 @@
 ### download | ˈdaʊn.loʊd
 - 어원: down(아래로)+load(싣다)의 결합
 1. 파일을 내 컴퓨터나 기기로 저장하다
+
+### downside | ˈdaʊn.saɪd
+- 출처: vol8-20
+1. [명사] 단점, 부정적인 면
 
 ### downtime | ˈdaʊn.taɪm
 - 어원: down(멈춘)+time(시간)의 결합

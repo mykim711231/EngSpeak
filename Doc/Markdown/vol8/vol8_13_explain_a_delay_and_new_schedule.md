@@ -28,6 +28,21 @@ A는 프로젝트 리드 Maya이고 B는 고객 측 책임자 Daniel입니다. A
 - **B** Understood. / I'll confirm the priority by Thursday.
   - 알겠습니다. 목요일까지 우선순위를 확인하겠습니다.
 
+### 2. 프로젝트 리드와 고객 책임자 / 상황: 하드웨어 배송 지연과 새 도착 날짜
+
+- **A** I have an update on the hardware shipment. / The delivery will be late.
+  - 하드웨어 배송 관련 소식이 있습니다. 배송이 늦어집니다.
+- **B** What held it up?
+  - 무엇이 지연시켰나요?
+- **A** Customs stopped the first pallet for inspection. / We've already booked a second carrier, / but the units won't clear until next week.
+  - 세관이 첫 팔레트를 검사하려고 세웠습니다. 두 번째 운송사는 이미 예약했지만, 다음 주가 되어야 통관됩니다.
+- **B** When can we expect them?
+  - 언제쯤 받을 수 있나요?
+- **A** The new arrival date is October 21. / If we need units sooner, / we'd have to ship a partial order by air.
+  - 새 도착 날짜는 10월 21일입니다. 더 빨리 필요하면 일부 주문만 항공으로 보내야 합니다.
+- **B** Understood. / I'll decide on the partial shipment by Wednesday.
+  - 알겠습니다. 부분 배송 여부는 수요일까지 정하겠습니다.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 HR 리드 Jisoo이고 B는 운영 책임자 Daniel입니다. 법무 검토�
   - 알겠습니다. 목요일까지 우선순위를 확인하겠습니다.
 
 지연을 알릴 때는 변명보다 `what caused it`, `what's already done`, `new date`, `what we need` 순서로 말하면 상대가 다음 결정을 내리기 쉽습니다.
+
+### 2. HR 리드와 운영 책임자 / 상황: 데이터센터 이전 지연과 병행 운영 절충
+
+- **A** I want to update you on the data center move. / The cutover date is moving.
+  - 데이터센터 이전 일정을 업데이트해 드리겠습니다. 전환 날짜가 밀립니다.
+- **B** What's behind the change?
+  - 무엇 때문에 바뀌었나요?
+- **A** The power installation is taking longer than planned. / We've already rerouted the network, / but the new room isn't ready for servers.
+  - 전력 설치가 예상보다 오래 걸립니다. 네트워크 경로는 이미 바꿨지만, 새 공간은 서버를 놓을 준비가 안 됐습니다.
+- **B** How much extra time does that add?
+  - 그러면 얼마나 더 걸리나요?
+- **A** Ten days. / The new cutover date is November 4. / To avoid downtime, / we'd have to run both sites in parallel for a week.
+  - 열흘입니다. 새 전환 날짜는 11월 4일입니다. 중단을 피하려면 일주일 동안 두 사이트를 병행 운영해야 합니다.
+- **B** All right. / Send me the parallel-run cost by Friday.
+  - 알겠습니다. 병행 운영 비용은 금요일까지 보내 주세요.
 
 ## 복습
 

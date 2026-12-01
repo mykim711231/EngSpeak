@@ -28,6 +28,21 @@ A는 회의 진행자 Maya이고 B는 참석자 Ryan입니다. 출시일 안건�
 - **B** Works for me. / Sorry—please go on with the launch date.
   - 저는 괜찮습니다. 죄송합니다. 출시일 이야기를 계속해 주세요.
 
+### 2. 잡담이 길어질 때 안건으로 돌아오기
+
+- **A** That's a funny story, / but we're running low on time.
+  - 재미있는 이야기지만, 시간이 얼마 남지 않았어요.
+- **B** You're right. / Sorry, we got carried away.
+  - 맞아요. 죄송합니다, 이야기가 길어졌네요.
+- **A** No problem. / Let's get back to the budget question.
+  - 괜찮습니다. 예산 문제로 돌아가죠.
+- **B** Okay. / Where were we?
+  - 네. 어디까지 이야기했죠?
+- **A** We were comparing the two proposals.
+  - 두 제안을 비교하고 있었어요.
+- **B** Understood. / I'll keep us on track from here.
+  - 알겠습니다. 이제부터는 제가 흐름을 지킬게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 회의 진행자 Maya이고 B는 참석자 Daniel입니다. 7월 가격 인
   - 알겠습니다. 그러면 결정할 데이터가 충분한가요?
 
 옆길로 샌 주제는 `parking lot`에 적어 두었다가 정한 날짜에 다시 꺼내면 회의 흐름을 끊지 않고 중요 안건도 놓치지 않습니다.
+
+### 2. 긴급 이슈 때문에 안건 순서 바꾸기
+
+- **A** Before we continue, / a customer reported a payment problem this morning.
+  - 계속하기 전에, 오늘 아침 한 고객이 결제 문제를 보고했습니다.
+- **B** That's urgent. / Should we handle it first?
+  - 긴급하네요. 이것부터 처리할까요?
+- **A** Yes. / Could you tell me how many customers are affected?
+  - 네. 고객 몇 명이 영향을 받았는지 알려 주시겠어요?
+- **B** About twenty so far. / The team is already looking into it.
+  - 지금까지 20명 정도입니다. 팀이 이미 조사 중이에요.
+- **A** Okay. / Let's deal with that now / and come back to the training plan after lunch.
+  - 알겠습니다. 지금 이걸 처리하고, 점심 후에 교육 계획으로 돌아오죠.
+- **B** Will do. / I'll post updates in the channel.
+  - 그렇게 할게요. 채널에 진행 상황을 올릴게요.
 
 ## 복습
 

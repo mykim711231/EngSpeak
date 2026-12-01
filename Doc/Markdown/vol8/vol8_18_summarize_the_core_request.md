@@ -28,6 +28,21 @@ A는 온보딩 개선 발표를 맡은 Maya이고 B는 의사결정권자 Daniel
 - **B** That's clear. / I'll take it to the leadership meeting.
   - 명확합니다. 경영진 회의에 가져가겠습니다.
 
+### 2. 발표자와 의사결정권자 / 상황: 지원 인력 요청을 문제·근거·요청으로 요약
+
+- **A** To wrap up, / I'll tie the findings together.
+  - 마무리로 조사 결과를 하나로 묶겠습니다.
+- **B** Go ahead. / What's the problem in one line?
+  - 말씀하세요. 문제를 한 줄로 말하면 무엇인가요?
+- **A** Our response time has doubled, / and customers are leaving before we reach them.
+  - 응답 시간이 두 배가 됐고, 고객에게 닿기 전에 고객이 떠나고 있습니다.
+- **B** What's the evidence, and what are you asking for?
+  - 근거는 무엇이고 무엇을 요청하시나요?
+- **A** The chatbot pilot cut routine tickets by twenty-two percent / across two support queues. / Based on that, / I recommend adding two agents and keeping the chatbot, / and I'm asking for approval and two hires for the first quarter.
+  - 챗봇 파일럿은 두 개의 지원 대기열에서 일반 문의를 22퍼센트 줄였습니다. 이를 근거로 상담원 두 명을 추가하고 챗봇을 유지하는 걸 추천하며, 승인과 1분기 인력 두 명을 요청합니다.
+- **B** Clear. / I'll present it on Thursday.
+  - 명확합니다. 목요일에 보고하겠습니다.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 보안 리드 Jisoo이고 B는 재무 책임자 Daniel입니다. Jisoo가 �
   - 알겠습니다. 예산 회의에서 제기하겠습니다.
 
 발표 마무리에서는 새로운 내용을 더하지 말고 `problem → evidence → recommendation → request`를 한 번씩만 다시 말합니다. 요청은 `approval`, `two engineers`, `eight weeks`처럼 셀 수 있게 말해야 결정이 빨라집니다.
+
+### 2. 보안 리드와 재무 책임자 / 상황: 분석 도구 통합 요청을 문제·근거·요청으로 요약
+
+- **A** To close, / I'll connect the three findings.
+  - 마무리로 세 가지 결과를 연결하겠습니다.
+- **B** Please do. / What's the core problem?
+  - 말씀하세요. 핵심 문제는 무엇인가요?
+- **A** We pay for three analytics tools, / and they overlap on most reports.
+  - 분석 도구 세 개에 비용을 내고 있고, 대부분의 보고서에서 기능이 겹칩니다.
+- **B** What's the evidence, and what do you want?
+  - 근거는 무엇이고 무엇을 원하시나요?
+- **A** The audit found thirty percent duplicate spend. / Based on that, / I recommend consolidating into one tool, / and I'm asking for approval and one analyst for six weeks.
+  - 감사에서 지출의 30퍼센트가 중복임을 확인했습니다. 이를 근거로 하나의 도구로 통합하는 걸 추천하고, 승인과 6주간 분석가 한 명을 요청합니다.
+- **B** Reasonable. / I'll put it on the budget agenda.
+  - 타당하네요. 예산 안건에 올리겠습니다.
 
 ## 복습
 

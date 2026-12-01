@@ -28,6 +28,21 @@ A는 벤더 검토를 맡은 Maya이고 B는 의사결정권자 Daniel입니다.
 - **B** I agree. / Let's go with the middle option.
   - 동의합니다. 중간 옵션으로 하죠.
 
+### 2. 출장 교통편을 비교해 추천하기
+
+- **A** For the conference, / I looked at flying versus the train.
+  - 학회 참석을 위해 비행기와 기차를 비교해 봤습니다.
+- **B** Which do you recommend?
+  - 어느 쪽을 추천하나요?
+- **A** The train. / It's slower, / but it drops us downtown and costs less.
+  - 기차요. 더 느리지만 시내 중심에 내려 주고 비용도 적습니다.
+- **B** How much slower?
+  - 얼마나 더 느린가요?
+- **A** About an hour each way. / Given the budget, / I think the time is worth it.
+  - 편도로 한 시간 정도입니다. 예산을 고려하면 그 정도 시간은 괜찮다고 봅니다.
+- **B** Good. / Let's book the train.
+  - 좋습니다. 기차로 예약하죠.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 인사팀 리드 Jisoo이고 B는 운영 책임자 Daniel입니다. 신입 
   - 네. 다음 기수부터 시작하죠.
 
 선택지를 권할 때는 좋아하는 이유만 말하기보다 `Given the ...`로 어떤 조건을 중요하게 봤는지 밝히면 상대가 결정하기 쉽습니다.
+
+### 2. 두 사무실 중 하나 추천하기
+
+- **A** We have two office options: / one near the station, / one outside town.
+  - 사무실 선택지가 두 개입니다. 역 근처와 외곽입니다.
+- **B** What are the pros and cons?
+  - 장단점이 무엇인가요?
+- **A** The station one is smaller and costs more. / The other is bigger but needs a longer commute.
+  - 역 근처는 더 작고 비쌉니다. 외곽은 더 크지만 통근 시간이 길어요.
+- **B** Which is the better choice?
+  - 어느 쪽이 더 나은 선택인가요?
+- **A** The one near the station. / Based on the hiring plan, / most new staff will use public transit.
+  - 역 근처입니다. 채용 계획을 보면 신입 직원 대부분이 대중교통을 이용할 거예요.
+- **B** Good point. / If we take the smaller space, / we can afford the higher rent.
+  - 좋은 지적입니다. 작은 공간을 쓰면 더 비싼 임대료를 감당할 수 있겠네요.
 
 ## 복습
 

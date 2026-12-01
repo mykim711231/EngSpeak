@@ -28,6 +28,21 @@ A는 장애 대응 리드 Maya이고 B는 고객지원 리드 Daniel입니다. �
 - **B** Understood. / So the cause is confirmed, but the impact is still being measured.
   - 알겠습니다. 그러면 원인은 확인됐지만 영향은 아직 측정 중이군요.
 
+### 2. 장애 대응 리드와 고객지원 리드 / 상황: 모바일 로그인 오류의 원인과 영향 구분
+
+- **A** We had a login issue on the mobile app this morning. / The root cause was an expired certificate.
+  - 오늘 아침 모바일 앱에서 로그인 문제가 있었습니다. 근본 원인은 만료된 인증서였습니다.
+- **B** Was it affecting all users?
+  - 모든 사용자에게 영향이 있었나요?
+- **A** No. / Only iOS users were affected. / Android logins worked normally.
+  - 아니요. iOS 사용자만 영향을 받았습니다. 안드로이드 로그인은 정상 작동했습니다.
+- **B** How many people were locked out?
+  - 몇 명이 로그인하지 못했나요?
+- **A** We don't have that number yet. / The login logs are still being analyzed. / We should know by this afternoon.
+  - 아직 그 수치는 모릅니다. 로그인 기록을 아직 분석 중입니다. 오늘 오후면 알 수 있을 겁니다.
+- **B** Understood. / So we know the cause, and the user count is still pending.
+  - 알겠습니다. 그러면 원인은 알겠고 사용자 수는 아직 확인 중이군요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 데이터 운영 리드 Jisoo이고 B는 재무 담당 Daniel입니다. 아
   - 좋습니다. 그러면 원인은 해결됐지만 전체 영향은 아직 확인 중이군요.
 
 장애 리뷰에서는 `was caused by`로 원인을, `was limited to`로 영향 범위를, `is still being checked`로 아직 모르는 부분을 구분하면 책임을 묻지 않고 사실만 정리할 수 있습니다.
+
+### 2. 데이터 운영 리드와 재무 담당 / 상황: 재고 동기화 지연의 원인과 영향 구분
+
+- **A** Let's go over the inventory sync delay. / The cause was a duplicate job schedule.
+  - 재고 동기화 지연을 짚어 보죠. 원인은 중복된 작업 일정이었습니다.
+- **B** Did that affect order processing?
+  - 주문 처리에 영향이 있었나요?
+- **A** No. / Orders went through normally. / The delay only touched the inventory dashboard.
+  - 아니요. 주문은 정상적으로 처리됐습니다. 지연은 재고 대시보드에만 영향을 줬습니다.
+- **B** How many items are showing old counts?
+  - 몇 개 품목이 이전 수치로 표시되나요?
+- **A** We're not sure yet. / The item list is being reconciled now. / We'll have a total by noon.
+  - 아직 확실하지 않습니다. 품목 목록을 지금 대조 중입니다. 정오까지 총계가 나올 겁니다.
+- **B** Fine. / So the cause is fixed, and the count is still being verified.
+  - 좋습니다. 그러면 원인은 해결됐고 수량은 아직 확인 중이군요.
 
 ## 복습
 

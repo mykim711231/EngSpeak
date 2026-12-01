@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — S
 
-단어 수: 515
+단어 수: 519
 
 ### safe | seɪf
 - 어원: 라틴어 salvus(온전한)에서
@@ -101,6 +101,10 @@
 ### sat | sæt
 - 어원: sit(고대영어 sittan 앉다)의 과거형
 1. 앉았다 (sit의 과거)
+
+### satisfaction | ˌsæt.ɪsˈfæk.ʃən
+- 출처: vol8-15
+1. [명사] 만족
 
 ### satisfied | ˈsætɪsˌfaɪd
 - 어원: 라틴어 satisfacere(satis+facere '충분히 하다').
@@ -356,6 +360,10 @@
 ### seen | sin
 - 어원: see(보다)의 과거분사, 고대 영어 seon에서
 1. 본 (see의 과거분사)
+
+### select | sɪˈlɛkt
+- 출처: vol8-19
+1. [동사] 선택하다
 
 ### selection | səˈlɛk.ʃən
 1. [명사] 선택, 선택지
@@ -700,6 +708,10 @@
 ### shipped | ʃɪpt
 - 어원: ship(배송하다)의 과거분사, 고대 영어 scipian
 1. 발송됐다
+
+### shipper | ˈʃɪp.ɚ
+- 출처: vol8-04
+1. [명사] 화물 운송업체, 운송인
 
 ### shipping label | ˈʃɪp.ɪŋ ˈleɪ.bəl
 - 어원: shipping(배송)+label(라벨)의 결합
@@ -1976,6 +1988,10 @@
 ### supervisors | ˈsupɚvaɪzɚz
 - 어원: supervise(라틴 super+videre 보다)+-or+-s
 1. 관리자들, 상사들
+
+### supplier | səˈplaɪ.ɚ
+- 출처: vol8-04
+1. [명사] 공급업체, 납품업체
 
 ### supply | səˈplaɪ
 - 어원: 라틴 supplere, sub+plere(채우다)

@@ -28,6 +28,21 @@ A는 프로젝트 리드 Maya이고 B는 경영진 Daniel입니다. Maya가 고�
 - **B** Yes. / Let's go with that, / and we'll review the migration plan next week.
   - 네. 그렇게 하죠. 다음 주에 마이그레이션 계획을 검토하겠습니다.
 
+### 2. 프로젝트 리드와 경영진 / 상황: CRM 교체 선택지와 단계 전환 결정 요청
+
+- **A** We need your decision on the CRM platform.
+  - CRM 플랫폼에 대한 결정을 부탁드립니다.
+- **B** What are the choices?
+  - 선택지는 무엇인가요?
+- **A** We can upgrade the current system, / move to a new CRM, / or keep it and add a plugin.
+  - 현재 시스템을 업그레이드하거나, 새 CRM으로 옮기거나, 그대로 두고 플러그인을 추가할 수 있습니다.
+- **B** What do the pilot results show, and what's the downside?
+  - 시험 결과는 무엇을 보여 주고, 단점은 무엇인가요?
+- **A** In a six-week pilot, / the new CRM cut admin time by twenty-five percent at the same license cost. / The downside is about three weeks of training. / Given that, / I recommend the new CRM with a phased rollout. / Can we decide by Thursday?
+  - 6주 시험에서 새 CRM은 라이선스 비용은 같으면서 관리 업무 시간을 25퍼센트 줄였습니다. 단점은 약 3주간 교육이 필요하다는 것입니다. 그걸 고려하면 단계적 전환으로 새 CRM을 추천합니다. 목요일까지 결정할 수 있을까요?
+- **B** Approved. / Please plan the training, / and we'll review progress next week.
+  - 승인합니다. 교육을 계획해 주시고, 다음 주에 진행 상황을 검토하죠.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 인사 리드 Jisoo이고 B는 대표 Daniel입니다. Jisoo가 채용 데�
   - 네. 다음 주에 임대 조건을 검토하죠.
 
 경영진 결정을 요청할 때는 선택지를 나열하고, 근거를 숫자로 보여 주고, 추천과 절충을 함께 말한 뒤, `Can we decide by ...?`로 기한을 정하면 결정이 미뤄지지 않습니다.
+
+### 2. 인사 리드와 대표 / 상황: 데이터 웨어하우스 선택지와 하이브리드 결정 요청
+
+- **A** I need your call on the data warehouse.
+  - 데이터 웨어하우스에 대한 대표님의 결정이 필요합니다.
+- **B** What's on the table?
+  - 어떤 안이 있나요?
+- **A** We can expand the current warehouse, / move everything to the cloud, / or run a hybrid setup.
+  - 현재 웨어하우스를 확장하거나, 전부 클라우드로 옮기거나, 하이브리드로 운영할 수 있습니다.
+- **B** What did the trial show, and what would we give up?
+  - 시험에서 무엇을 확인했고, 무엇을 포기해야 하나요?
+- **A** In the three-month pilot, / cloud queries ran forty percent faster at a similar monthly cost. / A full move would take two quarters, / so I recommend the hybrid setup first. / Can we decide by next Wednesday?
+  - 3개월 시험에서 클라우드 쿼리가 비슷한 월 비용으로 40퍼센트 더 빨랐습니다. 전면 이전은 두 분기가 걸리므로 먼저 하이브리드 방식을 추천합니다. 다음 주 수요일까지 결정할 수 있을까요?
+- **B** Approved. / Start with the hybrid setup, / and bring me the migration schedule next week.
+  - 승인합니다. 하이브리드 방식으로 시작하고, 다음 주에 이전 일정을 가져오세요.
 
 ## 복습
 

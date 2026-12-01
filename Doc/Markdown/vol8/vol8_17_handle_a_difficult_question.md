@@ -28,6 +28,21 @@ A는 예측 모델 발표를 맡은 Maya이고 B는 회의적인 경영진 Danie
 - **B** Okay. / I'll look at the follow-up.
   - 알겠습니다. 후속 자료를 보겠습니다.
 
+### 2. 보안 발표자와 경영진 / 상황: 이전 침해 사고를 근거로 한 질문 대응
+
+- **A** We have time for questions before the summary.
+  - 요약 전에 질문을 받을 시간이 있습니다.
+- **B** Two years ago we had a breach. / Why is this system any safer?
+  - 2년 전에 침해 사고가 있었습니다. 왜 이 시스템이 더 안전한가요?
+- **A** That's a reasonable concern. / What I can confirm is that customer data is now encrypted at rest.
+  - 타당한 우려입니다. 확인해 드릴 수 있는 건 고객 데이터가 이제 저장 상태에서 암호화된다는 점입니다.
+- **B** That still doesn't rule out another breach. / What's your main point?
+  - 그래도 또 다른 침해 가능성을 배제하지는 못하죠. 핵심 주장은 무엇인가요?
+- **A** You're right—it doesn't. / I won't speculate beyond the audit, / but based on the findings, our controls are stronger than before.
+  - 맞습니다. 배제하지 못합니다. 감사 결과 밖으로 추측하지는 않겠습니다. 다만 조사 결과를 보면 우리 통제는 이전보다 강해졌습니다.
+- **B** Understood. / Send me the full controls report by Monday.
+  - 알겠습니다. 전체 통제 보고서를 월요일까지 보내 주세요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 일정 지연을 설명하는 리드 Jisoo이고 B는 고객 책임자 Dani
   - 알겠습니다. 화요일까지 결과를 보내 주세요.
 
 어려운 질문에는 모르는 척 피하기보다 `What I can tell you is ...`로 아는 범위를 밝히고, `I don't want to guess`로 한계를 인정한 뒤, `the main point is ...`로 돌아오면 신뢰를 지킬 수 있습니다.
+
+### 2. 일정 리드와 고객 책임자 / 상황: 이전 예산 초과를 근거로 한 질문 대응
+
+- **A** Let's start with questions before the plan.
+  - 계획을 말씀드리기 전에 질문부터 받겠습니다.
+- **B** The last project went over budget. / Why won't this one?
+  - 지난 프로젝트는 예산을 초과했습니다. 왜 이번엔 다를까요?
+- **A** That's a reasonable concern. / What I can confirm is that spending now has a weekly cap.
+  - 타당한 우려입니다. 확인해 드릴 수 있는 건 지출에 이제 주간 상한이 있다는 점입니다.
+- **B** A cap doesn't stop overspending by itself.
+  - 상한만으로 초과 지출이 막히지는 않죠.
+- **A** Correct—it doesn't. / I won't promise zero overruns, / but every charge is reviewed weekly, / and I can send the spending report by Wednesday.
+  - 맞습니다. 초과가 전혀 없다고 약속하지는 않겠습니다. 다만 모든 지출을 매주 검토하고 있고, 수요일까지 지출 보고서를 보낼 수 있습니다.
+- **B** All right. / Send it by Wednesday, / and we'll review the cap together.
+  - 알겠습니다. 수요일까지 보내 주세요. 상한은 함께 검토하죠.
 
 ## 복습
 
