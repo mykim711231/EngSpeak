@@ -10,7 +10,7 @@
     "build:tts": "tsx scripts/build-tts.mts",
     "verify:tts": "tsx scripts/verify-tts.mts",
     "verify:content": "tsx scripts/verify-content.mts",
-    "build": "npm run build:content && tsc --noEmit && vite build",
+    "verify:dict": "node scripts/verify-dict.mjs", "build": "npm run build:content && node scripts/verify-dict.mjs --strict && tsc --noEmit && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
