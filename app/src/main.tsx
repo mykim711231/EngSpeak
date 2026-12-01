@@ -40,4 +40,8 @@ createRoot(document.getElementById('root')!).render(
   </React.StrictMode>,
 );
 
-void Promise.resolve().then(startOfflineFeatures).catch(() => useOfflineStore.setState({ core: 'error' }));
+// 화면을 먼저 그린 뒤 유휴 시간에 오프라인 준비를 시작한다.
+const startOffline = () => void Promise.resolve().then(startOfflineFeatures).catch(() => useOfflineStore.setState({ core: 'error' }));
+const idle = (window as Window & { requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number }).requestIdleCallback;
+if (idle) idle(startOffline, { timeout: 2000 });
+else window.setTimeout(startOffline, 1200);
