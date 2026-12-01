@@ -28,6 +28,21 @@ A는 사정상 B의 집들이에 가지 못하고 선물만 보낸 친한 직장
 - **B** I will. / I'm going to send you a photo once I get a proper pot for it. / And you have to let me buy you dinner sometime.
   - 그럴게. 제대로 된 화분을 구하면 사진을 보내 줄게. 그리고 언젠가 꼭 내가 저녁을 사야 해.
 
+### 2. 요리책 선물에 감사하기
+
+- **A** Did the cookbook get to you okay?
+  - 요리책 잘 받으셨어요?
+- **B** It did. / I've already flagged a few recipes to try.
+  - 네. 벌써 몇 개 레시피에 표시해 뒀어요.
+- **A** Oh, good. / I wasn't sure you'd like that one.
+  - 아, 다행이네요. 그 책을 좋아하실지 확신이 없었어요.
+- **B** Are you kidding? / It's exactly the kind of food I cook.
+  - 농담이죠? 제가 요리하는 스타일이랑 딱 맞아요.
+- **A** I'm glad. / Let me know how the first dish turns out.
+  - 다행이에요. 첫 요리가 어떻게 나오는지 알려 주세요.
+- **B** I will. / I'm making the noodle soup this weekend.
+  - 그럴게요. 이번 주말에 국수 수프를 만들어 볼게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ B는 친한 직장 동료 A가 보낸 집들이 선물인 서빙 볼에 감사 �
   - 정말 배려 깊은 선물이었어. 다음 주에 사무실로 점심을 가져다드려도 될까? 그 정도는 해야 할 것 같아.
 
 선물에 감사할 때는 어디에 두고 어떻게 쓰는지 구체적으로 말하면 보낸 사람이 선물의 쓰임을 알게 되어 더 뜻깊게 느낍니다. 작은 답례를 제안하면 관계도 자연스럽게 이어집니다.
+
+### 2. 손수 짠 목도리 선물에 감사하기
+
+- **A** I hope the scarf fits. / I guessed your color.
+  - 목도리가 맞으면 좋겠네요. 색은 제가 짐작했어요.
+- **B** It's perfect. / Did you knit this yourself?
+  - 딱 좋아요. 이거 직접 뜨신 거예요?
+- **A** I did. / It took a few weeks.
+  - 네. 몇 주 걸렸어요.
+- **B** I can tell. / It's so warm and soft.
+  - 티가 나요. 정말 따뜻하고 부드러워요.
+- **A** I'm happy you like it.
+  - 마음에 드신다니 기뻐요.
+- **B** I'm wearing it to work tomorrow. / It matches my coat perfectly.
+  - 내일 출근할 때 두를 거예요. 코트랑 완벽하게 어울려요.
 
 ## 복습
 

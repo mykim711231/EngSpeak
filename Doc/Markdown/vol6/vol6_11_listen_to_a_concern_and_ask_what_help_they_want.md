@@ -28,6 +28,21 @@ A는 최근 연락이 뜸했던 친구 B에게 전화를 건 사람이고, B는 
 - **B** That would take so much off my plate. / Thanks for asking instead of assuming.
   - 그러면 정말 짐이 많이 덜릴 거야. 짐작하지 않고 물어봐 줘서 고마워.
 
+### 2. 면접을 앞두고 불안한 친구
+
+- **A** You've been quiet all afternoon. / What's on your mind?
+  - 오후 내내 조용하네. 무슨 생각 중이야?
+- **B** I'm just anxious. / I have a big interview on Friday, / and I can't focus.
+  - 그냥 불안해서. 금요일에 중요한 면접이 있는데 집중이 안 돼.
+- **A** That makes sense. / You've been preparing for weeks.
+  - 그럴 만하지. 몇 주 동안 준비해 왔잖아.
+- **B** Yeah, / but I keep blanking when I practice.
+  - 응, 그런데 연습할 때마다 머릿속이 하얘져.
+- **A** Would it help to do a mock interview tonight, / or do you need some quiet time?
+  - 오늘 밤에 모의 면접을 해 보면 도움이 될까, 아니면 조용히 쉬고 싶어?
+- **B** A mock interview, honestly. / Can we do one after dinner?
+  - 솔직히 모의 면접이 좋아. 저녁 먹고 한 번 해 줄래?
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A와 B는 여전히 친구 사이입니다. 이번에는 B가 가족과 도움�
   - 고마워. 넌 뭘 해야 하는지 알려 주는 대신, 내가 뭘 필요로 하는지 물어보는 유일한 사람이야.
 
 도움을 제안할 때는 "이게 필요할 거야"라고 정해 버리기보다 상대에게 무엇이 편한지 묻는 편이 좋습니다. 구체적인 도움 한 가지가 막연한 조언 여러 개보다 오래 기억에 남습니다.
+
+### 2. 반려동물 치료비를 고민할 때
+
+- **A** You look worn out. / How's everything with your dog?
+  - 많이 지쳐 보여. 강아지는 어떻게 지내?
+- **B** Not great. / The vet says she may need surgery, / and I'm not sure I can afford it.
+  - 좋지 않아. 수의사가 수술이 필요할 수도 있다는데, 내가 감당할 수 있을지 모르겠어.
+- **A** I'm sorry. / That's a hard place to be.
+  - 안타깝다. 정말 어려운 상황이네.
+- **B** I feel guilty even thinking about the cost.
+  - 비용을 생각하는 것만으로도 죄책감이 들어.
+- **A** Want me to help you look at the options, / or would you rather just talk it out?
+  - 선택지를 같이 살펴보는 게 좋을까, 아니면 그냥 이야기로 풀어 보고 싶어?
+- **B** Let's look at the options together. / I don't want to decide alone.
+  - 같이 선택지를 보자. 혼자 결정하고 싶지 않아.
 
 ## 복습
 

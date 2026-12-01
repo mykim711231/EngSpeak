@@ -28,6 +28,21 @@ A는 친구 몇 명을 집으로 초대해 저녁을 준비하는 사람이고, 
 - **B** No problem. / I'll bring a red and get there at six thirty.
   - 문제없어. 레드 와인을 가져가고 6시 30분에 도착할게.
 
+### 2. 생일 피크닉 초대 받기
+
+- **A** We're doing a birthday picnic for Sam on Sunday. / Would you like to come?
+  - 일요일에 샘 생일 피크닉을 하려고 해. 올래?
+- **B** I'd love to. / Should I RSVP, or is it casual?
+  - 좋아. 미리 답을 해야 해, 아니면 편하게 오면 돼?
+- **A** Just let me know by Friday. / We're keeping it small.
+  - 금요일까지 알려 줘. 작게 하려고 하거든.
+- **B** Count me in. / Can I bring a plus one?
+  - 나도 넣어 줘. 동반인 한 명 데려가도 돼?
+- **A** Sure, the more the merrier. / Bring a blanket if you have one.
+  - 그럼, 많을수록 좋지. 담요 있으면 하나 가져와.
+- **B** Will do. / I'll also bring some fruit to share.
+  - 그럴게. 나눠 먹을 과일도 좀 가져갈게.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 친구 몇 명을 집으로 초대해 저녁을 준비하는 사람이고, 
   - 좋네. 7시에 샐러드 들고 갈게.
 
 음식을 바꿔 가져갈 때는 무엇을 준비하는지와 알레르기 같은 조건을 함께 확인하면 서로 부담이 줄어듭니다.
+
+### 2. 식당 저녁 초대 받기
+
+- **A** A few of us are grabbing dinner at that new Thai place Friday. / Join us?
+  - 금요일에 몇 명이 새로 생긴 태국 식당에서 저녁 먹어. 같이 할래?
+- **B** Sounds fun. / Do we need a reservation?
+  - 재미있겠네. 예약이 필요해?
+- **A** I already booked a table for six. / Just be there by seven.
+  - 여섯 명 자리로 이미 예약했어. 7시까지 오기만 하면 돼.
+- **B** Easy enough. / Is there a dress code?
+  - 어렵지 않네. 복장 규정은 있어?
+- **A** Not really. / Nice casual is fine.
+  - 별로 없어. 단정한 캐주얼이면 돼.
+- **B** Great. / Are we splitting the bill, or is this a treat?
+  - 좋아. 계산은 나눠서 해, 아니면 대접이야?
 
 ## 복습
 

@@ -28,6 +28,21 @@ A는 3B로 새로 이사 온 사람이고 B는 같은 층 3A에 사는 이웃입
 - **B** Call the office. / They can reserve it for two hours.
   - 관리사무소에 전화하세요. 2시간 동안 예약해 줄 수 있어요.
 
+### 2. 엘리베이터에서 만난 이웃
+
+- **A** Hi, you're the new neighbor on three, right?
+  - 안녕하세요, 3층에 새로 오신 이웃이죠?
+- **B** That's me. / I'm still figuring out where everything goes.
+  - 맞아요. 아직 뭐가 어디로 가는지 익히는 중이에요.
+- **A** The recycling room is in the basement, / next to the trash chute.
+  - 재활용실은 지하에 있어요, 쓰레기 투입구 옆에요.
+- **B** Good to know. / Are there separate bins for paper and plastic?
+  - 알아 두면 좋겠네요. 종이랑 플라스틱은 따로 분리하나요?
+- **A** Yes, and glass goes in the blue bin. / It's labeled.
+  - 네, 유리는 파란 통에 넣어요. 표시가 되어 있어요.
+- **B** Thanks for the heads-up. / I'll take my boxes down tonight.
+  - 알려 줘서 고마워요. 오늘 밤에 상자들을 내려야겠어요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 토요일에 친구 몇 명을 초대하려고 합니다. B는 안뜰을 �
   - 좋아요. 즐겁게 보내세요. 우리 건물에 오신 걸 환영해요.
 
 이웃에게는 잠깐 시간을 묻는 말로 대화를 시작하고, 건물 규칙은 확인한 뒤 고맙다고 말하면 자연스럽습니다.
+
+### 2. 택배 수령 부탁하기
+
+- **A** Hi Grace, do you have a second?
+  - 그레이스, 잠깐 시간 돼요?
+- **B** Sure, what's up?
+  - 그럼요, 무슨 일이에요?
+- **A** I'll be out of town this weekend. / Could you hold a package for me if it arrives?
+  - 이번 주말에 집을 비워요. 택배가 오면 맡아 주실 수 있나요?
+- **B** Of course. / Just leave me your number in case the delivery needs a signature.
+  - 그럼요. 서명이 필요할 경우를 대비해 번호를 알려 주세요.
+- **A** I'll text it to you. / Would it also be okay to water my plants on Sunday?
+  - 문자로 보내 드릴게요. 일요일에 제 화분에 물을 줘도 괜찮을까요?
+- **B** No problem. / I'll take care of both.
+  - 문제없어요. 둘 다 챙겨 드릴게요.
 
 ## 복습
 

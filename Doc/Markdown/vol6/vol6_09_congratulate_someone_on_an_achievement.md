@@ -28,6 +28,21 @@ A는 B의 게시물을 보고 하프 마라톤 완주 소식을 알게 된 친�
 - **B** I'd love that. / Honestly, / I just want to sit down for a few hours.
   - 정말 좋아. 솔직히 몇 시간은 그냥 앉아 있고 싶어.
 
+### 2. 졸업을 축하하기
+
+- **A** I heard you finally graduated. / That's wonderful news!
+  - 드디어 졸업했다며! 정말 좋은 소식이야!
+- **B** Thanks. / It took longer than I planned, / but I got there.
+  - 고마워. 계획보다 오래 걸렸지만 해냈어.
+- **A** A degree is a big deal. / What was the hardest part?
+  - 학위는 정말 대단한 거야. 가장 힘들었던 건 뭐였어?
+- **B** Probably the thesis. / I rewrote it three times.
+  - 아마 논문이었을 거야. 세 번이나 다시 썼어.
+- **A** That's a lot of work. / You should be proud of yourself.
+  - 정말 많은 노력이었네. 스스로 자랑스러워해야 해.
+- **B** I'm getting there. / Right now I just want to sleep for a week.
+  - 조금씩 그렇게 되고 있어. 지금은 그냥 일주일 내내 자고 싶어.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 B의 승진 소식을 듣고 축하 인사를 전합니다. B는 기쁘면�
   - 좋아. 그리고 이상하게 굴지 않아서 고마워. 몇몇은 좀 싸늘하게 대하더라고.
 
 축하할 때는 성과 자체뿐 아니라 그 뒤에 있는 과정을 짚어 주고, 비교나 부러움 대신 함께 기뻐하는 말을 고르면 좋습니다.
+
+### 2. 운전면허 시험 합격을 축하하기
+
+- **A** Did you pass your driving test?
+  - 운전면허 시험 합격했어?
+- **B** I did! / Third time's the charm.
+  - 응! 세 번째에 드디어 됐어.
+- **A** Congratulations. / I know how nervous you were.
+  - 축하해. 네가 얼마나 긴장했는지 알아.
+- **B** I was shaking the whole time. / But the examiner was kind.
+  - 내내 떨었어. 그래도 시험관이 친절했어.
+- **A** Now you can drive yourself everywhere. / Where will you go first?
+  - 이제 혼자 어디든 운전해서 갈 수 있겠네. 어디부터 갈 거야?
+- **B** The beach. / I've been waiting to drive there for months.
+  - 해변이야. 몇 달 동안 거기 운전해 가길 기다렸어.
 
 ## 복습
 

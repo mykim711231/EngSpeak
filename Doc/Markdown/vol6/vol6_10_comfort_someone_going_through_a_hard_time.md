@@ -28,6 +28,21 @@ A는 B의 해고 소식을 듣고 연락한 친구이고, B는 최근에 일자�
 - **B** That would actually help a lot. / Thanks for offering something specific.
   - 그거 정말 큰 도움이 될 것 같아. 구체적으로 제안해 줘서 고마워.
 
+### 2. 이별을 겪은 친구 위로하기
+
+- **A** I heard about you and Jamie. / How are you holding up?
+  - 너랑 제이미 이야기 들었어. 어떻게 지내?
+- **B** Some days are okay, / some days aren't. / I'm trying to keep busy.
+  - 어떤 날은 괜찮고 어떤 날은 힘들어. 바쁘게 지내 보려고 해.
+- **A** That's understandable. / Breakups take time.
+  - 그럴 만해. 이별은 시간이 걸리니까.
+- **B** I know. / I just wish it didn't hurt so much.
+  - 알아. 그냥 이렇게 많이 아프지 않았으면 좋겠어.
+- **A** I'm here if you ever want to talk. / No pressure.
+  - 이야기하고 싶을 때 언제든 여기 있을게. 부담 갖지 마.
+- **B** Thanks. / I'll reach out when I'm ready.
+  - 고마워. 준비되면 연락할게.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 직장 동료이고 B는 어머니의 병원 검사 때문에 힘든 시간
   - 고마워요. 지금은 다 설명할 기운이 없지만 자세한 건 문자로 보낼게요.
 
 위로할 때는 해결책을 서두르기보다 상대의 감정을 먼저 인정하고, 부담이 적은 구체적인 도움을 제안하세요. 상대가 지금은 설명하고 싶지 않다고 하면 그 시간을 존중하는 것이 좋습니다.
+
+### 2. 반려동물을 잃은 친구 위로하기
+
+- **A** I'm so sorry about your dog. / He was such a sweet boy.
+  - 네 강아지 소식 정말 안타까워. 정말 순한 아이였잖아.
+- **B** Thank you. / The house feels so empty without him.
+  - 고마워. 그 애가 없으니 집이 정말 텅 빈 것 같아.
+- **A** I can imagine. / Fifteen years is a long life together.
+  - 그럴 만하네. 15년이면 정말 오래 함께한 거야.
+- **B** It is. / I keep expecting him at the door.
+  - 맞아. 계속 문가에서 그 애가 기다릴 것 같아.
+- **A** That must be so hard. / Would it help if I came by this weekend?
+  - 정말 힘들겠다. 이번 주말에 내가 가면 도움이 될까?
+- **B** Maybe. / I could use some company.
+  - 그럴지도. 누군가 곁에 있어 주면 좋겠어.
 
 ## 복습
 

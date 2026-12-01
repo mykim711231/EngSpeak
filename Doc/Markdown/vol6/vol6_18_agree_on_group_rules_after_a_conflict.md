@@ -28,6 +28,21 @@ A와 B는 함께 사는 룸메이트이고, 최근 부엌 청소 문제로 서�
 - **B** That works for me. / I'll check with Jae tonight / and confirm with everyone.
   - 나도 좋아. 오늘 밤에 재에게 확인하고 다들한테 알릴게.
 
+### 2. 욕실 사용 시간을 두고 규칙 정하기
+
+- **A** Can we talk about the bathroom schedule? / Mornings have been tense.
+  - 욕실 사용 시간 이야기 좀 할 수 있어? 아침마다 신경이 쓰여.
+- **B** Yeah, / I've noticed we keep bumping into each other.
+  - 응, 우리 자꾸 마주치는 걸 나도 느꼈어.
+- **A** I get stressed because I have to leave by seven, / and the shower is always taken.
+  - 7시까지 나가야 하는데 샤워실이 항상 사용 중이라 스트레스를 받아.
+- **B** That's fair. / My problem is I work nights, / so I sleep in.
+  - 그렇겠네. 내 문제는 밤에 일해서 늦잠을 잔다는 거야.
+- **A** So maybe we set two windows: / seven to eight for me, / and after ten for you.
+  - 그럼 두 시간대를 정하자. 7시부터 8시는 나, 10시 이후는 너.
+- **B** That works. / Let's put it on the fridge so we both remember.
+  - 좋아. 둘 다 기억하도록 냉장고에 붙여 두자.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A와 B는 함께 사는 룸메이트이고, 최근 부엌 청소 문제로 서�
   - 좋아. 아무도 이의가 없으면 월요일부터 시작하자.
 
 갈등이 생겼을 때는 누가 잘못했는지보다 어떤 상황이 불편한지에 초점을 맞추고, 규칙은 두 개 정도로 좁혀야 지킬 가능성이 높아집니다. 마지막에는 모두가 동의했는지 꼭 확인하세요.
+
+### 2. 공용 사무실 탕비실 규칙 정하기
+
+- **A** I wanted to talk about the break room. / It's been getting messy.
+  - 탕비실 이야기를 하고 싶었어. 점점 지저분해지고 있어.
+- **B** I've noticed too. / People leave their mugs in the sink for days.
+  - 나도 느꼈어. 사람들이 머그컵을 며칠씩 싱크대에 두고 가.
+- **A** I get frustrated because I can't use the sink when it's full.
+  - 싱크대가 가득하면 쓸 수가 없어서 답답해.
+- **B** Same here. / My issue is there's no clear place for everything.
+  - 나도 그래. 내 문제는 물건마다 정해진 자리가 없다는 거야.
+- **A** What if we label the shelves / and start a weekly cleanup rotation?
+  - 선반에 이름표를 붙이고 주간 청소 당번을 돌리면 어떨까?
+- **B** I like that. / Let's post it and confirm with the team.
+  - 좋아. 게시하고 팀에 확인받자.
 
 ## 복습
 

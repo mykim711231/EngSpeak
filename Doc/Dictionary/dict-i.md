@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — I
 
-단어 수: 142
+단어 수: 144
 
 ### I | aɪ
 - 어원: 고대 영어 ic에서 유래, 인도유럽조어 *éǵ(나)와 관련
@@ -377,6 +377,9 @@
 - 어원: integration(라틴어 integrare 통합)+design(라틴어 designare)
 1. 두 시스템을 연결하는 설계
 
+### intense | ɪnˈtɛns
+1. [형용사 (adj.)] 강렬한, 격렬한
+
 ### intent | ɪnˈtɛnt
 - 어원: 라틴 intendere, in+tendere(향하다)
 1. 앞으로 어떻게 하겠다는 의향
@@ -424,6 +427,9 @@
 ### interrogate | ɪnˈtɛɹ.ə.ɡeɪt
 - 어원: 라틴어 interrogare ← inter(사이)+rogare(묻다)
 1. 심문하듯 캐묻다
+
+### interrupt | ˌɪntəˈɹʌpt
+1. [동사 (v.)] 방해하다, 끼어들다
 
 ### interrupting | ˌɪntəˈɹʌptɪŋ
 - 어원: interrupt(방해하다)+-ing(진행형)의 결합

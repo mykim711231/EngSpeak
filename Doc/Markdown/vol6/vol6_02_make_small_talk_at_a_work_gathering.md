@@ -28,6 +28,21 @@ A는 회계팀의 이든이고 B는 재무팀의 프리야입니다. 두 사람�
 - **B** Definitely. / I skipped lunch / because I knew this dinner would be big.
   - 그럼요. 이 저녁이 클 걸 알아서 점심을 건너뛰었어요.
 
+### 2. 옆자리 동료와 부서 이야기
+
+- **A** Mind if I sit here? / Every other table is full.
+  - 여기 앉아도 될까요? 다른 테이블은 다 찼네요.
+- **B** Please do. / I'm Marco, from marketing.
+  - 그러세요. 저는 마케팅팀 마르코예요.
+- **A** Lena. / I just transferred to sales last month.
+  - 레나예요. 지난달에 영업팀으로 옮겼어요.
+- **B** How's it going so far? / Sales can be pretty intense.
+  - 지금까지 어때요? 영업은 꽤 빡세잖아요.
+- **A** It's a lot, / but my team is really supportive.
+  - 일이 많긴 한데, 우리 팀이 정말 잘 도와줘요.
+- **B** That makes all the difference. / If you ever need a contact in marketing, let me know.
+  - 그게 정말 큰 차이를 만들죠. 마케팅 쪽 연락처가 필요하면 언제든 말해요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 회계팀의 이든이고 B는 재무팀의 프리야입니다. 두 사람�
   - 좋아요. 이사 끝나면 토요일 밤에 문자할게요.
 
 가벼운 잡담에서는 상대의 사정을 캐묻기보다 이유를 한 번만 확인하고 다른 화제로 넘어가는 편이 좋습니다.
+
+### 2. 주말 가족 계획 이야기
+
+- **A** Any fun plans for the long weekend?
+  - 긴 주말에 재미있는 계획 있어요?
+- **B** My in-laws are visiting, / so we're doing a big barbecue.
+  - 시부모님이 오셔서 큰 바비큐를 하려고요.
+- **A** Sounds nice. / Do you do the grilling?
+  - 좋겠네요. 굽는 건 직접 하세요?
+- **B** Usually my husband does. / I handle the sides and drinks.
+  - 보통 남편이 해요. 저는 곁들일 음식과 음료를 맡아요.
+- **A** Smart split. / If you need a good coleslaw recipe, I have one.
+  - 현명한 분업이네요. 맛있는 코울슬로 레시피가 필요하면 제가 하나 있어요.
+- **B** Send it over. / I'm always looking for something new to bring.
+  - 보내 주세요. 항상 새로 준비할 걸 찾고 있거든요.
 
 ## 복습
 

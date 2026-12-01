@@ -28,6 +28,21 @@ A는 토요일 저녁에 친구 몇 명과 모이려는 사람이고, B는 초�
 - **B** You're sweet. / How about Sunday brunch next weekend? / I'd love to catch up properly.
   - 정말 다정하다. 다음 주 일요일 브런치는 어때? 제대로 이야기 나누고 싶어.
 
+### 2. 결혼식 때문에 거절하기
+
+- **A** We got tickets to the jazz festival on Saturday. / Want to come with us?
+  - 우리 토요일 재즈 페스티벌 표를 구했어. 같이 갈래?
+- **B** That sounds amazing, / but I have to miss it. / I'm going to a wedding that day.
+  - 정말 멋질 것 같은데 못 갈 것 같아. 그날 결혼식에 가거든.
+- **A** Oh, no worries at all. / Whose wedding is it?
+  - 아, 전혀 괜찮아. 누구 결혼식이야?
+- **B** My cousin's. / I'm actually in the wedding party.
+  - 사촌 결혼식이야. 사실 나도 예식에 참여해.
+- **A** That's a big deal. / Have fun, and say congrats for me.
+  - 중요한 일이네. 즐겁게 다녀오고 내 축하도 전해 줘.
+- **B** I will. / Let's catch the next festival together.
+  - 그럴게. 다음 페스티벌은 같이 가자.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A가 모임을 일요일로 옮기자고 제안하지만, B는 일요일 아침 
   - 고마워. 다음번엔 꼭 갈게.
 
 거절할 때는 이유를 한 번만 짧게 말하고, 미안한 마음과 다음에 만날 구체적인 제안을 함께 전하면 관계가 자연스럽게 이어집니다.
+
+### 2. 업무 마감 때문에 거절하기
+
+- **A** Can you join the group call tonight?
+  - 오늘 밤 단체 통화에 들어올 수 있어?
+- **B** I wish, / but I'm on a tight deadline. / I'll be working late.
+  - 그러고 싶은데 마감이 촉박해. 늦게까지 일할 거야.
+- **A** Got it. / How about tomorrow night instead?
+  - 알겠어. 그럼 내일 밤은 어때?
+- **B** Tomorrow works. / I should be off the clock by seven.
+  - 내일은 괜찮아. 7시면 퇴근할 수 있을 거야.
+- **A** Great. / I'll send you the notes from tonight.
+  - 좋아. 오늘 밤 내용은 정리해서 보내 줄게.
+- **B** Thanks. / Sorry to make you work around my schedule.
+  - 고마워. 내 일정에 맞춰 줘서 미안해.
 
 ## 복습
 

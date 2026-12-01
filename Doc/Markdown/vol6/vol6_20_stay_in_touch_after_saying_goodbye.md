@@ -28,6 +28,21 @@ A와 B는 오래된 친구이고, B가 다음 달에 다른 도시로 이사합�
 - **B** Perfect. / I won't promise to visit every month, / but I'll make it work in the spring.
   - 완벽해. 매달 만나러 가겠다고 약속하진 않을게, 그래도 봄에는 꼭 시간을 낼게.
 
+### 2. 유학 가는 친구와 연락 방법 정하기
+
+- **A** I can't believe you leave for Seoul next week.
+  - 다음 주에 서울로 떠난다니 믿기지 않아.
+- **B** I know. / It still doesn't feel real.
+  - 나도. 아직도 실감이 안 나.
+- **A** What's the best way to keep in touch? / Calls or messages?
+  - 연락은 어떻게 하는 게 제일 좋을까? 전화 아니면 메시지?
+- **B** Messages during the day, / but I'd love a video call on Sundays.
+  - 낮에는 메시지가 좋고, 일요일에는 영상 통화하고 싶어.
+- **A** I'm going to message you every Sunday morning, / and we can call once a month.
+  - 매주 일요일 아침에 메시지를 보낼 거야, 그리고 한 달에 한 번 통화하자.
+- **B** That sounds perfect. / I'll send you my new number when I land.
+  - 완벽해. 도착하면 새 번호를 보내 줄게.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A와 B는 오래된 친구이고, B가 다음 달에 다른 도시로 이사합�
   - 그럴 거야. 연락 이어 줘서 고마워, 송별 저녁도 다시 한번 고맙고.
 
 연락을 이어 가기로 할 때는 "자주 연락하자"보다 언제, 어떻게 연락할지 구체적으로 정하는 편이 오래갑니다. 지키기 어려운 약속은 미리 낮추어 말하면 서로 실망할 일이 줄어듭니다.
+
+### 2. 회사를 떠난 동료와 연락 이어 가기
+
+- **A** Hey, / how's the new job treating you?
+  - 저기, 새 직장은 어때?
+- **B** Pretty well. / It's busy, but I'm learning a lot.
+  - 꽤 괜찮아. 바쁘지만 많이 배우고 있어.
+- **A** I'm glad. / Do you have time for lunch next week?
+  - 다행이다. 다음 주에 점심 먹을 시간 있어?
+- **B** I do. / Let's keep it simple and meet near your office.
+  - 있어. 간단하게 네 사무실 근처에서 만나자.
+- **A** Sounds good. / I'll text you on Monday to confirm.
+  - 좋아. 월요일에 문자로 확인할게.
+- **B** Perfect. / Thanks for staying in touch.
+  - 완벽해. 연락 이어 줘서 고마워.
 
 ## 복습
 

@@ -28,6 +28,21 @@ A는 목요일 이른 비행기를 타야 하는 사람이고, B는 차를 가�
 - **B** Okay. / I can do it if we leave at five fifteen. / I'll let you know tonight.
   - 좋아. 5시 15분에 출발하면 내가 할 수 있어. 오늘 밤에 알려 줄게.
 
+### 2. 결혼식 사회를 부탁할 때
+
+- **A** I have a big favor to ask. / Would you be able to emcee our wedding?
+  - 큰 부탁이 하나 있어. 우리 결혼식 사회를 맡아 줄 수 있을까?
+- **B** Wow, that's a big ask. / When is it?
+  - 와, 큰 부탁이네. 언제야?
+- **A** October twelfth. / I know it's a lot, / and it's totally okay if you'd rather not.
+  - 10월 12일이야. 많이 부탁하는 건 아는데, 정말 원치 않으면 괜찮아.
+- **B** I'd be honored, / but I've never done it before.
+  - 영광이지만, 한 번도 해 본 적이 없어.
+- **A** That's fine. / I can send you a simple script, / and we can practice.
+  - 괜찮아. 간단한 대본을 보내 줄게, 그리고 같이 연습할 수 있어.
+- **B** Then yes. / Let me check my schedule and confirm tonight.
+  - 그럼 할게. 일정 확인하고 오늘 밤에 확정할게.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 목요일 이른 비행기를 타야 하는 사람이고, B는 차를 가�
   - 좋아. 오늘 밤에 자세한 거 보내 줘.
 
 부탁이 클수록 이유는 한 번만 짧게 말하고, 거절해도 괜찮다는 말과 대신 갚을 방법을 함께 전하면 부담이 훨씬 줄어듭니다.
+
+### 2. 이직 지원 추천인을 부탁할 때
+
+- **A** Could I ask you a favor? / Would you be willing to be a reference for me?
+  - 부탁 하나 해도 될까? 나의 추천인이 되어 줄 수 있어?
+- **B** Sure. / Can I ask what the job is?
+  - 그래. 무슨 일자리인지 물어봐도 될까?
+- **A** It's a project lead role / at a small design studio.
+  - 작은 디자인 스튜디오의 프로젝트 리드 자리야.
+- **B** That sounds like a good fit. / I can do that, / as long as they call after next week.
+  - 잘 맞는 것 같네. 그거라면 할 수 있어, 다음 주 이후에 연락 준다면.
+- **A** Of course. / I'll send you the details, / and thanks so much.
+  - 물론이지. 자세한 내용을 보내 줄게, 정말 고마워.
+- **B** No problem. / I'd be happy to help.
+  - 별일 아니야. 기꺼이 도울게.
 
 ## 복습
 

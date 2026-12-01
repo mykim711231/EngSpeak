@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — C
 
-단어 수: 409
+단어 수: 419
 
 ### C | si
 - 어원: 알파벳 세 번째 글자, 라틴어 C에서
@@ -378,6 +378,9 @@
 - 어원: charge(충전)+-ing; 라틴어 carricare
 1. 전기차에 전기를 채우는 일
 
+### charm | tʃɑɹm
+1. [명사 (n.)] 매력
+
 ### chart | tʃɑɹt
 - 어원: 라틴어 charta(종이, 도표)에서
 1. 수치를 그래프로 나타낸 자료
@@ -480,6 +483,9 @@
 - 출처: vol5-15
 1. [명사] 보육, 아이 돌봄
 
+### chip | tʃɪp
+1. [명사 (n.)] 칩, 조각
+
 ### chips | tʃɪps
 - 어원: 고대영어 cipp(나무 조각)에서 온 chip의 복수
 1. 이 샌드위치 세트에 곁들여 나오는 바삭한 감자칩
@@ -524,6 +530,9 @@
 - 어원: 고대 영어 ciern '젖통', 게르만어 기원
 1. 고객 이탈, 이탈률
 2. 잦은 교체·변동
+
+### chute | ʃut
+1. [명사 (n.)] 활강로, 낙하산
 
 ### cities | ˈsɪtiz
 - 어원: city(라틴 civitas 시민권)+-ies 복수형
@@ -599,6 +608,9 @@
 - 어원: clean(고대영어 clǣne)+-er 비교급
 1. 더 깔끔한, 더 깨끗한
 2. 청소기·청소원
+
+### cleanup | ˈklinʌp
+1. [명사 (n.)] 정리, 청소
 
 ### clear | klɪɹ
 - 어원: 라틴어 clarus('밝은')에서.
@@ -743,6 +755,9 @@
 ### coldest | ˈkoʊldɪst
 - 어원: cold(차가운)+최상급 -est 파생
 1. 가장 추운
+
+### coleslaw | ˈkoʊlslɔ
+1. [명사 (n.)] 콜슬로(양배추 샐러드)
 
 ### collaboration | kəˌlæbəˈɹeɪʃən
 - 어원: 라틴 collaborare(com-+laborare 일하다)+-ation
@@ -967,6 +982,9 @@
 - 어원: computer(계산기)+science(학문)의 결합
 1. 컴퓨터과학
 
+### con | kɑn
+1. [명사 (n.)] 반대, 단점
+
 ### concede | kənˈsid
 - 어원: 라틴어 concedere(물러나 양보하다)에서
 1. 상대 주장의 일부가 맞다고 인정하다
@@ -1081,6 +1099,9 @@
 ### congestion | kənˈdʒɛs.tʃən
 - 어원: 라틴어 congerere(쌓다)에서 유래
 1. 도로가 차로 가득 차 막히는 상태
+
+### congrats | kənˈɡɹæts
+1. [감탄사 (interj.)] 축하해
 
 ### congratulating | kənˈɡɹætʃəˌleɪtɪŋ
 - 어원: 라틴어 congratulari(함께 기뻐하다) 파생
@@ -1242,6 +1263,9 @@
 - 어원: 고대 영어 cōc, 라틴어 coquus(요리사)에서
 1. 요리하다
 2. 요리사
+
+### cookbook | ˈkʊkbʊk
+1. [명사 (n.)] 요리책
 
 ### cookie | ˈkʊki
 - 어원: 네덜란드어 koekje(작은 케이크)에서 유래
@@ -1442,6 +1466,9 @@
 - 어원: cover(덮다)+-ed 과거분사
 1. 다룬, 처리한
 
+### coworker | ˈkoʊwɝkɚ
+1. [명사 (n.)] 동료, 직장 동료
+
 ### crack | kɹæk
 1. [동사 (v.)] 갈라지다, 금이 가다
 
@@ -1602,6 +1629,9 @@
 ### cup of coffee | ˌkʌp əv ˈkɔ.fi
 - 어원: cup(잔)+of coffee(커피의)의 결합
 1. 커피 한 잔
+
+### cupcake | ˈkʌpkeɪk
+1. [명사 (n.)] 컵케이크
 
 ### curb | kɝb
 1. [동사] 억제하다, 제한하다

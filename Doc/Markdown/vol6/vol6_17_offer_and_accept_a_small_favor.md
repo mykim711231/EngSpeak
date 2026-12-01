@@ -28,6 +28,21 @@ A는 같은 건물에 사는 이웃이고 B는 장을 많이 봐서 봉투를 �
 - **B** Great. / I'll drop by around six. / It's the least I can do.
   - 좋아요. 6시쯤에 들를게요. 그 정도는 해야죠.
 
+### 2. 비 오는 날 우산을 같이 쓸 때
+
+- **A** It's really coming down. / Do you want to share my umbrella?
+  - 비가 정말 쏟아지네요. 제 우산 같이 쓰시겠어요?
+- **B** Are you sure? / I'm only going two blocks.
+  - 괜찮으시겠어요? 저는 두 블록만 가는데요.
+- **A** Of course. / I'm headed that way anyway.
+  - 그럼요. 어차피 그쪽으로 가는 길이에요.
+- **B** Thanks. / I forgot mine at home this morning.
+  - 고마워요. 오늘 아침에 제 우산을 집에 두고 왔어요.
+- **A** No problem. / Let me walk you to the corner.
+  - 별일 아니에요. 모퉁이까지 같이 가 드릴게요.
+- **B** You're a lifesaver. / Can I buy you a coffee sometime?
+  - 정말 살려 주셨네요. 언제 커피 한잔 사 드려도 될까요?
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 같은 건물에 사는 이웃이고 B는 장을 많이 봐서 봉투를 �
   - 아니, 꼭 할게. 돌아오면 문 앞에 둘게. 다시 한번 고마워.
 
 작은 호의는 부담이 적어 보여도 상대가 먼저 나서 주면 고마움이 큽니다. 답례는 크게 하기보다 지금 할 수 있는 작은 것으로 제안하면 관계가 편안하게 이어집니다.
+
+### 2. 이사 상자를 옮기는 이웃 돕기
+
+- **A** You look like you're in a rush. / Need a hand with those boxes?
+  - 급한 것 같아 보여. 그 상자들 옮기는 거 좀 도와줄까?
+- **B** Actually, yes. / Could you hold the elevator for me?
+  - 응, 사실 그래. 엘리베이터 좀 잡아 줄 수 있어?
+- **A** No problem. / Which floor?
+  - 그럼. 몇 층이야?
+- **B** Sixth. / I'm moving a few things to my sister's place.
+  - 6층. 여동생 집으로 몇 가지 옮기는 중이야.
+- **A** I can carry one if you want.
+  - 원하면 하나는 내가 들게.
+- **B** That's really kind. / Thanks a lot.
+  - 정말 친절하네. 고마워.
 
 ## 복습
 

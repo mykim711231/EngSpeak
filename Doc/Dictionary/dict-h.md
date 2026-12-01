@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — H
 
-단어 수: 151
+단어 수: 153
 
 ### ha | hɑ
 - 어원: 감탄사; 웃음소리를 흉내 낸 말
@@ -57,6 +57,9 @@
 ### hand over | ˌhænd ˈoʊ.vɚ
 - 어원: hand(고대 영어 hand) + over(고대 영어 ofer).
 1. 업무나 자료를 다음 사람에게 넘기다
+
+### handful | ˈhændfʊl
+1. [명사 (n.)] 한 줌, 소수
 
 ### handle | ˈhæn.dəl
 - 어원: 고대영어 handlian(손으로 만지다)에서
@@ -485,6 +488,9 @@
 ### honestly | ˈɑ.nɪst.li
 - 어원: honest(라틴 honestus)+-ly
 1. 솔직히 말해서
+
+### honor | ˈɑnɚ
+1. [동사 (v.)] 존경하다, 영광으로 여기다
 
 ### hook | hʊk
 - 어원: 고대 영어 hoc(갈고리)에서 유래

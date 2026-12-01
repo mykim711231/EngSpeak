@@ -28,6 +28,21 @@ A와 B는 친구 넷이 함께 떠나는 여행을 준비합니다. A는 차를 
 - **B** Okay. / I'm still not thrilled about the price, / but I can live with that plan.
   - 좋아. 가격이 마음에 썩 드는 건 아니지만, 그 계획이면 받아들일 수 있어.
 
+### 2. 모임 장소를 두고 의견이 다를 때
+
+- **A** I think we should book the downtown place for the reunion.
+  - 동창회는 시내 쪽 장소를 예약해야 한다고 생각해.
+- **B** I see why you like it, / but it's pricey, / and some people are on a budget.
+  - 왜 그곳이 좋은지는 알아, 그런데 비싸고, 예산이 빠듯한 사람도 있어.
+- **A** That's fair. / My worry is that the cheaper place is too small.
+  - 타당해. 내 걱정은 더 싼 곳이 너무 좁다는 거야.
+- **B** True. / What if we book the small place / but reserve the back room?
+  - 맞아. 작은 곳을 예약하되 뒤쪽 방을 따로 잡으면 어떨까?
+- **A** That could work / if they don't charge extra.
+  - 추가 요금을 받지 않는다면 괜찮을 것 같아.
+- **B** I'll call and ask, / and we can decide together.
+  - 내가 전화해서 물어볼게, 그리고 같이 정하자.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A와 B는 같은 여행에 친구 지수도 부르자는 이야기를 합니다.
   - 동의해. 짐작만 하지 않고 이야기해서 다행이야.
 
 의견이 다를 때는 "네 말이 틀렸어" 대신 "그 부분은 맞아, 다만 나는 이게 걱정이야"로 시작하면 대화가 방어적으로 흐르지 않습니다.
+
+### 2. 선물 예산을 두고 의견이 다를 때
+
+- **A** I was thinking we should all chip in fifty dollars for the gift.
+  - 다들 선물값으로 50달러씩 내면 좋겠다고 생각했어.
+- **B** I get the idea, / but that's a lot for some of us / because payday isn't until Friday.
+  - 생각은 알겠는데, 우리 중 누군가에겐 부담이 커, 월급날이 금요일이라 그전까지는 특히.
+- **A** Good point. / I didn't think about the timing.
+  - 좋은 지적이야. 시기를 생각 못 했어.
+- **B** Maybe we set a range / and let people give what they can.
+  - 금액 범위를 정하고 각자 할 수 있는 만큼 내게 하면 어떨까.
+- **A** I like that. / Nobody should feel pressured.
+  - 좋아. 아무도 부담을 느끼면 안 되지.
+- **B** Agreed. / I'll send a message with a suggested amount, / not a requirement.
+  - 동의해. 권장 금액을 적어서 보내되, 의무는 아니라고 할게.
 
 ## 복습
 

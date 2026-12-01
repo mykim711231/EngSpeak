@@ -28,6 +28,21 @@ A는 B의 이사를 돕기로 했던 친구이고, B는 전날 밤에 약속이 
 - **B** Help me unpack this weekend, / and next time, tell me the moment you know. / Not the night before.
   - 이번 주말에 짐 푸는 것 좀 도와주고, 다음부터는 알게 되는 순간 말해 줘. 전날 밤 말고.
 
+### 2. 팀 회의 자료를 늦게 보냈을 때
+
+- **A** I owe you an apology. / I sent the slides after the meeting started.
+  - 사과해야겠어. 회의가 시작된 뒤에 슬라이드를 보냈어.
+- **B** Yeah, / we had to present without them. / It was rough.
+  - 응, 우리는 자료 없이 발표해야 했어. 힘들었어.
+- **A** I know. / I finished them late because I kept adding changes, / and that was a bad call.
+  - 알아. 계속 수정을 더하다가 늦게 끝냈어, 그건 잘못된 판단이었어.
+- **B** I appreciate you owning it. / Next time, send what you have on time.
+  - 인정해 줘서 고마워. 다음엔 있는 것만이라도 제때 보내 줘.
+- **A** You have my word. / Can I redo the summary for tomorrow?
+  - 약속할게. 내일을 위해 요약을 다시 만들어도 될까?
+- **B** That would help. / Thanks for not making excuses.
+  - 그러면 도움이 될 거야. 변명하지 않아서 고마워.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A와 B는 친한 친구입니다. 이번에는 A가 B의 생일 저녁 약속을
   - 좋아. 저녁 한 번, 그리고 두고 보자.
 
 사과할 때는 "미안해"만 반복하기보다 무엇을 잘못했는지 구체적으로 말하고, 이유는 한 번만 짧게 설명하세요. 마지막에는 상대에게 어떻게 만회하면 좋을지 물으면 책임을 다하는 태도가 전해집니다.
+
+### 2. 친구의 물건을 망가뜨렸을 때
+
+- **A** I need to tell you something. / I dropped your camera at the park.
+  - 말할 게 있어. 공원에서 네 카메라를 떨어뜨렸어.
+- **B** You what? / That was my dad's.
+  - 뭐라고? 그건 우리 아빠 거였어.
+- **A** I know, / and I'm really sorry. / I should have been more careful.
+  - 알아, 정말 미안해. 더 조심했어야 했어.
+- **B** I'm upset, / but I'm glad you told me right away.
+  - 속상하지만, 바로 말해 줘서 다행이야.
+- **A** I'll get it repaired, / and I'll cover whatever it costs.
+  - 수리 맡길게, 그리고 비용은 내가 다 낼게.
+- **B** Okay. / Let's take it in together this weekend.
+  - 알았어. 이번 주말에 같이 맡기러 가자.
 
 ## 복습
 

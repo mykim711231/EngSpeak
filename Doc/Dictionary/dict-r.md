@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — R
 
-단어 수: 291
+단어 수: 298
 
 ### rabies | ˈɹeɪ.biz
 - 어원: 라틴어 rabies(미침) ← rabere(미치다)
@@ -24,6 +24,9 @@
 ### rain | ɹeɪn
 - 어원: 고대영어 regn, 게르만어 공통 조어에서
 1. 비가 오다
+
+### raincheck | ˈɹeɪntʃɛk
+1. [명사 (n.)] 다음으로 미룸, 재초대 약속
 
 ### rainy | ˈɹeɪni
 - 어원: rain(고대영어 regn)+-y(고대영어 -ig)
@@ -233,6 +236,9 @@
 - 어원: 라틴어 receptio(받음)에서, recipere 파생
 1. 접수, 리셉션; 환영회
 
+### recipe | ˈɹɛsəpi
+1. [명사 (n.)] 조리법, 요리법
+
 ### recipes | ˈɹɛsəpiz
 - 어원: 라틴어 recipere(받다)의 명령형에서
 1. 조리법, 레시피
@@ -301,6 +307,9 @@
 ### redline | ˈɹɛdˌlaɪn
 - 어원: red(고대영어 rēad)+line(라틴 linea) 결합; 수정 표시 관행
 1. 수정 사항 표시, 레드라인
+
+### redo | ɹiˈdu
+1. [동사 (v.)] 다시 하다
 
 ### reduce | ɹɪˈdus
 - 어원: 라틴 reducere(re-+ducere 이끌다)
@@ -395,6 +404,9 @@
 ### registration | ˌɹɛdʒ.əˈstɹeɪ.ʃən
 - 어원: 중세 라틴어 registratio, registrum(기록부)에서
 1. 새 환자의 정보를 병원에 등록하는 일
+
+### regret | ɹɪˈɡɹɛt
+1. [동사 (v.)] 후회하다
 
 ### regular | ˈɹɛɡjəlɚ
 - 어원: 라틴어 regularis(regula '규칙').
@@ -886,6 +898,9 @@
 - 어원: return(프랑스어 retorner)+-s 3인칭·복수
 1. 고객이 다시 돌려보낸 상품
 
+### reunion | ɹiˈjunjən
+1. [명사 (n.)] 재회, 동창회
+
 ### reveal | ɹɪˈvil
 - 어원: 라틴어 revelare(베일을 벗기다)에서
 1. 드러내다, 밝혀내다
@@ -928,6 +943,9 @@
 ### rework | ˌɹiˈwɝk
 - 어원: re(다시)+work(작업)의 결합
 1. 재작업
+
+### rewrote | ɹiˈɹoʊt
+1. [동사 (v.)] 다시 썼다 (rewrite의 과거형)
 
 ### Reyes | ˈɹeɪɛs
 - 어원: 스페인어 성, '왕들'의 뜻
@@ -1126,6 +1144,9 @@
 
 ### row | ɹoʊ
 1. [명사] 줄, 열
+
+### rsvp | ˌɑɹɛsviˈpi
+1. [명사 (n.)] 참석 여부 회신
 
 ### rug | ɹʌɡ
 - 출처: vol5-12

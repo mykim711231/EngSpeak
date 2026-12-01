@@ -28,6 +28,21 @@ A는 명절에 만난 이모이고 B는 오랜만에 얼굴을 비춘 조카입�
 - **B** It's good, thanks. / I'm learning a lot. / And your tomatoes are doing better than mine.
   - 좋아요, 고마워요. 많이 배우고 있어요. 그리고 이모 토마토가 제 것보다 잘 자라네요.
 
+### 2. 건강 이야기를 캐묻는 친척
+
+- **A** You've lost weight. / Are you sick or something?
+  - 살이 빠졌구나. 어디 아픈 거니?
+- **B** I'd rather not get into my health today, / if that's okay.
+  - 오늘은 건강 이야기는 하고 싶지 않아요, 괜찮다면요.
+- **A** I'm just worried about you.
+  - 그냥 네가 걱정돼서 그래.
+- **B** I appreciate that. / Could we talk about something else?
+  - 걱정해 주셔서 고마워요. 다른 이야기해도 될까요?
+- **A** Sure. / Did I tell you about my trip?
+  - 그래. 내 여행 이야기 했던가?
+- **B** No, / I'd love to hear it.
+  - 아니요, 듣고 싶어요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 같은 팀의 선배이고 B는 최근 승진한 동료입니다. 회식 �
   - 괜찮아요. 그냥 선을 긋는 거예요. 선배를 밀어내는 건 아니에요. 대신 여행 이야기해 주세요.
 
 경계를 세울 때는 상대를 나쁜 사람으로 몰지 않고 "지금은 이 이야기를 하고 싶지 않다"는 식으로 내 쪽 상태를 말하는 편이 좋습니다. 대신 편한 주제를 하나 건네면 대화가 어색하게 끊기지 않습니다.
+
+### 2. 결혼 계획을 묻는 이웃
+
+- **A** So when are you two finally tying the knot?
+  - 그래서 두 분은 언제 결혼해요?
+- **B** That's a private matter for us, / if you don't mind.
+  - 그건 저희끼리의 사적인 문제예요, 괜찮으시다면.
+- **A** Oh, I didn't mean to pry.
+  - 아, 괜히 캐물을 생각은 아니었어요.
+- **B** No worries. / We're happy with things as they are.
+  - 괜찮아요. 저희는 지금 그대로가 만족스러워요.
+- **A** Fair enough. / How's the new puppy, by the way?
+  - 알겠어요. 그나저나 새 강아지는 어때요?
+- **B** He's a handful, / but he's adorable.
+  - 손이 많이 가지만, 정말 귀여워요.
 
 ## 복습
 

@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — E
 
-단어 수: 171
+단어 수: 173
 
 ### E-5023 | ˈiˌfaɪvˌoʊˌtuˌθɹi
 - 어원: 제품·모델 코드(E 약자+숫자), 어원 불확실
@@ -203,6 +203,9 @@
 ### embarrass | ɪmˈbɛɹ.əs
 - 어원: 프랑스어 embarrasser(막다)에서
 1. 누군가를 난처하게 만들다
+
+### emcee | ˈɛmsi
+1. [명사 (n.)] 진행자, 사회자
 
 ### emergency | ɪˈmɝdʒənsi
 - 어원: 라틴어 emergere(솟아나다)에서
@@ -503,6 +506,9 @@
 - 어원: examination(시험)의 준말
 1. 시험
 2. 진찰
+
+### examiner | ɪɡˈzæmɪnɚ
+1. [명사 (n.)] 심사관, 시험관
 
 ### example | ɪɡˈzæm.pəl
 - 어원: 라틴어 exemplum(견본)에서, eximere 파생

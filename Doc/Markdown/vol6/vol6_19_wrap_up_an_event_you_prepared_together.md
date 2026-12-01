@@ -28,6 +28,21 @@ A와 B는 동네 행사 준비 위원이고, 행사가 끝난 직후 현장에 �
 - **B** I am. / I'll send a calendar invite, / and we can decide what to change for next spring.
   - 돼. 내가 일정 초대를 보낼게, 그리고 내년 봄에 뭘 바꿀지 정하자.
 
+### 2. 팀 워크숍을 마무리할 때
+
+- **A** Great workshop today. / The group activities really worked.
+  - 오늘 워크숍 좋았어. 조별 활동이 정말 효과가 있었어.
+- **B** They did. / I'm going to send out a short survey tomorrow.
+  - 그러게. 나는 내일 짧은 설문을 보낼 거야.
+- **A** Good idea. / I'll collect the name tags / and return the rented chairs.
+  - 좋은 생각이야. 나는 명찰을 모으고 대여한 의자를 반납할게.
+- **B** Thanks. / What should we keep for next time?
+  - 고마워. 다음에 뭘 유지하면 좋을까?
+- **A** The small-group format, definitely. / People opened up more.
+  - 소규모 조 편성은 확실히 유지하자. 사람들이 더 열린 이야기를 했어.
+- **B** Agreed. / Let's do a ten-minute debrief on Friday.
+  - 동의해. 금요일에 10분짜리 평가 회의를 하자.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A와 B는 동네 행사 준비 위원이고, 행사가 끝난 직후 현장에 �
   - 완벽해. 1시까지 끝나면 그다음에 창고를 정리할 수 있어.
 
 행사 뒤에는 잘된 점을 먼저 말해 분위기를 살린 다음, 남은 일을 구체적으로 나누면 부담이 줄어듭니다. 다음 행사를 위한 계획은 `be going to`, 바로 정한 일은 `will`, 날짜가 정해진 약속은 현재진행형으로 구분해 말하세요.
+
+### 2. 동네 바자회를 마무리할 때
+
+- **A** We made more than we expected at the bake sale.
+  - 바자회에서 예상보다 많이 벌었어.
+- **B** We did. / The cupcakes sold out by noon.
+  - 그러게. 컵케이크가 정오까지 다 팔렸어.
+- **A** I'm going to count the cash / and send the total to the treasurer tonight.
+  - 나는 현금을 세고 오늘 밤 회계 담당자에게 총액을 보낼 거야.
+- **B** Perfect. / I'll post the photos / and thank the volunteers in the group chat.
+  - 완벽해. 나는 사진을 올리고 단체 채팅에 자원봉사자들에게 감사 인사를 할게.
+- **A** Great. / Should we meet next week to plan the winter one?
+  - 좋아. 겨울 행사를 계획하려고 다음 주에 만날까?
+- **B** Let's do Wednesday at six. / I'll send the invite.
+  - 수요일 6시로 하자. 초대를 보낼게.
 
 ## 복습
 

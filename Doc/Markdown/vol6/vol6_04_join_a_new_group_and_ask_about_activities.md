@@ -28,6 +28,21 @@ A는 도예 모임을 운영하는 사람이고 B는 도서관에서 전단을 �
 - **B** That's reasonable. / I'll try one session before I join.
   - 합리적이네요. 가입 전에 한 번 체험해 볼게요.
 
+### 2. 독서 모임 가입 문의
+
+- **A** Welcome. / Is this your first time at the book club?
+  - 환영해요. 독서 모임은 처음이세요?
+- **B** Yes. / A coworker told me you meet once a month.
+  - 네. 동료가 한 달에 한 번 모인다고 하더라고요.
+- **A** That's right. / We pick one book and discuss it over coffee.
+  - 맞아요. 책 한 권을 정해서 커피 마시며 이야기해요.
+- **B** How do you choose the books? / Do members vote?
+  - 책은 어떻게 정하나요? 회원들이 투표하나요?
+- **A** We take turns suggesting a title, / then the group votes.
+  - 돌아가면서 책을 추천하고, 그다음 모임에서 투표해요.
+- **B** Sounds easy enough. / Could I sit in on the next meeting before joining?
+  - 괜찮네요. 가입 전에 다음 모임에 참관해 봐도 될까요?
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 목요일 저녁에 일이 있어 정기 모임에 나오기 어렵습니�
   - 알겠습니다. 토요일에 뵐게요. 도와주셔서 감사합니다.
 
 가입 문의에서는 활동, 일정, 비용, 준비물을 순서대로 확인하면 빠뜨리는 일이 줄어듭니다.
+
+### 2. 요가 클래스 체험 문의
+
+- **A** I'm interested in the Tuesday yoga class. / Is it okay for beginners?
+  - 화요일 요가 수업에 관심이 있어요. 초보자도 괜찮나요?
+- **B** Absolutely. / Most of the group is new to it.
+  - 물론이죠. 대부분 이제 막 시작한 분들이에요.
+- **A** Do I need to bring my own mat?
+  - 제 매트를 가져와야 하나요?
+- **B** We have a few extras, / but it's more comfortable to bring your own.
+  - 여분이 몇 개 있긴 한데, 본인 것을 가져오는 게 더 편해요.
+- **A** Good. / Can I pay for single classes, or is it monthly only?
+  - 좋네요. 한 번씩 낼 수 있나요, 아니면 월 단위만 되나요?
+- **B** You can do drop-in for fifteen dollars, / or a monthly pass if you come often.
+  - 한 번에 15달러로 들을 수 있고, 자주 오시면 월 이용권도 있어요.
 
 ## 복습
 

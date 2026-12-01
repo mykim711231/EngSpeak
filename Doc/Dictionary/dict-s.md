@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — S
 
-단어 수: 506
+단어 수: 513
 
 ### safe | seɪf
 - 어원: 라틴어 salvus(온전한)에서
@@ -158,6 +158,9 @@
 - 어원: 고대 프랑스어 scars, 라틴어 excarpsus(뽑아낸)에서
 1. 수요에 비해 부족한
 
+### scarf | skɑɹf
+1. [명사 (n.)] 스카프, 목도리
+
 ### schedule | ˈskɛdʒ.ul
 - 어원: 라틴어 schedula ← 그리스어 skhedē
 1. 방문이나 수리를 날짜와 시간에 맞춰 잡다
@@ -218,6 +221,9 @@
 ### screenshots | ˈskɹinˌʃɑts
 - 어원: screen(화면)+shots(촬영)의 결합
 1. 스크린샷, 화면 캡처
+
+### script | skɹɪpt
+1. [명사 (n.)] 대본, 각본
 
 ### seafood | ˈsifud
 - 출처: vol2-06
@@ -667,6 +673,9 @@
 - 어원: 중세 영어 sheltron(방패 진형)에서, '피난처'
 1. 더위나 재난을 피할 수 있는 장소
 
+### shelves | ʃɛlvz
+1. [명사 (n.)] 선반들 (shelf의 복수)
+
 ### shelving | ˈʃɛlvɪŋ
 - 어원: shelve(고대 영어 scylfe 선반)+-ing
 1. 선반, 진열대
@@ -955,6 +964,9 @@
 ### six-week | ˈsɪksˌwik
 - 어원: six(여섯)+week(주)의 결합
 1. 6주짜리, 6주간의
+
+### sixth | sɪksθ
+1. [형용사 (adj.)] 여섯 번째의
 
 ### sixty | ˈsɪksti
 - 어원: 고대영어 siextig(six+접미 -tig)
@@ -1454,6 +1466,9 @@
 - 어원: stake(고대 영어 staca 말뚝)+holder(가진 자)
 1. 결정에 이해관계가 있는 사람이나 단체
 
+### stall | stɔl
+1. [명사 (n.)] 좌판, 진열대
+
 ### stalls | stɔlz
 - 어원: stall(멈추다)+-s 3인칭 단수, 고대 영어 steall에서
 1. (진행이) 멈추다, 지체되다
@@ -1801,6 +1816,9 @@
 - 어원: 라틴어 studere('열중하다').
 1. 학생
 
+### studio | ˈstudiˌoʊ
+1. [명사 (n.)] 스튜디오, 작업실
+
 ### study | ˈstʌd.i
 - 어원: 라틴어 studium, studere(열중하다)에서
 1. 공부하다
@@ -1997,6 +2015,9 @@
 - 출처: common-words
 1. 물론이죠, 좋아요
 2. 확신하는
+
+### surgery | ˈsɝdʒəɹi
+1. [명사 (n.)] 수술
 
 ### surprise | sɚˈpɹaɪz
 - 어원: 프랑스어 surprendre ← sur(위)+prendre(잡다)

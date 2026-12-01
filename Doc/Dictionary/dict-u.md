@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — U
 
-단어 수: 62
+단어 수: 63
 
 ### um | ʌm
 - 어원: 감탄사, 망설임을 나타내는 소리.
@@ -56,6 +56,9 @@
 ### understand | ˌʌndɚˈstænd
 - 어원: under(아래)+stand(서다): 이해하다
 1. 이해하다, 알아듣다
+
+### understandable | ˌʌndɚˈstændəbəl
+1. [형용사 (adj.)] 이해할 수 있는
 
 ### understanding | ˌʌn.dɚˈstæn.dɪŋ
 - 어원: understand(이해하다)+-ing(명사형)의 결합

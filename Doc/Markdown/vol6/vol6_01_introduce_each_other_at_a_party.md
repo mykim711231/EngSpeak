@@ -28,6 +28,21 @@ A는 친구 제니의 파티에 온 손님이고 B도 같은 파티에 온 손�
 - **B** Not at all. / Let's swap numbers.
   - 그럼요. 번호를 주고받아요.
 
+### 2. 친구와 함께 온 손님
+
+- **A** Sorry to interrupt. / Are you here with the host?
+  - 실례합니다. 주최자와 함께 오셨어요?
+- **B** Kind of. / I'm a friend of Jenny's roommate.
+  - 그런 셈이에요. 제니 룸메이트의 친구예요.
+- **A** Oh, so we have a mutual friend. / I'm Alex.
+  - 아, 그럼 우리 공통 친구가 있네요. 저는 알렉스예요.
+- **B** Nice to meet you, Alex. / I don't really know anyone here yet.
+  - 만나서 반가워요, 알렉스. 아직 여기서 아는 사람이 거의 없어요.
+- **A** Don't worry. / Most people here are pretty friendly. / I'll show you around.
+  - 걱정 마세요. 여기 사람들은 대부분 친절해요. 제가 둘러보게 해 줄게요.
+- **B** That would help a lot. / I'm terrible at mingling on my own.
+  - 그러면 정말 도움이 될 거예요. 저는 혼자 어울리는 걸 정말 못하거든요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 파티에서 케이크를 가져온 사람에게 말을 거는 손님 Maya�
   - 그럼요. 이번 주에 커피 마시면서 보여 드릴게요.
 
 처음 만난 사람에게는 `Do you...?`보다 `Would you mind...?`나 `Could I ask...?`를 쓰면 부담이 적습니다.
+
+### 2. 같은 악기를 연주하는 손님
+
+- **A** Is that a guitar case? / Do you play?
+  - 그거 기타 케이스예요? 연주하세요?
+- **B** A little. / I've been taking lessons for about a year.
+  - 조금요. 한 1년 정도 레슨을 받고 있어요.
+- **A** No kidding. / I play too, mostly acoustic. / We should jam sometime.
+  - 정말요? 저도 쳐요, 주로 어쿠스틱으로요. 언제 한번 같이 연주해요.
+- **B** I'd be into that. / Do you know any good open mic nights around here?
+  - 좋아요. 이 근처에 괜찮은 오픈 마이크 행사 알아요?
+- **A** There's one at the café on Fifth every Thursday. / It's pretty low-key.
+  - 5번가 카페에서 매주 목요일에 해요. 분위기가 꽤 편해요.
+- **B** Perfect. / Send me the time and I'll try to make it.
+  - 좋네요. 시간을 보내 주면 맞춰 가 볼게요.
 
 ## 복습
 

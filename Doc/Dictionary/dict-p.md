@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — P
 
-단어 수: 325
+단어 수: 331
 
 ### p | pi
 - 어원: p.m.(post meridiem)의 머리글자 p; 라틴 post '후'
@@ -275,6 +275,9 @@
 - 출처: vol5-08
 1. [명사] 급여 수표, 월급
 
+### payday | ˈpeɪdeɪ
+1. [명사 (n.)] 월급날, 급여일
+
 ### paying customers | ˈpeɪ.ɪŋ ˈkʌs.tə.mɚz
 - 어원: paying(pay+-ing)+customer(라틴어 consuetudo 관습) 결합
 1. 실제로 돈을 내고 서비스를 쓰는 고객
@@ -529,6 +532,9 @@
 ### pickup spot | ˈpɪk.ʌp spɑt
 - 어원: pickup(픽업)+spot(장소)의 결합
 1. 차를 타기로 한 지점
+
+### picnic | ˈpɪknɪk
+1. [명사 (n.)] 소풍, 피크닉
 
 ### picture | ˈpɪktʃɚ
 - 어원: 라틴어 pictura ← pingere(그리다)
@@ -995,6 +1001,9 @@
 - 어원: 라틴어 pretium(값)에서
 1. 가격, 요금
 
+### pricey | ˈpɹaɪsi
+1. [형용사 (adj.)] 비싼, 값비싼
+
 ### pricing | ˈpɹaɪsɪŋ
 - 어원: price(라틴 pretium)+-ing
 1. 가격, 요금
@@ -1055,6 +1064,9 @@
 ### Priya | ˈpɹijə
 - 어원: 산스크리트어 priya(사랑스러운)에서 온 이름
 1. 프리야 (사람 이름)
+
+### pro | pɹoʊ
+1. [명사 (n.)] 찬성, 장점
 
 ### probably | ˈpɹɑbəbli
 - 어원: 라틴어 probabilis(그럴듯한)에서 파생
@@ -1223,6 +1235,9 @@
 - 어원: provision(준비)+-al(형용사형)의 결합
 1. 임시로 정한
 
+### pry | pɹaɪ
+1. [동사 (v.)] 비집어 열다, 캐묻다
+
 ### public | ˈpʌblɪk
 - 어원: 라틴 publicus(poplicus, populus 사람들)→프랑스어
 1. 공공의, 공용의
@@ -1252,6 +1267,9 @@
 ### pull up | pʊl ʌp
 - 어원: pull(당기다)+up(위로) 차를 세우다
 1. 차가 장소에 다가와 멈추다
+
+### puppy | ˈpʌpi
+1. [명사 (n.)] 강아지
 
 ### purchase | ˈpɝ.tʃəs
 - 출처: vol2-15

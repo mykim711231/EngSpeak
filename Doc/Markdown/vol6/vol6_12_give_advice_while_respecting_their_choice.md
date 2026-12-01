@@ -28,6 +28,21 @@ A는 이직을 고민하는 B의 이야기를 들어 주는 친구입니다. A�
 - **B** I know. / Honestly, saying it out loud helps. / I think I already know what I want.
   - 알아. 솔직히 소리 내서 말하니 도움이 돼. 나는 이미 답을 알고 있는 것 같아.
 
+### 2. 대학원 진학을 고민하는 친구
+
+- **A** You mentioned you're thinking about grad school. / What's pulling you toward it?
+  - 대학원을 생각 중이라고 했지. 뭐가 마음을 끄는 거야?
+- **B** I want to switch fields, / but I'd have to take on loans.
+  - 분야를 바꾸고 싶은데, 학자금 대출을 받아야 해.
+- **A** That's a big trade-off. / Would it help to list the pros and cons?
+  - 큰 맞바꿈이네. 장단점을 적어 보면 도움이 될까?
+- **B** Maybe. / I also don't want to regret not trying.
+  - 아마도. 도전하지 않은 걸 후회하고 싶지도 않아.
+- **A** Fair. / It's your call, / and I'll support whatever you pick.
+  - 그렇지. 결정은 네 몫이고, 뭘 고르든 응원할게.
+- **B** Thanks. / Just saying it out loud makes it clearer.
+  - 고마워. 소리 내서 말하니 더 분명해지네.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 다른 도시로 옮길지를 고민하는 B와 이야기합니다. B의 �
   - 그러면 도움이 될 거야. 어느 쪽이든 하룻밤 생각해 보고 싶어.
 
 조언할 때는 결론을 대신 내려 주기보다 선택지와 그 결과를 함께 정리해 주는 편이 좋습니다. 마지막에 "결정은 네 몫"이라고 말해 주면 조언이 압박으로 들리지 않습니다.
+
+### 2. 승진 제안과 가족 시간 사이
+
+- **A** So the promotion comes with more travel?
+  - 그래서 승진하면 출장이 더 많아진다고?
+- **B** Yeah, / about two weeks a month. / I keep going back and forth.
+  - 응, 한 달에 2주 정도. 계속 오락가락하고 있어.
+- **A** Can I ask what matters most to you right now?
+  - 지금 네게 가장 중요한 게 뭔지 물어봐도 될까?
+- **B** Being home for my kids, honestly. / But I don't want to stall my career.
+  - 솔직히 아이들과 집에 있는 시간이야. 그런데 경력을 멈추고 싶지는 않아.
+- **A** Both are real. / Want to write down what you'd gain and lose?
+  - 둘 다 중요한 거야. 얻는 것과 잃는 것을 적어 볼래?
+- **B** That would help. / I'll talk it over with my wife and sleep on it.
+  - 그러면 도움이 될 거야. 아내와 의논하고 하룻밤 생각해 볼게.
 
 ## 복습
 

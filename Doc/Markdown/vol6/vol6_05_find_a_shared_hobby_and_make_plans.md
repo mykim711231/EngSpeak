@@ -28,6 +28,21 @@ A와 B는 사진 워크숍에서 만난 사이입니다. 수업이 끝난 뒤 �
 - **B** Six works. / I'm going to charge my battery tonight / so it doesn't die.
   - 6시 좋아요. 배터리가 다 닳지 않게 오늘 밤에 충전해 둘게요.
 
+### 2. 보드게임 모임에서 만난 사이
+
+- **A** Do you come to this board game night often?
+  - 이 보드게임 모임에 자주 오세요?
+- **B** This is my second time. / I'm still learning the rules.
+  - 이번이 두 번째예요. 아직 규칙을 배우는 중이에요.
+- **A** No worries. / We usually play something light first.
+  - 괜찮아요. 보통 가벼운 것부터 해요.
+- **B** That sounds good. / I'm not great at strategy games yet.
+  - 좋네요. 저는 아직 전략 게임을 잘 못해요.
+- **A** Want to team up for the next round? / I can show you as we go.
+  - 다음 판에 같이 팀 할래요? 하면서 알려 줄게요.
+- **B** Sure. / I'd rather learn by playing anyway.
+  - 좋아요. 어차피 해 보면서 배우는 편이 좋아요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A와 B는 사진 워크숍에서 만난 사이입니다. 수업이 끝난 뒤 �
   - 좋아요. 어쨌든 우산은 가져갈게요.
 
 약속을 바꿀 때는 바뀐 이유를 짧게 말하고, 새 시간과 장소를 한 번에 확인하면 실수가 줄어듭니다.
+
+### 2. 친구가 몸이 안 좋아 일정 미루기
+
+- **A** Are we still on for the photo walk tomorrow?
+  - 내일 사진 산책 그대로 하는 거지?
+- **B** I'm actually feeling under the weather. / Could we push it to next week?
+  - 사실 몸이 좀 안 좋아. 다음 주로 미룰 수 있을까?
+- **A** Of course. / Your health comes first.
+  - 그럼. 건강이 먼저지.
+- **B** Thanks. / I'll confirm by Wednesday once I feel better.
+  - 고마워. 나아지면 수요일까지 확정할게.
+- **A** Sounds good. / And I'll hold off on booking the studio until then.
+  - 좋아. 그때까지 스튜디오 예약은 미뤄 둘게.
+- **B** Perfect. / Raincheck on the coffee too.
+  - 좋아. 커피도 다음으로 미루자.
 
 ## 복습
 
