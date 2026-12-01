@@ -28,6 +28,21 @@ A는 제안서를 쓴 Ryan이고 B는 검토자 Jisoo입니다. Jisoo가 좋은 
 - **B** You could revise it. / Keep the key numbers and cut the rest.
   - 수정하시는 게 좋겠어요. 핵심 숫자만 남기고 나머지는 빼세요.
 
+### 2. 제목과 첫 문장 다듬기
+
+- **B** I have one more suggestion. / The title is a little vague.
+  - 제안이 하나 더 있어요. 제목이 조금 모호해요.
+- **A** All right. / What would make it clearer?
+  - 알겠어요. 어떻게 하면 더 분명해질까요?
+- **B** Could you name the result? / For example, "Cut Costs by 20 Percent."
+  - 결과를 제목에 넣어 주시겠어요? 예를 들어 "비용 20퍼센트 절감"처럼요.
+- **A** I like that. / Should I change the first sentence too?
+  - 좋네요. 첫 문장도 바꿔야 할까요?
+- **B** Yes. / Start with the problem, / then give your solution.
+  - 네. 문제로 시작하고, 그다음 해결책을 제시하세요.
+- **A** Got it. / I'll rewrite both parts this afternoon.
+  - 알겠어요. 오늘 오후에 두 부분을 다시 쓸게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 표를 넣으면 페이지가 복잡해질까 걱정합니다. B는 부록�
   - 고마워요. 오늘 밤에 레이아웃을 수정할게요.
 - **B** Perfect. / Send me the new version tomorrow.
   - 좋아요. 내일 새 버전을 보내 주세요.
+
+### 2. 문장 길이와 어조 조정하기
+
+- **A** I revised the table section. / How does it read now?
+  - 표 부분을 수정했어요. 지금은 어떻게 읽히나요?
+- **B** Better. / Some sentences are still too long, though.
+  - 나아졌어요. 그런데 여전히 너무 긴 문장이 몇 개 있어요.
+- **A** Which ones? / Could you point to the worst one?
+  - 어떤 문장이요? 가장 심한 것 하나를 짚어 주시겠어요?
+- **B** The third bullet. / You could split it into two sentences.
+  - 세 번째 항목이요. 두 문장으로 나누는 게 좋겠어요.
+- **A** That's easy. / Is the tone okay for a client?
+  - 그건 쉬워요. 고객에게 보내기에 어조는 괜찮나요?
+- **B** Yes, it's polite and confident.
+  - 네, 정중하고 자신감 있어 보여요.
 
 ## 복습
 

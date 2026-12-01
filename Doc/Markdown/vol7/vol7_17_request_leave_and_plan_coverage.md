@@ -28,6 +28,21 @@ A는 매니저 Daniel이고 B는 직원 Jisoo입니다. Jisoo가 다음 달 연�
 - **A** Perfect. / I'll approve it today.
   - 완벽해요. 오늘 승인할게요.
 
+### 2. 반나절 병가와 급한 업무 처리
+
+- **B** Daniel, I need to take a half day off tomorrow. / I have a doctor's appointment.
+  - 대니얼, 내일 반나절 쉬어야 해요. 병원 예약이 있어요.
+- **A** No problem. / Will you be back in the afternoon?
+  - 괜찮아요. 오후에는 돌아오나요?
+- **B** Yes, by two. / I'll finish the urgent report before I leave.
+  - 네, 2시까지요. 급한 보고서는 떠나기 전에 끝낼게요.
+- **A** Fine. / Who should handle calls while you're out?
+  - 좋아요. 자리에 없는 동안 통화는 누가 맡을까요?
+- **B** Ryan can. / I'll forward my phone to him in the morning.
+  - 라이언이요. 아침에 제 전화를 그에게 돌릴게요.
+- **A** That works. / Take care and let me know how it goes.
+  - 괜찮겠네요. 잘 다녀오고 어떻게 됐는지 알려 주세요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 매니저 Daniel이고 B는 직원 Jisoo입니다. Jisoo가 다음 달 연�
   - 좋아요. 그 뒤에 연차를 승인할게요.
 - **B** Thanks. / I'll confirm the new plan with Maya today.
   - 감사합니다. 오늘 마야와 새 계획을 확인할게요.
+
+### 2. 복귀 후 인수인계 확인하기
+
+- **A** Welcome back. / Did Maya fill you in on the client calls?
+  - 돌아오신 걸 환영해요. 마야가 고객 통화에 대해 알려 줬나요?
+- **B** Yes, this morning. / She left detailed notes.
+  - 네, 오늘 아침에요. 자세한 메모를 남겨 줬어요.
+- **A** Okay. / Is anything still open from that week?
+  - 좋아요. 그 주에 아직 처리 안 된 일이 있나요?
+- **B** One callback. / I'm returning it after lunch.
+  - 콜백 하나요. 점심 후에 전화할게요.
+- **A** Nice. / Thanks for picking it up so quickly.
+  - 좋아요. 빨리 챙겨 줘서 고마워요.
+- **B** Of course. / I'll update the shared calendar this afternoon.
+  - 당연하죠. 오늘 오후에 공유 일정표를 업데이트할게요.
 
 ## 복습
 

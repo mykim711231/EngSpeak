@@ -28,6 +28,21 @@ A는 매니저 Daniel이고 B는 직원 Jisoo입니다. Jisoo의 마감 세 개�
 - **B** They need an answer by four. / I'll focus on it now.
   - 네 시까지 답을 원해요. 지금 집중할게요.
 
+### 2. 두 팀에서 동시에 급한 일을 부탁할 때
+
+- **A** Can you finish the pricing sheet by noon?
+  - 정오까지 가격표를 끝낼 수 있나요?
+- **B** I'm working on the incident report. / Which should come first?
+  - 지금 장애 보고서를 하고 있어요. 어느 것을 먼저 해야 하나요?
+- **A** The incident report. / Pricing can wait until two.
+  - 장애 보고서요. 가격표는 두 시까지 기다릴 수 있어요.
+- **B** Okay. / Should I tell the sales team?
+  - 알겠습니다. 영업팀에 알려야 하나요?
+- **A** Yes. / Let them know the new time.
+  - 네. 새 시간을 알려 주세요.
+- **B** I'll send a quick message now.
+  - 지금 짧게 메시지를 보낼게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 매니저 Daniel이고 B는 직원 Jisoo입니다. Jisoo의 마감 세 개�
   - 아직 몰라요. 제가 지금 전화할게요. 지수 씨는 에스컬레이션에 집중하세요.
 - **B** Understood. / I'll send you a short update by two.
   - 알겠습니다. 2시까지 짧게 업데이트를 보내 드릴게요.
+
+### 2. 주말 근무 요청의 영향 확인하기
+
+- **A** Would you be able to work this weekend?
+  - 이번 주말에 일할 수 있나요?
+- **B** I could, / but I need to know what's at stake.
+  - 할 수는 있는데, 무엇이 걸려 있는지 알아야 해요.
+- **A** The audit starts Monday. / If we miss it, we pay a penalty.
+  - 감사가 월요일에 시작해요. 놓치면 벌금을 물게 돼요.
+- **B** Understood. / Can someone else take part of it?
+  - 알겠습니다. 다른 사람이 일부를 맡을 수 있나요?
+- **A** I'll ask Alex to help with the files.
+  - 알렉스에게 파일 작업을 도와달라고 할게요.
+- **B** Then I can cover the rest.
+  - 그러면 나머지는 제가 맡을 수 있어요.
 
 ## 복습
 

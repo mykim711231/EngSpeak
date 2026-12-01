@@ -28,6 +28,21 @@ A는 매니저 Daniel이고 B는 직원 Jisoo입니다. Jisoo가 과도한 업�
 - **A** Let's pause the new project for two weeks. / I'll also ask for a contractor.
   - 새 프로젝트를 2주 멈추고, 외부 인력도 요청할게요.
 
+### 2. 야근과 주말 근무 부담 말하기
+
+- **B** Daniel, I've been working weekends for a month. / I'm starting to feel worn out.
+  - 대니얼, 한 달째 주말에도 일하고 있어요. 점점 지쳐요.
+- **A** I didn't realize it was that bad. / Which tasks are piling up?
+  - 그렇게 심한 줄 몰랐어요. 어떤 업무가 쌓이고 있나요?
+- **B** The monthly reports and the client emails.
+  - 월간 보고서와 고객 이메일이요.
+- **A** Can any of them wait until next week?
+  - 그중 다음 주로 미뤄도 되는 게 있나요?
+- **B** The reports can wait. / The emails can't.
+  - 보고서는 미뤄도 돼요. 이메일은 안 돼요.
+- **A** Then let's move one report to Maya. / I'll tell her today.
+  - 그럼 보고서 하나를 마야에게 넘겨요. 오늘 그녀에게 말할게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 매니저 Daniel이고 B는 직원 Jisoo입니다. Jisoo가 과도한 업�
   - 좋아요. 2주 뒤에 업무량을 다시 점검해요.
 - **B** Sounds good. / I'll send you a short update on Friday.
   - 좋아요. 금요일에 짧게 업데이트를 보내 드릴게요.
+
+### 2. 지원 인력 온보딩과 업무 분담
+
+- **A** The contractor starts Monday. / Can you get her up to speed?
+  - 외부 인력이 월요일에 시작해요. 그분이 빨리 적응하도록 도와줄 수 있나요?
+- **B** Sure. / I'll walk her through the weekly process.
+  - 그럼요. 주간 절차를 하나씩 설명할게요.
+- **A** Nice. / Which tasks will you hand off first?
+  - 좋아요. 어떤 업무를 먼저 넘길 건가요?
+- **B** The data entry and the status updates.
+  - 데이터 입력과 상태 업데이트요.
+- **A** That should ease the load. / Let's check in on Wednesday.
+  - 그러면 부담이 줄 거예요. 수요일에 확인해요.
+- **B** That works for me. / I'll prepare a short handover guide by then.
+  - 저는 좋아요. 그때까지 짧은 인수인계 안내서를 준비할게요.
 
 ## 복습
 

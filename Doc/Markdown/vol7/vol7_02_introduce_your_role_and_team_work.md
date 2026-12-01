@@ -28,6 +28,21 @@ A는 팀 매니저 Daniel이고 B는 새로 합류한 Jisoo입니다. Daniel이 
 - **B** We hand off each new client to sales / after the training.
   - 교육이 끝나면 새 고객을 영업팀에 넘겨요.
 
+### 2. 주간 회의에서 팀 운영 방식 소개하기
+
+- **A** How does your team organize the week?
+  - 팀에서는 한 주를 어떻게 운영하나요?
+- **B** We start with a short stand-up every morning.
+  - 매일 아침 짧은 스탠드업으로 시작해요.
+- **A** Does everyone join?
+  - 모두 참여하나요?
+- **B** Most of us do. / Two people work from home on Fridays.
+  - 대부분 참여해요. 두 명은 금요일에 재택근무를 해요.
+- **A** And how do you track progress?
+  - 진행 상황은 어떻게 추적하나요?
+- **B** We review the sprint board every Wednesday.
+  - 매주 수요일에 스프린트 보드를 검토해요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 영업팀 동료 Ryan이고 B는 온보딩을 담당하는 Jisoo입니다. 
   - 알겠어요. 그리고 나중에 고객 문제는 누가 처리하나요?
 - **B** Start with me. / I can loop in support if needed.
   - 저에게 먼저 연락 주세요. 필요하면 지원 팀도 연결해 드릴게요.
+
+### 2. 다른 사무실 동료에게 협업 창구 알려 주기
+
+- **A** I'm on the marketing team in Chicago. / Who handles product updates?
+  - 시카고 마케팅 팀 소속인데요. 제품 업데이트는 누가 담당하나요?
+- **B** That's our content team. / They post every other week.
+  - 콘텐츠 팀이 담당해요. 격주로 올려요.
+- **A** Who should I contact about a joint campaign?
+  - 공동 캠페인은 누구에게 연락해야 하나요?
+- **B** Start with Dana. / She leads content.
+  - 데이나에게 먼저 연락하세요. 그분이 콘텐츠 팀을 이끌어요.
+- **A** Does she need a formal request?
+  - 정식 요청서가 필요한가요?
+- **B** A quick email is enough. / Just copy me.
+  - 간단한 이메일이면 충분해요. 저를 참조에 넣어 주세요.
 
 ## 복습
 

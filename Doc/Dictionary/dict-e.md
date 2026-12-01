@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — E
 
-단어 수: 173
+단어 수: 177
 
 ### E-5023 | ˈiˌfaɪvˌoʊˌtuˌθɹi
 - 어원: 제품·모델 코드(E 약자+숫자), 어원 불확실
@@ -42,6 +42,14 @@
 - 어원: earn(고대영어 earnian 얻다)+place(그리스어 plateia 광장)
 1. 들어갈 만한 가치가 있다
 
+### earphone | ˈɪɹ.foʊn
+- 출처: vol7-12
+1. [명사] 이어폰 (보통 복수 earphones)
+
+### ease | iz
+- 출처: vol7-18
+1. [동사] 덜어 주다, 완화하다
+
 ### easier | ˈiziɚ
 - 어원: easy(프랑스어 aisié, 라틴 adjacens)+-er 비교급
 1. 더 쉬운, 더 편한
@@ -76,6 +84,10 @@
 1. 먹기, 식사
 2. 먹는
 
+### echo | ˈɛ.koʊ
+- 출처: vol7-12
+1. [명사] 메아리, 울림
+
 ### edge | ɛdʒ
 - 출처: vol5-04
 1. [명사] 가장자리, 끝; 날
@@ -86,6 +98,10 @@
 ### edit access | ˈɛd.ɪt ˈæk.sɛs
 - 어원: edit(라틴 ēdere 산출하다)+access(라틴 accedere) 결합
 1. 내용을 고치고 저장할 수 있는 권한
+
+### editor | ˈɛd.ɪ.tɚ
+- 출처: vol7-08
+1. [명사] 편집자
 
 ### effect | ɪˈfɛkt
 - 어원: 라틴어 efficere(해내다)에서

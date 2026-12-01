@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — G
 
-단어 수: 113
+단어 수: 115
 
 ### gain | ɡeɪn
 - 어원: 고대 프랑스어 gaaignier(벌다), 게르만어에서
@@ -68,6 +68,10 @@
 ### generalize | ˈdʒɛn.ɚ.əl.aɪz
 - 어원: 라틴어 generalis(genus '종류').
 1. 좁은 사례에서 넓은 결론을 끌어내다
+
+### generate | ˈdʒɛn.ə.ɹeɪt
+- 출처: vol7-09
+1. [동사] 생성하다, 만들어 내다
 
 ### generic | dʒəˈnɛɹɪk
 1. [형용사] 일반적인, 총칭의
@@ -263,6 +267,10 @@
 ### goodbye | ˌɡʊdˈbaɪ
 - 어원: God be with ye('신이 함께하길')의 축약.
 1. 안녕히 가세요, 작별 인사
+
+### goodness | ˈɡʊd.nəs
+- 출처: vol7-16
+1. [명사] 선함, (thank goodness) 다행
 
 ### got it | ɡɑt ɪt
 - 어원: get(고대영어 gietan 얻다) 과거형+it

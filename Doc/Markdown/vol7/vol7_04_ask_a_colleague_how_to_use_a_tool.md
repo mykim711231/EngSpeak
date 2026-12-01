@@ -28,6 +28,21 @@ A는 같은 팀 동료 Alex이고 B는 새로 합류한 Jisoo입니다. Jisoo가
 - **B** Perfect. / I'll try it now.
   - 완벽해요. 지금 해 볼게요.
 
+### 2. 캘린더에서 회의실 예약하기
+
+- **A** Could you show me how to book a meeting room?
+  - 회의실을 예약하는 방법을 보여 주시겠어요?
+- **B** Open the calendar and click "New event."
+  - 캘린더를 열고 "새 일정"을 누르세요.
+- **A** Do I add the room there?
+  - 거기에서 회의실도 추가하나요?
+- **B** Yes. / Search for "Room 3B" and add it.
+  - 네. "3B 회의실"을 검색해서 추가하세요.
+- **A** What if the room is already taken?
+  - 회의실이 이미 예약돼 있으면요?
+- **B** Pick another one. / The list shows which rooms are free.
+  - 다른 곳을 고르세요. 목록에 사용 가능한 회의실이 나와요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B가 실수로 카드를 잘못된 열로 옮겼습니다. A는 같은 팀 동�
   - 댓글을 남길 때만 가요. 카드 이동은 조용히 처리돼요.
 - **B** Good to know. / I'll fix it now.
   - 알아 두어야겠네요. 지금 바로 고칠게요.
+
+### 2. 공유 문서에 댓글 남기기
+
+- **A** How do I leave a comment on this draft?
+  - 이 초안에 댓글은 어떻게 남기나요?
+- **B** Highlight the sentence and click the comment icon.
+  - 문장을 선택하고 댓글 아이콘을 누르세요.
+- **A** Can I tag someone?
+  - 특정인을 태그할 수 있나요?
+- **B** Type @ and their name. / They'll get an alert.
+  - @를 입력하고 이름을 쓰세요. 상대에게 알림이 가요.
+- **A** Do comments show up in the final version?
+  - 댓글이 최종본에도 보이나요?
+- **B** No. / Resolve them when you're done.
+  - 아니요. 작업이 끝나면 해결 처리하세요.
 
 ## 복습
 

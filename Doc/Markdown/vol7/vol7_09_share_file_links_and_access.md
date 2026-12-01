@@ -28,6 +28,21 @@ A는 링크를 받은 동료 Ryan이고 B는 파일을 공유하는 Jisoo입니�
 - **A** Thanks. / Let me know if you need my employee ID.
   - 감사합니다. 직원 번호가 필요하면 알려 주세요.
 
+### 2. 만료된 링크를 새로 공유하기
+
+- **A** The link you sent me expired.
+  - 보내 주신 링크가 만료됐어요.
+- **B** Let me generate a new one.
+  - 새로 만들어 드릴게요.
+- **A** Could you give me editing rights this time?
+  - 이번에는 편집 권한을 주시겠어요?
+- **B** Sure. / Do you want anyone else on the folder?
+  - 네. 폴더에 다른 사람도 추가할까요?
+- **A** Please add my teammate Sam.
+  - 제 동료 샘을 추가해 주세요.
+- **B** Done. / The new link will work for thirty days.
+  - 됐어요. 새 링크는 30일 동안 작동해요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A의 회사가 외부 링크를 차단해 폴더가 계속 열리지 않습니�
   - 그게 좋겠어요. 주요 보고서를 먼저 보내 주시겠어요?
 - **B** Sure. / I'll send it in the next ten minutes.
   - 물론이죠. 10분 안에 보낼게요.
+
+### 2. 대용량 파일을 다른 방법으로 보내기
+
+- **A** The attachment didn't go through.
+  - 첨부 파일이 전송되지 않았어요.
+- **B** It's probably too large. / Our email limit is 25 megabytes.
+  - 아마 너무 클 거예요. 저희 이메일 한도는 25메가바이트예요.
+- **A** Can I upload it to the shared drive instead?
+  - 대신 공유 드라이브에 업로드해도 될까요?
+- **B** That works. / Send me the link when it's done.
+  - 괜찮아요. 끝나면 링크를 보내 주세요.
+- **A** Will you be able to open it from your phone?
+  - 휴대폰에서 열 수 있나요?
+- **B** Yes, as long as I'm signed in.
+  - 네, 로그인되어 있으면요.
 
 ## 복습
 

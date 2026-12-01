@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — D
 
-단어 수: 225
+단어 수: 227
 
 ### D | di
 - 어원: 알파벳 넷째 글자, 그리스어 delta에서
@@ -240,6 +240,10 @@
 ### delegate | ˈdɛləɡeɪt
 - 어원: 라틴어 delegare(보내다)에서, '위임하다'의 뜻
 1. 위임하다, 맡기다
+
+### delete | dɪˈlit
+- 출처: vol7-16
+1. [동사] 삭제하다, 지우다
 
 ### deleted | dɪˈlitɪd
 - 어원: 라틴어 delere(지우다)의 과거분사
@@ -639,6 +643,10 @@
 ### district-wide | ˈdɪs.tɹɪkt ˌwaɪd
 - 어원: district(라틴 districtus)+wide(고대 영어 wīd)
 1. 학군 전체에 적용되는
+
+### divide | dɪˈvaɪd
+- 출처: vol7-20
+1. [동사] 나누다, 분배하다
 
 ### division | dɪˈvɪʒ.ən
 - 어원: 라틴 dividere(나누다)+-sion

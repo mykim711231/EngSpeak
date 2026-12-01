@@ -28,6 +28,21 @@ A는 업무를 이어받는 동료 Ryan이고 B는 곧 휴가를 떠나는 Jisoo
 - **A** Got it. / I'll check the folder today, / and we can talk again Thursday.
   - 알겠습니다. 오늘 폴더를 확인하고, 목요일에 다시 이야기해요.
 
+### 2. 정기 업무를 동료에게 넘기기
+
+- **A** Could you take over the weekly newsletter while I'm away?
+  - 제가 없는 동안 주간 뉴스레터를 맡아 주시겠어요?
+- **B** Sure. / Where do the templates live?
+  - 네. 템플릿은 어디에 있나요?
+- **A** In the marketing drive. / I've labeled each one by month.
+  - 마케팅 드라이브에 있어요. 월별로 이름을 붙여 뒀어요.
+- **B** Who approves it before it goes out?
+  - 발송 전에 누가 승인하나요?
+- **A** Our editor. / She checks it on Wednesdays.
+  - 편집자예요. 수요일에 확인해요.
+- **B** Got it. / I'll send her the first draft on Tuesday.
+  - 알겠습니다. 화요일에 첫 초안을 보내 드릴게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 업무를 이어받는 동료 Ryan이고 B는 곧 휴가를 떠나는 Jisoo
   - 알겠어요. 그리고 언제 다시 확인할까요?
 - **B** Friday morning, / before the deadline.
   - 금요일 아침, 마감 전에요.
+
+### 2. 인수인계 후 빠진 자료 확인하기
+
+- **A** I can't find the client contact list.
+  - 고객 연락처 목록을 못 찾겠어요.
+- **B** Sorry. / I saved it on my desktop, not in the folder.
+  - 죄송해요. 폴더가 아니라 제 데스크톱에 저장했어요.
+- **A** Could you send it now?
+  - 지금 보내 주시겠어요?
+- **B** I'm on the train. / I'll do it as soon as I get home.
+  - 지금 기차에 있어요. 집에 도착하는 대로 보낼게요.
+- **A** No rush. / Is there anything else I should know?
+  - 서두르지 않으셔도 돼요. 그 밖에 제가 알아야 할 게 있나요?
+- **B** The login for the portal expires Friday. / Ask IT to renew it.
+  - 포털 로그인이 금요일에 만료돼요. IT팀에 갱신을 요청하세요.
 
 ## 복습
 

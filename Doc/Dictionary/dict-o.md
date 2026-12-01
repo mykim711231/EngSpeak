@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — O
 
-단어 수: 170
+단어 수: 172
 
 ### o'clock | əˈklɑk
 - 어원: of the clock의 축약, '시계의'
@@ -498,8 +498,16 @@
 - 어원: organic(그리스어 organon 기관)+growth(고대 노르드어 groa)
 1. 광고나 프로모션 없이 생긴 성장
 
+### organize | ˈɔɹ.ɡə.naɪz
+- 출처: vol7-02
+1. [동사] 정리하다, 조직하다
+
 ### organizer | ˈɔɹ.ɡə.naɪ.zɚ
 1. [명사] 주최자, 정리 도구
+
+### orientation | ˌɔɹ.i.ənˈteɪ.ʃən
+- 출처: vol7-01
+1. [명사] 오리엔테이션, 적응 교육
 
 ### original | əˈɹɪdʒ.ə.nəl
 - 어원: 라틴 originalis, origo(기원)에서

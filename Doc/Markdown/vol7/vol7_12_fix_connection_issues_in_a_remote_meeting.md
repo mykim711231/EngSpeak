@@ -28,6 +28,21 @@ A는 회의 진행자 Maya이고 B는 참석자 Jisoo입니다. Jisoo의 마이�
 - **B** Good plan. / Could you send me the dial-in number just in case?
   - 좋은 계획이네요. 혹시 모르니 전화 접속 번호를 보내 주시겠어요?
 
+### 2. 스피커 울림과 이어폰 전환
+
+- **A** We're getting an echo on your side. / Are you using speakers?
+  - 지수 씨 쪽에서 울림이 들려요. 스피커로 듣고 있나요?
+- **B** Yes, I am. / Should I switch to my earphones?
+  - 네, 그런데요. 이어폰으로 바꿔야 할까요?
+- **A** Please do. / That usually stops the echo.
+  - 그렇게 해 주세요. 보통 그러면 울림이 멈춰요.
+- **B** Okay, one second. / Is it better now?
+  - 네, 잠시만요. 이제 괜찮나요?
+- **A** That fixed it. / Can you hear me without any echo?
+  - 이제 해결됐어요. 제 목소리가 울림 없이 들리나요?
+- **B** Yes, clear. / I'll keep these on for the rest of the call.
+  - 네, 또렷해요. 남은 회의 동안 계속 이어폰을 쓸게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 회의 진행자 Maya이고 B는 참석자 Jisoo입니다. Jisoo의 마이�
   - 좋아요. 모두의 말이 잘 들리나요?
 - **B** Yes, much better. / Thanks for helping me reconnect.
   - 네, 훨씬 잘 들려요. 다시 연결하도록 도와주셔서 감사합니다.
+
+### 2. 영상 화질 낮추고 발표 자료 넘기기
+
+- **A** Your video looks pixelated. / Your internet may be weak today.
+  - 영상이 깨져 보여요. 오늘 인터넷이 약한 것 같아요.
+- **B** It probably is. / Should I turn off my video?
+  - 그런 것 같아요. 영상을 꺼야 할까요?
+- **A** That would help. / We can still hear you fine.
+  - 그게 도움이 될 거예요. 소리는 잘 들리니까요.
+- **B** Done. / Could you advance to the next slide for me?
+  - 껐어요. 대신 다음 슬라이드로 넘겨 주시겠어요?
+- **A** Of course. / I'm sharing my screen now.
+  - 물론이죠. 지금 제 화면을 공유하고 있어요.
+- **B** Great. / I'll follow along and jump in when needed.
+  - 좋아요. 따라가다가 필요하면 끼어들게요.
 
 ## 복습
 

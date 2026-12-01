@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — R
 
-단어 수: 298
+단어 수: 302
 
 ### rabies | ˈɹeɪ.biz
 - 어원: 라틴어 rabies(미침) ← rabere(미치다)
@@ -204,6 +204,10 @@
 - 어원: 라틴어 re+buttare(밀어내다) 반박
 1. 상대 주장에 근거를 들어 반박하다
 
+### recall | ɹɪˈkɔl
+- 출처: vol7-10
+1. [동사] (보낸 메일을) 회수하다, 다시 떠올리다
+
 ### recap | ˈɹi.kæp
 - 어원: re-(다시)+cap(요약): recapitulate의 줄임
 1. 중요한 내용을 짧게 다시 정리한 것
@@ -242,6 +246,10 @@
 ### recipes | ˈɹɛsəpiz
 - 어원: 라틴어 recipere(받다)의 명령형에서
 1. 조리법, 레시피
+
+### recipient | ɹɪˈsɪp.i.ənt
+- 출처: vol7-16
+1. [명사] 수신자, 받는 사람
 
 ### recognition | ˌɹɛkəɡˈnɪʃən
 - 어원: 라틴어 recognoscere(다시 알다)에서 파생
@@ -432,6 +440,10 @@
 ### reimbursement | ˌɹi.ɪmˈbɝs.mənt
 - 어원: re-(다시)+imburse(라틴 bursa 주머니)+-ment 결합
 1. 비용 환급
+
+### rejoin | ˌɹiˈdʒɔɪn
+- 출처: vol7-01
+1. [동사] 다시 참여하다, 재접속하다
 
 ### relate | ɹɪˈleɪt
 - 출처: vol8-05
@@ -943,6 +955,10 @@
 ### rework | ˌɹiˈwɝk
 - 어원: re(다시)+work(작업)의 결합
 1. 재작업
+
+### rewrite | ˌɹiˈɹaɪt
+- 출처: vol7-14
+1. [동사] 다시 쓰다, 고쳐 쓰다
 
 ### rewrote | ɹiˈɹoʊt
 1. [동사 (v.)] 다시 썼다 (rewrite의 과거형)

@@ -28,6 +28,21 @@ A는 매니저 Maya이고 B는 직원 Jisoo입니다. Maya가 발표를 칭찬�
 - **B** Of course. / I'll send it Friday morning because I want your input before the next client call.
   - 물론입니다. 다음 고객 통화 전에 의견을 듣고 싶어서 금요일 오전에 보내겠습니다.
 
+### 2. 발표 속도와 질의응답 피드백
+
+- **B** Thanks for the notes on my presentation. / May I ask about one more thing?
+  - 발표에 대한 의견 감사합니다. 한 가지만 더 여쭤봐도 될까요?
+- **A** Go ahead. / What is it?
+  - 말씀하세요. 뭔가요?
+- **B** Was my pace too fast? / A few people looked lost.
+  - 제 말 속도가 너무 빨랐나요? 몇 명이 이해를 못 한 표정이었어요.
+- **A** A little. / Slow down when you explain the data.
+  - 조금요. 데이터를 설명할 때는 좀 천천히 하세요.
+- **B** Understood. / I'll also leave more time for questions.
+  - 알겠습니다. 질문 시간도 더 남길게요.
+- **A** That helps. / It will make the next talk smoother.
+  - 도움이 되네요. 그러면 다음 발표가 더 매끄러울 거예요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 매니저 Maya이고 B는 직원 Jisoo입니다. Maya가 발표를 칭찬�
   - 정확한 해결책이에요. 물어봐 줘서 좋네요.
 - **B** Thanks. / I'd rather ask than guess.
   - 감사합니다. 짐작하기보다 묻는 게 낫죠.
+
+### 2. 동료의 칭찬에 답하고 조언 구하기
+
+- **A** Several people praised your client update. / Nice work.
+  - 여러 사람이 지수 씨의 고객 업데이트를 칭찬했어요. 잘했어요.
+- **B** Thanks so much. / I wasn't sure the format worked.
+  - 정말 감사합니다. 형식이 잘 맞는지 확신이 없었어요.
+- **A** It did. / The short summary at the top helped.
+  - 잘 맞았어요. 맨 위의 짧은 요약이 도움이 됐어요.
+- **B** Good to know. / Could I get your advice on the next one?
+  - 다행이네요. 다음 것에 대해 조언을 받을 수 있을까요?
+- **A** Happy to. / Send me the outline before you write it.
+  - 기꺼이요. 쓰기 전에 개요를 보내 주세요.
+- **B** I will. / I appreciate your support.
+  - 그럴게요. 지원해 주셔서 감사합니다.
 
 ## 복습
 

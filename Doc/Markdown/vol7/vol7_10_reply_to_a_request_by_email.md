@@ -28,6 +28,21 @@ A는 매니저 Daniel이고 B는 고객 Laura의 요청에 답장한 Jisoo입니
 - **B** I've told her I'll send the final version by Friday.
   - 금요일까지 최종본을 보내겠다고 전해 뒀어요.
 
+### 2. 자료 요청 메일에 일부만 먼저 답장하기
+
+- **A** Did you answer Ben's request for the sales figures?
+  - 벤이 요청한 매출 수치에 답장했어요?
+- **B** Not yet. / I only have last quarter's numbers.
+  - 아직요. 지난 분기 수치밖에 없어요.
+- **A** Send those now. / Tell him the rest is coming.
+  - 그것부터 지금 보내세요. 나머지는 곧 보낸다고 전하세요.
+- **B** Okay. / Should I give him a date?
+  - 알겠습니다. 날짜를 알려 줘야 하나요?
+- **A** Say early next week.
+  - 다음 주 초라고 하세요.
+- **B** I'll reply right away.
+  - 바로 답장할게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ Laura가 출시일이 아직 정해지지 않았다는 답장을 보냅니다. A
   - 완벽해요. 그 뒤에 전화하겠다고 로라에게 전할게요.
 - **B** Thanks. / I'll follow up once I hear back.
   - 고마워요. 연락을 받으면 후속 조치할게요.
+
+### 2. 받는 사람을 잘못 넣은 메일 바로잡기
+
+- **A** I think I sent the invoice to the wrong client.
+  - 청구서를 잘못된 고객에게 보낸 것 같아요.
+- **B** Can you recall it?
+  - 회수할 수 있나요?
+- **A** I tried, / but the recall failed.
+  - 해 봤는데 회수가 안 됐어요.
+- **B** Then send a correction right away. / Apologize and attach the right file.
+  - 그럼 바로 정정 메일을 보내세요. 사과하고 올바른 파일을 첨부하세요.
+- **A** Should I call them too?
+  - 전화도 해야 할까요?
+- **B** Yes. / A quick call will clear it up.
+  - 네. 짧게 전화하면 해결될 거예요.
 
 ## 복습
 

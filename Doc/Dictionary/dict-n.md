@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — N
 
-단어 수: 89
+단어 수: 90
 
 ### name | neɪm
 - 어원: 고대영어 nama, 게르만어 공통 조어에서
@@ -97,6 +97,10 @@
 - 어원: 고대 영어 nīwe에서 유래, 게르만어 *newwaz와 관련
 - 출처: common-words
 1. 새로운
+
+### newsletter | ˈnuzˌlɛt.ɚ
+- 출처: vol7-08
+1. [명사] 회사 소식지, 뉴스레터
 
 ### newspaper | ˈnuzˌpeɪ.pɚ
 1. [명사 (n.)] 신문

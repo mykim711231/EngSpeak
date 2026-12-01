@@ -28,6 +28,21 @@ A는 프로젝트 리드 Maya이고 B는 팀원 Jisoo입니다. 회의를 마무
 - **B** Perfect. / I'll have the update ready by then.
   - 좋아요. 그때까지 업데이트를 준비해 둘게요.
 
+### 2. 회의 직후 메모 정리하기
+
+- **A** Could you send meeting notes after this call?
+  - 이 통화가 끝난 뒤 회의 메모를 보내 주시겠어요?
+- **B** Sure. / I'll list the decisions and the owner of each task.
+  - 네. 결정 사항과 각 업무의 담당자를 정리할게요.
+- **A** Add the due dates too.
+  - 마감일도 넣어 주세요.
+- **B** Of course. / Should I include the people who couldn't attend?
+  - 물론이죠. 참석하지 못한 사람들도 포함할까요?
+- **A** Yes. / They'll need the background.
+  - 네. 그분들에게 배경 설명이 필요할 거예요.
+- **B** I'll send it within an hour.
+  - 한 시간 안에 보낼게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 프로젝트 리드 Maya이고 B는 팀원 Jisoo입니다. 회의를 마무
   - 금요일 오전에 맞춰 봐요. 업데이트를 보내기 전에요.
 - **B** Works for me. / I'll flag any risk before then.
   - 저는 괜찮습니다. 그 전에 위험 요소가 있으면 알릴게요.
+
+### 2. 다른 팀 일정에 맞춰 확인 날짜 조정하기
+
+- **A** The vendor moved our review to next week.
+  - 업체가 검토 일정을 다음 주로 옮겼어요.
+- **B** That affects the launch plan. / Do we need to move the status call?
+  - 그건 출시 계획에 영향을 주네요. 상태 확인 통화를 미뤄야 할까요?
+- **A** Probably. / Can we still meet Thursday?
+  - 아마도요. 그래도 목요일에 만날 수 있을까요?
+- **B** Let's wait until Monday. / We'll know more by then.
+  - 월요일까지 기다려요. 그때쯤이면 더 알 수 있을 거예요.
+- **A** Okay. / Who will tell the client?
+  - 알겠습니다. 고객에게는 누가 알리나요?
+- **B** I'll handle it. / You focus on the vendor.
+  - 제가 처리할게요. 당신은 업체 쪽에 집중하세요.
 
 ## 복습
 

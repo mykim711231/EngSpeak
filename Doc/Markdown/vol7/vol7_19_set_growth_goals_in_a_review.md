@@ -28,6 +28,21 @@ A는 매니저 Maya이고 B는 직원 Jisoo입니다. 연말 평가 면담에서
 - **B** Perfect. / I'll write these goals on my review form today.
   - 좋습니다. 오늘 평가서에 이 목표들을 적을게요.
 
+### 2. 발표 역량 목표와 연습 계획
+
+- **B** I'd also like to improve my public speaking. / Can we add that as a goal?
+  - 발표 능력도 키우고 싶어요. 그것도 목표로 넣을 수 있을까요?
+- **A** We can. / How do you plan to practice?
+  - 그럴 수 있어요. 어떻게 연습할 계획인가요?
+- **B** I'm going to present at the monthly team meeting.
+  - 매달 팀 회의에서 발표할 거예요.
+- **A** Great. / I'll give you feedback after each one.
+  - 좋아요. 매번 끝나고 피드백을 줄게요.
+- **B** That would help a lot. / Could we set a target for June?
+  - 큰 도움이 될 거예요. 6월 목표를 정할 수 있을까요?
+- **A** Sure. / By June, you'll lead one full presentation alone.
+  - 그럼요. 6월까지 발표 하나를 혼자서 이끌게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 매니저 Maya이고 B는 직원 Jisoo입니다. 연말 평가 면담에서
   - 한 분을 소개해 드릴게요. 첫 마일스톤 후에 점검해요.
 - **B** Thanks. / I'll add that to my goals by Friday.
   - 감사합니다. 금요일까지 목표에 추가할게요.
+
+### 2. 목표를 분기별로 나누기
+
+- **A** Let's break your project goal into smaller steps.
+  - 프로젝트 목표를 더 작은 단계로 나눠 봐요.
+- **B** Good idea. / What should the first step be?
+  - 좋아요. 첫 단계는 무엇이어야 할까요?
+- **A** Lead one part of the next launch. / Start with the planning.
+  - 다음 출시의 한 부분을 이끌어 보세요. 기획부터 시작해요.
+- **B** I can do that. / Then I'll take the whole project in the fall.
+  - 할 수 있어요. 그다음 가을에 프로젝트 전체를 맡을게요.
+- **A** Exactly. / We'll adjust the plan each quarter.
+  - 맞아요. 분기마다 계획을 조정할게요.
+- **B** Sounds good. / I'll put these steps in my development plan.
+  - 좋아요. 이 단계들을 제 개발 계획에 넣을게요.
 
 ## 복습
 

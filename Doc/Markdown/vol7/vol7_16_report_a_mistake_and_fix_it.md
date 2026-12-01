@@ -28,6 +28,21 @@ A는 매니저 Daniel이고 B는 직원 Jisoo입니다. Jisoo가 고객에게 �
 - **A** Good. / After the call, send me a summary.
   - 좋아요. 통화 후에 요약을 보내 주세요.
 
+### 2. 잘못된 수신자에게 메일 보낸 경우
+
+- **B** Daniel, I made another error. / I copied the wrong person on an email.
+  - 대니얼, 또 실수를 했어요. 메일에 잘못된 사람을 참조에 넣었어요.
+- **A** Who received it? / Was it someone outside the company?
+  - 누가 받았나요? 회사 밖 사람인가요?
+- **B** A former client. / I've asked them to delete it.
+  - 예전 고객이요. 삭제해 달라고 요청했어요.
+- **A** Did they reply? / Does the email contain anything sensitive?
+  - 답장이 왔나요? 그 메일에 민감한 내용이 있나요?
+- **B** No reply yet. / It only had the meeting time, thank goodness.
+  - 아직 답장은 없어요. 다행히 회의 시간만 들어 있었어요.
+- **A** All right. / Let's add a rule to check recipients before sending.
+  - 알겠어요. 보내기 전에 수신자를 확인하는 규칙을 추가해요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 매니저 Daniel이고 B는 직원 Jisoo입니다. Jisoo가 고객에게 �
   - 그게 통할 수도 있어요. 제안하고 다음 단계를 확인할게요.
 - **A** Good. / Send me the summary after the call.
   - 좋아요. 통화 후에 요약을 보내 주세요.
+
+### 2. 재발 방지 교육과 기록 공유
+
+- **A** The client accepted the corrected price. / We kept the deal.
+  - 고객이 수정된 가격을 받아들였어요. 거래를 지켰어요.
+- **B** That's a relief. / Should we share what happened with the team?
+  - 다행이에요. 이번 일을 팀과 공유해야 할까요?
+- **A** Yes. / Could you write a short lesson learned?
+  - 네. 짧게 배운 점을 정리해 주시겠어요?
+- **B** Sure. / I'll explain the checklist and why it matters.
+  - 네. 체크리스트와 그것이 왜 중요한지 설명할게요.
+- **A** That works. / We'll review it at Monday's team meeting.
+  - 좋아요. 월요일 팀 회의에서 검토해요.
+- **B** Perfect. / I'll send it by Friday so people can read it first.
+  - 좋습니다. 사람들이 미리 읽을 수 있게 금요일까지 보내겠습니다.
 
 ## 복습
 

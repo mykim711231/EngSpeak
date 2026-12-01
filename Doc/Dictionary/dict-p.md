@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — P
 
-단어 수: 331
+단어 수: 335
 
 ### p | pi
 - 어원: p.m.(post meridiem)의 머리글자 p; 라틴 post '후'
@@ -213,6 +213,10 @@
 ### passport | ˈpæs.pɔɹt
 - 어원: pass(라틴 passus)+port(라틴 portus 항구)
 1. 해외여행에서 신원을 확인하는 여권
+
+### password | ˈpæs.wɚd
+- 출처: vol7-03
+1. [명사] 비밀번호
 
 ### past | pæst
 - 어원: 라틴어 passus('걸음, 지나감').
@@ -617,6 +621,10 @@
 - 어원: pitch(던지다)+in(안으로) 결합, 함께 돕다
 1. 함께 힘을 보태다
 
+### pixelated | ˈpɪk.sə.leɪ.tɪd
+- 출처: vol7-12
+1. [형용사] 픽셀이 깨진, 화질이 거친
+
 ### place | pleɪs
 - 어원: 라틴어 platea(넓은 길)에서 유래
 1. 집, 사는 곳
@@ -759,6 +767,10 @@
 ### policy | ˈpɑləsi
 - 어원: 그리스어 politeia(국가 운영) → 보험 증서
 1. 정책, 방침
+
+### polite | pəˈlaɪt
+- 출처: vol7-14
+1. [형용사] 예의 바른, 정중한
 
 ### politely | pəˈlaɪtli
 - 어원: polite(라틴 politus 다듬어진)+-ly
@@ -1142,6 +1154,10 @@
 ### promotion | pɹəˈmoʊ.ʃən
 - 어원: 라틴 promotio(pro-+movere 움직이다)+프랑스어
 1. 직장에서 더 높은 자리로 오르는 일
+
+### prompt | pɹɑmpt
+- 출처: vol7-03
+1. [명사] 알림, 안내 메시지
 
 ### proof | pɹuf
 - 어원: 라틴어 probare(시험하다)에서

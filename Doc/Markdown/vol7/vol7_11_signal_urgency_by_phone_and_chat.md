@@ -28,6 +28,21 @@ A는 업체 지원 담당자이고 B는 결제 시스템 장애를 겪는 Jisoo�
 - **A** Understood. / I'll send you an update by 2:30.
   - 알겠습니다. 2시 30분까지 업데이트를 보내 드릴게요.
 
+### 2. 모바일 앱까지 장애가 번진 상황
+
+- **A** Thanks for holding. / The fix is taking longer than expected.
+  - 기다려 주셔서 감사합니다. 수리가 예상보다 오래 걸리고 있어요.
+- **B** That's a problem. / The outage is now hitting our mobile app too.
+  - 큰일이네요. 이제 모바일 앱까지 장애가 번지고 있어요.
+- **A** I didn't know that. / How many users are affected?
+  - 몰랐어요. 사용자가 몇 명이나 영향을 받나요?
+- **B** Thousands. / Can you give us a temporary workaround today?
+  - 수천 명이요. 오늘 임시 우회 방법을 주실 수 있나요?
+- **A** Yes. / I'm writing the steps now, / and I'll post them in the chat.
+  - 네. 지금 절차를 작성하고 있고, 채팅에 올릴게요.
+- **B** Please tag our whole team. / We need everyone to see it fast.
+  - 저희 팀 전체를 태그해 주세요. 모두가 빨리 봐야 해요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 업체 지원 담당자이고 B는 결제 시스템 장애를 겪는 Jisoo�
   - 10분 정도면 돼요. 링크를 보내 드릴게요.
 - **B** Great. / Please update us again by three.
   - 좋습니다. 3시까지 다시 알려 주세요.
+
+### 2. 복구 확인과 장애 티켓 남기기
+
+- **B** The backup page is working. / Most orders are going through again.
+  - 백업 페이지가 작동해요. 대부분 주문이 다시 처리되고 있어요.
+- **A** Good to hear. / Are any orders still failing?
+  - 다행이네요. 아직 실패하는 주문이 있나요?
+- **B** A few. / They all show the same error.
+  - 몇 건이요. 모두 같은 오류가 떠요.
+- **A** All right. / I'll open a ticket and attach your screenshot.
+  - 알겠습니다. 티켓을 열고 스크린샷을 첨부할게요.
+- **B** Thank you. / What's the ticket number so I can track it?
+  - 감사합니다. 제가 추적할 수 있게 티켓 번호가 뭐예요?
+- **A** It's TC-1187. / I'll note every update there.
+  - TC-1187이에요. 모든 업데이트를 거기에 남길게요.
 
 ## 복습
 

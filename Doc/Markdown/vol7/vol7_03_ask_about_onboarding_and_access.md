@@ -28,6 +28,21 @@ A는 입사 담당자 Emma이고 B는 새로 입사한 Jisoo입니다. Jisoo가 
 - **B** Perfect. / That's all I needed. / Thanks for your help.
   - 완벽하네요. 필요한 건 다 확인했어요. 도와주셔서 감사합니다.
 
+### 2. 첫날 장비와 계정 확인하기
+
+- **A** Here's your laptop and monitor.
+  - 여기 노트북과 모니터입니다.
+- **B** Thanks. / Is my email account already set up?
+  - 감사합니다. 제 이메일 계정은 이미 만들어졌나요?
+- **A** It should be. / Try signing in with your temporary password.
+  - 그럴 거예요. 임시 비밀번호로 로그인해 보세요.
+- **B** It worked. / How do I change the password?
+  - 됐어요. 비밀번호는 어떻게 바꾸나요?
+- **A** You'll get a prompt in a day or two.
+  - 하루 이틀 안에 변경 안내가 뜰 거예요.
+- **B** Good. / Who do I ask about the phone system?
+  - 좋네요. 전화 시스템은 누구에게 물어보나요?
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 디자인 도구에 로그인하려다 오류가 났습니다. A는 IT 담�
   - 물론이죠. 지금 활성화할게요. 10분 안에 접근할 수 있을 거예요.
 - **B** Great. / Thanks for the quick help.
   - 좋네요. 빠르게 도와주셔서 감사합니다.
+
+### 2. 재택근무 전 VPN 접속 확인하기
+
+- **A** I'm working from home tomorrow. / Do I need anything special?
+  - 내일 재택근무를 해요. 특별히 필요한 게 있나요?
+- **B** You'll need the VPN. / Have you installed the client?
+  - VPN이 필요해요. 클라이언트를 설치했나요?
+- **A** Not yet. / Where can I download it?
+  - 아직요. 어디서 다운로드하나요?
+- **B** From the IT portal. / Use your company login.
+  - IT 포털에서 받으세요. 회사 로그인을 사용하면 돼요.
+- **A** Got it. / What if the connection keeps dropping?
+  - 알겠습니다. 연결이 계속 끊기면 어떻게 하죠?
+- **B** Restart the client first. / Call us if it still fails.
+  - 먼저 클라이언트를 다시 시작하세요. 그래도 안 되면 저희에게 전화하세요.
 
 ## 복습
 

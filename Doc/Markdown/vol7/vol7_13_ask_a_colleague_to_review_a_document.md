@@ -28,6 +28,21 @@ A는 동료 Ryan이고 B는 검토를 부탁하는 Jisoo입니다. Jisoo가 출�
 - **A** Thursday is fine. / I'll send comments by lunch.
   - 목요일 괜찮아요. 점심 전까지 의견을 보낼게요.
 
+### 2. 짧은 요약본 검토 부탁하기
+
+- **B** Ryan, do you have ten minutes? / I need a second pair of eyes.
+  - 라이언, 10분 시간 있어요? 한 번 더 봐 줄 사람이 필요해요.
+- **A** Of course. / What should I look for?
+  - 그럼요. 뭘 봐야 하죠?
+- **B** Just the summary on page one. / Could you check if the numbers add up?
+  - 1페이지 요약만요. 숫자가 맞는지 확인해 주시겠어요?
+- **A** Understood. / I'll compare them with the appendix.
+  - 알겠어요. 부록과 비교해 볼게요.
+- **B** Thanks. / If something looks off, mark it in the file.
+  - 고마워요. 뭔가 이상하면 파일에 표시해 주세요.
+- **A** Will do. / I'll send it back before your two o'clock meeting.
+  - 그럴게요. 2시 회의 전에 돌려드릴게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 오늘 일이 많고 B는 검토 범위를 줄여 일정을 다시 맞춥�
   - 좋아요. 금요일 정오까지 의견을 드릴게요.
 - **B** Perfect. / Thanks for being flexible.
   - 완벽해요. 유연하게 맞춰 주셔서 감사합니다.
+
+### 2. 검토 의견을 구두로 정리하기
+
+- **A** I read the two pages. / Overall, it's solid.
+  - 두 페이지 읽었어요. 전반적으로 탄탄해요.
+- **B** Thanks. / Did anything feel unclear?
+  - 감사합니다. 불분명한 부분이 있었나요?
+- **A** One line about the budget. / Could you explain the extra cost?
+  - 예산에 관한 한 줄이요. 추가 비용을 설명해 주시겠어요?
+- **B** Yes. / It covers a last-minute vendor fee.
+  - 네. 막판 업체 비용을 포함한 거예요.
+- **A** That makes sense. / I'd add a short note so readers don't ask.
+  - 이해돼요. 독자가 묻지 않게 짧은 설명을 넣는 게 좋겠어요.
+- **B** Good idea. / I'll update it and send you the final version.
+  - 좋은 생각이에요. 수정해서 최종본을 보내 드릴게요.
 
 ## 복습
 

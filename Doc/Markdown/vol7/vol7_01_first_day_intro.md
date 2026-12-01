@@ -28,6 +28,21 @@ A는 기존 팀원 Alex이고 B는 처음 출근한 Mina입니다. 두 사람은
 - **B** Sounds good. / I'm looking forward to working with you.
   - 좋아요. 함께 일하게 되어 기대됩니다.
 
+### 2. 안내 데스크에서 출입증 받기
+
+- **A** Are you here for orientation? / I can help you check in.
+  - 오리엔테이션 때문에 오셨어요? 체크인을 도와드릴게요.
+- **B** Yes, I'm starting today. / Where do I pick up my badge?
+  - 네, 오늘 첫 출근이에요. 출입증은 어디서 받나요?
+- **A** Right here. / Do you have a photo ID with you?
+  - 바로 여기서 받으실 수 있어요. 사진이 있는 신분증을 가지고 계신가요?
+- **B** I do. / My manager said the request was already approved.
+  - 네. 매니저가 요청은 이미 승인됐다고 했어요.
+- **A** Perfect. / Here's your badge, and the elevator is to your right.
+  - 좋습니다. 여기 출입증이요, 엘리베이터는 오른쪽에 있어요.
+- **B** Thanks. / Which floor is the support team on?
+  - 감사합니다. 고객 지원 팀은 몇 층에 있나요?
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 화상회의를 진행하는 Maya이고 B는 미팅에서 처음 인사하�
   - 그렇게 할게요. 감사합니다, 마야.
 
 `I think you're muted.`처럼 짧게 상태를 알려주면 상대가 바로 조치할 수 있습니다. 음소거를 해제한 뒤에는 `Can you hear me now?`로 소리를 확인합니다. [Zoom 음소거와 오디오 안내](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0062765)
+
+### 2. 화면 공유가 되지 않을 때
+
+- **A** Mina, could you share your screen for a second?
+  - 미나 씨, 잠깐 화면 공유해 주시겠어요?
+- **B** I'm trying, / but the Share button is grayed out.
+  - 해 보고 있는데, 공유 버튼이 회색으로 비활성화돼 있어요.
+- **A** Are you using the desktop app or the browser?
+  - 데스크톱 앱을 쓰시나요, 브라우저를 쓰시나요?
+- **B** The browser. / Should I switch to the app?
+  - 브라우저요. 앱으로 바꿔야 할까요?
+- **A** Yes. / The browser version has limited sharing.
+  - 네. 브라우저 버전은 공유 기능이 제한적이에요.
+- **B** Okay. / Give me a minute to rejoin.
+  - 알겠습니다. 다시 접속할 테니 잠시만 기다려 주세요.
 
 ## 복습
 

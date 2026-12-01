@@ -28,6 +28,21 @@ A는 면접관 Sarah이고 B는 지원자 Jisoo입니다. Jisoo가 최근에 이
 - **B** I learned to communicate early because small delays can grow fast.
   - 작은 지연이 빠르게 커질 수 있어서 일찍 소통하는 법을 배웠어요.
 
+### 2. 팀 협업과 갈등 해결 경험
+
+- **A** Tell me about a time you worked with a difficult teammate.
+  - 함께 일하기 어려운 동료와 협업한 경험을 말씀해 주세요.
+- **B** On the booking project, / one teammate missed two deadlines.
+  - 예약 프로젝트에서 한 동료가 마감을 두 번 놓쳤어요.
+- **A** What did you do about it?
+  - 어떻게 대응하셨나요?
+- **B** I asked what was blocking him. / It turned out he had too much work.
+  - 무엇이 막고 있는지 물었어요. 알고 보니 업무가 너무 많았어요.
+- **A** And then?
+  - 그다음엔요?
+- **B** We divided his tasks, / and the team finished on time.
+  - 업무를 나눴고, 팀이 제시간에 끝냈어요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 면접관 Sarah이고 B는 지원자 Jisoo입니다. Jisoo가 최근에 이
   - 좋네요. 무엇을 다르게 하시겠어요?
 - **B** I'd involve the branches from day one.
   - 첫날부터 지점들을 참여시킬 거예요.
+
+### 2. 실패한 프로젝트에서 배운 점
+
+- **A** Describe a project that failed. / What was your lesson?
+  - 실패한 프로젝트를 설명해 주세요. 어떤 교훈을 얻었나요?
+- **B** We launched a feature no one used. / We hadn't asked customers first.
+  - 아무도 쓰지 않는 기능을 출시했어요. 고객에게 먼저 묻지 않았어요.
+- **A** What did you change after that?
+  - 그 후에 무엇을 바꾸셨나요?
+- **B** Now we run a short pilot before every launch.
+  - 이제는 모든 출시 전에 짧은 시범 운영을 해요.
+- **A** Did that help?
+  - 도움이 됐나요?
+- **B** It did. / Our next feature was adopted twice as fast.
+  - 네. 다음 기능은 두 배나 빨리 도입됐어요.
 
 ## 복습
 

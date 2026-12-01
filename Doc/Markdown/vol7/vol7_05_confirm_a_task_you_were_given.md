@@ -28,6 +28,21 @@ A는 매니저 Daniel이고 B는 직원 Jisoo입니다. Daniel이 업체 보고�
 - **B** Clear. / I'll send you a draft by Thursday.
   - 명확하네요. 목요일까지 초안을 보내 드릴게요.
 
+### 2. 디자인 요청 조건 확인하기
+
+- **A** Can you make a one-page flyer for the event?
+  - 행사용 한 장짜리 전단지를 만들어 줄 수 있나요?
+- **B** Sure. / Just to confirm, who is the audience?
+  - 네. 확인차 여쭤보는데, 대상이 누구인가요?
+- **A** New students. / Keep it simple.
+  - 신입생이에요. 단순하게 만들어 주세요.
+- **B** Got it. / Do you want our brand colors?
+  - 알겠습니다. 저희 브랜드 색상을 쓸까요?
+- **A** Yes, and please use the new logo.
+  - 네, 그리고 새 로고를 사용해 주세요.
+- **B** Understood. / I'll send a draft tomorrow.
+  - 알겠습니다. 내일 초안을 보내 드릴게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B가 업무를 자기 말로 다시 정리해 확인하고, 다른 일정과 겹
   - 업체 보고서예요. 고객 통화는 금요일 오전으로 미룰 수 있어요.
 - **B** Understood. / I'll confirm the call time today.
   - 알겠습니다. 오늘 통화 시간을 확인할게요.
+
+### 2. 승인 절차와 검토자 확인하기
+
+- **A** Before I start, who signs off on the final copy?
+  - 시작하기 전에 최종 원고는 누가 승인하나요?
+- **B** The marketing lead. / She reviews everything.
+  - 마케팅 리드예요. 그분이 모든 것을 검토해요.
+- **A** Do I send it to her directly?
+  - 그분에게 바로 보내면 되나요?
+- **B** Send it to me first. / I'll forward it with my notes.
+  - 저에게 먼저 보내세요. 제 메모와 함께 전달할게요.
+- **A** How long does approval usually take?
+  - 승인은 보통 얼마나 걸리나요?
+- **B** Two business days. / Plan for that in your timeline.
+  - 영업일 기준 이틀이에요. 일정에 그만큼 잡아 두세요.
 
 ## 복습
 
