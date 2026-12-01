@@ -127,7 +127,13 @@ export function speakKorean(translation: string): Promise<boolean> {
   });
 }
 
-export function speakAsync(text: string, rate = useSettingsStore.getState().rate, voiceUri: string | null = useSettingsStore.getState().voiceUri): Promise<void> {
+async function speakResolved(
+  text: string,
+  rate: number,
+  voiceUri: string | null,
+  resolveUrl: () => Promise<string | null>,
+  fallbackUrl?: () => Promise<string | null>,
+): Promise<void> {
   stopSpeak();
   const my = token;
   return new Promise((resolve) => {
@@ -141,12 +147,15 @@ export function speakAsync(text: string, rate = useSettingsStore.getState().rate
       resolve();
     };
     settle = finish;
-    const useEnglishVoice = () => speakOnDevice(normalize(text.replace(/\s+\/\s+/g, ' ')), 'en-US', rate, voiceUri, finish);
-    const device = useSettingsStore.getState().voiceMode === 'device';
-    if (device) return useEnglishVoice();
-    void enMp3Url(text).then(async (url) => {
+    const useDeviceVoice = () => speakOnDevice(normalize(text.replace(/\s+\/\s+/g, ' ')), 'en-US', rate, voiceUri, finish);
+    let usedFallback = false;
+    const retryPrimary = () => {
+      if (!fallbackUrl || usedFallback) return useDeviceVoice();
+      usedFallback = true;
+      void fallbackUrl().then((u) => { if (my !== token) return; if (u) void play(u); else useDeviceVoice(); });
+    };
+    const play = async (url: string) => {
       if (my !== token) return finish();
-      if (!url) return useEnglishVoice();
       const stored = await readStoredAudio(url);
       if (my !== token) return finish();
       if (stored?.size) objectUrl = URL.createObjectURL(stored);
@@ -154,65 +163,7 @@ export function speakAsync(text: string, rate = useSettingsStore.getState().rate
       a.pause();
       a.currentTime = 0;
       a.muted = false;
-      if (!objectUrl) a.crossOrigin = 'anonymous';
-      a.src = objectUrl ?? url;
-      a.playbackRate = rate;
-      a.volume = useSettingsStore.getState().ttsVolume;
-      audio = a;
-      let started = false;
-      let timer: ReturnType<typeof setTimeout> | undefined;
-      const useDeviceVoice = () => {
-        if (timer) clearTimeout(timer);
-        if (my !== token || audio !== a) return;
-        audio = null;
-        useEnglishVoice();
-      };
-      timer = setTimeout(() => { if (!started) useDeviceVoice(); }, 1800);
-      a.onplaying = () => { started = true; if (timer) clearTimeout(timer); };
-      a.onended = () => { if (timer) clearTimeout(timer); if (audio === a) audio = null; finish(); };
-      a.onerror = useDeviceVoice;
-      a.play().catch(useDeviceVoice);
-    });
-  });
-}
-
-export function speakDialogueB(text: string, rate = useSettingsStore.getState().rate): Promise<void> {
-  if (useSettingsStore.getState().voiceMode === 'device') return speakAsync(text, rate);
-  stopSpeak();
-  const my = token;
-  return new Promise((resolve) => {
-    let done = false;
-    let objectUrl: string | undefined;
-    const release = () => {
-      if (objectUrl) { URL.revokeObjectURL(objectUrl); objectUrl = undefined; }
-    };
-    const finish = () => {
-      if (done) return;
-      done = true;
-      release();
-      if (settle === finish) settle = null;
-      resolve();
-    };
-    // B 음성이 없거나 재생에 실패하면 기존 기본 음성 경로로 넘긴다.
-    const usePrimary = () => {
-      if (done) return;
-      done = true;
-      release();
-      if (settle === finish) settle = null;
-      void speakAsync(text, rate).then(resolve, () => resolve());
-    };
-    settle = finish;
-    void enBMp3Url(text).then(async (url) => {
-      if (my !== token) return finish();
-      if (!url) return usePrimary();
-      const stored = await readStoredAudio(url);
-      if (my !== token) return finish();
-      if (stored?.size) objectUrl = URL.createObjectURL(stored);
-      const a = getAudio();
-      a.pause();
-      a.currentTime = 0;
-      a.muted = false;
-      if (!objectUrl) a.crossOrigin = 'anonymous';
+      a.crossOrigin = objectUrl ? null : 'anonymous';
       a.src = objectUrl ?? url;
       a.playbackRate = rate;
       a.volume = useSettingsStore.getState().ttsVolume;
@@ -223,17 +174,27 @@ export function speakDialogueB(text: string, rate = useSettingsStore.getState().
         if (timer) clearTimeout(timer);
         if (my !== token || audio !== a) return;
         audio = null;
-        usePrimary();
+        retryPrimary();
       };
       timer = setTimeout(() => { if (!started) fallback(); }, 1800);
       a.onplaying = () => { started = true; if (timer) clearTimeout(timer); };
       a.onended = () => { if (timer) clearTimeout(timer); if (audio === a) audio = null; finish(); };
       a.onerror = fallback;
       a.play().catch(fallback);
-    });
+    };
+    if (useSettingsStore.getState().voiceMode === 'device') return useDeviceVoice();
+    void resolveUrl().then((url) => { if (url) void play(url); else retryPrimary(); });
   });
 }
 
+export function speakAsync(text: string, rate = useSettingsStore.getState().rate, voiceUri: string | null = useSettingsStore.getState().voiceUri): Promise<void> {
+  return speakResolved(text, rate, voiceUri, () => enMp3Url(text));
+}
+
+export function speakDialogueB(text: string, rate = useSettingsStore.getState().rate): Promise<void> {
+  if (useSettingsStore.getState().voiceMode === 'device') return speakAsync(text, rate);
+  return speakResolved(text, rate, useSettingsStore.getState().voiceUri, async () => (await enBMp3Url(text)) ?? (await enMp3Url(text)));
+}
 export function speak(text: string, rate = useSettingsStore.getState().rate, voiceUri: string | null = useSettingsStore.getState().voiceUri) {
   void speakAsync(text, rate, voiceUri);
 }
