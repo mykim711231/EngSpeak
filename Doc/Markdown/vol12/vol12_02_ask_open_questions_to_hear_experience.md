@@ -64,7 +64,7 @@ A는 Maya, B는 Mr. Okafor입니다. Maya는 동네 빵집의 오랜 직원인 O
 
 - 대화 문장 · Can you tell me what changed when the new oven arrived?
 - 문장 구조 · `Can you`(조동사 + 주어) + `tell me`(동사 + 목적어) + `what changed`(간접 의문절: 의문사 + 동사) + `when the new oven arrived`(시간 부사절)
-- 뜻과 어순 · G11 간접 질문에서는 직접 질문 `What changed when the new oven arrived?`를 `… what changed when the new oven arrived.`처럼 문장 안에 넣습니다. 이때 `what` 뒤에 `did`를 넣지 않고 `what changed`처럼 평서문 어순을 씁니다. 개방형 질문은 답을 미리 정하지 않으므로 `What happened?`, `How did that feel?`, `What was that like?`로 시작합니다. 반면 `Wasn't that frustrating?`은 정답을 심어 두는 유도 질문입니다. 후속 질문은 `What happened next?`, `How so?`, `And then?`처럼 짧게 이어 가며, 질문자가 답을 steer하지 않도록 주의합니다. 좋은 인터뷰는 질문 목록을 채우는 일이 아니라 한 사람의 anecdote가 끝까지 나오게 두는 일입니다.
+- 뜻과 어순 · G11 간접 질문에서는 직접 질문 `What changed when the new oven arrived?`를 `… what changed when the new oven arrived.`처럼 문장 안에 넣습니다. 이때 `what` 뒤에 `did`를 넣지 않고 `what changed`처럼 평서문 어순을 씁니다. 개방형 질문은 답을 미리 정하지 않으므로 `What happened?`, `How did that feel?`, `What was that like?`로 시작합니다. 반면 `Wasn't that frustrating?`은 정답을 심어 두는 유도 질문입니다. 후속 질문은 `What happened next?`, `How so?`, `And then?`처럼 짧게 이어 가며, 질문자가 답을 특정 방향으로 이끌지 않도록 주의합니다. 좋은 인터뷰는 질문 목록을 채우는 일이 아니라 한 사람의 일화가 끝까지 나오게 두는 일입니다.
 - 바꿔 말하기 · 경험을 열 때는 `Could you tell me what that was like?`, 후속 질문을 붙일 때는 `What happened after that?`, 유도 질문을 피할 때는 `How did you feel about it, if you're comfortable saying?`이라고 해 보세요.
 
 ## 주요 단어와 표현

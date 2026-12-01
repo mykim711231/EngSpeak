@@ -20,7 +20,7 @@ A는 Amina, B는 Greg입니다. 동네 적응 예산 한 줄로 폭염 쉼터, �
 - **B** And insurance help?
   - 보험 지원은?
 - **A** For households that can't get affordable coverage. / It's the cheapest per household, but it doesn't prevent damage.
-  - 적정한 보험을 구하기 어려운 가구를 위한 거야. 가구당 비용은 가장 적지만 피해를 막지는 못해.
+  - 감당할 수 있는 보험을 구하기 어려운 가구를 위한 거야. 가구당 비용은 가장 적지만 피해를 막지는 못해.
 - **B** So we can't fund all three.
   - 그럼 세 가지를 다 할 수는 없겠네.
 - **A** Not at this scale. / The question is who bears the cost if we pick one.
@@ -111,7 +111,7 @@ A는 Amina, B는 Greg입니다. 동네 적응 예산 한 줄로 폭염 쉼터, �
 - 발음 (미국식 IPA) · /ˈkʌv.ɚ.ɪdʒ/
 - 뜻 · 보험이 보상해 주는 범위
 - 예문 · Some households can't get affordable coverage.
-- 번역 · 어떤 가구는 적정한 보장을 구하기 어렵습니다.
+- 번역 · 어떤 가구는 감당할 수 있는 보장을 구하기 어렵습니다.
 
 ### household
 
@@ -171,7 +171,7 @@ A는 Amina, B는 Greg입니다. 동네 적응 예산 한 줄로 폭염 쉼터, �
 
 ## 발음 포인트
 
-`Given the budget, I'd start with shelters, even though barriers are popular.`에서 `Given the`는 `GIV-ən-thə`로 붙이고, `I'd start`는 `IDE-start`처럼 한 덩어리로 말합니다. 쉼표에서 잠깐 멈춘 뒤 `even though`를 `EE-vən-THO`로 이어 말하세요. 강조는 `BUDGet`, `SHELters`, `BARriers`, `POPular`에 두면 근거와 양보가 균형을 이룹니다. `withstand`는 /wɪðˈstænd/로 둘째 음절 `STAND`을 세게, `affordable`은 /əˈfɔr.də.bəl/로 `FOR`를 살려 말하세요.
+`Given the budget, I'd start with shelters, even though barriers are popular.`에서 `Given the`는 `GIV-ən-thə`로 붙이고, `I'd start`는 `IDE-start`처럼 한 덩어리로 말합니다. 쉼표에서 잠깐 멈춘 뒤 `even though`를 `EE-vən-THO`로 이어 말하세요. 강조는 `BUDGet`, `SHELters`, `BARriers`, `POPular`에 두면 근거와 양보가 균형을 이룹니다. `withstand`는 /wɪðˈstænd/로 둘째 음절 `STAND`을 세게, `affordable`은 /əˈfɔɹ.də.bəl/로 `FOR`를 살려 말하세요.
 
 ## 응용 대화
 

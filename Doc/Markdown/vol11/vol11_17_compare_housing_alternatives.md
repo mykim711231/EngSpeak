@@ -171,7 +171,7 @@ A는 Iris, B는 Cole입니다. 시 주거위원회에서 정해진 예산으로 
 
 ## 발음 포인트
 
-`Given the timeline, I'd fund rent support now and public housing later.`에서 `Given the`는 `GIV-ən-thə`, `I'd fund`는 `IDE-fund`, `rent support`는 `RENT-sə-PORT`처럼 붙여 말합니다. 쉼표에서 짧게 멈추고, `NOW`와 `LATER`를 맞세워 시간 순서를 분명히 하세요. 강조는 `TIMEline`, `RENT`, `NOW`, `LATER`에 둡니다. `eligibility`는 /ˌel.ə.dʒəˈBIL-ə-ti/로 `BIL`을 살리고, `vacancy`는 /ˈVEY-kən-si/로 첫 음절을 또렷하게 말하세요.
+`Given the timeline, I'd fund rent support now and public housing later.`에서 `Given the`는 `GIV-ən-thə`, `I'd fund`는 `IDE-fund`, `rent support`는 `RENT-sə-PORT`처럼 붙여 말합니다. 쉼표에서 짧게 멈추고, `NOW`와 `LATER`를 맞세워 시간 순서를 분명히 하세요. 강조는 `TIMEline`, `RENT`, `NOW`, `LATER`에 둡니다. `eligibility`는 /ˌel.ə.dʒəˈbɪl-ə-ti/로 `BIL`을 살리고, `vacancy`는 /ˈveɪ-kən-si/로 첫 음절을 또렷하게 말하세요.
 
 ## 응용 대화
 
@@ -190,7 +190,7 @@ A는 Iris, B는 Cole입니다. 주(州)가 주거 보조금을 20퍼센트 삭�
 - **B** And transit development?
   - 대중교통 중심 개발은?
 - **A** Keep the zoning change, but don't count on private builders for a deadline. / The market may not deliver on time.
-  - 용도지역 변경은 유지하되, 민간 건설사를 기한으로 믿지는 말자. 시장이 제때 해 주지 않을 수 있어.
+  - 용도지역 변경은 유지하되, 민간 건설사가 기한을 지킬 거라고 믿지는 말자. 시장이 제때 해 주지 않을 수 있어.
 - **B** So: rent support now, public housing slower, and zoning as a long-term bet.
   - 그럼 임대료 지원은 지금, 공공주택은 더 느리게, 용도지역은 장기 투자로 가는 거네.
 

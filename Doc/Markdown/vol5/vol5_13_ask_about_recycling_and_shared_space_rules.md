@@ -54,7 +54,7 @@ A는 건물 관리자이고 B는 새로 입주한 세입자입니다. B가 로�
 - The machines take two dollars a load.
   - 기계는 한 번에 2달러를 받아요.
 - Packages go in the package room next to the mailboxes.
-  - 택배는 우편함 옆 보관실에 넣어 두요.
+  - 택배는 우편함 옆 보관실에 넣어 둬요.
 - Please don't leave boxes in the hallway.
   - 복도에 박스를 두지 마세요.
 - Where should I put large boxes?

@@ -186,8 +186,8 @@ A는 채용 담당자 Ms. Chen, B는 Alex입니다. 행사장에서 Alex가 30�
 
 - **A** So what do you do?
   - 그래서 어떤 일을 하시나요?
-- **B** I'm a data analyst who cut forecast errors by eighteen percent at a retail chain. / I led a three-person team and rebuilt the weekly forecast for 120 stores. / I'm looking to do that on a supply chain team where decisions move fast.
-  - 저는 리테일 체인에서 수요 예측 오류를 18퍼센트 줄인 데이터 분석가입니다. 3명 팀을 이끌고 120개 매장의 주간 예측을 다시 만들었고, 그런 일을 의사결정이 빠른 공급망 팀에서 하고 싶습니다.
+- **B** I'm a data analyst in retail. / I cut forecast errors by eighteen percent and rebuilt the forecast for 120 stores. / I want to do that on a supply chain team that moves fast.
+  - 저는 리테일 분야의 데이터 분석가입니다. 수요 예측 오류를 18퍼센트 줄이고 120개 매장의 예측을 다시 만들었습니다. 의사결정이 빠른 공급망 팀에서 그 일을 하고 싶습니다.
 - **A** That's a clear pitch. / What made the forecast rebuild work?
   - 명확한 소개네요. 예측을 다시 만든 것이 왜 효과가 있었나요?
 - **B** We stopped forecasting at the company level and did it store by store. / That's where most of the error was.

@@ -64,7 +64,7 @@ A는 Nadia, B는 시설 관리 회사의 운영 관리자 Mr. Reyes입니다. Na
 
 - 대화 문장 · Can you walk me through what a handover looks like?
 - 문장 구조 · `Can you`(조동사 + 주어) + `walk me through`(동사 + 목적어) + `what a handover looks like`(간접 의문절: 의문사 + 주어 + 동사)
-- 뜻과 어순 · G11 간접 질문에서 `What does a handover look like?`는 `… what a handover looks like`로 바뀌며 `does`가 사라집니다. 사례를 캐물을 때는 서로 붙어 있는 시점과 관련자 정도만 `When did that start, and who introduced it?`처럼 함께 묻고, 그 뒤에 `What was the outcome?`처럼 결과를 따로 물어 하나씩 쌓습니다. 예·아니오로 답할 질문도 `Do you remember a particular time that happened?`처럼 간접 질문으로 만들면 부드럽습니다. `When you say "better," what does that mean?`는 상대가 쓴 모호한 단어를 그대로 인용해 구체화를 요청하는 표현입니다. 이때 `Why didn't you ...?`처럼 추궁하는 대신 `What would I have seen?`이라고 물으면 interrogate하는 느낌 없이 pin down할 수 있습니다.
+- 뜻과 어순 · G11 간접 질문에서 `What does a handover look like?`는 `… what a handover looks like`로 바뀌며 `does`가 사라집니다. 사례를 캐물을 때는 서로 붙어 있는 시점과 관련자 정도만 `When did that start, and who introduced it?`처럼 함께 묻고, 그 뒤에 `What was the outcome?`처럼 결과를 따로 물어 하나씩 쌓습니다. 예·아니오로 답할 질문도 `Do you remember a particular time that happened?`처럼 간접 질문으로 만들면 부드럽습니다. `When you say "better," what does that mean?`는 상대가 쓴 모호한 단어를 그대로 인용해 구체화를 요청하는 표현입니다. 이때 `Why didn't you ...?`처럼 추궁하는 대신 `What would I have seen?`이라고 물으면 심문하는 느낌 없이 정확히 짚어 낼 수 있습니다.
 - 바꿔 말하기 · 사례를 요청할 때는 `Could you take me through one recent example?`, 시점을 확인할 때는 `Could you tell me when that started?`, 결과를 확인할 때는 `What changed after that, in concrete terms?`라고 해 보세요.
 
 ## 주요 단어와 표현

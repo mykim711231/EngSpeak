@@ -178,7 +178,7 @@ A는 Hannah, B는 Diego입니다. 학군이 내년에 주 1회 원격 수업을 
 
 ## 발음 포인트
 
-`Given the mixed evidence, a district-wide rule is hard to defend.`에서 `Given the`는 `GIV-ən-thə`, `mixed evidence`는 `MIKST-EV-ə-dəns`처럼 붙여 말합니다. `district-wide`는 `DIS-trict-WIDE`로 두 부분을 살리고, `hard to`는 `HAR-də`로 약하게 줄이세요. 강조는 `MIXED`, `DIS-trict-WIDE`, `HARD`, `deFEND`에 두면 근거의 한계와 결론이 분명해집니다. `routine`은 /ruˈtin/로 둘째 음절 `TEEN`을 길게, `supervision`은 /ˌsu.pɚˈVĪZH-ən/으로 `VIZH`를 살려 말하세요.
+`Given the mixed evidence, a district-wide rule is hard to defend.`에서 `Given the`는 `GIV-ən-thə`, `mixed evidence`는 `MIKST-EV-ə-dəns`처럼 붙여 말합니다. `district-wide`는 `DIS-trict-WIDE`로 두 부분을 살리고, `hard to`는 `HAR-də`로 약하게 줄이세요. 강조는 `MIXED`, `DIS-trict-WIDE`, `HARD`, `deFEND`에 두면 근거의 한계와 결론이 분명해집니다. `routine`은 /ɹuˈtin/로 둘째 음절 `TEEN`을 길게, `supervision`은 /ˌsu.pɚˈvɪʒ-ən/으로 `VIZH`를 살려 말하세요.
 
 ## 응용 대화
 
@@ -189,7 +189,7 @@ A는 Hannah, B는 Diego입니다. 이사회가 하이브리드 일정을 학군 
 - **B** Are you going to support it?
   - 너는 지지할 거야?
 - **A** Only if it's flexible. / One remote day can work for older students who manage their time.
-  - 유연할 때만. 원격 하루는 시간을 관리하는 나이 든 학생들에게는 통할 수 있어.
+  - 유연할 때만. 원격 하루는 시간을 관리하는 나이가 많은 학생들에게는 통할 수 있어.
 - **B** And for younger ones?
   - 어린 학생들은?
 - **A** They need supervision and a routine. / For them, remote days often become lost days.

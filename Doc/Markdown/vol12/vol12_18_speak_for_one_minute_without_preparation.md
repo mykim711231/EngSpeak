@@ -64,7 +64,7 @@ A는 팀 회의 진행자, B는 팀원입니다. 다음 세션 전 5분이 남�
 
 - 대화 문장 · My point is simple: the demo is worth keeping, but it should be shorter.
 - 문장 구조 · `My point is simple`(주어 + be동사 + 보어) + `:` + `the demo is worth keeping`(주어 + be + worth + 동명사) + `but`(대조) + `it should be shorter`(주어 + 조동사 + be + 비교급)
-- 뜻과 어순 · G17의 즉석 발언은 요점 → 이유 → 사례 → 제안 순서로 만듭니다. `My point is simple`은 결론을 먼저 알리는 signpost이고, `worth keeping`은 `be worth + 동명사`로 "유지할 가치가 있다"는 뜻입니다. 이유는 `Because ...`로 바로 붙이고, 사례는 `Last month ...`처럼 시간과 결과를 함께 말합니다. 시간을 벌어야 할 때는 `That's a good question—let me think for a second`나 `The short version is ...`를 씁니다. `filler`인 "um"을 늘어놓기보다 짧은 pause와 signpost가 더 자연스럽습니다. 마무리는 `So the ask is ...`나 `That's it`으로 하고, `I'd rather stop than pad it`처럼 멈추는 이유를 밝히면 깔끔합니다. ramble하지 않으려면 사례를 하나만 고르고, 그 사례가 요점을 증명하는지 확인하세요.
+- 뜻과 어순 · G17의 즉석 발언은 요점 → 이유 → 사례 → 제안 순서로 만듭니다. `My point is simple`은 결론을 먼저 알리는 표지 표현이고, `worth keeping`은 `be worth + 동명사`로 "유지할 가치가 있다"는 뜻입니다. 이유는 `Because ...`로 바로 붙이고, 사례는 `Last month ...`처럼 시간과 결과를 함께 말합니다. 시간을 벌어야 할 때는 `That's a good question—let me think for a second`나 `The short version is ...`를 씁니다. `filler`인 "um"을 늘어놓기보다 짧은 멈춤과 표지 표현이 더 자연스럽습니다. 마무리는 `So the ask is ...`나 `That's it`으로 하고, `I'd rather stop than pad it`처럼 멈추는 이유를 밝히면 깔끔합니다. 두서없이 길게 말하지 않으려면 사례를 하나만 고르고, 그 사례가 요점을 증명하는지 확인하세요.
 - 바꿔 말하기 · 요점을 바꿀 때는 `The short version is that we should stop the Friday report.`, 이유를 붙일 때는 `Because nobody reads it after Monday.`, 제안으로 닫을 때는 `So the ask is to replace it with a two-line update.`라고 해 보세요.
 
 ## 주요 단어와 표현

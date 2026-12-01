@@ -64,7 +64,7 @@ A는 Elena(면접관), B는 Sam(지원자)입니다. Elena가 지원 동기를 �
 
 - 대화 문장 · Short answer: I want to own the outcome, not just report on it.
 - 문장 구조 · `Short answer`(결론을 예고하는 표지) + `I want to own the outcome`(주어 + 동사 + 목적어) + `not just report on it`(대조를 이루는 병렬 동사구)
-- 뜻과 어순 · G17에서는 결론을 먼저 말하고 근거를 뒤에 붙입니다. `Short answer:`나 `Let me give you the conclusion first`는 답의 구조를 미리 알려 주는 signpost입니다. `own the outcome`과 `report on it`은 `not just`로 대조해, 무엇을 바꾸고 싶은지 한 문장에 담습니다. 이유는 `The first reason is ..., the second is ..., the third is ...`로 번호를 붙이면 듣는 사람이 따라가기 쉽습니다. 근거는 `The scope matches ...`, `The team is small enough to ...`처럼 구체적으로 말하고, 마무리는 `That's it`이나 `That's why ...`로 닫습니다. `go deeper`는 더 자세히 설명하다, `talk past the point`는 요점을 지나쳐 말하다, `step up`은 승진하다는 뜻입니다. 답이 길어질 것 같으면 `I'll keep this to three points`라고 미리 약속하고, 약속한 세 가지에서 멈추세요. 면접에서 신뢰는 많이 말하는 것보다 필요한 만큼만 말하는 데서 생깁니다.
+- 뜻과 어순 · G17에서는 결론을 먼저 말하고 근거를 뒤에 붙입니다. `Short answer:`나 `Let me give you the conclusion first`는 답의 구조를 미리 알려 주는 표지 표현입니다. `own the outcome`과 `report on it`은 `not just`로 대조해, 무엇을 바꾸고 싶은지 한 문장에 담습니다. 이유는 `The first reason is ..., the second is ..., the third is ...`로 번호를 붙이면 듣는 사람이 따라가기 쉽습니다. 근거는 `The scope matches ...`, `The team is small enough to ...`처럼 구체적으로 말하고, 마무리는 `That's it`이나 `That's why ...`로 닫습니다. `go deeper`는 더 자세히 설명하다, `talk past the point`는 요점을 지나쳐 말하다, `step up`은 승진하다는 뜻입니다. 답이 길어질 것 같으면 `I'll keep this to three points`라고 미리 약속하고, 약속한 세 가지에서 멈추세요. 면접에서 신뢰는 많이 말하는 것보다 필요한 만큼만 말하는 데서 생깁니다.
 - 바꿔 말하기 · 결론을 예고할 때는 `The short version is that I'm ready to own the account.`, 이유를 붙일 때는 `Two things support that: my category experience and my existing relationships.`, 멈출 때는 `I can go deeper, but that's the core of it.`라고 해 보세요.
 
 ## 주요 단어와 표현

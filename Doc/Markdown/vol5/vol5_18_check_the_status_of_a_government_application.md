@@ -24,7 +24,7 @@ A는 카운티 민원실 직원이고 B는 지난달 사업자 허가를 신청�
 - **B** I see. / Do you know when I'll hear back?
   - 그렇군요. 언제 답을 받을 수 있을까요?
 - **A** Once we get that document, / the review usually takes five business days.
-  - 그 서류를 받으면 보통 영업일 기준 5일가 걸려요.
+  - 그 서류를 받으면 보통 영업일 기준 5일이 걸려요.
 - **B** Okay. / Can I submit it online, / or should I bring it in person?
   - 알겠습니다. 온라인으로 제출할 수 있나요, 아니면 직접 가져가야 하나요?
 
@@ -48,7 +48,7 @@ A는 카운티 민원실 직원이고 B는 지난달 사업자 허가를 신청�
 - We still need proof of address.
   - 주소 증명 서류가 아직 필요해요.
 - It usually takes five business days.
-  - 보통 영업일 기준 5일가 걸려요.
+  - 보통 영업일 기준 5일이 걸려요.
 - Can I upload it online, or should I submit it in person?
   - 온라인으로 제출할 수 있나요, 아니면 직접 가져가야 하나요?
 - You should hear back by next Friday.
@@ -109,7 +109,7 @@ A는 카운티 민원실 직원이고 B는 지난달 사업자 허가를 신청�
 - 발음 (미국식 IPA) · /ɹɪˈvju/
 - 뜻 · 제출한 신청서를 검토하는 절차
 - 예문 · The review usually takes five business days.
-- 번역 · 심사는 보통 영업일 기준 5일가 걸려요.
+- 번역 · 심사는 보통 영업일 기준 5일이 걸려요.
 
 ### business day
 

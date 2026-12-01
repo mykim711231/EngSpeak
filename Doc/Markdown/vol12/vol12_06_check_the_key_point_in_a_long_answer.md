@@ -64,7 +64,7 @@ A는 Nora, B는 푸드뱅크 물류 관리자 Mr. Fitz입니다. Nora는 창고 
 
 - 대화 문장 · Can I ask how long it took before the route felt natural?
 - 문장 구조 · `Can I`(조동사 + 주어) + `ask`(동사) + `how long it took`(간접 의문절: 의문사 + 주어 + 동사) + `before the route felt natural`(시간 부사절)
-- 뜻과 어순 · G11 간접 질문에서 `How long did it take?`는 `… how long it took`로 바뀌며 `did`가 사라지고 동사가 과거형 `took`으로 돌아옵니다. 긴 답을 정리할 때는 `So the key point is that ...`처럼 `that`절로 요약하고, `Is that right?`나 `Did I get that right?`로 확인합니다. 상대가 여러 변화를 섞어 말하면 `Was it A or B?`로 선택지를 좁혀 핵심을 드러냅니다. 이때 `You said A, but I'm hearing B`처럼 단정하지 말고 `If I understood you correctly`로 시작하세요. 누군가 ramble하면 말을 끊기보다 `Let me put that in one sentence`으로 정리한 뒤 `Before we move on`으로 다음 단계를 예고합니다. 확인 질문은 요약이 틀렸을 때 상대가 바로 고칠 수 있게 해 주는 안전장치입니다.
+- 뜻과 어순 · G11 간접 질문에서 `How long did it take?`는 `… how long it took`로 바뀌며 `did`가 사라지고 동사가 과거형 `took`으로 돌아옵니다. 긴 답을 정리할 때는 `So the key point is that ...`처럼 `that`절로 요약하고, `Is that right?`나 `Did I get that right?`로 확인합니다. 상대가 여러 변화를 섞어 말하면 `Was it A or B?`로 선택지를 좁혀 핵심을 드러냅니다. 이때 `You said A, but I'm hearing B`처럼 단정하지 말고 `If I understood you correctly`로 시작하세요. 누군가 두서없이 길게 말하면 말을 끊기보다 `Let me put that in one sentence`으로 정리한 뒤 `Before we move on`으로 다음 단계를 예고합니다. 확인 질문은 요약이 틀렸을 때 상대가 바로 고칠 수 있게 해 주는 안전장치입니다.
 - 바꿔 말하기 · 핵심을 좁힐 때는 `Which of those changes mattered most?`, 요약을 확인할 때는 `What I'm hearing is that the route mattered more than the software—is that fair?`, 후속 질문을 붙일 때는 `Could you tell me what that looked like in the first week?`라고 해 보세요.
 
 ## 주요 단어와 표현

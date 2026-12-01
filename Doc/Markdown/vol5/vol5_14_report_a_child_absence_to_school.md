@@ -176,7 +176,7 @@ A는 학교 출석 사무실 직원이고 B는 아이가 하루 결석한 학부
 
 ## 발음 포인트
 
-과거형 `-ed`는 `/ɪd/`, `/t/`, `/d/` 세 가지로 읽힙니다. `reported`는 `/rɪˈpɔr.t̬ɪd/`, `missed`는 `/mɪst/`, `played`는 `/pleɪd/`처럼 끝냅니다. `kept`는 `-ed`가 붙지 않는 불규칙 과거형입니다. `Did she`는 `did-she`처럼 붙여 말하고, `KEPT her home`에서 `kept`를 강조하세요.
+과거형 `-ed`는 `/ɪd/`, `/t/`, `/d/` 세 가지로 읽힙니다. `reported`는 `/ɹɪˈpɔɹ.t̬ɪd/`, `missed`는 `/mɪst/`, `played`는 `/pleɪd/`처럼 끝냅니다. `kept`는 `-ed`가 붙지 않는 불규칙 과거형입니다. `Did she`는 `did-she`처럼 붙여 말하고, `KEPT her home`에서 `kept`를 강조하세요.
 
 ## 응용 대화
 

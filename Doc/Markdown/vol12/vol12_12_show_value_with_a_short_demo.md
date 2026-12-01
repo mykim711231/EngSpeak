@@ -178,7 +178,7 @@ A는 Priya(시연자), B는 Marcus(잠재 고객)입니다. Priya가 회계 팀�
 
 ## 발음 포인트
 
-`That's about forty hours a month for a three-person team.`은 `That's about`을 `THA-tsuh-bout`, `forty hours`를 `FOR-dee-au-ers`처럼 붙여 말합니다. `forty` /ˈfɔr.t̬i/와 `fourteen` /ˌfɔrˈtin/을 혼동하지 않도록, `forty`는 앞에 강세를 두고 끝을 짧게 내립니다. `three-person`은 `THREE-per-sun`, `a month`는 `uh-MUNTH`로 이어 말하세요. 강조는 `FORty`, `HOURS`, `THREE-person`에 두면 절약 규모와 팀 크기가 분명해집니다. `about forty seconds`는 `uh-BOUT-FOR-dee-SEC-unds`로, `seconds`를 살짝 내려 끝냅니다. 먼저 `That's about forty hours / a month / for a three-person team`으로 끊어 말한 뒤, 숫자를 또렷하게 살려 다시 말해 봅니다.
+`That's about forty hours a month for a three-person team.`은 `That's about`을 `THA-tsuh-bout`, `forty hours`를 `FOR-dee-au-ers`처럼 붙여 말합니다. `forty` /ˈfɔɹ.t̬i/와 `fourteen` /ˌfɔɹˈtin/을 혼동하지 않도록, `forty`는 앞에 강세를 두고 끝을 짧게 내립니다. `three-person`은 `THREE-per-sun`, `a month`는 `uh-MUNTH`로 이어 말하세요. 강조는 `FORty`, `HOURS`, `THREE-person`에 두면 절약 규모와 팀 크기가 분명해집니다. `about forty seconds`는 `uh-BOUT-FOR-dee-SEC-unds`로, `seconds`를 살짝 내려 끝냅니다. 먼저 `That's about forty hours / a month / for a three-person team`으로 끊어 말한 뒤, 숫자를 또렷하게 살려 다시 말해 봅니다.
 
 ## 응용 대화
 

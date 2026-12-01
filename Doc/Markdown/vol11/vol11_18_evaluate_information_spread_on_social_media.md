@@ -171,7 +171,7 @@ A는 Rina, B는 Joel입니다. 동네 온라인 모임의 운영진인 두 사�
 
 ## 발음 포인트
 
-`Given what we can control, I'd start with group rules.`에서 `Given what we`는 `GIV-ən-wə-wee`처럼 빠르게 붙이고, `can control`은 `kən-kən-TROL`로 뒤 음절을 살립니다. 쉼표에서 짧게 멈춘 뒤 `I'd start`를 `IDE-start`로 이어 말하세요. 강조는 `conTROL`, `START`, `GROUP RULES`에 둡니다. `algorithm`은 /ˈÆL-ɡə-ri-ðəm/으로 첫 음절을 세게, `viral`은 /ˈVAI-rəl/로 `VAI`를 또렷하게 말하면 확산을 설명하는 핵심어가 분명해집니다.
+`Given what we can control, I'd start with group rules.`에서 `Given what we`는 `GIV-ən-wə-wee`처럼 빠르게 붙이고, `can control`은 `kən-kən-TROL`로 뒤 음절을 살립니다. 쉼표에서 짧게 멈춘 뒤 `I'd start`를 `IDE-start`로 이어 말하세요. 강조는 `conTROL`, `START`, `GROUP RULES`에 둡니다. `algorithm`은 /ˈæl-ɡə-ɹɪ-ðəm/으로 첫 음절을 세게, `viral`은 /ˈvaɪ-ɹəl/로 `VAI`를 또렷하게 말하면 확산을 설명하는 핵심어가 분명해집니다.
 
 ## 응용 대화
 

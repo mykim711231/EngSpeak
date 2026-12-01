@@ -171,7 +171,7 @@ A는 Jisoo, B는 Clara입니다. 새 동료 Tom이 회의 중 피드백을 받�
 
 ## 발음 포인트
 
-`It might be cultural, but it might just be his preference.`에서 `might be`는 `MAIT-bee`, `but it`은 `bə-dit`처럼 붙여 말합니다. 쉼표에서 짧게 멈추고, `cultural`은 /ˈKUL-tʃər-əl/로 첫 음절을, `preference`는 /ˈPREF-ər-əns/로 `PREF`를 살리세요. 두 가능성을 맞세울 때는 `CULtural`과 `PREFerence`를 비슷한 세기로 말해야 한쪽으로 기울지 않습니다. `How did that LAND?`은 끝을 살짝 올려, 추궁이 아니라 확인하는 질문으로 들리게 하세요.
+`It might be cultural, but it might just be his preference.`에서 `might be`는 `MAIT-bee`, `but it`은 `bə-dit`처럼 붙여 말합니다. 쉼표에서 짧게 멈추고, `cultural`은 /ˈkʌl-tʃɚ-əl/로 첫 음절을, `preference`는 /ˈpɹef-ɚ-əns/로 `PREF`를 살리세요. 두 가능성을 맞세울 때는 `CULtural`과 `PREFerence`를 비슷한 세기로 말해야 한쪽으로 기울지 않습니다. `How did that LAND?`은 끝을 살짝 올려, 추궁이 아니라 확인하는 질문으로 들리게 하세요.
 
 ## 응용 대화
 

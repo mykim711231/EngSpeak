@@ -171,7 +171,7 @@ A는 Noor, B는 Chris입니다. 시 교통위원회에서 네 가지 제안 중 
 
 ## 발음 포인트
 
-`Given the criteria, I'd put safety ahead of speed.`에서 `Given the`는 `GIV-ən-thə`, `I'd put`은 `IDE-put`, `ahead of`는 `ə-HED-əv`처럼 붙여 말합니다. 강조는 `criTEria`, `SAFETY`, `aHEAD`, `SPEED`에 두고, 쉼표에서 짧게 멈추세요. `criteria`는 /kraɪˈtɪr.i.ə/로 둘째 음절 `TIR`에 강세를 두고, `congestion`은 /kənˈdʒes.tʃən/로 `JES`를 살립니다. 기준과 결론을 이어 말할 때 `given`을 약하게 시작하면 권고가 자연스럽게 들립니다.
+`Given the criteria, I'd put safety ahead of speed.`에서 `Given the`는 `GIV-ən-thə`, `I'd put`은 `IDE-put`, `ahead of`는 `ə-HED-əv`처럼 붙여 말합니다. 강조는 `criTEria`, `SAFETY`, `aHEAD`, `SPEED`에 두고, 쉼표에서 짧게 멈추세요. `criteria`는 /kɹaɪˈtɪɹ.i.ə/로 둘째 음절 `TIR`에 강세를 두고, `congestion`은 /kənˈdʒes.tʃən/로 `JES`를 살립니다. 기준과 결론을 이어 말할 때 `given`을 약하게 시작하면 권고가 자연스럽게 들립니다.
 
 ## 응용 대화
 

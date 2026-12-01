@@ -171,7 +171,7 @@ A는 Pinecrest의 딜리버리 리드 Alex이고, B는 Harbor Market 운영 책�
 
 ### verify
 
-- 발음 (미국식 IPA) · /ˈveɹ.aɪ/
+- 발음 (미국식 IPA) · /ˈveɹ.ə.faɪ/
 - 뜻 · 사실이나 상태를 확인하다
 - 예문 · The payment flow can't be verified until Monday.
 - 번역 · 결제 흐름은 월요일까지 확인할 수 없습니다.

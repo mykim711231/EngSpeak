@@ -178,7 +178,7 @@ A는 Nadia, B는 Paul입니다. 시가 주말마다 메인 스트리트 차량 �
 
 ## 발음 포인트
 
-`While I support the idea, I'd want the city to review it after six months.`에서 `While I`는 `WHY-lai`처럼 붙이고, `support the`는 `sə-PORT-thə`로 약하게 말합니다. 쉼표에서 한 번 멈춘 뒤 `I'd want`를 또렷하게 시작하세요. 강조는 `supPORT`, `REview`, `SIX months`에 두면 찬성과 조건이 균형을 이룹니다. `provided`는 /prəˈvaɪ.dɪd/로 둘째 음절 `VY`를 살리고, `trade-off`는 `TRAY-doff`처럼 한 단어로 이어 말하면 맞바꿈의 뜻이 분명해집니다.
+`While I support the idea, I'd want the city to review it after six months.`에서 `While I`는 `WHY-lai`처럼 붙이고, `support the`는 `sə-PORT-thə`로 약하게 말합니다. 쉼표에서 한 번 멈춘 뒤 `I'd want`를 또렷하게 시작하세요. 강조는 `supPORT`, `REview`, `SIX months`에 두면 찬성과 조건이 균형을 이룹니다. `provided`는 /pɹəˈvaɪ.dɪd/로 둘째 음절 `VY`를 살리고, `trade-off`는 `TRAY-doff`처럼 한 단어로 이어 말하면 맞바꿈의 뜻이 분명해집니다.
 
 ## 응용 대화
 

@@ -14,7 +14,7 @@ A는 카페 직원이고 B는 음료를 포장하려는 손님입니다.
 - **A** Hi! / What can I get for you?
   - 안녕하세요! 무엇을 드릴까요?
 - **B** Could I get a latte?
-  - 라테 한 잔 주실 수 있을까요?
+  - 라떼 한 잔 주실 수 있을까요?
 - **A** What size / would you like?
   - 어떤 크기로 드릴까요?
 - **B** A medium, please.
@@ -33,7 +33,7 @@ A는 카페 직원이고 B는 음료를 포장하려는 손님입니다.
 ### 필수 표현
 
 - Could I get a latte?
-  - 라테 한 잔 주실 수 있을까요?
+  - 라떼 한 잔 주실 수 있을까요?
 - A medium, please.
   - 중간 사이즈로 주세요.
 - To go, please.
@@ -76,7 +76,7 @@ A는 카페 직원이고 B는 음료를 포장하려는 손님입니다.
 - 발음 (미국식 IPA) · /kəd aɪ ɡet/
 - 뜻 · 주문할 때 ‘~ 주실 수 있을까요?’
 - 예문 · Could I get a small latte?
-- 번역 · 작은 라테 한 잔 주실 수 있을까요?
+- 번역 · 작은 라떼 한 잔 주실 수 있을까요?
 
 ### for here
 
@@ -111,7 +111,7 @@ A는 카페 직원이고 B는 음료를 포장하려는 손님입니다.
 - 발음 (미국식 IPA) · /ˈmi.di.əm/
 - 뜻 · 중간 사이즈
 - 예문 · I'll have a medium latte.
-- 번역 · 중간 사이즈 라테로 할게요.
+- 번역 · 중간 사이즈 라떼로 할게요.
 
 ### large
 
@@ -139,7 +139,7 @@ A는 카페 직원이고 B는 음료를 포장하려는 손님입니다.
 - 발음 (미국식 IPA) · /æd ə ʃɑt/
 - 뜻 · 에스프레소 샷 하나를 추가하다
 - 예문 · Could you add a shot to my latte?
-- 번역 · 제 라테에 샷 하나 추가해 주실 수 있을까요?
+- 번역 · 제 라떼에 샷 하나 추가해 주실 수 있을까요?
 
 ### anything else
 
@@ -187,7 +187,7 @@ A는 카페 직원이고 B는 결제 전에 주문을 바꾸려는 손님입니�
 - **A** Hi there. / What can I get for you?
   - 안녕하세요. 무엇을 드릴까요?
 - **B** Could I get / a small latte?
-  - 작은 라테 한 잔 주실 수 있을까요?
+  - 작은 라떼 한 잔 주실 수 있을까요?
 - **A** For here / or to go?
   - 여기서 드세요, 아니면 포장이세요?
 - **B** For here, please. / Actually, could I get a cold brew instead?
@@ -214,8 +214,8 @@ A는 카페 직원이고 B는 결제 전에 주문을 바꾸려는 손님입니�
 3. 응용 대화에서 손님이 최종으로 주문한 음료를 고르세요.
    - A. 큰 콜드브루
    - B. 작은 콜드브루
-   - C. 큰 라테
-   - D. 작은 라테
+   - C. 큰 라떼
+   - D. 작은 라떼
 4. `Can I get it with oat milk?`에 담긴 요청을 한국어로 말하세요.
 
 정답과 예시 답변은 1-B, 2-`Could I get an iced tea to go?`, 3-A, 4-‘오트 밀크로 해 달라는 뜻’입니다.

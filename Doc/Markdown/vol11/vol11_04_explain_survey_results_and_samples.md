@@ -58,7 +58,7 @@ A는 Jihoon, B는 Elena입니다. 지역 교통 단체 소식지를 준비하는
 - She said the sample was self-selected, so it may skew.
   - 표본이 자발적 참여라 치우칠 수 있다고 했습니다.
 - That's a limit of the design, not a flaw in the math—but a margin of error assumes a random sample.
-  - 그것은 계산의 오류가 아니라 설계의 한계입니다. 다만 오차범위는 무작위 표본을 전제로 하므로, 자발적 참여 조사에서는 참고치로만 봐야 합니다.
+  - 그것은 계산의 오류가 아니라 설계의 한계입니다. 다만 오차범위는 무작위 표본을 전제로 합니다.
 
 ## 문장 구조와 바꿔 말하기
 

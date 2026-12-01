@@ -171,7 +171,7 @@ A는 Nia, B는 Ben입니다. 두 사람은 동네 계획 모임에서 공유 킥
 
 ## 발음 포인트
 
-`The data is consistent with the claim, not proof of it.`에서 `data is`는 `DAY-tə-z`, `consistent with`는 `kən-SIS-tən-wɪth`처럼 붙여 말합니다. 쉼표 앞에서 짧게 멈추고, `NOT PROOF of it`에서 `NOT`과 `PROOF`를 세게 눌러 대조를 만드세요. `correlation`은 /ˌkɔr.əˈleɪ.ʃən/로 셋째 음절 `LAY`에 강세를 두고, `causation`은 /kɔˈzeɪ.ʃən/로 `ZAY`를 살립니다. 두 단어를 나란히 말할 때 강세 위치가 다르므로, `corre-LAY-tion, cau-ZAY-tion`처럼 리듬을 나눠 연습하면 구분이 쉽습니다.
+`The data is consistent with the claim, not proof of it.`에서 `data is`는 `DAY-tə-z`, `consistent with`는 `kən-SIS-tən-wɪth`처럼 붙여 말합니다. 쉼표 앞에서 짧게 멈추고, `NOT PROOF of it`에서 `NOT`과 `PROOF`를 세게 눌러 대조를 만드세요. `correlation`은 /ˌkɔɹ.əˈleɪ.ʃən/로 셋째 음절 `LAY`에 강세를 두고, `causation`은 /kɔˈzeɪ.ʃən/로 `ZAY`를 살립니다. 두 단어를 나란히 말할 때 강세 위치가 다르므로, `corre-LAY-tion, cau-ZAY-tion`처럼 리듬을 나눠 연습하면 구분이 쉽습니다.
 
 ## 응용 대화
 

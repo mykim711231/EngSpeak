@@ -136,7 +136,7 @@ A는 Nara, B는 Ethan입니다. Ethan이 서점에 새로 취직했다는 소식
 
 ### sublet
 
-- 발음 (미국식 IPA) · /ˈsʌb.let/
+- 발음 (미국식 IPA) · /ˌsʌbˈlet/
 - 뜻 · 빌린 집을 다른 사람에게 다시 빌려주다
 - 예문 · I'm subletting it.
 - 번역 · 다른 사람한테 빌려줄 거야.

@@ -108,7 +108,7 @@ A는 온보딩 개선 발표를 맡은 Maya이고 B는 의사결정권자 Daniel
 
 ### onboarding flow
 
-- 발음 (미국식 IPA) · /ˈɑn.boʊɹ.dɪŋ floʊ/
+- 발음 (미국식 IPA) · /ˈɑn.bɔɹ.dɪŋ floʊ/
 - 뜻 · 신규 고객이 서비스에 적응하는 절차
 - 예문 · I recommend rolling out the new onboarding flow.
 - 번역 · 새 온보딩 흐름을 적용하는 걸 추천합니다.

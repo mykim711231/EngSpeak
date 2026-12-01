@@ -178,7 +178,7 @@ A는 Yuna, B는 Owen입니다. Yuna가 친구 파티에 가는 길을 Owen에게
 
 ## 발음 포인트
 
-`Take the 12 bus to the last stop`에서 `to the`는 /tə ðə/로 아주 약하게 지나가고, `for about`은 /fər əˈbaʊt/처럼 붙습니다. `corner of Pine and Third`는 `COR-ner-uh-PINE-n-THIRD`처럼 `of`와 `and`가 거의 사라집니다. 반대로 `TWELVE`, `BUS`, `LAST STOP`, `FIVE`, `PINE`, `THIRD`는 크고 또렷하게 들립니다. 먼저 문장을 듣고 내용어만 받아 적은 뒤, 빠진 기능어를 `to where?`, `and what?`으로 되물어 보세요. 마지막에는 `Could you`를 `cud-ja`로 약하게 말하며 전체 문장을 다시 말합니다.
+`Take the 12 bus to the last stop`에서 `to the`는 /tə ðə/로 아주 약하게 지나가고, `for about`은 /fəɹ əˈbaʊt/처럼 붙습니다. `corner of Pine and Third`는 `COR-ner-uh-PINE-n-THIRD`처럼 `of`와 `and`가 거의 사라집니다. 반대로 `TWELVE`, `BUS`, `LAST STOP`, `FIVE`, `PINE`, `THIRD`는 크고 또렷하게 들립니다. 먼저 문장을 듣고 내용어만 받아 적은 뒤, 빠진 기능어를 `to where?`, `and what?`으로 되물어 보세요. 마지막에는 `Could you`를 `cud-ja`로 약하게 말하며 전체 문장을 다시 말합니다.
 
 ## 응용 대화
 
