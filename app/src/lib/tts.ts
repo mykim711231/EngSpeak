@@ -44,6 +44,32 @@ let token = 0;
 let audio: HTMLAudioElement | null = null;
 let settle: (() => void) | null = null;
 
+let sharedAudio: HTMLAudioElement | null = null;
+const getAudio = () => (sharedAudio ??= new Audio());
+let audioUnlocked = false;
+const SILENT_WAV = 'data:audio/wav;base64,UklGRmQGAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YUAGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA';
+function unlockAudio() {
+  if (audioUnlocked) return;
+  audioUnlocked = true;
+  const a = getAudio();
+  try {
+    a.muted = true;
+    a.src = SILENT_WAV;
+    a.play().then(() => { a.pause(); a.currentTime = 0; a.muted = false; }).catch(() => { a.muted = false; });
+  } catch {
+    a.muted = false;
+  }
+}
+if (typeof document !== 'undefined') {
+  const onGesture = () => {
+    unlockAudio();
+    document.removeEventListener('pointerdown', onGesture, true);
+    document.removeEventListener('keydown', onGesture, true);
+  };
+  document.addEventListener('pointerdown', onGesture, true);
+  document.addEventListener('keydown', onGesture, true);
+}
+
 export function stopSpeak() {
   token++;
   if (audio) { audio.pause(); audio = null; }
@@ -124,18 +150,26 @@ export function speakAsync(text: string, rate = useSettingsStore.getState().rate
       const stored = await readStoredAudio(url);
       if (my !== token) return finish();
       if (stored?.size) objectUrl = URL.createObjectURL(stored);
-      const a = new Audio();
+      const a = getAudio();
+      a.pause();
+      a.currentTime = 0;
+      a.muted = false;
       if (!objectUrl) a.crossOrigin = 'anonymous';
       a.src = objectUrl ?? url;
       a.playbackRate = rate;
       a.volume = useSettingsStore.getState().ttsVolume;
       audio = a;
-      a.onended = () => { if (audio === a) audio = null; finish(); };
+      let started = false;
+      let timer: ReturnType<typeof setTimeout> | undefined;
       const useDeviceVoice = () => {
+        if (timer) clearTimeout(timer);
         if (my !== token || audio !== a) return;
         audio = null;
         useEnglishVoice();
       };
+      timer = setTimeout(() => { if (!started) useDeviceVoice(); }, 1800);
+      a.onplaying = () => { started = true; if (timer) clearTimeout(timer); };
+      a.onended = () => { if (timer) clearTimeout(timer); if (audio === a) audio = null; finish(); };
       a.onerror = useDeviceVoice;
       a.play().catch(useDeviceVoice);
     });
@@ -174,18 +208,26 @@ export function speakDialogueB(text: string, rate = useSettingsStore.getState().
       const stored = await readStoredAudio(url);
       if (my !== token) return finish();
       if (stored?.size) objectUrl = URL.createObjectURL(stored);
-      const a = new Audio();
+      const a = getAudio();
+      a.pause();
+      a.currentTime = 0;
+      a.muted = false;
       if (!objectUrl) a.crossOrigin = 'anonymous';
       a.src = objectUrl ?? url;
       a.playbackRate = rate;
       a.volume = useSettingsStore.getState().ttsVolume;
       audio = a;
-      a.onended = () => { if (audio === a) audio = null; finish(); };
+      let started = false;
+      let timer: ReturnType<typeof setTimeout> | undefined;
       const fallback = () => {
+        if (timer) clearTimeout(timer);
         if (my !== token || audio !== a) return;
         audio = null;
         usePrimary();
       };
+      timer = setTimeout(() => { if (!started) fallback(); }, 1800);
+      a.onplaying = () => { started = true; if (timer) clearTimeout(timer); };
+      a.onended = () => { if (timer) clearTimeout(timer); if (audio === a) audio = null; finish(); };
       a.onerror = fallback;
       a.play().catch(fallback);
     });
@@ -195,6 +237,9 @@ export function speakDialogueB(text: string, rate = useSettingsStore.getState().
 export function speak(text: string, rate = useSettingsStore.getState().rate, voiceUri: string | null = useSettingsStore.getState().voiceUri) {
   void speakAsync(text, rate, voiceUri);
 }
+
+void loadManifest();
+void loadBManifest();
 
 // 앱이 백그라운드로 가거나 닫히면 TTS와 편하게 듣기 오디오를 즉시 멈춘다.
 // 모바일 PWA는 백그라운드에서도 페이지가 살아 있어 재생이 남을 수 있다.
