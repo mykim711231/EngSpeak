@@ -28,6 +28,21 @@ A는 건물 관리자이고 B는 새로 입주한 세입자입니다. A가 열�
 - **B** Good to know. / Thanks.
   - 알아 두겠습니다. 감사합니다.
 
+### 2. 우편함과 공용 시설 이용 안내
+
+- **A** Your mailbox is in the lobby. / Here's the key.
+  - 우편함은 로비에 있어요. 여기 열쇠입니다.
+- **B** Thanks. / Where's the trash room?
+  - 감사합니다. 쓰레기실은 어디에 있나요?
+- **A** It's in the basement, / next to the gym.
+  - 지하에 있어요, 헬스장 옆이에요.
+- **B** Is the gym open / twenty-four hours?
+  - 헬스장은 24시간 열려 있나요?
+- **A** It's open from five a.m. to eleven p.m. / You need your fob / after nine.
+  - 오전 5시부터 오후 11시까지예요. 9시 이후에는 출입 카드가 필요해요.
+- **B** Okay. / Are there any other shared spaces / I should know about?
+  - 알겠습니다. 제가 알아야 할 다른 공용 공간이 있나요?
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 택배 기사 출입 방법과 추가 열쇠, 출입 카드 분실 정책�
   - 알겠습니다. 그렇게 할게요.
 
 공동현관 출입 코드는 개인별로 관리하고, 택배 기사에게는 일회용 코드만 알려 주는 것이 안전합니다.
+
+### 2. 방문객 주차 허가와 게이트 출입 확인하기
+
+- **A** Visitor parking is / in the back lot.
+  - 방문객 주차장은 뒤쪽 주차장에 있어요.
+- **B** Does my guest need a permit?
+  - 손님이 허가증을 받아야 하나요?
+- **A** Yes. / You can register the plate / in the resident app.
+  - 네. 입주민 앱에 차량 번호를 등록하면 돼요.
+- **B** What about the gate? / Will it open for them?
+  - 게이트는요? 손님 차가 지나갈 수 있나요?
+- **A** They can use the call box / and say your name.
+  - 인터폰으로 이름을 말하면 됩니다.
+- **B** Perfect. / How long is the visitor pass valid?
+  - 좋아요. 방문 허가는 얼마나 유효한가요?
 
 ## 복습
 

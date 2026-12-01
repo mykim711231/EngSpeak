@@ -28,6 +28,21 @@ A는 병원 접수처 직원이고 B는 처음 방문한 환자입니다. B가 �
 - **B** Thanks. / Where should I hand these in?
   - 감사합니다. 이 서류는 어디에 내면 되나요?
 
+### 2. 가족 보험 등록과 정보 갱신
+
+- **A** Good morning. / Are you checking in?
+  - 안녕하세요. 접수하러 오셨나요?
+- **B** Yes, and I need to update my insurance. / I added my wife to my plan.
+  - 네, 그리고 보험 정보를 갱신해야 해요. 아내를 보험에 추가했어요.
+- **A** Congratulations. / Do you have her card / and her date of birth?
+  - 축하드려요. 아내분 카드와 생년월일을 가지고 계신가요?
+- **B** I have the card, / but I don't remember her date of birth / by heart.
+  - 카드는 있는데 생년월일이 바로 기억나지 않아요.
+- **A** That's okay. / We can look it up / if she's a dependent on your policy.
+  - 괜찮아요. 아내분이 보험 증권의 피부양자라면 조회할 수 있어요.
+- **B** Thanks. / I'll bring her ID next time.
+  - 감사합니다. 다음에 아내 신분증을 가져올게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 이번 달에 보험을 바꾸고 새 상품의 적용 시작일을 확인�
   - 감사합니다. 지금 전화해서 확인하고 다시 올게요.
 
 보험이 바뀌었을 때는 의료기관이 제휴되어 있는지, 새 보험이 언제 시작되는지, 오늘 받을 진료가 보장되는지를 따로 확인하세요. 이 대화의 본인 부담금은 연습용 예시입니다. [HealthCare.gov의 보험과 의료기관 안내](https://www.healthcare.gov/using-marketplace-coverage/getting-medical-care/)
+
+### 2. 번역 서류와 작성 도움 요청
+
+- **A** Do you need help with the forms?
+  - 서류 작성에 도움이 필요하신가요?
+- **B** Yes, please. / English is not my first language. / Is there a translated version?
+  - 네, 부탁드려요. 영어가 모국어가 아니에요. 번역된 서류가 있나요?
+- **A** We have forms in Spanish and Korean. / Which would you prefer?
+  - 스페인어와 한국어 서류가 있어요. 어느 쪽이 좋으세요?
+- **B** Korean, please. / Could someone check my answers / when I'm done?
+  - 한국어로 주세요. 다 작성하면 제 답을 확인해 주실 수 있나요?
+- **A** Sure. / Bring them to this desk / and I'll review them with you.
+  - 물론이죠. 이 창구로 가져오시면 함께 검토해 드릴게요.
+- **B** Thank you. / That makes it much easier.
+  - 감사합니다. 훨씬 수월하네요.
 
 ## 복습
 

@@ -28,6 +28,21 @@ A는 건물 정비 사무실 직원이고 B는 밤사이 난방이 멈춘 세입
 - **B** Thanks. / Could you text me / when the technician is on the way?
   - 감사합니다. 기사님이 오시는 중에 문자를 보내 주시겠어요?
 
+### 2. 라디에이터 소음과 한쪽만 차가운 방
+
+- **A** Maintenance office. / Is this about the heat?
+  - 정비 사무실입니다. 난방 문제인가요?
+- **B** Yes. / The radiator in my study is banging / and the bedroom stays cold.
+  - 네. 서재 라디에이터에서 덜컹거리는 소리가 나고 침실은 계속 추워요.
+- **A** Is the valve on that radiator open?
+  - 그 라디에이터 밸브는 열려 있나요?
+- **B** It's open, / but the top is cold / and the bottom is warm.
+  - 열려 있는데 위쪽은 차갑고 아래쪽은 따뜻해요.
+- **A** That sounds like trapped air. / I can come by / and bleed the radiator.
+  - 공기가 갇힌 것 같아요. 제가 가서 라디에이터 공기를 빼 드릴게요.
+- **B** That would help. / Could you also check / why the heat is uneven?
+  - 그러면 도움이 될 거예요. 난방이 왜 고르지 않은지도 확인해 주시겠어요?
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 수리 후 난방이 다시 멈춰 저녁에 다시 전화합니다. A는 �
   - 감사합니다. 기사님이 도착하기 전에 문자를 보내 주시겠어요?
 
 난방이 다시 멈춘 상황에서는 실내 온도와 가장 추운 방을 먼저 말하고, 당일 해결이 어려울 때의 임시 조치를 함께 확인하세요.
+
+### 2. 주말 외출 전 동파 방지 확인
+
+- **A** Maintenance office. / How can I help?
+  - 정비 사무실입니다. 무엇을 도와드릴까요?
+- **B** I'll be away this weekend. / Should I leave the heat on / so the pipes don't freeze?
+  - 이번 주말에 집을 비워요. 배관이 얼지 않게 난방을 켜 두어야 하나요?
+- **A** Yes. / Keep the thermostat at sixty / and open the cabinet doors.
+  - 네. 온도 조절기를 화씨 60도로 두고 수납장 문을 열어 두세요.
+- **B** Got it. / What if the power goes out / while I'm gone?
+  - 알겠습니다. 제가 없는 동안 전기가 나가면 어떻게 하나요?
+- **A** Call the after-hours line. / We'll check the building / and reset the boiler.
+  - 야간 연락처로 전화하세요. 건물을 점검하고 보일러를 다시 작동시킬게요.
+- **B** Thanks. / Could you note my unit number / in case I need to call?
+  - 감사합니다. 제가 전화해야 할 경우를 대비해 제 호수를 적어 두시겠어요?
 
 ## 복습
 

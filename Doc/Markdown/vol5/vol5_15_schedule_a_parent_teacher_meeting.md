@@ -28,6 +28,21 @@ A는 초등학교 사무실 직원이고 B는 담임 선생님과 면담을 원�
 - **B** An interpreter would help. / Could you confirm the time by email?
   - 통역사가 있으면 도움이 될 것 같아요. 시간을 이메일로 확인해 주시겠어요?
 
+### 2. 아이 동반과 주차 확인
+
+- **A** Lincoln Elementary. / Good morning.
+  - 링컨 초등학교입니다. 안녕하세요.
+- **B** I have a meeting on Friday. / Can I bring my younger son with me?
+  - 금요일에 면담이 있는데 어린 아들도 데려가도 되나요?
+- **A** Yes, but he'll need to wait in the office. / We don't have childcare.
+  - 네, 하지만 사무실에서 기다려야 해요. 저희는 아이 돌봄을 제공하지 않아요.
+- **B** That's fine. / Is there parking at the school?
+  - 괜찮아요. 학교에 주차장이 있나요?
+- **A** There's a small lot behind the gym. / It fills up quickly, / so come early.
+  - 체육관 뒤에 작은 주차장이 있어요. 금방 차니까 일찍 오세요.
+- **B** Good to know. / I'll arrive ten minutes early.
+  - 알아 두겠습니다. 10분 일찍 도착할게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 면담 당일 직접 방문이 어려워져 전화 면담으로 바꾸고 �
   - 좋습니다. 모든 걸 준비해 주셔서 감사합니다.
 
 면담 방식을 바꿀 때는 시간만이 아니라 통역사 연결과 통화 방법까지 함께 확인하세요. 학교마다 통역 지원 절차가 다를 수 있습니다.
+
+### 2. 면담 일정 변경과 요약 요청
+
+- **A** Lincoln Elementary. / What can I do for you?
+  - 링컨 초등학교입니다. 무엇을 도와드릴까요?
+- **B** Something came up on Friday. / Could we reschedule the meeting / to next week?
+  - 금요일에 일이 생겼어요. 면담을 다음 주로 다시 잡을 수 있을까요?
+- **A** Let me check. / She has Monday at four / or Wednesday at eight.
+  - 확인해 볼게요. 월요일 4시나 수요일 8시에 시간이 있으세요.
+- **B** Wednesday at eight works. / Could you send me a short summary / if I miss anything?
+  - 수요일 8시 괜찮아요. 제가 놓치는 내용이 있으면 짧은 요약을 보내 주시겠어요?
+- **A** Of course. / I'll email you the notes / after the meeting.
+  - 물론이죠. 면담 후에 메모를 이메일로 보내 드릴게요.
+- **B** Thank you. / I'll follow up / if I have questions.
+  - 감사합니다. 질문이 있으면 다시 연락드릴게요.
 
 ## 복습
 

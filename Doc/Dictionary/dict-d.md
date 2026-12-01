@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — D
 
-단어 수: 218
+단어 수: 224
 
 ### D | di
 - 어원: 알파벳 넷째 글자, 그리스어 delta에서
@@ -103,6 +103,10 @@
 - 어원: day(낮)+light(빛)의 결합
 1. 해가 떠 있는 동안의 빛
 
+### dead | dɛd
+- 출처: vol5-07
+1. [형용사] 죽은; (전파·신호가) 끊긴
+
 ### deadline | ˈdɛd.laɪn
 - 어원: dead(죽은)+line(선), 교도소 경계선에서 유래
 1. 교환할 수 있는 마지막 기한
@@ -173,6 +177,10 @@
 ### dedicated squad | ˈdɛd.ə.keɪ.t̬ɪd skwɑd
 - 어원: dedicate(라틴 dedicare)+squad(라틴 exquadrare)
 1. 한 고객만을 위해 따로 구성한 팀
+
+### deduct | dɪˈdʌkt
+- 출처: vol5-20
+1. [동사] 공제하다, 빼다
 
 ### deeper | ˈdipɚ
 - 어원: deep(깊은)+-er 비교급, 고대 영어 deop
@@ -288,6 +296,11 @@
 - 어원: 라틴어 densitas(빽빽함)에서, densus 파생
 1. 일정 면적에 들어서는 건물과 사람의 밀도
 
+### dent | dɛnt
+- 출처: vol5-04
+1. [명사] 움푹 들어간 자국
+2. [동사] 움푹 들어가게 하다
+
 ### dentist | ˈdɛn.tɪst
 1. [명사] 치과 의사
 
@@ -321,6 +334,11 @@
 ### dependency | dɪˈpɛn.dən.si
 - 어원: depend(라틴어 dependere) + -ency.
 1. 일정이 다른 일의 결과에 걸려 있는 관계
+
+### dependent | dɪˈpɛn.dənt
+- 출처: vol5-17
+1. [명사] 피부양자, 부양가족
+2. [형용사] 의존하는
 
 ### deposit | dɪˈpɑ.zɪt
 - 어원: 라틴어 deponere(de+ponere '놓다').
@@ -703,6 +721,10 @@
 - 어원: do not(하지 않다)+need to(할 필요)의 결합
 1. ~할 필요가 없다
 
+### donate | ˈdoʊ.neɪt
+- 출처: vol5-20
+1. [동사] 기부하다, 기증하다
+
 ### done | dʌn
 - 어원: do(하다)의 과거분사, 고대 영어 don에서
 1. 다 한, 끝낸 (do의 과거분사)
@@ -862,6 +884,10 @@
 ### due | du
 - 어원: 라틴어 debere(빚지다)의 과거분사 debitus
 1. 예정한 시각에 도착할 것으로 보이는
+
+### dumpster | ˈdʌmp.stɚ
+- 출처: vol5-20
+1. [명사] (대형) 쓰레기 수거함
 
 ### duplicate | ˈdu.plɪ.kət
 - 어원: 라틴 duplicare, duplex(둘의)에서

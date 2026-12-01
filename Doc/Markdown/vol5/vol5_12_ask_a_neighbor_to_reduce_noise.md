@@ -28,6 +28,21 @@ A는 음악을 크게 듣던 이웃이고 B는 벽이 얇은 옆집 세입자입
 - **B** That's fair. / Thanks for understanding. / Have a good night.
   - 그건 괜찮아요. 이해해 주셔서 감사합니다. 좋은 밤 보내세요.
 
+### 2. 늦은 밤 발소리와 복도 소음
+
+- **A** Hi. / Did you need something?
+  - 안녕하세요. 무슨 일 있으세요?
+- **B** Yes, I live right below you. / I keep hearing heavy footsteps / after midnight.
+  - 네, 바로 아래층에 살아요. 자정이 넘어서도 무거운 발소리가 계속 들려요.
+- **A** Oh, sorry. / My brother works nights / and walks around when he gets home.
+  - 아, 죄송해요. 남동생이 야간 근무를 하는데 집에 오면 여기저기 걸어 다니거든요.
+- **B** I understand. / Could you ask him to take off his shoes / and maybe put down a rug?
+  - 이해해요. 신발을 벗어 달라고 하고, 가능하면 러그를 깔아 달라고 하실 수 있나요?
+- **A** I'll talk to him. / We can put a rug in the hallway, too.
+  - 그에게 말해 볼게요. 복도에도 러그를 깔 수 있어요.
+- **B** That would help a lot. / Thanks for being understanding.
+  - 그러면 정말 도움이 될 거예요. 이해해 주셔서 감사합니다.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 음악을 크게 듣던 이웃이고 B는 벽이 얇은 옆집 세입자입
   - 괜찮아요. 다음에 봐요.
 
 소음 문제는 상대를 탓하기보다 시간대와 수준을 구체적으로 나누면 해결이 쉽습니다. 평일과 주말 기준을 따로 정하고, 합의한 내용을 서로 확인하세요.
+
+### 2. 낮 시간 강아지 짖는 소리
+
+- **A** Hello again. / Is the music still a problem?
+  - 또 오셨네요. 음악이 아직도 문제인가요?
+- **B** Not the music this time. / Your dog barks all afternoon / while you're at work.
+  - 이번엔 음악이 아니에요. 당신이 일하는 동안 강아지가 오후 내내 짖어요.
+- **A** I didn't know. / He probably hears people in the hallway.
+  - 몰랐어요. 아마 복도에서 사람들 소리를 듣는 것 같아요.
+- **B** Could you leave a radio on / or close the window? / It might help him settle.
+  - 라디오를 켜 두거나 창문을 닫아 주실 수 있나요? 강아지가 진정하는 데 도움이 될 거예요.
+- **A** I can do that. / I'll also ask a neighbor to check on him.
+  - 그렇게 할게요. 이웃에게 강아지 상태를 봐 달라고도 부탁할게요.
+- **B** Thanks. / If it's quiet by next week, / we're all set.
+  - 감사합니다. 다음 주까지 조용해지면 다 해결된 거예요.
 
 ## 복습
 

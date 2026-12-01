@@ -28,6 +28,21 @@ A는 인터넷 고객 지원 상담원이고 B는 재택근무 중 인터넷이 
 - **B** That works. / Could you tell me / what time the technician will arrive?
   - 괜찮아요. 기사님이 몇 시에 도착하는지 알려 주시겠어요?
 
+### 2. 인터넷 속도 저하와 수신 상태 확인하기
+
+- **A** You said the connection is slow. / Is it slow everywhere?
+  - 연결이 느리다고 하셨는데, 모든 곳에서 느린가요?
+- **B** No. / The bedroom has poor reception, / and videos keep buffering.
+  - 아니요. 침실은 수신 상태가 나쁘고 영상이 계속 끊겨요.
+- **A** Let's run a speed test / near the router first.
+  - 먼저 공유기 근처에서 속도 테스트를 해 봅시다.
+- **B** Okay. / The download speed is / only ten megabits per second.
+  - 알겠습니다. 다운로드 속도가 초당 10메가비트밖에 안 돼요.
+- **A** That's low for your plan. / Is the router near any thick walls?
+  - 요금제에 비해 낮네요. 공유기가 두꺼운 벽 근처에 있나요?
+- **B** Yes, behind the TV. / Would a Wi-Fi extender help?
+  - 네, TV 뒤에 있어요. 와이파이 확장기가 도움이 될까요?
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 재택근무 중이라 당일 수리가 필요합니다. A는 장애 여부
   - 감사합니다. 기사님이 도착하기 전에 전화해 주세요.
 
 인터넷 장애는 지역 장애인지 집 안 장비 문제인지에 따라 처리 방법이 다릅니다. 기사 방문 전에는 방문 비용과 장비 교체 여부를 확인하세요.
+
+### 2. 모뎀 교체와 장비 반납 안내받기
+
+- **A** Your modem is / several years old.
+  - 고객님의 모뎀은 몇 년 된 모델이에요.
+- **B** Could you send a newer one? / I keep losing the connection.
+  - 더 새로운 모델을 보내 주시겠어요? 연결이 계속 끊겨요.
+- **A** Sure. / It should arrive / within two business days.
+  - 물론이죠. 영업일 기준 이틀 안에 도착할 거예요.
+- **B** Do I need to return the old modem?
+  - 예전 모뎀은 반납해야 하나요?
+- **A** Yes. / Use the prepaid return label / in the box.
+  - 네. 상자에 있는 선불 반납 라벨을 사용하세요.
+- **B** Got it. / Will my plan speed change / with the new modem?
+  - 알겠습니다. 새 모뎀으로 바꾸면 요금제 속도가 달라지나요?
 
 ## 복습
 

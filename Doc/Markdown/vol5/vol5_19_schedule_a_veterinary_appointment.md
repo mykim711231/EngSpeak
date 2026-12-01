@@ -28,6 +28,21 @@ A는 동물병원 접수 직원이고 B는 3일째 귀를 긁는 반려견을 �
 - **B** Okay. / Could you tell me / how long the visit usually takes?
   - 알겠습니다. 진료가 보통 얼마나 걸리는지 알려 주시겠어요?
 
+### 2. 고양이 식욕 저하와 숨는 행동
+
+- **A** Happy Paws Veterinary Clinic. / Good morning.
+  - 해피 포스 동물병원입니다. 안녕하세요.
+- **B** My cat has lost her appetite. / She hasn't eaten since yesterday.
+  - 고양이가 식욕을 잃었어요. 어제부터 아무것도 먹지 않아요.
+- **A** Is she drinking water?
+  - 물은 마시나요?
+- **B** A little, / but she's hiding under the bed.
+  - 조금요, 그런데 침대 밑에 숨어 있어요.
+- **A** We should see her today. / Can you bring her in at five?
+  - 오늘 진료를 봐야 해요. 5시에 데려오실 수 있나요?
+- **B** Yes. / Should I bring a stool sample?
+  - 네. 대변 샘플을 가져가야 하나요?
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 강아지 귀 상태가 나빠져 더 이른 시간으로 바꿀 수 있는
   - 알겠습니다. 다른 병원에서 받은 기록을 가지고 갈게요.
 
 귀를 계속 긁거나 머리를 흔드는 것은 귀 감염의 흔한 신호입니다. 더 이른 시간으로 바꿀 때는 진찰비와 응급실을 가야 하는 기준을 함께 확인하세요.
+
+### 2. 여행 중 강아지 맡기기
+
+- **A** Happy Paws Veterinary Clinic. / What can I do for you?
+  - 해피 포스 동물병원입니다. 무엇을 도와드릴까요?
+- **B** We're going away next month. / Do you offer boarding for dogs?
+  - 다음 달에 여행을 가요. 강아지 위탁을 받아 주시나요?
+- **A** We do. / He'll need to be current on his vaccines / and have a Bordetella shot.
+  - 네. 예방접종이 최신 상태여야 하고 보르데텔라 주사도 맞아야 해요.
+- **B** He had one in June. / Could you tell me the daily rate?
+  - 6월에 맞았어요. 하루 요금을 알려 주시겠어요?
+- **A** It's forty dollars a night. / Bring his food and a favorite toy.
+  - 하룻밤에 40달러예요. 사료와 좋아하는 장난감을 가져오세요.
+- **B** Great. / I'll book a three-night stay.
+  - 좋습니다. 3박으로 예약할게요.
 
 ## 복습
 

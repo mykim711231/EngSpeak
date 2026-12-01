@@ -28,6 +28,21 @@ A는 건물 관리자이고 B는 새로 입주한 세입자입니다. B가 로�
 - **B** That helps. / Thanks for explaining everything.
   - 도움이 됐어요. 다 설명해 주셔서 감사합니다.
 
+### 2. 유리병과 폐건전지 분리배출
+
+- **A** Do you have another question about recycling?
+  - 재활용에 대해 또 궁금한 점이 있나요?
+- **B** Yes. / Where should I put glass jars / and old batteries?
+  - 네. 유리병과 다 쓴 건전지는 어디에 버려야 하나요?
+- **A** Rinse the jars and put them in the green bin. / Batteries go in the small box by the office.
+  - 유리병은 헹궈서 초록 통에 넣으세요. 건전지는 사무실 옆 작은 상자에 넣으면 돼요.
+- **B** Got it. / Do I need to remove the lids?
+  - 알겠습니다. 뚜껑은 떼야 하나요?
+- **A** Please take off the lids / and put them in the blue bin.
+  - 뚜껑은 떼서 파란 통에 넣어 주세요.
+- **B** Thanks. / I'll sort everything before I bring it down.
+  - 감사합니다. 내려가기 전에 다 분류해 둘게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 건물 관리자이고 B는 새로 입주한 세입자입니다. B가 로�
   - 정말 도움이 됩니다. 자세히 알려 주셔서 감사합니다.
 
 공용공간 규칙은 건물마다 다르므로, 입주 직후에 운영 시간과 예약 방법, 손님 동반 규칙을 한 번에 확인해 두면 좋습니다.
+
+### 2. 공용 파티룸 예약과 손님 규칙
+
+- **A** The building has a shared party room. / Do you want to book it?
+  - 건물에 공용 파티룸이 있어요. 예약하시겠어요?
+- **B** Yes, for my daughter's birthday. / Could you tell me how to reserve it?
+  - 네, 딸 생일 때문에요. 어떻게 예약하는지 알려 주시겠어요?
+- **A** Sign the sheet at the office / and pay a small cleaning fee.
+  - 사무실에서 신청서에 서명하고 약간의 청소비를 내세요.
+- **B** How many guests can we have?
+  - 손님은 몇 명까지 초대할 수 있나요?
+- **A** Up to twenty. / Please clean up by ten / and take the trash to the trash room.
+  - 20명까지요. 10시까지 정리하고 쓰레기는 쓰레기실로 가져가 주세요.
+- **B** Understood. / I'll write down the rules / so I don't forget.
+  - 알겠습니다. 잊지 않도록 규칙을 적어 둘게요.
 
 ## 복습
 

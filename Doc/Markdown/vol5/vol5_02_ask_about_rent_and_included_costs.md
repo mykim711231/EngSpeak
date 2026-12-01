@@ -28,6 +28,21 @@ A는 임대 매물을 관리하는 사람이고 B는 입주를 알아보는 사�
 - **B** Understood. / Could I get that in writing?
   - 알겠습니다. 그 내용을 서면으로 받을 수 있을까요?
 
+### 2. 더 긴 계약으로 월세 조정 문의하기
+
+- **A** The rent is fixed / for a twelve-month lease.
+  - 월세는 12개월 계약 기준으로 정해져 있어요.
+- **B** Would the landlord consider / lowering it / for a two-year lease?
+  - 2년 계약이면 집주인이 월세를 낮추는 것을 고려할까요?
+- **A** Possibly. / How much lower / were you thinking?
+  - 가능할 수도 있어요. 얼마나 낮게 생각하세요?
+- **B** About fifty dollars a month. / Could you ask / and let me know?
+  - 한 달에 50달러 정도요. 집주인에게 물어보고 알려 주시겠어요?
+- **A** I will. / If he agrees, / we'll put it in the lease.
+  - 그럴게요. 집주인이 동의하면 계약서에 넣을게요.
+- **B** Thanks. / I'd also like / a written quote for both terms.
+  - 감사합니다. 두 계약 기간의 견적서도 서면으로 받고 싶어요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 반려동물과 주차 비용까지 확인합니다. A는 추가 비용과 
   - 감사합니다. 그 비용들을 서면 견적에 추가해 주시겠어요?
 
 입주 전에는 월세에 포함된 항목과 별도 비용을 나누어 확인하고, 총액을 서면으로 받아 두는 것이 안전합니다.
+
+### 2. 보증인과 입주 심사 서류 확인하기
+
+- **A** Before we approve you, / we need proof of income.
+  - 승인 전에 소득 증빙이 필요합니다.
+- **B** I'm a graduate student. / Would a guarantor be acceptable?
+  - 저는 대학원생이에요. 보증인으로도 가능한가요?
+- **A** Yes. / The guarantor must show / income of three times the rent.
+  - 네. 보증인은 월세의 세 배에 해당하는 소득을 증명해야 해요.
+- **B** Understood. / Can I pay the deposit / with a cashier's check?
+  - 알겠습니다. 보증금은 수표로 내도 되나요?
+- **A** You can. / You can also pay online / through the tenant portal.
+  - 가능합니다. 세입자 포털에서 온라인으로 내셔도 돼요.
+- **B** Good. / Could you send me the document checklist?
+  - 좋아요. 서류 체크리스트를 보내 주시겠어요?
 
 ## 복습
 

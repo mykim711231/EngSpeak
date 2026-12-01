@@ -28,6 +28,21 @@ A는 동네 가정의학과 접수 직원이고 B는 일주일째 목이 아픈 
 - **B** Okay. / Should I come early / in case I need to fill out forms?
   - 알겠습니다. 서류를 작성해야 할 경우를 대비해 일찍 가야 하나요?
 
+### 2. 아이의 발진과 가려움
+
+- **A** Riverside Family Clinic. / Good morning.
+  - 리버사이드 가정의학과입니다. 안녕하세요.
+- **B** My son has a rash on his arms. / It's itchy and spreading.
+  - 아들 팔에 발진이 생겼어요. 가렵고 번지고 있어요.
+- **A** When did it start?
+  - 언제 시작됐나요?
+- **B** Two days ago. / I'd like to book the next available time.
+  - 이틀 전이요. 가장 빠른 시간으로 예약하고 싶어요.
+- **A** We can see him at four fifteen today. / Please don't put cream on it / before the visit.
+  - 오늘 4시 15분에 진료할 수 있어요. 진료 전에는 연고를 바르지 마세요.
+- **B** Okay. / Should I keep him home from school?
+  - 알겠습니다. 아이를 학교에 보내지 말아야 하나요?
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 다음 날 열이 올라 같은 날 진료를 다시 요청합니다. A는 
   - 알겠습니다. 5시 40분에 갈게요. 감사합니다.
 
 진료를 당일로 바꿀 때는 새 시간만이 아니라 응급 진료를 받아야 하는 기준과 입구 안내까지 함께 확인하세요. 고열이 계속되면 전화로 기다리지 말고 바로 진료를 받는 편이 안전합니다.
+
+### 2. 처방전 재발급과 약국 전송
+
+- **A** Riverside Family Clinic. / What can I do for you?
+  - 리버사이드 가정의학과입니다. 무엇을 도와드릴까요?
+- **B** Hi, I saw the doctor last week. / I need a refill on my prescription.
+  - 안녕하세요, 지난주에 진료를 받았어요. 처방전을 다시 받아야 해요.
+- **A** Let me check your chart. / The doctor may want a follow-up first.
+  - 진료 기록을 확인해 볼게요. 선생님이 먼저 재진을 원하실 수 있어요.
+- **B** Do I need to come in / or can she call it in?
+  - 제가 내원해야 하나요, 아니면 약국으로 바로 보내 주실 수 있나요?
+- **A** She can call it in to your pharmacy / if your symptoms are gone.
+  - 증상이 사라졌다면 약국으로 바로 처방을 보내실 수 있어요.
+- **B** They are. / Could you ask her to send it today?
+  - 사라졌어요. 오늘 보내 달라고 전해 주시겠어요?
 
 ## 복습
 

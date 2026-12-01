@@ -28,6 +28,21 @@ A는 전력 회사 상담원이고 B는 새집에 입주하는 사람입니다. 
 - **B** Good to know. / Could you send me the details?
   - 알아 두겠습니다. 자세한 내용을 보내 주시겠어요?
 
+### 2. 이사 전 전기 서비스 이전과 최종 청구 확인하기
+
+- **A** Are you moving out / of your old place?
+  - 이전 집에서 이사하시나요?
+- **B** Yes. / Can I transfer my electricity / to the new address?
+  - 네. 전기를 새 주소로 이전할 수 있나요?
+- **A** You can. / We'll close the old account / and send a final bill.
+  - 가능합니다. 기존 계정을 닫고 최종 청구서를 보내 드릴게요.
+- **B** Will the final bill include / the days after I move out?
+  - 최종 청구서에 이사한 뒤의 날짜도 포함되나요?
+- **A** No. / It will only cover / up to your move-out date.
+  - 아니요. 이사일까지만 청구됩니다.
+- **B** Good. / Could you confirm / that no service interruption will happen?
+  - 좋아요. 서비스 중단이 없다는 것을 확인해 주시겠어요?
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 인터넷 설치를 따로 신청합니다. A는 장비 배송과 설치 �
   - 좋습니다. 설치 안내를 보내 주시겠어요?
 
 인터넷은 전기와 별도 통신사로 신청하는 경우가 많습니다. 장비 포함 여부와 개통일, 설치비를 함께 확인하세요.
+
+### 2. 인터넷과 TV 결합 상품 설치 예약하기
+
+- **A** We also offer / an internet and TV bundle.
+  - 인터넷과 TV 결합 상품도 있어요.
+- **B** How much is the bundle / compared with internet alone?
+  - 인터넷 단독보다 결합 상품은 얼마인가요?
+- **A** It's twenty dollars more / and includes fifty channels.
+  - 20달러 더 비싸고 채널 50개가 포함됩니다.
+- **B** Does it need a separate modem?
+  - 별도의 모뎀이 필요한가요?
+- **A** No, the same modem works. / We'll ship the TV box / before installation.
+  - 아니요, 같은 모뎀을 씁니다. 설치 전에 TV 박스를 보내 드릴게요.
+- **B** Good. / What's the installation window / for next week?
+  - 좋아요. 다음 주 설치 가능 시간대는 어떻게 되나요?
 
 ## 복습
 

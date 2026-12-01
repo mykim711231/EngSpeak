@@ -28,6 +28,21 @@ A는 건물 정비 사무실 직원이고 B는 부엌 싱크대 아래에서 물
 - **B** That works. / What should I do / if the leak gets worse?
   - 괜찮아요. 누수가 심해지면 어떻게 해야 하나요?
 
+### 2. 온수기 누수와 녹물 신고하기
+
+- **A** Maintenance office. / What's the problem?
+  - 정비 사무실입니다. 무슨 문제인가요?
+- **B** The water heater is leaking, / and the hot water looks rusty.
+  - 온수기에서 물이 새고, 뜨거운 물이 녹슨 색이에요.
+- **A** Is there water on the floor?
+  - 바닥에 물이 있나요?
+- **B** A little. / I turned off the power / to the heater.
+  - 조금요. 온수기 전원을 껐어요.
+- **A** Good. / Don't use the hot water / until we check it.
+  - 잘하셨어요. 저희가 확인할 때까지 뜨거운 물을 쓰지 마세요.
+- **B** Okay. / Could a technician come / before the weekend?
+  - 알겠습니다. 주말 전에 기사님이 오실 수 있나요?
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 윗집에서 내려오는 천장 누수를 발견합니다. A는 긴급 수
   - 좋아요. 도착하기 전에 전화해 주시겠어요?
 
 천장 누수는 윗집이나 건물 배관 문제일 수 있으므로, 물이 떨어지는 위치와 범위를 사진으로 남기고 관리사무소에 바로 알리는 것이 좋습니다.
+
+### 2. 수리 후 피해 보상과 후속 확인 요청하기
+
+- **A** The plumber finished / the repair yesterday.
+  - 배관공이 어제 수리를 마쳤어요.
+- **B** Thanks. / There's still a wet spot / on the wall.
+  - 감사합니다. 벽에 아직 젖은 자국이 있어요.
+- **A** I'll ask him to check / for a hidden leak.
+  - 숨은 누수가 있는지 다시 확인하게 할게요.
+- **B** Also, the paint is peeling. / Can I file a damage claim?
+  - 페인트도 벗겨지고 있어요. 피해 보상 청구를 할 수 있나요?
+- **A** Yes. / Please send photos and a receipt / for anything you replaced.
+  - 네. 교체한 물건이 있으면 사진과 영수증을 보내 주세요.
+- **B** I will. / Could you put the claim process / in writing?
+  - 그럴게요. 청구 절차를 서면으로 확인해 주시겠어요?
 
 ## 복습
 

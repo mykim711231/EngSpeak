@@ -28,6 +28,21 @@ A는 부동산 관리자이고 B는 집을 보러 갈 사람입니다. B가 매�
 - **B** Great. / I'll be there. / Thanks.
   - 좋아요. 그때 뵙겠습니다. 감사합니다.
 
+### 2. 타지에서 화상 투어 요청하기
+
+- **A** Thanks for calling. / Are you in town this week?
+  - 전화해 주셔서 감사합니다. 이번 주에 이 동네에 계신가요?
+- **B** No, I'm relocating from Chicago. / Could we do a video tour instead?
+  - 아니요, 시카고에서 이사해요. 대신 화상으로 집을 볼 수 있을까요?
+- **A** Sure. / I can walk you through the unit / tomorrow at noon.
+  - 물론이죠. 내일 정오에 집 안을 화면으로 보여 드릴 수 있어요.
+- **B** Great. / Could you show me the closet / and check the water pressure?
+  - 좋아요. 옷장을 보여 주시고 수압도 확인해 주시겠어요?
+- **A** No problem. / I'll also measure the living room / for your furniture.
+  - 문제없어요. 가구 배치를 위해 거실 치수도 재 드릴게요.
+- **B** Perfect. / Please send me the floor plan / after the tour.
+  - 좋습니다. 투어 후에 평면도를 보내 주세요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 원래 약속한 시간에 갈 수 없게 되어 일정을 바꿉니다. A�
   - 감사합니다. 토요일에 뵙겠습니다.
 
 방문 시간을 바꿀 때는 새 시간이 가능한지 묻고, 주소와 주차 장소를 함께 확인하면 좋습니다.
+
+### 2. 휠체어 접근성과 보조견 확인하기
+
+- **A** Thanks for coming by. / Do you have any questions / about the building?
+  - 와 주셔서 감사합니다. 건물에 대해 궁금한 점이 있나요?
+- **B** Yes. / Is the entrance wheelchair accessible?
+  - 네. 출입구가 휠체어로 접근 가능한가요?
+- **A** It is. / There's a ramp / next to the front steps.
+  - 그럼요. 정문 계단 옆에 경사로가 있어요.
+- **B** Good. / Is the elevator wide enough / for a motorized wheelchair?
+  - 좋아요. 엘리베이터가 전동 휠체어가 들어갈 만큼 넓나요?
+- **A** Yes, and the hallway is clear. / Are you bringing a service animal?
+  - 네, 복도도 넓어요. 보조견을 데리고 오시나요?
+- **B** I am. / Could you confirm / that there's no pet fee for a service animal?
+  - 네. 보조견에는 반려동물 비용이 없다는 것을 확인해 주시겠어요?
 
 ## 복습
 

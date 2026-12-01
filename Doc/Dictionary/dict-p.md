@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — P
 
-단어 수: 318
+단어 수: 325
 
 ### p | pi
 - 어원: p.m.(post meridiem)의 머리글자 p; 라틴 post '후'
@@ -271,6 +271,10 @@
 - 어원: pay(라틴어 pacare 만족시키다)+phone(그리스어 phone 소리)
 1. 휴대전화로 결제하다
 
+### paycheck | ˈpeɪ.tʃɛk
+- 출처: vol5-08
+1. [명사] 급여 수표, 월급
+
 ### paying customers | ˈpeɪ.ɪŋ ˈkʌs.tə.mɚz
 - 어원: paying(pay+-ing)+customer(라틴어 consuetudo 관습) 결합
 1. 실제로 돈을 내고 서비스를 쓰는 고객
@@ -302,6 +306,10 @@
 ### peanuts | ˈpi.nʌts
 - 어원: pea(콩)+nut(견과) 결합, '푼돈' 은유
 1. 땅콩
+
+### peel | pil
+- 출처: vol5-04
+1. [동사] (껍질·페인트가) 벗겨지다; 껍질을 벗기다
 
 ### pen | pɛn
 - 어원: 라틴어 penna(깃털)에서 유래
@@ -357,6 +365,10 @@
 ### permissions error | pɚˈmɪʃ.ənz ˈɛɹ.ɚ
 - 어원: permission(라틴어 permittere '허락') + error(라틴어 errare).
 1. 접근 권한 설정이 잘못된 오류
+
+### permit | ˈpɝ.mɪt
+- 출처: vol5-05
+1. [명사] 허가증, 허가
 
 ### person | ˈpɝsən
 - 어원: 라틴어 persona(가면, 인격)에서
@@ -456,10 +468,6 @@
 - 어원: 그리스어 phōs(빛)+-graph(그림)
 1. 사진, 사진들
 
-### physical | ˈfɪzɪkəl
-- 출처: vol2-19
-1. [형용사 (adj.)] 물리적인, 신체의
-
 ### phrasal | ˈfɹeɪ.zəl
 - 출처: vol10-09
 1. [형용사 (adj.)] 구(句)의, 구를 이루는
@@ -471,6 +479,10 @@
 ### phrase | fɹeɪz
 - 어원: 그리스어 phrasis(표현) ← phrazein(말하다)
 1. 표현, 구
+
+### physical | ˈfɪzɪkəl
+- 출처: vol2-19
+1. [형용사 (adj.)] 물리적인, 신체의
 
 ### pick | pɪk
 - 어원: 중세영어 picken(찌르다·고르다)에서
@@ -754,6 +766,10 @@
 - 어원: 고대 영어 pol(웅덩이)에서 유래
 1. 여러 자료의 수치를 하나로 합산하다
 
+### poor | pɔɹ
+- 출처: vol5-09
+1. [형용사] 형편없는, 나쁜; 가난한
+
 ### popular | ˈpɑ.pjə.lɚ
 - 어원: 라틴어 popularis ← populus(민중)
 1. 많은 손님이 좋아하거나 고르는
@@ -781,6 +797,10 @@
 ### possible | ˈpɑ.sə.bəl
 - 어원: 라틴어 possibilis, posse(할 수 있다)에서
 1. 할 수 있는, 실현 가능한
+
+### possibly | ˈpɑs.ə.bli
+- 출처: vol5-02
+1. [부사] 아마도, 어쩌면
 
 ### post | poʊst
 - 어원: 라틴어 postis('기둥') 또는 post('뒤') 설.
@@ -885,6 +905,10 @@
 - 어원: preparation의 축약, 라틴어 praeparare.
 1. 요리나 작업을 하기 위해 준비하다
 
+### prepaid | ˌpɹiˈpeɪd
+- 출처: vol5-09
+1. [형용사] 선불의, 미리 지불한
+
 ### preparation | ˌpɹɛpəˈɹeɪʃən
 - 어원: 라틴어 praeparatio(준비)에서, praeparare 파생
 1. 준비
@@ -892,6 +916,10 @@
 ### prepare | pɹɪˈpɛɹ
 - 어원: 라틴어 praeparare ← prae(앞)+parare(준비)
 1. 자료나 일을 미리 준비하다
+
+### prescription | pɹɪˈskɹɪp.ʃən
+- 출처: vol5-16
+1. [명사] 처방전
 
 ### present | pɹɪˈzɛnt
 - 어원: 라틴어 praesentia ← prae(앞)+esse(있다)
@@ -1305,4 +1333,3 @@
 ### put words in someone's mouth | ˌpʊt ˈwɝdz ɪn ˌsʌm.wʌnz ˈmaʊθ
 - 어원: put+word(고대영어 word 말)+mouth(고대영어 muth 입) 결합
 1. 상대가 하지 않은 말을 대신 넣다
-

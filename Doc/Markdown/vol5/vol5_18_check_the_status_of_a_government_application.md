@@ -28,6 +28,21 @@ A는 카운티 민원실 직원이고 B는 지난달 사업자 허가를 신청�
 - **B** Okay. / Can I submit it online, / or should I bring it in person?
   - 알겠습니다. 온라인으로 제출할 수 있나요, 아니면 직접 가져가야 하나요?
 
+### 2. 허가 갱신과 수수료 확인
+
+- **A** County Services Office. / How may I help?
+  - 카운티 민원실입니다. 무엇을 도와드릴까요?
+- **B** My business license expires soon. / Could you tell me how to renew it?
+  - 사업자 허가가 곧 만료돼요. 어떻게 갱신하는지 알려 주시겠어요?
+- **A** You can renew online / or mail in the form with the fee.
+  - 온라인으로 갱신하거나 수수료와 함께 신청서를 우편으로 보내면 돼요.
+- **B** How much is the fee?
+  - 수수료는 얼마인가요?
+- **A** It's fifty dollars / if you renew before the deadline.
+  - 기한 전에 갱신하면 50달러예요.
+- **B** Good. / I'll do it online today.
+  - 좋습니다. 오늘 온라인으로 할게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 이메일을 잃어버려 접수번호 없이 민원실을 직접 찾아갑
   - 여기 하나 가지고 있어요. 그러면 심사가 계속될 수 있나요?
 
 접수번호를 잊었을 때는 이름과 신청 당시 주소로 조회를 요청할 수 있습니다. 주소가 바뀌었다면 안내문이 반송될 수 있으므로 서류를 내기 전에 먼저 알려 주세요.
+
+### 2. 신청서 이름 철자 수정
+
+- **A** County Services Office. / What can I do for you?
+  - 카운티 민원실입니다. 무엇을 도와드릴까요?
+- **B** My name is spelled wrong on my application. / Could you tell me how to fix it?
+  - 신청서에 제 이름 철자가 틀렸어요. 어떻게 고치는지 알려 주시겠어요?
+- **A** Is it a small typo?
+  - 작은 오타인가요?
+- **B** Yes, one letter. / It says "Chio" instead of "Cho."
+  - 네, 한 글자예요. "Cho" 대신 "Chio"로 되어 있어요.
+- **A** You can correct it online / or resubmit page one.
+  - 온라인에서 고치거나 첫 장을 다시 제출하면 돼요.
+- **B** I'll correct it now. / Will that delay the review?
+  - 지금 고칠게요. 그러면 심사가 늦어지나요?
 
 ## 복습
 

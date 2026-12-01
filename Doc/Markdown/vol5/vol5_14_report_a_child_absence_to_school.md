@@ -28,6 +28,21 @@ A는 학교 출석 사무실 직원이고 B는 아이가 하루 결석한 학부
 - **B** She missed a math quiz. / Could she make it up this week? / And could you send the work she missed?
   - 수학 쪽지 시험을 못 봤어요. 이번 주에 다시 볼 수 있을까요? 그리고 아이가 놓친 과제도 보내 주시겠어요?
 
+### 2. 치과 예약으로 지각할 때
+
+- **A** Attendance office. / Good morning.
+  - 출석 사무실입니다. 안녕하세요.
+- **B** Hi, this is Mina's father. / She has a dentist appointment this morning, / so she'll be late.
+  - 안녕하세요, 미나 아버지입니다. 오늘 아침 치과 예약이 있어서 늦을 거예요.
+- **A** Thanks for telling us. / What time will she arrive?
+  - 알려 주셔서 감사합니다. 몇 시에 도착하나요?
+- **B** Around ten thirty. / Should I send a note / with her?
+  - 10시 30분쯤이요. 아이 편에 확인서를 보내야 하나요?
+- **A** Yes, please. / We'll mark her as arriving late, / not absent.
+  - 네, 그렇게 해 주세요. 결석이 아니라 지각으로 처리할게요.
+- **B** Great. / I'll make sure she brings the note.
+  - 좋습니다. 아이가 확인서를 꼭 가져가게 할게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ A는 학교 출석 사무실 직원이고 B는 아이가 하루 결석한 학부
   - 좋습니다. 도와주셔서 감사합니다.
 
 결석이 길어지면 결석 사유와 의사 소견서 제출 시점, 인정 결석 여부를 함께 확인하세요. 과제는 담임 선생님께 직접 확인하는 편이 빠릅니다.
+
+### 2. 가족여행 전 과제 미리 받기
+
+- **A** Attendance office. / What can I do for you?
+  - 출석 사무실입니다. 무엇을 도와드릴까요?
+- **B** We're taking a family trip next week. / Could you tell me / how to get her homework in advance?
+  - 다음 주에 가족여행을 가요. 아이 과제를 미리 받으려면 어떻게 해야 하는지 알려 주시겠어요?
+- **A** Fill out a planned-absence form / at least a week before.
+  - 적어도 일주일 전에 계획 결석 신청서를 작성하세요.
+- **B** Okay. / Will the missed days be excused?
+  - 알겠습니다. 빠지는 날들은 인정 결석이 되나요?
+- **A** They can be, / if the principal approves the trip.
+  - 교장 선생님이 여행을 승인하면 인정될 수 있어요.
+- **B** Thanks. / I'll pick up the homework / before we leave.
+  - 감사합니다. 떠나기 전에 과제를 받아 갈게요.
 
 ## 복습
 

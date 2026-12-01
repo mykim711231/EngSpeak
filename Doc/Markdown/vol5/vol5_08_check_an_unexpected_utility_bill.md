@@ -28,6 +28,21 @@ A는 통신사 청구 상담원이고 B는 이번 달 요금이 예상보다 많
 - **B** Thank you. / Could you send me a confirmation?
   - 감사합니다. 확인서를 보내 주시겠어요?
 
+### 2. 추정 청구와 실제 사용량 확인하기
+
+- **A** This month's bill / was based on an estimate.
+  - 이번 달 청구서는 추정치를 기준으로 했어요.
+- **B** Why wasn't it based / on an actual meter reading?
+  - 실제 계량기 검침을 기준으로 하지 않은 이유가 뭐죠?
+- **A** The meter reader / couldn't access the meter.
+  - 검침원이 계량기에 접근하지 못했어요.
+- **B** Can you send someone / to read it this week?
+  - 이번 주에 검침하러 사람을 보내 주실 수 있나요?
+- **A** Yes. / We'll adjust the next bill / to your actual usage.
+  - 네. 다음 청구서를 실제 사용량에 맞게 조정할게요.
+- **B** Thanks. / Could I also switch / to a budget billing plan?
+  - 감사합니다. 예산 고정 청구제로 바꿀 수도 있나요?
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 이번 달 데이터 초과 요금도 발견합니다. A는 초과 요금�
   - 그렇군요. 제 최근 사용량을 기준으로 보면 어느 요금제가 더 저렴할까요?
 
 중복 청구와 데이터 초과 요금은 원인과 처리 방법이 다릅니다. 환불·면제 요청은 접수 번호와 처리 기간을 함께 확인하세요.
+
+### 2. 납부 기한 연장과 분할 납부 문의하기
+
+- **A** Your payment is due / on Friday.
+  - 납부 기한은 금요일입니다.
+- **B** I'm waiting for my paycheck. / Could I get an extension?
+  - 월급을 기다리고 있어요. 기한을 연장할 수 있을까요?
+- **A** We can extend it / by seven days.
+  - 7일 연장할 수 있어요.
+- **B** Thank you. / Would a payment plan / affect my credit?
+  - 감사합니다. 분할 납부가 신용에 영향을 주나요?
+- **A** It may, / so please pay at least the minimum / by the due date.
+  - 영향을 줄 수 있어요. 그러니 기한까지 최소 금액은 내 주세요.
+- **B** Understood. / Could you email me / the payment plan terms?
+  - 알겠습니다. 분할 납부 조건을 이메일로 보내 주시겠어요?
 
 ## 복습
 

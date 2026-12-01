@@ -28,6 +28,21 @@ A는 임대 담당자이고 B는 계약 조건을 확인하는 예비 세입자�
 - **B** That works. / Could you send me the lease terms?
   - 괜찮습니다. 계약 조건을 보내 주시겠어요?
 
+### 2. 입주일 앞당기기와 계약 보류 문의하기
+
+- **A** The unit is vacant / until June first.
+  - 집은 6월 1일까지 비어 있어요.
+- **B** Could I move in / two weeks early?
+  - 2주 일찍 입주할 수 있을까요?
+- **A** Maybe. / We'd need to prorate the extra days / and clean first.
+  - 아마요. 추가 일수는 일할 계산하고 먼저 청소해야 해요.
+- **B** That's fine. / Could I put down a holding deposit / to keep the unit?
+  - 괜찮아요. 집을 잡아 두려면 보류금을 걸 수 있나요?
+- **A** Yes. / The deposit is refundable / until you sign the lease.
+  - 네. 계약서에 서명하기 전까지는 환불됩니다.
+- **B** Great. / Please send me the early move-in terms / in writing.
+  - 좋아요. 조기 입주 조건을 서면으로 보내 주세요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 입주일을 한 달 미루고 싶어 합니다. A는 새 시작일과 종�
   - 좋습니다. 계약 조건을 수정해 주시겠어요?
 
 입주일을 미루면 계약 시작일과 종료일, 첫 납부일이 함께 바뀌는지 확인해야 합니다.
+
+### 2. 룸메이트 추가와 전대차 조건 확인하기
+
+- **A** Are you planning to live there alone?
+  - 혼자 사시나요?
+- **B** My sister may move in later. / Can I add her to the lease?
+  - 여동생이 나중에 이사 올 수도 있어요. 계약서에 추가할 수 있나요?
+- **A** Yes, but she needs / a background check and a signed amendment.
+  - 네, 하지만 신원 조회와 서명된 변경 계약서가 필요해요.
+- **B** What if I need to sublet / for a few months?
+  - 몇 달 동안 전대를 해야 하면 어떻게 하나요?
+- **A** Subletting requires / the landlord's written approval.
+  - 전대는 집주인의 서면 승인이 필요합니다.
+- **B** I see. / Could you email me / the roommate and sublet rules?
+  - 알겠습니다. 룸메이트와 전대 규정을 이메일로 보내 주시겠어요?
 
 ## 복습
 

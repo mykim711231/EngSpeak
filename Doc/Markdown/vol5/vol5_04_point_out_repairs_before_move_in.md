@@ -28,6 +28,21 @@ A는 건물 관리자이고 B는 입주 전에 집을 점검하는 사람입니�
 - **B** Great. / Could you send me a copy / of the repair list?
   - 좋습니다. 수리 목록 사본을 보내 주시겠어요?
 
+### 2. 도배와 카펫 상태 확인하기
+
+- **A** The walls were painted / last year.
+  - 벽은 작년에 칠했어요.
+- **B** I see some peeling paint / near the window.
+  - 창문 근처 페인트가 벗겨지는 게 보여요.
+- **A** I'll add it to the list. / Is the carpet okay?
+  - 목록에 추가할게요. 카펫은 괜찮나요?
+- **B** There's a stain near the door, / and the edge is worn.
+  - 문 근처에 얼룩이 있고 가장자리가 닳았어요.
+- **A** We can clean the carpet, / but we may not replace it.
+  - 카펫 청소는 가능하지만 교체는 어려울 수 있어요.
+- **B** Understood. / Could you tell me / what will be cleaned before I move in?
+  - 알겠습니다. 입주 전에 무엇을 청소해 주는지 알려 주시겠어요?
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 창문 방충망과 화재 경보기 문제를 추가로 발견합니다. A
   - 좋습니다. 두 항목 모두 체크리스트에 넣어 주세요.
 
 안전과 관련된 문제는 다른 수리보다 먼저 알리고, 처리 일정과 교체 여부를 확인하는 것이 좋습니다.
+
+### 2. 가전제품 상태와 교체 요청하기
+
+- **A** The refrigerator and stove / come with the unit.
+  - 냉장고와 레인지는 집에 포함되어 있어요.
+- **B** The refrigerator door / has a dent, / and one burner won't heat.
+  - 냉장고 문에 찌그러진 곳이 있고, 버너 하나가 가열되지 않아요.
+- **A** I'll have maintenance check the burner.
+  - 버너는 정비팀이 확인하게 할게요.
+- **B** Could the refrigerator be replaced? / It doesn't seal properly.
+  - 냉장고를 교체할 수 있나요? 문이 제대로 닫히지 않아요.
+- **A** Let me check the model. / If it's old, / we'll replace it.
+  - 모델을 확인해 볼게요. 오래된 것이면 교체하겠습니다.
+- **B** Thanks. / Please note the dent / on the move-in checklist.
+  - 감사합니다. 입주 체크리스트에 찌그러진 곳을 적어 주세요.
 
 ## 복습
 

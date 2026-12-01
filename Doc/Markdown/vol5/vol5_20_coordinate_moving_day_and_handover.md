@@ -28,6 +28,21 @@ A는 아파트 관리사무소 직원이고 B는 이달 말에 이사하는 세�
 - **B** Got it. / I'll confirm everything by email.
   - 알겠습니다. 모든 내용을 이메일로 확인할게요.
 
+### 2. 버릴 가구와 대형 폐기물 처리
+
+- **A** Maple Court management office. / Good morning.
+  - 메이플 코트 관리사무소입니다. 안녕하세요.
+- **B** I have some old furniture. / Could you tell me where to leave it?
+  - 낡은 가구가 좀 있어요. 어디에 두어야 하는지 알려 주시겠어요?
+- **A** Please don't put it by the dumpster. / Bulky items need a special pickup.
+  - 쓰레기 수거함 옆에 두지 마세요. 큰 폐기물은 별도 수거가 필요해요.
+- **B** How do I arrange that?
+  - 어떻게 신청하나요?
+- **A** Call the city hauler / and pay a small fee.
+  - 시 폐기물 수거업체에 전화하고 약간의 수수료를 내세요.
+- **B** Okay. / I'll also donate the chairs / that are still in good shape.
+  - 알겠습니다. 상태가 괜찮은 의자는 기부할게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 이사업체가 늦어져 엘리베이터 예약 시간을 오후로 옮기
   - 좋아요. 4시에 뵙겠습니다.
 
 이사 당일 일정이 바뀌면 엘리베이터 시간만이 아니라 최종 점검과 트럭 주차까지 다시 확인하세요. 공과금 마감과 열쇠 반납 시간도 같은 날 안에 정리하는 것이 좋습니다.
+
+### 2. 보증금 반환과 청소 기준
+
+- **A** Maple Court management office. / What can I do for you?
+  - 메이플 코트 관리사무소입니다. 무엇을 도와드릴까요?
+- **B** I moved out yesterday. / Could you tell me when I'll get my deposit back?
+  - 어제 이사했어요. 보증금을 언제 돌려받는지 알려 주시겠어요?
+- **A** We'll inspect the unit first. / Normal wear and tear is fine.
+  - 먼저 집 상태를 점검할 거예요. 정상적인 마모는 괜찮아요.
+- **B** Do I need to hire a cleaner?
+  - 청소업체를 불러야 하나요?
+- **A** Not required, / but the unit should be clean.
+  - 필수는 아니지만 집이 깨끗해야 해요.
+- **B** Understood. / Will you send an itemized list / if anything is deducted?
+  - 알겠습니다. 공제되는 항목이 있으면 항목별 내역을 보내 주시나요?
 
 ## 복습
 

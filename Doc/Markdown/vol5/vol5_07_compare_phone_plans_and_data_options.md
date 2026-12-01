@@ -28,6 +28,21 @@ A는 통신사 매장 직원이고 B는 새 요금제를 고르는 손님입니�
 - **B** I see. / Could you compare the total monthly cost / with taxes and fees?
   - 알겠습니다. 세금과 수수료를 포함한 월 총액을 비교해 주시겠어요?
 
+### 2. 통신사 변경과 번호 유지 확인하기
+
+- **A** Are you switching from another carrier?
+  - 다른 통신사에서 옮겨 오시나요?
+- **B** Yes. / Can I keep my current number?
+  - 네. 지금 번호를 그대로 쓸 수 있나요?
+- **A** Yes. / You'll need your account number / and a transfer PIN.
+  - 네. 계정 번호와 번호 이전 PIN이 필요해요.
+- **B** Also, could I trade in my old phone?
+  - 그리고 예전 휴대폰을 반납하고 할인받을 수 있나요?
+- **A** We accept trade-ins. / The value depends / on the device's condition.
+  - 반납 할인을 받을 수 있어요. 금액은 기기 상태에 따라 달라요.
+- **B** Understood. / Could you check the trade-in value / before I decide?
+  - 알겠습니다. 결정하기 전에 반납 가격을 확인해 주시겠어요?
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -200,6 +215,21 @@ B는 가족 요금제와 해외 데이터 옵션까지 확인합니다. A는 회
   - 좋아요. 자동 결제를 포함한 두 회선 총액을 보여 주시겠어요?
 
 가족 요금제는 데이터를 함께 쓰는지, 추가 회선 요금과 해외 데이터 비용이 별도인지 확인해야 합니다.
+
+### 2. 통신 품질 체험과 해지 조건 확인하기
+
+- **A** Do you know / if coverage is strong at your home?
+  - 집에서 통신 신호가 센지 아시나요?
+- **B** Not yet. / Do you offer a trial period?
+  - 아직 잘 모르겠어요. 체험 기간이 있나요?
+- **A** Yes. / You can test the network / for fourteen days.
+  - 네. 14일 동안 네트워크를 시험해 볼 수 있어요.
+- **B** If the signal is weak, / can I cancel without a fee?
+  - 신호가 약하면 위약금 없이 해지할 수 있나요?
+- **A** You can, / but you must return the phone / in good condition.
+  - 가능하지만 휴대폰을 양호한 상태로 반납해야 해요.
+- **B** Good. / Is there a dead zone / near my office?
+  - 좋아요. 제 사무실 근처에 신호가 안 터지는 곳이 있나요?
 
 ## 복습
 

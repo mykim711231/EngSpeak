@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — F
 
-단어 수: 219
+단어 수: 222
 
 ### face | feɪs
 - 어원: 라틴어 facies(모양)에서 프랑스어 거쳐 유래
@@ -164,6 +164,10 @@
 ### fastest | ˈfæstɪst
 - 어원: fast(고대 영어 fæst)+-est 최상급
 1. 가장 빠른
+
+### father | ˈfɑ.ðɚ
+- 출처: vol5-14
+1. [명사] 아버지
 
 ### faucet | ˈfɑ.sət
 - 어원: 고대 프랑스어 fausset(마개)에서
@@ -629,6 +633,10 @@
 - 어원: foot(발)+traffic(통행)의 결합
 1. 거리를 오가는 보행자 수
 
+### footstep | ˈfʊt.stɛp
+- 출처: vol5-12
+1. [명사] 발소리, 발걸음
+
 ### for | fɔɹ
 - 어원: 고대 영어 for에서 유래, 게르만조어 *fura(앞에)와 관련
 - 출처: common-words
@@ -654,6 +662,10 @@
 ### forecast | ˈfɔɹ.kæst
 - 어원: fore(미리)+cast(던지다)의 결합
 1. 앞으로의 날씨 예보
+
+### forget | fɚˈɡɛt
+- 출처: vol5-13
+1. [동사] 잊다, 잊어버리다
 
 ### forgot | fɚˈɡɑt
 - 어원: 고대영어 forgietan(for-+gietan 얻다)의 과거
