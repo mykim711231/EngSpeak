@@ -28,6 +28,21 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 토요일 근무를 대신해 달라�
 - **B** Yeah. / I'll text you after dinner.
   - 응. 저녁 먹고 문자할게.
 
+### 2. 근무 교대 확정하기
+
+- **A** Hey, I checked. I can take your Saturday shift.
+  - 어, 확인해 봤어. 네 토요일 근무 내가 들어갈 수 있어.
+- **B** Seriously? Thank you so much.
+  - 진짜? 정말 고마워.
+- **A** No problem. Do you think you could take my Sunday?
+  - 괜찮아. 그런데 네가 내 일요일 근무를 대신해 줄 수 있어?
+- **B** I was wondering when you'd ask. Yeah, I can.
+  - 언제 물어보나 했어. 응, 할 수 있어.
+- **A** You're a lifesaver. Dinner's on me.
+  - 네가 날 살렸다. 저녁은 내가 살게.
+- **B** Just don't make it a habit.
+  - 그냥 습관으로 만들지는 마.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Jisoo, B는 Ethan입니다. 이번에는 둘이 친한 친구 사이입니�
   - 좋아. 그리고 다음엔 좀 부드럽게 말해, 특히 사장님한테는.
 
 친구에게는 `I need you to ...`와 `I really can't ...`처럼 직접 말해도 관계가 허락합니다. 하지만 동료에게는 `I was wondering if you could ...`로 시작하고, 상사에게는 `I was wondering if I could have Saturday off`처럼 내 일정을 묻는 형태로 바꿉니다. `I really need ...`는 사정을 설명하는 부분에만 짧게 씁니다.
+
+### 2. 상사에게 휴가 부탁하는 방법
+
+- **A** So how should I ask the manager?
+  - 그래서 매니저에게는 어떻게 물어봐야 해?
+- **B** Start with "I was wondering if I could have Saturday off."
+  - "토요일에 쉬어도 될지 궁금해서요"로 시작해.
+- **A** And if she says it's too busy?
+  - 그런데 너무 바쁘다고 하시면?
+- **B** Then offer to swap with someone.
+  - 그럼 누군가와 맞바꾸겠다고 제안해.
+- **A** Got it. I'll keep it short and polite.
+  - 알겠어. 짧고 정중하게 말할게.
+- **B** Good. And ask early, not the night before.
+  - 좋아. 그리고 전날 밤이 아니라 미리 물어봐.
 
 ## 복습
 

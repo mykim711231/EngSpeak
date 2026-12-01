@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — D
 
-단어 수: 231
+단어 수: 233
 
 ### D | di
 - 어원: 알파벳 넷째 글자, 그리스어 delta에서
@@ -181,6 +181,9 @@
 ### deduct | dɪˈdʌkt
 - 출처: vol5-20
 1. [동사] 공제하다, 빼다
+
+### deep | dip
+1. [형용사] 깊은
 
 ### deeper | ˈdipɚ
 - 어원: deep(깊은)+-er 비교급, 고대 영어 deop
@@ -620,6 +623,9 @@
 ### dismiss | dɪˈsmɪs
 - 어원: 라틴 dimittere(dis-+mittere 보내다)
 1. 논의할 가치가 없다고 치부하다
+
+### disorganize | dɪsˈɔɹ.ɡə.naɪz
+1. [동사] 질서를 어지럽히다, 혼란시키다
 
 ### dispatch | dɪˈspætʃ
 1. [동사] 파견하다, 보내다

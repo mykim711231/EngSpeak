@@ -28,6 +28,21 @@ A는 Hannah, B는 Leo입니다. Hannah가 친구의 송별 모임을 준비하�
 - **B** My sister. / She's picking me up at six.
   - 누나가. 6시에 데리러 와.
 
+### 2. 송별 모임 준비와 선물
+
+- **A** So who's gonna be at the party?
+  - 그래서 파티에 누가 와?
+- **B** Mostly her old coworkers. You're gonna know a few of them.
+  - 주로 걔 옛 직장 동료들이야. 너도 몇 명은 알 거야.
+- **A** Okay. Are we supposed to bring anything?
+  - 알겠어. 우리 뭐 가져가야 해?
+- **B** She said she'd rather have cards than gifts.
+  - 선물보다는 카드가 더 좋다고 했어.
+- **A** Got it. I'll pick one up tomorrow.
+  - 알겠어. 내일 하나 사 둘게.
+- **B** Good. And don't be late—she's gonna start at seven.
+  - 좋아. 그리고 늦지 마—걔가 7시에 시작할 거야.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Hannah, B는 Leo입니다. Hannah가 친구의 송별 모임을 준비하�
   - 문제없어. 끝나면 문자해.
 
 전화가 잘 안 들리면 `Sorry, what'd you say?`로 다시 말해 달라고 요청하세요. 상대가 말을 반복하면 `Got it.`으로 반응하고, `You need a ride home, right?`처럼 들은 내용을 짧게 확인하세요.
+
+### 2. 픽업 장소와 시간 확인
+
+- **A** One more thing—where should I meet you?
+  - 하나만 더—어디서 만나면 돼?
+- **B** Out front, by the bus stop.
+  - 정문 앞, 버스 정류장 옆.
+- **A** Okay. And you've got room for my bag, right?
+  - 알겠어. 내 가방 놓을 자리는 있지?
+- **B** Yeah, the trunk's empty.
+  - 응, 트렁크가 비어 있어.
+- **A** Great. I'll text you when the party's over.
+  - 좋아. 파티 끝나면 문자할게.
+- **B** Sounds good. I'm gonna leave around nine.
+  - 좋아. 나는 9시쯤 출발할 거야.
 
 ## 복습
 

@@ -28,6 +28,21 @@ A는 Jisoo, B는 Ethan입니다. Ethan이 집을 세 군데 보고 세 번째 �
 - **B** It helped, but the commute was the deciding factor.
   - 도움이 됐지만, 결정적인 건 출퇴근이었어.
 
+### 2. 결혼식 장소를 고른 이야기
+
+- **A** We looked at four venues, and the first three were either too small or too expensive.
+  - 우리는 행사장 네 곳을 봤는데, 처음 세 곳은 너무 작거나 너무 비쌌어.
+- **B** So what made you pick the fourth one?
+  - 그럼 네 번째를 고른 이유는 뭐야?
+- **A** It had outdoor space and a backup room in case it rained. / That was the deciding factor.
+  - 야외 공간이 있고 비가 오면 쓸 예비 공간도 있었어. 그게 결정적인 요인이었어.
+- **B** Got it. / So the key point is that you paid more for peace of mind?
+  - 알겠어. 그럼 핵심은 안심을 위해 더 낸 거네?
+- **A** Exactly. / The weather backup was worth the extra cost.
+  - 정확해. 날씨 대비가 추가 비용을 할 만했어.
+- **B** That makes sense. / Did the price stay within budget?
+  - 이해돼. 가격은 예산 안에서 해결됐어?
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Jisoo, B는 Ethan입니다. Ethan이 출시 일정이 빡빡했던 프로�
   - 알겠어. 그럼 이른 범위 결정이 출시를 살린 거네.
 
 긴 이야기를 들었을 때는 `So the timeline was tight, the team was short-handed, and you still launched?`처럼 조건을 한 문장으로 묶어 확인합니다. 그다음 `What was the key point?`로 핵심을 묻고, 답할 때는 `The key point is that ...`으로 시작해 근거를 하나만 붙입니다.
+
+### 2. 이직 제안을 정리하기
+
+- **A** So the new company offered more money, but the commute was longer, and the team seemed disorganized.
+  - 새 회사가 돈은 더 줬는데, 출퇴근은 더 멀고 팀은 체계가 없어 보였어.
+- **B** Okay, so better pay but more risk?
+  - 알겠어. 돈은 더 좋은데 위험도 더 크다는 거지?
+- **A** Right. / I talked to two people who worked there, and both warned me about the hours.
+  - 맞아. 거기서 일했던 두 사람과 얘기했는데, 둘 다 근무 시간을 경고했어.
+- **B** That sounds like a warning sign. / What did you decide?
+  - 그건 경고 신호처럼 들리는데. 어떻게 결정했어?
+- **A** The key point is that money wasn't worth the burnout. / I turned it down.
+  - 핵심은 돈이 번아웃을 감수할 만큼 가치 있지 않다는 거였어. 제안을 거절했어.
+- **B** Good for you. / So what mattered most was your time?
+  - 잘했네. 그럼 가장 중요했던 건 네 시간이었구나?
 
 ## 복습
 

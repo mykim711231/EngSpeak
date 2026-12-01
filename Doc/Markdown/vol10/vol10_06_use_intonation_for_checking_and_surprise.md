@@ -28,6 +28,21 @@ A는 Nara, B는 Ethan입니다. Ethan이 서점에 새로 취직했다는 소식
 - **B** Yeah. / Friday's my last day.
   - 응. 금요일이 마지막 날이야.
 
+### 2. 근무 시간과 첫 출근 준비
+
+- **A** So what are your hours gonna be?
+  - 그래서 근무 시간은 어떻게 돼?
+- **B** Ten to six, Monday through Friday.
+  - 10시부터 6시까지, 월요일부터 금요일까지.
+- **A** Nice. Are you working with anyone else?
+  - 좋네. 다른 사람과 같이 일해?
+- **B** One other person, at least at first.
+  - 적어도 처음에는 한 명이랑 같이 해.
+- **A** That helps. You'll pick it up fast.
+  - 도움이 되겠네. 금방 익힐 거야.
+- **B** I hope so. Thanks for saying that.
+  - 그러면 좋겠다. 그렇게 말해 줘서 고마워.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Nara, B는 Ethan입니다. Ethan이 형과 함께 살게 된다고 말하�
   - 아니, 다른 사람한테 빌려줄 거야. 계약이 6월에 끝나.
 
 확인하는 질문은 끝을 올리고, 이미 아는 사실을 정리할 때는 끝을 내립니다. `You sure that's a good idea?`처럼 상대의 결정을 되묻는 말은 특히 판단하는 듯 들리기 쉬우므로, 표정과 함께 `I was just wondering if ...`로 의도를 밝히면 오해가 줄어듭니다.
+
+### 2. 형과 함께 사는 생활 확인하기
+
+- **A** Is your brother easy to live with?
+  - 형이랑 같이 살기 편해?
+- **B** Mostly. He's pretty quiet.
+  - 대체로. 꽤 조용한 편이야.
+- **A** That's a good sign. Are you splitting the rent?
+  - 좋은 신호네. 집세는 나눠 내?
+- **B** Yeah, fifty-fifty.
+  - 응, 반반씩.
+- **A** Smart. And someone's taking over your old place?
+  - 현명하네. 그리고 원래 살던 집은 누가 넘겨받아?
+- **B** That's the plan. I already found a tenant.
+  - 그럴 계획이야. 세입자는 이미 구했어.
 
 ## 복습
 

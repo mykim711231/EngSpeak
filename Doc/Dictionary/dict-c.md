@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — C
 
-단어 수: 426
+단어 수: 427
 
 ### C | si
 - 어원: 알파벳 세 번째 글자, 라틴어 C에서
@@ -982,6 +982,9 @@
 ### compliance | kəmˈplaɪ.əns
 - 어원: comply(라틴 complere 채우다)+-ance
 1. 규칙을 지키는 상태
+
+### compliment | ˈkɑm.plə.mənt
+1. [명사] 칭찬
 
 ### compress | kəmˈpɹɛs
 - 어원: 라틴어 comprimere(눌러 압축하다)에서

@@ -28,6 +28,21 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 작년 여름 부산 콘서트에 갔�
 - **B** That's lucky. / Was the concert worth it?
   - 운이 좋았네. 콘서트는 볼 만했어?
 
+### 2. 휴대폰을 잃어버린 날
+
+- **A** Last winter, I lost my phone on a bus.
+  - 작년 겨울에 버스에서 휴대폰을 잃어버렸어.
+- **B** Oh no. / What did you do first?
+  - 저런. 먼저 뭐 했어?
+- **A** At first, I froze. / Then I asked the driver to call my number.
+  - 처음엔 멍해졌어. 그다음에 기사님한테 내 번호로 전화해 달라고 했어.
+- **B** Did anyone answer?
+  - 누가 받았어?
+- **A** After that, a woman picked up and said she'd found it. / In the end, I got it back the same day.
+  - 그다음에 한 여성이 받아서 자기가 찾았다고 했어. 결국 그날 바로 되찾았어.
+- **B** That's great news. / Did you get to thank her?
+  - 정말 다행이다. 그분한테 고맙다고 했어?
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 지난달 아빠 생신에 깜짝 파�
   - 좋았겠다. 전혀 눈치 못 챘어?
 
 이야기를 들려줄 때는 모든 내용을 한 번에 쏟아내지 말고 `At first`, `Then`, `After that`, `In the end`로 사건을 나눕니다. 듣는 사람이 `What did you do?`나 `Did he have any idea?`로 끼어들면 짧게 답하고 다시 순서로 돌아옵니다.
+
+### 2. 첫 출근날의 실수
+
+- **A** On my first day at work, I spilled coffee on my boss.
+  - 첫 출근날에 상사한테 커피를 쏟았어.
+- **B** No way. / How did that happen?
+  - 말도 안 돼. 어떻게 그랬어?
+- **A** I was carrying two cups and opened a door at the same time. / Then everything went wrong.
+  - 컵 두 개를 들고 문을 같이 열다가. 그다음엔 일이 다 꼬였어.
+- **B** What did she say?
+  - 상사가 뭐라고 했어?
+- **A** At first, she just laughed. / After that, she handed me a towel and said it happens.
+  - 처음엔 그냥 웃기만 했어. 그다음엔 수건을 건네며 그럴 수 있다고 했어.
+- **B** Wow. / In the end, it turned into a good story.
+  - 와. 결국엔 좋은 이야기가 됐네.
 
 ## 복습
 

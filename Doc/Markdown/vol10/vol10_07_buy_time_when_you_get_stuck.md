@@ -28,6 +28,21 @@ A는 Jisoo, B는 Owen입니다. 점심을 먹으며 Jisoo가 어젯밤에 있던
 - **B** Right, the receipt. / Good luck finding it.
   - 맞아, 영수증. 잘 찾아봐.
 
+### 2. 주방 도구 이름 떠올리기
+
+- **A** Oh, and I need to buy a ... what do you call it ... the big spoon for soup?
+  - 아, 그리고 사야 하는데... 뭐라고 하지... 수프용 큰 숟가락?
+- **B** A ladle?
+  - 국자?
+- **A** Yes, a ladle. Mine bent last week.
+  - 응, 국자. 내 건 지난주에 휘었어.
+- **B** Got it. You can find one at any kitchen store.
+  - 알겠어. 주방용품점이면 어디서든 살 수 있어.
+- **A** Right, the place that sells pots and pans.
+  - 맞아, 냄비랑 프라이팬 파는 데.
+- **B** Exactly. There's one near the station.
+  - 그래. 역 근처에 하나 있어.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Jisoo, B는 Owen입니다. Jisoo가 회사에서 비용 환급 서류를 �
   - 아니, 자동으로 해 줘. 파일만 올리면 돼.
 
 상대가 단어를 먼저 알아채면 바로 받아들이고, 아니면 `It's like ...`로 특징을 하나 더 설명합니다. `Could you remind me what it's called?`처럼 G11 문장을 쓰면 "그거 뭐였지?"를 정중하게 물을 수 있습니다.
+
+### 2. 환급 서류 메뉴와 저장 방식
+
+- **A** And where do I find that form in the system?
+  - 그리고 그 양식은 시스템 어디에서 찾아?
+- **B** Under "Expenses," on the left.
+  - 왼쪽 "경비" 아래에 있어.
+- **A** The page with all the categories?
+  - 항목이 다 모여 있는 페이지?
+- **B** Right. Pick "travel," then upload the file.
+  - 맞아. "출장"을 고른 다음 파일을 올려.
+- **A** Got it. Does it save on its own?
+  - 알겠어. 저절로 저장돼?
+- **B** Every few minutes, yeah.
+  - 응, 몇 분마다 저장돼.
 
 ## 복습
 

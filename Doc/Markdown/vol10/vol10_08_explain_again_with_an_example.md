@@ -28,6 +28,21 @@ A는 Yuna, B는 Ben입니다. Yuna가 캘린더 앱의 알림 기능을 설명�
 - **B** Yeah, that makes sense. / Thanks.
   - 응, 이해돼. 고마워.
 
+### 2. 매주 반복되는 알림 설명하기
+
+- **A** What if I want a reminder every Monday?
+  - 월요일마다 알림을 받고 싶으면 어떻게 해?
+- **B** Then you'd set it to repeat weekly.
+  - 그럼 매주 반복으로 설정하면 돼.
+- **A** "Repeat weekly"—meaning it comes back every week?
+  - "매주 반복"이라니—매주 다시 뜬다는 뜻이야?
+- **B** Right. Say your meeting is Monday at nine. It reminds you every Monday at eight forty-five.
+  - 맞아. 회의가 월요일 9시라고 해 봐. 매주 월요일 8시 45분에 알려 줘.
+- **A** Oh, like a standing appointment.
+  - 아, 정기 약속 같은 거구나.
+- **B** Exactly. You've got it.
+  - 그래. 이제 이해했네.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Yuna, B는 Ben입니다. Yuna가 회사 비용 처리 절차를 설명하�
   - 이제 확실히 알겠어. 고마워.
 
 한 예시로 부족하면 `Can you give me one more example?`이라고 요청하고, 같은 구조가 반복된다는 점을 `it works the same way`로 알려 줍니다. 마지막에는 `That clears it up.`처럼 이해했다는 신호를 보내 대화를 마무리합니다.
+
+### 2. 해외 출장 비용 예시로 설명하기
+
+- **A** What about a trip outside the country?
+  - 해외 출장은 어떡해?
+- **B** Same process, but you add the exchange rate.
+  - 절차는 같은데, 환율을 추가해야 해.
+- **A** Where do I find that?
+  - 그건 어디서 찾아?
+- **B** Finance posts it on the shared drive every Monday.
+  - 재무팀이 월요일마다 공유 드라이브에 올려.
+- **A** Got it. And receipts in another language?
+  - 알겠어. 다른 언어로 된 영수증은?
+- **B** Still fine—just attach a short translation.
+  - 그것도 괜찮아—짧은 번역만 첨부하면 돼.
 
 ## 복습
 

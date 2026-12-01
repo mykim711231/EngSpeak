@@ -28,6 +28,21 @@ A는 Jina, B는 Sam입니다. 여섯 달 만에 동네 카페에서 만난 두 �
 - **B** A lot, actually. / You should come by sometime.
   - 사실 꽤 마음에 들어. 언제 한번 놀러 와.
 
+### 2. 동네 생활과 장 보기
+
+- **A** So what's the neighborhood like?
+  - 그래서 동네 분위기는 어때?
+- **B** Quiet, mostly. There's a nice park two blocks away.
+  - 대체로 조용해. 두 블록 떨어진 곳에 좋은 공원이 있어.
+- **A** That sounds great. Have you found a grocery store yet?
+  - 좋네. 슈퍼마켓은 벌써 찾았어?
+- **B** Yeah, the one on Maple. It's small but open late.
+  - 응, 메이플에 있는 데. 작은데 늦게까지 해.
+- **A** Good to know. I might check it out this weekend.
+  - 알아 둘게. 이번 주말에 한번 가 볼지도 몰라.
+- **B** Do that. I'll show you around if you want.
+  - 그래. 원하면 동네 좀 구경시켜 줄게.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Jina, B는 Sam입니다. 여섯 달 만에 동네 카페에서 만난 두 �
   - 그러면 좋겠다. 고마워!
 
 새 소식을 들으면 `Oh, really?`로 반응한 뒤 `What kind?`처럼 구체적으로 묻습니다. 상대가 조건이나 걱정을 말하면 `Right, that's the tricky part.`로 공감하고, 곧바로 `Want me to ...?`로 도움을 제안하면 대화가 자연스럽게 이어집니다.
+
+### 2. 보호소 강아지 알아보기
+
+- **A** I asked around. My neighbor volunteers at a shelter.
+  - 주변에 알아봤어. 우리 이웃이 보호소에서 자원봉사를 해.
+- **B** Oh, nice. Did they have any small dogs?
+  - 오, 좋네. 작은 개도 있었어?
+- **A** A terrier mix, about two years old.
+  - 테리어 믹스, 두 살쯤이야.
+- **B** That sounds perfect. Is it house-trained?
+  - 딱 좋겠다. 배변 훈련은 되어 있어?
+- **A** They said yes. You'd need a home visit first.
+  - 된다고 했어. 다만 먼저 집 방문 심사가 필요해.
+- **B** That's fine. Could you send me the shelter's number?
+  - 괜찮아. 보호소 번호 좀 보내 줄래?
 
 ## 복습
 

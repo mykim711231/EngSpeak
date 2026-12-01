@@ -28,6 +28,21 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 친한 친구이고, Jisoo가 지
 - **B** Of course. / I'm sorry I didn't bring it up sooner.
   - 당연하지. 먼저 말 안 해서 미안해.
 
+### 2. 친구의 안부를 조심스럽게 묻기
+
+- **A** Hey, can I ask you something personal? / Feel free to tell me to back off.
+  - 어, 개인적인 거 하나 물어봐도 돼? 싫으면 말리라고 해도 돼.
+- **B** Sure. / What's on your mind?
+  - 그래. 무슨 생각이야?
+- **A** I've noticed you seem down lately. / Is everything okay at home?
+  - 요즘 기운이 없어 보여서. 집에 별일 없어?
+- **B** Honestly, not really. / I've been dealing with some family stuff.
+  - 솔직히, 별로. 집안일로 좀 힘들어하고 있어.
+- **A** I'm sorry. / I'm not trying to pry—I just wanted you to know I'm here.
+  - 미안해. 캐물으려는 건 아니고, 그냥 내가 있다는 걸 알려 주고 싶었어.
+- **B** I appreciate that. / I'll talk about it when I'm ready.
+  - 그 마음 고마워. 준비되면 얘기할게.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 같은 팀 동료입니다. Jisoo
   - 응. 말해 줘서 고마워.
 
 갈등을 말할 때는 `You always ...`보다 `I feel like ...`로 내가 느낀 점을 말합니다. `I know it's probably not intentional`과 `if I'm reading it wrong, please tell me`를 붙이면 상대를 몰아세우지 않고 대화를 열어 둘 수 있습니다.
+
+### 2. 동료의 마감 지연을 꺼내기
+
+- **A** Do you have a few minutes to talk? / I want to be upfront about something.
+  - 잠깐 얘기할 시간 있어? 솔직하게 말해 두고 싶은 게 있어서.
+- **B** Of course. / Did I miss something?
+  - 그럼. 내가 뭘 놓쳤어?
+- **A** The last two reports came in late. / I'm not upset—I just want to understand what's going on.
+  - 지난 두 번 보고서가 늦게 들어왔어. 화난 건 아니고, 무슨 일인지 알고 싶어서.
+- **B** Fair. / I've had too much on my plate lately.
+  - 맞아. 요즘 내가 처리할 일이 너무 많았어.
+- **A** That makes sense. / Would it help if we reprioritized your tasks?
+  - 그럴 만하네. 업무 우선순위를 다시 정하면 도움이 될까?
+- **B** Yeah, that would. / Thanks for not making it a big deal.
+  - 응, 그럼 좋겠어. 큰일처럼 만들지 않아서 고마워.
 
 ## 복습
 

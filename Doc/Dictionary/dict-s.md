@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — S
 
-단어 수: 521
+단어 수: 525
 
 ### safe | seɪf
 - 어원: 라틴어 salvus(온전한)에서
@@ -25,6 +25,9 @@
 ### said | sɛd
 - 어원: 고대 영어 secgan('말하다') 과거형.
 1. 말했다 (say의 과거·과거분사)
+
+### sail | seɪl
+1. [동사] 항해하다, 출항하다
 
 ### salad | ˈsæl.əd
 - 어원: 라틴어 sal(소금)에서 소금친 채소
@@ -97,6 +100,9 @@
 ### sandwich | ˈsændwɪtʃ
 - 어원: 영국 샌드위치 백작(Earl of Sandwich) 이름에서
 1. 샌드위치
+
+### sarcastic | sɑɹˈkæs.tɪk
+1. [형용사] 비꼬는, 빈정대는
 
 ### sat | sæt
 - 어원: sit(고대영어 sittan 앉다)의 과거형
@@ -1411,6 +1417,9 @@
 - 어원: speak(말하다)의 과거형, 고대 영어 sprecen
 1. 말했다, 이야기했다
 
+### spoon | spun
+1. [명사] 숟가락
+
 ### sports | spɔɹts
 - 어원: 라틴어 deportare(운반하다)→disport 놀이
 1. 스포츠, 운동 경기
@@ -2090,6 +2099,9 @@
 ### switch | swɪtʃ
 - 어원: 중세 네덜란드어 swijch(가느다란 가지)에서
 1. 다른 것으로 바꾸다
+
+### symbol | ˈsɪm.bəl
+1. [명사] 상징, 기호
 
 ### symptom | ˈsɪmp.təm
 - 어원: 그리스어 symptōma ← syn(함께)+piptein(떨어지다)

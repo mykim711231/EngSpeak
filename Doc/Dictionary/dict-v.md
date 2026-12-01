@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — V
 
-단어 수: 54
+단어 수: 55
 
 ### vacancy | ˈveɪ.kən.si
 - 어원: 라틴어 vacare(비다)에서 유래
@@ -85,6 +85,9 @@
 ### vendor report | ˈvɛn.dɚ ɹɪˈpɔɹt
 - 어원: vendor(라틴 vendere 팔다)+report(라틴 reportare)
 1. 외부 업체와의 거래나 성과를 정리한 보고서
+
+### venue | ˈvɛn.ju
+1. [명사] 행사 장소, 개최지
 
 ### verb | vɝb
 1. [명사 (n.)] 동사

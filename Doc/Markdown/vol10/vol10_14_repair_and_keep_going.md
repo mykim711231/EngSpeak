@@ -28,6 +28,21 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 사촌에게 자전거를 빌려준 �
 - **B** That's probably the right move.
   - 그게 맞는 것 같아.
 
+### 2. bring과 take를 헷갈렸을 때
+
+- **A** I brought some snacks to the party—sorry, I mean I took them.
+  - 내가 파티에 간식을 가져왔어—아니, 가져갔어.
+- **B** Got it. / You took snacks to the party.
+  - 알겠어. 파티에 간식을 가져갔구나.
+- **A** Right. / And I accidentally took home someone else's jacket.
+  - 맞아. 그리고 실수로 다른 사람 재킷을 집에 가져갔어.
+- **B** Oh no. / Do you know whose it is?
+  - 저런. 누구 건지 알아?
+- **A** Not yet. / I'll ask in the group chat.
+  - 아직. 단체 채팅방에 물어볼게.
+- **B** Good idea. / Let me know how it goes.
+  - 좋은 생각이야. 어떻게 되는지 알려 줘.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 같은 팀에서 일합니다. Ji
   - 괜찮아. 이제 확실해.
 
 고칠 내용이 많으면 한 번에 하나씩 말합니다. `not moving`으로 바로잡고, `I said ... but I meant ...`로 단어를 바꾸고, 마지막에 `The launch is ..., and the press release is ...`로 정리합니다. 사과는 `Sorry for the confusion.` 한 번이면 충분합니다.
+
+### 2. 약속 시간을 잘못 말했을 때
+
+- **A** The meeting is at two—wait, I said two, but I meant two thirty.
+  - 회의가 2시—아니, 2시라고 했는데 2시 30분을 말한 거였어.
+- **B** Okay, so two thirty, not two?
+  - 알겠어. 그럼 2시가 아니라 2시 30분?
+- **A** Right. / Sorry, I read the calendar wrong.
+  - 맞아. 미안, 내가 일정표를 잘못 봤어.
+- **B** No problem. / Should I tell the others?
+  - 괜찮아. 다른 사람들한테 말할까?
+- **A** Yes, please. / What I'm trying to say is, we have an extra half hour.
+  - 응, 부탁해. 내가 말하려는 건, 우리에게 30분이 더 있다는 거야.
+- **B** Good. / That gives us time to prepare.
+  - 좋아. 그러면 준비할 시간이 생기네.
 
 ## 복습
 

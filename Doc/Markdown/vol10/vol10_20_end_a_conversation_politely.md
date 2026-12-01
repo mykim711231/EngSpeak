@@ -28,6 +28,21 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 카페에서 만나 이야기하�
 - **B** You too. / Bye!
   - 너도. 안녕!
 
+### 2. 행사장에서 대화 마무리하기
+
+- **A** It was really nice meeting you.
+  - 만나서 정말 반가웠어요.
+- **B** You too. / I'd love to hear more about your work.
+  - 저도요. 하시는 일에 대해 더 듣고 싶어요.
+- **A** Same here. / I should let you go, though—there are so many people to meet.
+  - 저도요. 그래도 이제 가 보셔야죠—만날 사람이 너무 많잖아요.
+- **B** Of course. / Let's connect on LinkedIn.
+  - 물론이죠. 링크드인에서 연결해요.
+- **A** Sounds good. / I'll send you a message this week.
+  - 좋아요. 이번 주에 메시지 보낼게요.
+- **B** Perfect. / Enjoy the rest of the event.
+  - 좋아요. 남은 행사 즐겁게 보내세요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 화상회의에서 일정과 예�
   - 네, 당신도요. 곧 또 이야기해요.
 
 업무 통화에서는 `I think we've covered everything for today.`로 끝낼 신호를 보내고, `Thanks for your time.`으로 감사한 뒤, `I'll follow up on Friday.`처럼 다음 연락을 구체적으로 말합니다. 마지막에는 `Have a good afternoon.`이나 `Talk soon.`으로 부드럽게 닫습니다.
+
+### 2. 고객 지원 통화 끝내기
+
+- **A** Is there anything else I can help you with today?
+  - 오늘 더 도와드릴 일이 있을까요?
+- **B** No, that covers it. / Thanks for fixing the issue so quickly.
+  - 아니요, 그걸로 충분해요. 문제를 빨리 해결해 줘서 고마워요.
+- **A** Happy to help. / I'll send you a confirmation email with the details.
+  - 도와드릴 수 있어 기뻐요. 자세한 내용을 담은 확인 이메일을 보내 드릴게요.
+- **B** Great. / If the problem comes back, should I call this number?
+  - 좋네요. 문제가 다시 생기면 이 번호로 전화하면 되나요?
+- **A** Yes, just reference this ticket. / Have a good rest of your day.
+  - 네, 이 문의 번호만 말씀해 주세요. 남은 하루 좋게 보내세요.
+- **B** You too. / Thanks again.
+  - 네, 그쪽도요. 다시 한번 감사해요.
 
 ## 복습
 

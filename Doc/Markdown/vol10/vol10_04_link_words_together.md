@@ -28,6 +28,21 @@ A는 Sara, B는 Min입니다. Min이 다음 주 행사에 쓸 커피를 주문�
 - **B** Nee-dit by nex-Tuesday. / Okay, that's smoother.
   - 니딧 바이 넥스튜즈데이. 좋아, 이게 더 부드럽다.
 
+### 2. 수량이 들어간 주문 문장 연결해 말하기
+
+- **A** Let's try one more: "Could I get a box of twelve bagels?"
+  - 하나 더 해 보자: "베이글 열두 개 한 상자 주시겠어요?"
+- **B** Could I get a box of twelve bagels? / How's that?
+  - 베이글 열두 개 한 상자 주시겠어요? 어땠어?
+- **A** Good. Link "get a" and "box of"—ged-uh, bahk-suh.
+  - 좋아. "get a"랑 "box of"를 이어서—게더, 박서.
+- **B** Ged-uh, bahk-suh. / That feels easier.
+  - 게더, 박서. 이게 더 쉬운 것 같아.
+- **A** It does. Now say it without stopping.
+  - 그렇지. 이제 안 멈추고 말해 봐.
+- **B** Could I get a box of twelve bagels?
+  - 베이글 열두 개 한 상자 주시겠어요?
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Sara, B는 Min입니다. Min이 다음 주 행사에 쓸 커피를 주문�
   - 그래. 커피 한 잔이랑 베이글 하나 포장해 주시겠어요?
 
 실제로 말할 때는 문장을 외우기보다 덩어리로 나눕니다. `Can I get a`는 한 덩어리, `cup of coffee`는 또 한 덩어리, `and a bagel to go`는 마지막 덩어리로 말하면 자연스럽습니다. 녹음해 들었을 때 단어가 끊기지 않고 이어지면 성공입니다.
+
+### 2. 이름과 픽업 시간 넣어 주문하기
+
+- **A** Now add your name and a pickup time.
+  - 이제 이름과 픽업 시간을 넣어 봐.
+- **B** Hi, it's Min. / A large coffee and a bagel, please.
+  - 안녕하세요, 민이에요. 큰 커피 하나랑 베이글 하나 주세요.
+- **A** "Large" needs a clear l—don't drop it.
+  - "large"는 l을 또렷하게—빼먹지 마.
+- **B** Right—large. / I'll pick it up at eight.
+  - 맞다—라지. 8시에 찾으러 갈게요.
+- **A** Better. And link "pick it up"—pih-kih-tup.
+  - 좋아. 그리고 "pick it up"을 이어서—피키럽.
+- **B** Pih-kih-tup at eight. / Got it.
+  - 8시에 피키럽. 알겠어.
 
 ## 복습
 

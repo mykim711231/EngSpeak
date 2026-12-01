@@ -28,6 +28,21 @@ A는 Yuna, B는 Owen입니다. Yuna가 친구 파티에 가는 길을 Owen에게
 - **B** Third. / It's the building with the blue door.
   - 서드. 파란 문이 있는 건물이야.
 
+### 2. 버스 운행 시간과 정류장 확인
+
+- **A** By the way, how often does the 12 run?
+  - 그런데 12번 버스는 얼마나 자주 와?
+- **B** Every fifteen minutes, I think.
+  - 15분마다인 것 같아.
+- **A** Does it run late?
+  - 늦게까지 다녀?
+- **B** Until around midnight on weekends.
+  - 주말에는 자정쯤까지 다녀.
+- **A** Perfect. One last thing—where's the stop?
+  - 좋아. 마지막으로—정류장은 어디야?
+- **B** Right in front of the pharmacy.
+  - 약국 바로 앞에 있어.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Yuna, B는 Owen입니다. Yuna가 친구 파티에 가는 길을 Owen에게
   - 알겠어. 커피숍에서 왼쪽, 공원 맞은편. 고마워.
 
 길이 바뀌면 내용어인 버스 번호, 정류장, 도서관, 블록 수, 은행 위치를 먼저 확인합니다. `the 8?`처럼 숫자만 올려 되물으면 상대가 바로 정정해 줍니다. G11의 `Could you tell me which bank again?`는 같은 말을 그대로 반복해 달라고 하지 않아도 되어 대화가 덜 끊깁니다.
+
+### 2. 버스 요금 내는 방법 확인하기
+
+- **A** Do I need exact change for the bus?
+  - 버스에 잔돈을 정확히 준비해야 해?
+- **B** No, you can just tap your card.
+  - 아니, 그냥 카드를 대면 돼.
+- **A** Great. Does it take credit cards?
+  - 좋네. 신용카드도 돼?
+- **B** Any card with a tap symbol.
+  - 대면 결제 표시가 있는 카드면 다 돼.
+- **A** Perfect. I never carry cash.
+  - 완벽해. 나는 현금을 거의 안 들고 다녀.
+- **B** Same here. It's easier that way.
+  - 나도 그래. 그게 더 편해.
 
 ## 복습
 

@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — P
 
-단어 수: 343
+단어 수: 345
 
 ### p | pi
 - 어원: p.m.(post meridiem)의 머리글자 p; 라틴 post '후'
@@ -72,6 +72,9 @@
 ### pallet | ˈpæl.ət
 - 출처: vol8-13
 1. [명사] 팔레트, 화물 적재대
+
+### pan | pæn
+1. [명사] 프라이팬, 냄비
 
 ### pancake | ˈpæn.keɪk
 1. [명사] 팬케이크
@@ -301,6 +304,9 @@
 ### payment record | ˈpeɪ.mənt ˌɹɛk.ɚd
 - 어원: pay(라틴 pacare)+ment; record(라틴 recordari)
 1. 결제 기록
+
+### peace | pis
+1. [명사] 평화
 
 ### peach | pitʃ
 - 어원: 라틴어 persicum(페르시아의)에서

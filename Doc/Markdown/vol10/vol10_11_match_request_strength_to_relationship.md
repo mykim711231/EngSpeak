@@ -28,6 +28,21 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 친한 친구이고, Jisoo가 Eth
 - **B** Yeah, yeah. / Good luck with the studying.
   - 그래 그래. 공부 잘해.
 
+### 2. 선배에게 부탁하기
+
+- **A** Do you have a quick second? / Could you possibly take a look at my draft before the meeting?
+  - 잠깐 시간 괜찮으세요? 회의 전에 제 초안을 한번 봐 주실 수 있을까요?
+- **B** Sure. / What do you want me to focus on?
+  - 그럼요. 뭘 중점적으로 보면 될까요?
+- **A** Mostly the intro. / And if you have time, could you check the numbers on page two?
+  - 주로 서론이요. 그리고 시간 되시면 2페이지 숫자도 확인해 주실 수 있나요?
+- **B** I can do that. / When do you need it by?
+  - 그렇게 해 드릴게요. 언제까지 필요하세요?
+- **A** By three would be great. / I know you're busy, so no rush if that's too soon.
+  - 3시까지면 좋아요. 바쁘신 거 알아서, 너무 빠듯하면 서두르지 않으셔도 돼요.
+- **B** Three works. / I'll send you comments before then.
+  - 3시 괜찮아요. 그 전에 코멘트 보내 드릴게요.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Jisoo, B는 카페 옆 테이블에 앉은 낯선 사람입니다. 상대�
   - 네, 당신도요.
 
 낯선 사람에게는 부탁 전에 `Excuse me`와 `Sorry to bother you`를 붙이고, 부탁 자체는 `Would you mind ...?`로 부드럽게 만듭니다. 상대가 바로 들어주면 `No problem at all`로 부담을 풀어 주고, `I appreciate it`으로 감사를 전합니다.
+
+### 2. 룸메이트에게 큰 부탁하기
+
+- **A** Hey, I hate to ask, but could you give me a ride to the airport on Sunday?
+  - 어, 이런 부탁 하기 좀 그런데, 일요일에 공항까지 태워다 줄 수 있어?
+- **B** What time is your flight?
+  - 비행기 몇 시야?
+- **A** Around seven in the morning. / I know it's early, so it's totally fine if you can't.
+  - 아침 7시쯤. 너무 이른 거 알아서, 못 되면 정말 괜찮아.
+- **B** I can do it. / You'd do the same for me.
+  - 해 줄 수 있어. 너도 나한테 그렇게 해 줄 거잖아.
+- **A** Thanks—I owe you one. / I'll fill up the tank on the way back.
+  - 고마워—신세졌어. 돌아오는 길에 기름 채울게.
+- **B** Don't worry about it. / Just wake me up before you leave.
+  - 신경 쓰지 마. 그냥 나가기 전에 나 좀 깨워 줘.
 
 ## 복습
 

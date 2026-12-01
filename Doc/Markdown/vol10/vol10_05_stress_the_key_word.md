@@ -28,6 +28,21 @@ A는 Alex, B는 Nia입니다. 두 사람은 저녁 약속 시간을 두고 생�
 - **B** Thanks. / Let's make sure we all say the same thing.
   - 고마워. 우리 다 같은 말을 하도록 하자.
 
+### 2. 예약 내용 확인하기
+
+- **A** I asked Jun. He booked the table under his name.
+  - 준에게 물어봤어. 자기 이름으로 자리를 예약했대.
+- **B** Okay. Does the reservation say six?
+  - 알겠어. 예약에 6시라고 되어 있어?
+- **A** Yeah, six for four people.
+  - 응, 6시에 네 명.
+- **B** Good. So Mia just misheard.
+  - 다행이네. 그럼 미아가 잘못 들은 거구나.
+- **A** Right. I'll text her the details.
+  - 맞아. 내가 미아에게 자세히 문자할게.
+- **B** Thanks. That should clear it up.
+  - 고마워. 그러면 정리되겠다.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A가 Mia에게 전화해 시간을 확인합니다. A는 Alex, B는 Mia입니다
   - 응. 6시. 이따 봐.
 
 상대가 잘못 들은 것 같을 때는 `You said seven`이라고 단정하기보다 `the booking says six`처럼 근거를 붙입니다. 내 책임이 아니라고 말할 때도 `no one's to blame`처럼 `blame`을 명사로 쓰면 방어적으로 들리지 않습니다. 마지막에는 `Six, not seven`처럼 두 단어를 대조해 확인합니다.
+
+### 2. 주차와 도착 시간 확인
+
+- **A** So we're good for six?
+  - 그럼 6시로 된 거지?
+- **B** Yes. Sorry about that.
+  - 응. 그건 미안하게 됐어.
+- **A** No problem. Do you know if there's parking?
+  - 괜찮아. 주차할 데가 있는지 알아?
+- **B** There's a lot behind the restaurant.
+  - 식당 뒤에 주차장이 있어.
+- **A** Perfect. See you at six, then.
+  - 좋아. 그럼 6시에 봐.
+- **B** See you. I'll be there a little early.
+  - 응, 봐. 나는 조금 일찍 도착할게.
 
 ## 복습
 

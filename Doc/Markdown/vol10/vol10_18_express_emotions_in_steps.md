@@ -28,6 +28,21 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 오늘 아침 본 면접에서 긴장�
 - **B** Fingers crossed. / You deserve it.
   - 잘 되길 바라. 넌 충분히 자격 있어.
 
+### 2. 발표에서 감정이 바뀐 날
+
+- **A** How was your presentation?
+  - 발표 어땠어?
+- **B** Honestly, I was terrified at first. / My voice was shaking.
+  - 솔직히 처음엔 무서웠어. 목소리가 떨렸어.
+- **A** But it looked fine from where I was sitting.
+  - 그런데 내가 보기엔 괜찮아 보였어.
+- **B** Once I got past the first slide, I felt more confident. / By the end, I was actually proud.
+  - 첫 슬라이드만 넘기고 나니까 더 자신감이 생겼어. 끝날 때쯤엔 실제로 뿌듯했어.
+- **A** That's great. / What helped?
+  - 잘됐다. 뭐가 도움 됐어?
+- **B** Taking a deep breath before I started.
+  - 시작 전에 깊게 숨을 들이쉰 거.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 환승을 놓친 여행에서 짜증, 
   - 다행이다. 잘 도착해서 다행이야.
 
 감정은 `At first`, `Then`, `Now`로 순서를 잡고, `just`, `pretty`, `so`, `at least`로 강도를 조절합니다. `annoyed`와 `worried`를 같은 세기로 말하지 말고, 상황이 커질수록 목소리를 조금 낮추거나 강하게 만들어 변화를 보여 주세요.
+
+### 2. 이사 날의 감정 변화
+
+- **A** How did the move go?
+  - 이사 어땠어?
+- **B** At first, I was excited. / Then the movers showed up two hours late.
+  - 처음엔 신났어. 그런데 이사 업체 직원들이 두 시간 늦게 왔어.
+- **A** Oh no. / Were you stressed?
+  - 저런. 스트레스 받았어?
+- **B** A little frustrated, honestly. / But they worked fast once they arrived.
+  - 솔직히 좀 답답했어. 그래도 도착하고 나서는 빨리 일했어.
+- **A** And now?
+  - 지금은?
+- **B** Now I'm relieved. / Everything fits, and nothing broke.
+  - 지금은 안심돼. 다 들어맞고, 깨진 것도 없어.
 
 ## 복습
 

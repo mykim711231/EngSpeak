@@ -28,6 +28,21 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 제안서에 대한 Ethan의 반응을
 - **B** Sure. / I'd rather say it now than later.
   - 뭐. 나중에 말하는 것보다 지금 말하는 게 낫지.
 
+### 2. "We'll see"의 뜻 확인하기
+
+- **A** Are we still on for hiking this Saturday?
+  - 이번 토요일 등산 가기로 한 거 그대로지?
+- **B** We'll see.
+  - 두고 보자.
+- **A** Okay—when you say "we'll see," do you mean yes but you're not sure, or probably not?
+  - 알겠어—"두고 보자"고 할 때, 그렇긴 한데 확실치 않다는 거야, 아니면 아마 안 된다는 거야?
+- **B** Honestly, probably not. / The forecast looks bad.
+  - 솔직히, 아마 안 될 것 같아. 예보가 안 좋아.
+- **A** Got it. / So let's plan for next weekend instead?
+  - 알겠어. 그럼 다음 주말로 잡을까?
+- **B** That works. / I'll check the forecast again on Friday.
+  - 좋아. 금요일에 예보 다시 확인할게.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 같은 팀 동료입니다. 일�
   - 좋아. 물어봐 줘서 고마워.
 
 `Do whatever you think is best.`는 그대로 받아들이면 "전적으로 맡긴다"로 들리지만, 실제로는 "네 결정이 마음에 들지 않는다"는 뜻일 수도 있습니다. 이럴 때 `I want to make sure I'm reading that right.`로 시작해 두 해석을 제시하면 상대가 솔직하게 답하기 쉬워집니다.
+
+### 2. "I'll try to make it"의 뜻 확인하기
+
+- **A** Can you come to the team dinner on Thursday?
+  - 목요일 팀 회식에 올 수 있어?
+- **B** I'll try to make it.
+  - 가 보려고 노력할게.
+- **A** Just so I know—does that mean you're coming, or you're not sure yet?
+  - 그냥 알고 싶어서—온다는 거야, 아니면 아직 확실치 않다는 거야?
+- **B** I'm not sure yet. / I might have to work late.
+  - 아직 확실치 않아. 야근해야 할지도 몰라.
+- **A** No worries. / Should I save you a seat just in case?
+  - 괜찮아. 혹시 모르니 자리 하나 맡아 둘까?
+- **B** Yeah, if it's not too much trouble.
+  - 응, 너무 번거롭지 않으면.
 
 ## 복습
 

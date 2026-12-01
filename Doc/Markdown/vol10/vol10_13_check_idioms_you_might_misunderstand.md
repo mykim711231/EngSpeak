@@ -28,6 +28,21 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 같은 팀에서 일합니다. Et
 - **B** Exactly. / Same understanding.
   - 정확해. 같은 이해를 하고 있는 거야.
 
+### 2. 몸이 안 좋을 때 쓰는 표현 확인하기
+
+- **A** You look tired. / Are you feeling okay?
+  - 피곤해 보여. 괜찮아?
+- **B** Not great. / I think I'm a little under the weather.
+  - 별로. 몸이 좀 안 좋은 것 같아.
+- **A** Sorry—what does "under the weather" mean exactly?
+  - 미안—"under the weather"가 정확히 무슨 뜻이야?
+- **B** It means feeling slightly sick. / Nothing serious, just a cold.
+  - 살짝 아픈 거라는 뜻이야. 심각한 건 아니고 그냥 감기.
+- **A** Got it. / So you're not up for the meeting this afternoon?
+  - 알겠어. 그럼 오후 회의는 못 나오는 거지?
+- **B** Probably not. / I might call it a day early.
+  - 아마 못 갈 것 같아. 일찍 오늘은 끝낼지도 몰라.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 팀 워크숍을 시작하려는�
   - 응. 아이스브레이커 먼저, 그다음 일정.
 
 `break the ice`는 어색한 분위기를 풀고 대화를 시작하게 한다는 뜻입니다. `icebreaker`는 그때 쓰는 짧은 활동이나 질문을 가리킵니다. 관용 표현을 들으면 `Sorry—could you explain what ... means?`로 바로 물어도 괜찮습니다. 설명을 들은 뒤에는 `So something simple, like ...?`처럼 내 말로 바꿔 확인하면 오해를 줄일 수 있습니다.
+
+### 2. 결정을 미룰 때 쓰는 표현 확인하기
+
+- **A** We still haven't picked a vendor. / We just need to bite the bullet.
+  - 우리 아직 업체를 못 골랐어. 그냥 어려운 결정을 해야 해.
+- **B** "Bite the bullet"? / Does that mean make the hard choice?
+  - "Bite the bullet"? 어려운 선택을 하라는 뜻이야?
+- **A** Yeah—stop delaying and just do it.
+  - 응—미루지 말고 그냥 하라는 거야.
+- **B** That makes sense. / I think you hit the nail on the head about the delay, too.
+  - 말 되네. 그리고 지연에 대해 네가 정확히 짚은 것 같아.
+- **A** Wait, "hit the nail on the head"?
+  - 잠깐, "hit the nail on the head"?
+- **B** It means you described the problem exactly.
+  - 문제를 정확히 설명했다는 뜻이야.
 
 ## 복습
 

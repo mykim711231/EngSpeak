@@ -28,6 +28,21 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 친한 친구입니다. Jisoo가 
 - **B** That sounds more like you.
   - 그게 더 너답다.
 
+### 2. 무표정한 농담에 맞장구치기
+
+- **A** Sorry I'm late. / I got stuck in traffic.
+  - 늦어서 미안. 차가 막혀서 못 움직였어.
+- **B** Traffic? / I heard you bought a boat and sailed here.
+  - 차가 막혔다고? 너 보트 사서 타고 왔다고 들었는데.
+- **A** Wait—are you serious?
+  - 잠깐—진짜야?
+- **B** No, I'm kidding. / Too much?
+  - 아니야, 농담이야. 너무했어?
+- **A** A little. / But for a second, I believed you.
+  - 좀. 그래도 잠깐은 믿었어.
+- **B** I'll take that as a compliment.
+  - 그거 칭찬으로 받아들일게.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Jisoo, B는 Ethan입니다. B는 최근에 일자리를 잃었습니다. Ji
   - 고마워. 그렇게 해 줘서.
 
 상대가 `I know you're joking`이라고 먼저 농담임을 인정해도, `but that one stings`가 나오면 그 농담은 오늘 하지 않는 것이 좋습니다. `Bad timing`으로 짧게 인정하고, `Do you want to talk about it, or ...?`로 상대에게 선택권을 주면 대화를 부드럽게 바꿀 수 있습니다.
+
+### 2. 빈정대는 말이 농담인지 확인하기
+
+- **A** Nice of you to join us. / Did you enjoy your long lunch?
+  - 와서 다행이네. 긴 점심 잘 즐겼어?
+- **B** Are you being sarcastic, or are you actually upset?
+  - 빈정대는 거야, 아니면 진짜 화난 거야?
+- **A** Half joking. / But we did need you in that meeting.
+  - 반은 농담이야. 그래도 그 회의에 네가 필요했어.
+- **B** Fair enough. / I lost track of time.
+  - 인정해. 시간 가는 줄 몰랐어.
+- **A** It happens. / Just set an alarm next time.
+  - 그럴 수 있지. 다음엔 알람 맞춰.
+- **B** Will do. / Sorry for missing it.
+  - 그럴게. 빠져서 미안.
 
 ## 복습
 

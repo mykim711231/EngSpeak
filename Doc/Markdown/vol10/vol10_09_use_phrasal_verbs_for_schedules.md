@@ -28,6 +28,21 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 토요일 등산 약속을 조정
 - **B** Right. / Nine at the trailhead. I'll text you if anything changes.
   - 맞아. 9시에 등산로 입구에서. 뭐 바뀌면 문자할게.
 
+### 2. 비가 올 때 대비하기
+
+- **A** One more thing—what if it rains?
+  - 하나만 더—비가 오면 어떡해?
+- **B** Then let's call it off and try again Sunday.
+  - 그럼 취소하고 일요일에 다시 하자.
+- **A** Works for me. Should I bring anything?
+  - 나는 좋아. 뭐 가져갈까?
+- **B** Just water and a snack. I've got the map.
+  - 물하고 간식만. 지도는 내가 있어.
+- **A** Great. I'll pick you up at eight thirty.
+  - 좋아. 8시 30분에 데리러 갈게.
+- **B** Perfect. See you then.
+  - 완벽해. 그때 봐.
+
 ## 핵심 문장
 
 ### 필수 표현
@@ -202,6 +217,21 @@ A는 Jisoo, B는 Ethan입니다. 두 사람은 목요일 기획 회의를 조정
   - 이미 했어. 모두에게 변경 사항을 보낼게.
 
 `got moved up`은 상대의 일정이 앞당겨졌다는 뜻이고, `push ours back`은 우리 일정을 뒤로 미룬다는 뜻입니다. 새 시간을 정한 뒤에는 `Could you confirm the room?`으로 준비 상황을 확인하고, `So we're on for two, right?`로 마지막 확인을 합니다.
+
+### 2. 회의 준비 사항 확인
+
+- **A** So we're on for two, right?
+  - 그럼 2시에 하는 거지?
+- **B** Yes. I moved my ten o'clock.
+  - 응. 내 10시 일정은 옮겼어.
+- **A** Great. And the room's all set?
+  - 좋아. 그리고 회의실은 다 준비됐어?
+- **B** Yes, I confirmed it this morning.
+  - 응, 오늘 아침에 확인했어.
+- **A** Perfect. Who's sending the invite?
+  - 완벽해. 초대장은 누가 보내?
+- **B** I am. I'll include the client.
+  - 내가 보내. 고객사도 포함할게.
 
 ## 복습
 
