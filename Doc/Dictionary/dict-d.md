@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — D
 
-단어 수: 215
+단어 수: 217
 
 ### D | di
 - 어원: 알파벳 넷째 글자, 그리스어 delta에서
@@ -392,6 +392,9 @@
 ### detector | dɪˈtɛktɚ
 - 어원: 라틴어 detegere(드러내다)에서
 1. 감지기, 탐지기
+
+### detour | ˈdi.tʊɹ
+1. [명사 (n.)] 우회로
 
 ### developer | dɪˈvɛl.ə.pɚ
 - 어원: develop(프랑스어 desveloper 풀다)+-er(사람) 결합
@@ -845,6 +848,9 @@
 ### drove | dɹoʊv
 - 어원: drive(운전하다)의 과거형, 고대 영어 drifan
 1. 운전했다 (drive의 과거)
+
+### drowsiness | ˈdɹaʊ.zi.nəs
+1. [명사 (n.)] 졸음
 
 ### dry | dɹaɪ
 - 어원: 고대 영어 drȳge '마른', 게르만어 기원

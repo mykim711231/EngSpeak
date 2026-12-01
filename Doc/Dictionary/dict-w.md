@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — W
 
-단어 수: 164
+단어 수: 172
 
 ### wage | weɪdʒ
 - 어원: 앵글로프랑스어 wage(고대 프랑스어 wagier '서약하다').
@@ -58,6 +58,9 @@
 - 어원: walk(고대 영어 wealcan)+through(고대 영어 þurh)
 1. 입주 전에 집 안을 직접 돌아보며 점검하는 일
 
+### walkway | ˈwɔk.weɪ
+1. [명사 (n.)] 보행로, 통행로
+
 ### wall | wɔl
 - 어원: 라틴 vallum '울타리, 성벽'
 1. 벽
@@ -107,6 +110,9 @@
 - 어원: 고대 영어 wæs(be의 과거형)에서 유래
 - 출처: common-words
 1. ~이었다, ~에 있었다 (be의 과거형)
+
+### wash | wɑʃ
+1. [동사 (v.)] 씻다, 세탁하다
 
 ### wasn't | ˈwɑzənt
 - 어원: was와 not의 축약형
@@ -351,6 +357,9 @@
 1. 무엇이든, 뭐든지
 2. 어떤 …이든
 
+### wheelchair | ˈwil.tʃɛɹ
+1. [명사 (n.)] 휠체어
+
 ### when | wɛn
 - 어원: 고대 영어 hwænne에서 유래
 - 출처: common-words
@@ -424,6 +433,9 @@
 - 어원: 무선 근거리 통신 상표명, 'wireless fidelity' 연상.
 1. 와이파이
 
+### wide | waɪd
+1. [형용사 (adj.)] 넓은
+
 ### wife | waɪf
 1. [명사 (n.)] 아내
 
@@ -492,6 +504,12 @@
 - 어원: with(함께)+an M(엠 자)의 결합
 1. 이름이나 철자를 설명할 때 ‘M으로 시작하는’
 
+### withdraw | wɪðˈdɹɔ
+1. [동사 (v.)] 인출하다, 철회하다
+
+### withdrawal | wɪðˈdɹɔ.əl
+1. [명사 (n.)] 인출, 철수
+
 ### within | wɪˈðɪn
 - 어원: 고대영어 withinnan, with(함께)+innan(안에)에서
 1. 정한 기간을 넘기기 전에
@@ -532,6 +550,9 @@
 ### wondering | ˈwʌn.dɚ.ɪŋ
 - 어원: wonder(궁금해하다)+-ing(진행형)의 결합
 1. 궁금해하는, 혹시 ~할까 생각하는
+
+### wooden | ˈwʊd.ən
+1. [형용사 (adj.)] 나무로 된
 
 ### word | wɝd
 - 어원: 고대영어 word; 게르만어 *wurdą
@@ -606,6 +627,9 @@
 ### world | wɝld
 - 어원: 고대 영어 weorold(wer '사람'+eald '세월').
 1. 세상, 세계
+
+### worn | wɔɹn
+1. [형용사 (adj.)] 낡은, 닳은
 
 ### worried | ˈwɝ.id
 - 어원: worry(고대영어 wyrgan 목졸라 죽이다)에서

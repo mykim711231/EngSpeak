@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — S
 
-단어 수: 491
+단어 수: 497
 
 ### safe | seɪf
 - 어원: 라틴어 salvus(온전한)에서
@@ -233,6 +233,9 @@
 - 어원: 라틴어 satio(씨뿌리기) ← serere(뿌리다)
 1. 철, 계절
 
+### seasonal | ˈsi.zə.nəl
+1. [형용사 (adj.)] 계절의, 계절성의
+
 ### seat | sit
 - 어원: 고대 노르드어 sæti(자리)에서
 1. 자리, 좌석
@@ -295,6 +298,9 @@
 ### security training | sɪˈkjʊɹ.ə.t̬i ˈtɹeɪ.nɪŋ
 - 어원: security(보안)+training(훈련)
 1. 회사 보안 규칙을 익히는 필수 교육
+
+### sedan | səˈdæn
+1. [명사 (n.)] 세단(승용차)
 
 ### sedative | ˈsɛd.ə.t̬ɪv
 - 어원: 라틴어 sedare('가라앉히다').
@@ -567,6 +573,9 @@
 ### several | ˈsɛvɚəl
 - 어원: 라틴어 separalis(각각의)에서, '여럿의'의 뜻
 1. 여러 개의, 몇몇의
+
+### shade | ʃeɪd
+1. [명사 (n.)] 그늘
 
 ### shadow | ˈʃæd.oʊ
 - 어원: 고대 영어 sceadu(그늘)에서 유래
@@ -855,6 +864,9 @@
 ### signpost | ˈsaɪn.poʊst
 - 어원: sign(라틴어 signum) + post(라틴어 postis '기둥').
 1. 말의 구조를 미리 알려 주는 표현
+
+### silver | ˈsɪl.vɚ
+1. [형용사 (adj.)] 은색의
 
 ### similar | ˈsɪm.ə.lɚ
 - 어원: 라틴 similis '같은'+ar
@@ -1230,6 +1242,9 @@
 - 어원: 고대 프랑스어 sourse ← surgere(솟다)
 1. 정보가 나온 곳
 
+### southbound | ˈsaʊθ.baʊnd
+1. [형용사 (adj.)] 남행의, 남쪽으로 가는
+
 ### space | speɪs
 - 어원: 라틴어 spatium(공간)에서 유래
 1. 집 안의 비어 있는 공간
@@ -1419,6 +1434,9 @@
 ### stalls | stɔlz
 - 어원: stall(멈추다)+-s 3인칭 단수, 고대 영어 steall에서
 1. (진행이) 멈추다, 지체되다
+
+### stamp | stæmp
+1. [명사 (n.)] 우표
 
 ### stand | stænd
 - 어원: 고대 영어 standan(서다)에서

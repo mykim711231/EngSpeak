@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — E
 
-단어 수: 166
+단어 수: 168
 
 ### E-5023 | ˈiˌfaɪvˌoʊˌtuˌθɹi
 - 어원: 제품·모델 코드(E 약자+숫자), 어원 불확실
@@ -414,6 +414,9 @@
 - 어원: European Union의 약자
 1. 유럽연합 (EU)
 
+### EV | ˌiˈvi
+1. [명사 (n.)] 전기차(electric vehicle)
+
 ### evaluating | ɪˈvæljuˌeɪtɪŋ
 - 어원: evaluate(평가하다)+-ing(진행형)의 결합
 1. 평가하는
@@ -681,3 +684,6 @@
 ### extracting | ɪkˈstɹæktɪŋ
 - 어원: 라틴어 extrahere(ex+trahere '끌어내다').
 1. 추출하는, 발췌하는
+### eye | aɪ
+1. [명사 (n.)] 눈
+

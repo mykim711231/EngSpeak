@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — L
 
-단어 수: 180
+단어 수: 183
 
 ### lab | læb
 - 어원: laboratory(라틴어 laborare 일하다)의 줄임
@@ -194,6 +194,9 @@
 ### lawsuit | ˈlɔˌsut
 - 어원: law(고대 노르스어 lag)+suit(프랑스어 suite)
 1. 소송
+
+### layer | ˈleɪ.ɚ
+1. [명사 (n.)] 층, 겹
 
 ### layoff | ˈleɪ.ɑf
 - 어원: lay(놓다)+off(떼어)의 결합, '해고'의 뜻
@@ -398,6 +401,9 @@
 - 출처: common-words
 1. ~하자 (let us의 줄임말)
 
+### letter | ˈlɛt.ɚ
+1. [명사 (n.)] 편지
+
 ### level | ˈlɛv.əl
 - 어원: 라틴어 libella(수준기)에서
 1. 서비스나 계약의 단계
@@ -526,6 +532,9 @@
 ### load | loʊd
 - 어원: 고대 영어 lād(길, 짐)에서
 1. 세탁기나 건조기를 한 번 돌리는 분량
+
+### loan | loʊn
+1. [명사 (n.)] 대출, 융자
 
 ### lobby | ˈlɑ.bi
 - 어원: 중세 라틴어 lobia(회랑·현관)에서

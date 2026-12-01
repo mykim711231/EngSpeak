@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — R
 
-단어 수: 276
+단어 수: 278
 
 ### rabies | ˈɹeɪ.biz
 - 어원: 라틴어 rabies(미침) ← rabere(미치다)
@@ -154,6 +154,9 @@
 - 어원: real(부동산)+-ty(명사형)의 결합, 라틴어 realis
 1. 부동산
 2. (Cedar Realty) 부동산 회사
+
+### rear | ɹɪɹ
+1. [명사 (n.)] 뒤쪽, 후방
 
 ### reason | ˈɹizən
 - 어원: 라틴 ratio(계산, 이성)→프랑스어 raison
@@ -880,6 +883,9 @@
 ### revisit | ˌɹiˈvɪz.ɪt
 - 어원: re-(다시)+visit(라틴어 visitare 찾아가다) 결합
 1. 나중에 다시 논의하다
+
+### revolve | ɹɪˈvɑlv
+1. [동사 (v.)] 회전하다
 
 ### reward | ɹɪˈwɔɹd
 - 출처: vol2-15

@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — P
 
-단어 수: 310
+단어 수: 315
 
 ### p | pi
 - 어원: p.m.(post meridiem)의 머리글자 p; 라틴 post '후'
@@ -94,6 +94,9 @@
 - 어원: paper(종이)+receipt(영수증)의 결합
 1. 종이에 인쇄해 받은 영수증
 
+### parade | pəˈɹeɪd
+1. [명사 (n.)] 행렬, 퍼레이드
+
 ### paragraph | ˈpɛɹ.ə.ɡɹæf
 - 어원: 그리스어 paragraphos(para+graphein '옆에 쓰다').
 1. 글의 문단
@@ -101,6 +104,9 @@
 ### parallel | ˈpɛɹ.ə.lɛl
 - 어원: 그리스 parallēlos, para(옆)+allēlōn(서로)
 1. 두 시스템을 동시에 운영하는
+
+### parcel | ˈpɑɹ.səl
+1. [명사 (n.)] 소포
 
 ### parent | ˈpɛɹənt
 - 어원: 라틴 parens(parere 낳다)의 현재분사
@@ -528,6 +534,9 @@
 - 어원: pile(라틴 pila 기둥)+up, '쌓이다'
 1. 물건이나 일이 쌓이다
 
+### pill | pɪl
+1. [명사 (n.)] 알약
+
 ### pillow | ˈpɪl.oʊ
 - 출처: vol4-06
 1. [명사 (n.)] 베개
@@ -656,6 +665,9 @@
 - 어원: play(고대영어 plegian)+-ing
 1. 틀고 있는, 재생 중인
 
+### plaza | ˈplɑ.zə
+1. [명사 (n.)] 광장
+
 ### please | pliz
 - 어원: 라틴어 placēre(기쁘게 하다)에서 온 고대 프랑스어 plaisir의 명령형 plais에서 유래
 - 출처: common-words
@@ -663,6 +675,9 @@
 
 ### pleasure | ˈplɛʒ.ɚ
 1. [명사] 기쁨, 즐거움
+
+### plenty | ˈplɛn.ti
+1. [명사 (n.)] 풍부, 충분함
 
 ### plug | plʌɡ
 - 출처: vol5-09

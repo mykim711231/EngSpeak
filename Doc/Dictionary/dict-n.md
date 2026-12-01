@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — N
 
-단어 수: 86
+단어 수: 89
 
 ### name | neɪm
 - 어원: 고대영어 nama, 게르만어 공통 조어에서
@@ -97,6 +97,12 @@
 - 어원: 고대 영어 nīwe에서 유래, 게르만어 *newwaz와 관련
 - 출처: common-words
 1. 새로운
+
+### newspaper | ˈnuzˌpeɪ.pɚ
+1. [명사 (n.)] 신문
+
+### newsstand | ˈnuz.stænd
+1. [명사 (n.)] 가판대, 신문 판매대
 
 ### nex-Tuesday | nɛks ˈtuzdeɪ
 - 어원: next(다음)+Tuesday(티우 신의 날)
@@ -274,6 +280,9 @@
 ### north end | nɔɹθ ɛnd
 - 어원: north(고대 영어 norþ)+end(고대 영어 ende)
 1. 북쪽 끝부분
+
+### northbound | ˈnɔɹθ.baʊnd
+1. [형용사 (adj.)] 북행의, 북쪽으로 가는
 
 ### Northline | ˈnɔɹθˌlaɪn
 - 어원: north(북쪽)+line(라틴어 linea 선)

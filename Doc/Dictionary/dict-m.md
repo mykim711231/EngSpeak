@@ -1,6 +1,6 @@
 # EngSpeak 공통 단어장 — M
 
-단어 수: 207
+단어 수: 208
 
 ### m | ɛm
 - 어원: 알파벳 열셋째 글자, meter·minute 등 약자
@@ -358,6 +358,9 @@
 ### medications | ˌmɛdɪˈkeɪʃənz
 - 어원: 라틴어 medicari(치료하다)에서
 1. 약, 복용 약
+
+### medicine | ˈmɛd.ə.sɪn
+1. [명사 (n.)] 약, 의약품
 
 ### medium | ˈmi.di.əm
 - 어원: 라틴어 medius('중간').
