@@ -135,3 +135,25 @@
 | The unit price includes labor and materials, but excludes shipping. | | 표현 | 단가에는 인건비와 재료비가 포함되지만 배송비는 별도입니다. |
 | We can offer a volume discount if you order at least 500 units. | | 표현 | 500개 이상 주문하시면 수량 할인을 적용할 수 있습니다. |
 | Once we receive the purchase order, we can confirm the delivery date. | | 표현 | 발주서를 받으면 납품일을 확정할 수 있습니다. |
+
+## vol1-10 시간과 이해
+
+### 시간·시점 표현
+- 유형: meaning
+- 설명: today·tomorrow·yesterday를 시간 기준으로 함께 익힌다.
+- 범위: 현재 과
+| 표제어 | 발음 | 품사 | 뜻 |
+| --- | --- | --- | --- |
+| today | təˈdeɪ | 부사 | 오늘 |
+| tomorrow | təˈmɑroʊ | 부사 | 내일 |
+| yesterday | ˈjɛstɚˌdeɪ | 부사 | 어제 |
+
+### 이해·깨달음의 뉘앙스
+- 유형: nuance
+- 설명: understand·realize·misunderstanding의 쓰임을 비교한다.
+- 범위: 현재 과
+| 표제어 | 발음 | 품사 | 뜻 | 차이 |
+| --- | --- | --- | --- | --- |
+| realize | ˈriəˌlaɪz | 동사 | 깨닫다 | 뒤늦게 사실을 알아차리다 |
+| understanding | ˌʌndɚˈstændɪŋ | 명사 | 이해 | 사정이나 의미를 헤아리는 것 |
+| misunderstanding | ˌmɪsʌndɚˈstændɪŋ | 명사 | 오해 | 잘못 이해한 상태 |

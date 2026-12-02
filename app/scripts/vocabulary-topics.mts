@@ -1,24 +1,23 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import type { Lesson, VocabularyGroup, Vocab } from '../src/types/lesson';
+import type { Lesson, MemoryGroupKind, VocabularyGroup, Vocab } from '../src/types/lesson';
 import { applyApprovedExamples, readApprovedExamples } from './approved-examples.mts';
-
 
 const minimumLength = 3;
 const wordKey = (value: string) => value.toLowerCase().replace(/[’‘]/g, "'").replace(/[^a-z0-9' -]+/g, ' ').replace(/\s+/g, ' ').trim();
 const getTerm = (entry: Vocab) => entry.term;
-const makeWord = (term: string, ipa: string, pos: string, meaning: string): Vocab =>
-  ({ term, ipa, pos, meaning, example: '', translation: '' });
+const makeWord = (term: string, ipa: string, pos: string, meaning: string, nuance?: string): Vocab =>
+  ({ term, ipa, pos, meaning, example: '', translation: '', ...(nuance ? { nuance } : {}) });
+const groupKinds = new Set<MemoryGroupKind>(['meaning', 'nuance', 'synonym', 'antonym', 'related', 'confusable', 'situation']);
+const groupKind = (value: string | undefined): MemoryGroupKind => groupKinds.has(value as MemoryGroupKind) ? value as MemoryGroupKind : 'situation';
 const inContext = (context: string, term: string) => context.includes(` ${term} `);
 const overlaps = (a: string, b: string) => inContext(` ${a} `, b) || inContext(` ${b} `, a);
 const dialogueContexts = (lesson: Lesson): [string, string][] =>
   lesson.dialogs.map((dialogue) => [
-    dialogue.kind === 'basic' ? '기본 대화에서 함께 쓰는 말' : '응용 대화에서 함께 쓰는 말',
+    dialogue.kind === 'basic' ? '기본 대화에서 함께 쓰는 단어' : '응용 대화에서 함께 쓰는 단어',
     dialogue.turns.map((turn) => ` ${wordKey(turn.en.replace(/\//g, ' '))} `).join('\n'),
   ]);
 const explicitGroups = (_lesson: Lesson): VocabularyGroup[] => [];
-const additionalExpressions = (lesson: Lesson) =>
-  [...lesson.core.expanded, ...lesson.core.required].map((line) => makeWord(line.text, '', '표현', line.ko));
 
 function readTopics(path: string, lessonIds: Set<string>) {
   const topics = new Map<string, VocabularyGroup[]>();
@@ -29,28 +28,34 @@ function readTopics(path: string, lessonIds: Set<string>) {
     const heading = /^## (\S+)/.exec(line);
     if (heading) {
       const id = heading[1];
-      if (!lessonIds.has(id) || topics.has(id)) throw new Error(`잘못된 묶음 단어 과 ID: ${id}`);
+      if (!lessonIds.has(id) || topics.has(id)) throw new Error(`알 수 없는 묶음 단어 과 ID: ${id}`);
       lesson = [];
       topics.set(id, lesson);
       group = undefined;
     } else if (line.startsWith('### ')) {
       const title = line.slice(4).trim();
-      if (!lesson || !title || lesson.some((entry) => entry.title === title)) throw new Error(`잘못된 묶음 단어 제목: ${line}`);
-      group = { title, words: [] };
+      if (!lesson || !title || lesson.some((entry) => entry.title === title)) throw new Error(`알 수 없는 묶음 단어 제목: ${line}`);
+      group = { title, words: [], kind: 'situation', description: `${title}에서 함께 익히는 단어`, scope: 'lesson' };
       lesson.push(group);
+    } else if (group && /^-\s*(유형|종류|설명|연결|서브 상황|범위)\s*:/.test(line)) {
+      const [, key, value] = line.match(/^-\s*(유형|종류|설명|연결|서브 상황|범위)\s*:\s*(.*)$/) ?? [];
+      if (key === '유형' || key === '종류') group.kind = groupKind(value);
+      else if (key === '설명') group.description = value.trim();
+      else if (key === '연결' || key === '서브 상황') group.sourceSubSituationId = value.trim();
+      else if (key === '범위') group.scope = value.trim() === 'series' ? 'series' : 'lesson';
     } else if (line.startsWith('|') && !/^\|\s*(?:표제어|---)/.test(line)) {
-      const [, term, reading, pos, meaning] = line.split('|').map((cell) => cell.trim());
+      const [, term, reading, pos, meaning, nuance] = line.split('|').map((cell) => cell.trim());
       if (!group || !term || !pos || !meaning || (!reading && pos !== '표현')) {
-        throw new Error(`잘못된 묶음 단어 행: ${line}`);
+        throw new Error(`잘못된 묶음 단어 줄: ${line}`);
       }
-      group.words.push(makeWord(term, reading, pos, meaning));
+      group.words.push(makeWord(term, reading, pos, meaning, nuance));
     }
   }
 
   for (const [id, groups] of topics) {
     const terms = groups.flatMap((group) => group.words.map((word) => wordKey(getTerm(word))));
     if (groups.length < 2 || groups.some((group) => group.words.length === 0) || new Set(terms).size !== terms.length) {
-      throw new Error(`소주제가 비었거나 중복 표제어가 있어요: ${id}`);
+      throw new Error(`묶음 단어가 비었거나 중복 표제어가 있습니다: ${id}`);
     }
   }
   return topics;
@@ -92,16 +97,18 @@ export function writeVocabularyTopics(root: string, lessons: Lesson[]) {
         words.push(word);
         if (words.length === 5) break;
       }
-      if (words.length) groups.push({ title, words });
+      if (words.length) groups.push({ title, kind: 'situation', description: `${title}에서 자주 쓰는 단어`, scope: 'lesson', words });
     }
-    const expressions = additionalExpressions(lesson).filter((word) => {
+    const fallback = lesson.vocab.filter((word) => {
       const key = wordKey(getTerm(word));
       if (!key || used.has(key)) return false;
       used.add(key);
       return true;
-    }).slice(0, 3);
-    if (expressions.length) groups.push({ title: '보충 표현', words: expressions });
-    if (groups.length < 2) throw new Error(`묶음 단어 소주제 부족: ${lesson.id}`);
+    }).slice(0, 4);
+    if (fallback.length) {
+      groups.push({ title: '보충 단어', kind: 'related', description: '이 과에서 함께 익힐 단어', scope: 'lesson', words: fallback });
+    }
+    if (groups.length < 2) throw new Error(`묶음 단어 과부족: ${lesson.id}`);
     topics[lesson.id] = groups;
   }
 

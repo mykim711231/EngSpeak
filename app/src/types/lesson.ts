@@ -2,6 +2,7 @@ export type Turn = { speaker: 'A' | 'B'; en: string; ko: string; chunks: string[
 export type Dialog = { kind: 'basic' | 'applied'; title?: string; turns: Turn[]; context?: string; usage?: string };
 export type CoreLine = { en: string; text: string; ko: string; chunks: string[] };
 export type RelatedWord = { entryId: string; relation: string; note?: string };
+export type MemoryGroupKind = 'meaning' | 'nuance' | 'synonym' | 'antonym' | 'related' | 'confusable' | 'situation';
 export type Vocab = {
   term: string;
   ipa: string;
@@ -12,6 +13,8 @@ export type Vocab = {
   etymology?: string;
   exampleReading?: string;
   related?: RelatedWord[];
+  nuance?: string;
+  relation?: string;
 };
 export type Question = { no: number; prompt: string; choices: { key: string; text: string }[] };
 export type Review = { questions: Question[]; answers: string[] };
@@ -39,4 +42,11 @@ export type Lesson = {
 
 export type LessonMeta = Pick<Lesson, 'id' | 'vol' | 'no' | 'level' | 'titleKo' | 'titleEn'>;
 
-export type VocabularyGroup = { title: string; words: Vocab[] };
+export type VocabularyGroup = {
+  title: string;
+  words: Vocab[];
+  kind?: MemoryGroupKind;
+  description?: string;
+  sourceSubSituationId?: string;
+  scope?: 'lesson' | 'series';
+};

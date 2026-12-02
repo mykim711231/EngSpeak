@@ -17,6 +17,10 @@ import WordSheet from '../components/WordSheet';
 import WordText, { type WordSelection } from '../components/WordText';
 
 type Tab = LessonTab;
+const groupKindLabel: Record<string, string> = {
+  meaning: '의미', nuance: '뉘앙스', synonym: '유의어', antonym: '반의어',
+  related: '연관어', confusable: '혼동어', situation: '상황',
+};
 const TABS = LESSON_TABS.map(([key]) => key);
 const TAB_NAMES = Object.fromEntries(LESSON_TABS) as Record<Tab, string>;
 const chip = (on: boolean, padding = 'px-3') => `rounded-full border ${padding} py-1.5 text-sm font-semibold ${on ? 'border-brand bg-brand text-white' : 'border-slate-200 bg-white text-slate-600'}`;
@@ -250,6 +254,7 @@ export default function LessonPage() {
                 <div className="min-w-0">
                   {showTerm && <p className="font-en text-lg font-semibold"><button lang="en" type="button" aria-haspopup="dialog" className="cursor-pointer rounded-sm text-left hover:bg-brand-50 hover:underline focus-visible:bg-brand-50" onClick={(event) => openWord({ entry: v, trigger: event.currentTarget })}>{v.term}</button> {settings.showIpa && v.ipa && <span className="font-sans text-xs text-slate-500">/{v.ipa}/</span>} {v.pos && <span className="font-sans text-xs text-slate-500">{v.pos}</span>}</p>}
                   {showKorean && <p className="text-sm text-slate-700">{v.meaning}</p>}
+                  {v.nuance && <p className="text-xs font-medium text-brand mt-1">{v.nuance}</p>}
                   {!stage && v.example && (
                     <>
                       {showEnglish && <WordText text={v.example} className="mt-1 text-sm text-slate-800" onSelect={openWord} />}
@@ -373,7 +378,11 @@ export default function LessonPage() {
           {memoryGroups.length === 0 && <p role="status" className="text-sm text-slate-600">{loaded ? '이 과의 묶음 단어를 불러오지 못했어요.' : '묶음 단어를 불러오는 중이에요.'}</p>}
           {memoryGroups.map((group, groupIndex) => (
             <section key={group.title} className="space-y-2">
-              <h3 className="text-sm font-semibold text-brand">{group.title} ({group.words.length})</h3>
+              <div className="flex flex-wrap items-center gap-2">
+                <h3 className="text-sm font-semibold text-brand">{group.title} ({group.words.length})</h3>
+                {group.kind && <span className="rounded-full bg-brand-50 px-2 py-0.5 text-[10px] font-semibold text-brand">{groupKindLabel[group.kind] ?? group.kind}</span>}
+              </div>
+              {group.description && <p className="text-xs text-slate-500">{group.description}</p>}
               {renderVocabulary(group.words, memoryGroups.slice(0, groupIndex).reduce((count, previous) => count + previous.words.length, 0), group.title)}
             </section>
           ))}

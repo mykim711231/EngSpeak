@@ -41,13 +41,25 @@ export function dialogueTexts(lessons, speaker) {
 
 export const bDialogueTexts = (lessons) => dialogueTexts(lessons, 'B');
 
-export function audioTexts(lessons) {
+export function loadGroupTexts(dataDirectory, lessonIds) {
+  const path = join(dataDirectory, 'vocabulary-groups.json');
+  if (!existsSync(path)) return {};
+  try {
+    const groups = JSON.parse(readFileSync(path, 'utf8'));
+    return Object.fromEntries(Object.entries(groups).filter(([id]) => lessonIds.has(id)).map(([id, rows]) => [id, rows]));
+  } catch {
+    return {};
+  }
+}
+
+export function audioTexts(lessons, groups = {}) {
   const texts = new Set();
   const add = (text) => {
     const normalized = normalizeAudioText(text);
     if (normalized) texts.add(normalized);
   };
   for (const lesson of lessons) {
+    for (const group of groups[lesson.id] ?? []) for (const word of group.words ?? []) { add(word.term); add(word.example); }
     for (const dialog of lesson.dialogs) for (const turn of dialog.turns) add(turn.en);
     for (const line of [...lesson.core.required, ...lesson.core.expanded]) add(line.text);
     for (const word of lesson.vocab) { add(word.term); add(word.example); }
@@ -68,7 +80,8 @@ export function buildAudioCatalog(volumes, dataDirectory, audioDirectory) {
   const bManifest = existsSync(bPath) ? JSON.parse(readFileSync(bPath, 'utf8')) : {};
   const sizes = new Map();
   return volumes.map((lessons, index) => {
-    const texts = audioTexts(lessons);
+    const groups = loadGroupTexts(dataDirectory, new Set(lessons.map((lesson) => lesson.id)));
+    const texts = audioTexts(lessons, groups);
     const bTexts = bDialogueTexts(lessons);
     const files = new Set();
     let available = 0;

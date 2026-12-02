@@ -10,6 +10,7 @@ import {
   audioTexts,
   bAudioFilename,
   bDialogueTexts,
+  loadGroupTexts,
   normalizeAudioText,
   selectAudioVolumes,
 } from './audio-catalog.mts';
@@ -41,7 +42,8 @@ const manifest = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath
 const texts = new Set();
 for (const volume of volumes) {
   const lessons = JSON.parse(readFileSync(join(DATA, `lessons-vol${volume}.json`), 'utf8'));
-  const volumeTexts = b ? bDialogueTexts(lessons) : audioTexts(lessons);
+  const groups = loadGroupTexts(DATA, new Set(lessons.map((lesson) => lesson.id)));
+  const volumeTexts = b ? bDialogueTexts(lessons) : audioTexts(lessons, groups);
   console.log(`vol${volume}: ${volumeTexts.size} ${b ? 'B dialogue ' : ''}audio texts`);
   for (const text of volumeTexts) texts.add(text);
 }
