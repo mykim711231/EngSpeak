@@ -207,8 +207,6 @@ export function speak(text: string, rate = useSettingsStore.getState().rate, voi
   void speakAsync(text, rate, voiceUri);
 }
 
-void loadManifest();
-void loadBManifest();
 
 // 앱이 백그라운드로 가거나 닫히면 TTS와 편하게 듣기 오디오를 즉시 멈춘다.
 // 모바일 PWA는 백그라운드에서도 페이지가 살아 있어 재생이 남을 수 있다.
