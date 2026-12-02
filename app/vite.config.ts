@@ -21,7 +21,14 @@ export default defineConfig({
         const index = bundle['index.html'];
         if (!index || index.type !== 'asset') return;
         const source = typeof index.source === 'string' ? index.source : Buffer.from(index.source).toString('utf8');
-        const html = source
+        // 앱 CSS는 렌더를 막지 않도록 비동기로 바꾼다. 스플래시는 index.html에 인라인돼 있어
+        // 첫 페인트가 CSS 다운로드를 기다리지 않는다.
+        const asyncCss = source.replace(
+          /<link\b[^>]*rel=["']stylesheet["'][^>]*href=["']([^"']+)["'][^>]*>/g,
+          (_, href) => `<link rel="stylesheet" href="${href}" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="${href}"></noscript>`,
+        );
+        index.source = asyncCss;
+        const html = asyncCss
           .replace(/<link\b[^>]*rel=["']manifest["'][^>]*>/gi, '')
           .replace('<title>EngSpeak</title>', '<title>EngSpeak · 브라우저</title>');
         this.emitFile({ type: 'asset', fileName: 'browser.html', source: html });
@@ -39,7 +46,7 @@ export default defineConfig({
         start_url: '/EngSpeak/',
         scope: '/EngSpeak/',
         display: 'standalone',
-        background_color: '#ffffff',
+        background_color: '#0F766E',
         theme_color: '#0F766E',
         icons: [
           { src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
