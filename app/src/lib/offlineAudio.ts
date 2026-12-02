@@ -1,11 +1,12 @@
+import { audioStore, audioStoreSupported, audioKey } from './audioStore';
+
 const BASE = import.meta.env.BASE_URL;
-const CACHE = 'engspeak-offline-audio-v1';
 const FILE_TIMEOUT_MS = 20_000;
 const WORKERS = 4;
 
 export type AudioVolume = { vol: number; total: number; available: number; files: string[]; bytes: number };
 
-export const offlineAudioSupported = () => typeof caches !== 'undefined';
+export const offlineAudioSupported = () => audioStoreSupported();
 
 export async function loadAudioCatalog(): Promise<AudioVolume[]> {
   const response = await fetch(`${BASE}data/offline-audio.json`);
@@ -28,41 +29,39 @@ function isAudio(response: Response): boolean {
 export async function readStoredAudio(url: string): Promise<Blob | undefined> {
   if (!offlineAudioSupported()) return undefined;
   try {
-    const response = await caches.match(url, { cacheName: CACHE, ignoreSearch: true });
-    if (response && isAudio(response)) return await response.blob();
+    const blob = await audioStore.get(url);
+    if (blob && blob.size > 0) return blob;
   } catch {
-    // Local storage may be unavailable, even while online playback still works.
+    // 저장소를 사용할 수 없어도 온라인 재생은 계속 동작해야 한다.
   }
   return undefined;
 }
 
 export async function getStoredAudioCounts(volumes: AudioVolume[]): Promise<Record<number, number>> {
-  if (!await caches.has(CACHE)) return {};
-  const cache = await caches.open(CACHE);
-  const saved = new Set((await cache.keys()).map((request) => request.url));
+  if (!offlineAudioSupported()) return {};
+  const keys = new Set(await audioStore.keys());
   return Object.fromEntries(volumes.map((volume) => [
     volume.vol,
-    volume.files.filter((file) => saved.has(savedUrl(file, volume.vol))).length,
+    volume.files.filter((file) => keys.has(audioKey(savedUrl(file, volume.vol)))).length,
   ]));
 }
 
 async function withVolumeLock<T>(vol: number, work: () => Promise<T>, signal?: AbortSignal): Promise<T> {
-  if (navigator.locks) return await navigator.locks.request(`${CACHE}:${vol}`, { signal }, work);
+  if (navigator.locks) return await navigator.locks.request(`engspeak-audio:${vol}`, { signal }, work);
   return work();
 }
 
-async function storeFile(cache: Cache, url: string, signal: AbortSignal) {
+async function storeFile(url: string, signal: AbortSignal) {
   const request = new AbortController();
   const abort = () => request.abort();
   signal.addEventListener('abort', abort, { once: true });
   if (signal.aborted) abort();
   const timeout = window.setTimeout(abort, FILE_TIMEOUT_MS);
   try {
-    // The query keeps explicit downloads out of the service worker playback cache.
     const response = await fetch(url, { cache: 'no-store', signal: request.signal });
     if (!isAudio(response)) throw new Error('유효한 MP3 응답이 아닙니다.');
     if (request.signal.aborted) throw new Error('다운로드가 중단됐습니다.');
-    await cache.put(url, response);
+    await audioStore.put(url, await response.blob());
   } finally {
     window.clearTimeout(timeout);
     signal.removeEventListener('abort', abort);
@@ -71,20 +70,18 @@ async function storeFile(cache: Cache, url: string, signal: AbortSignal) {
 
 export function downloadAudioVolume(volume: AudioVolume, signal: AbortSignal, onProgress: (saved: number) => void) {
   return withVolumeLock(volume.vol, async () => {
-    const cache = await caches.open(CACHE);
-    const saved = new Set((await cache.keys()).map((request) => request.url));
-    const urls = volume.files.map((file) => savedUrl(file, volume.vol));
-    const missing = urls.filter((url) => !saved.has(url));
-    let savedCount = urls.length - missing.length;
+    const keys = new Set(await audioStore.keys());
+    const missing = volume.files.filter((file) => !keys.has(audioKey(savedUrl(file, volume.vol))));
+    let savedCount = volume.files.length - missing.length;
     let next = 0;
     let outOfSpace = false;
     onProgress(savedCount);
 
     const worker = async () => {
       while (!signal.aborted && !outOfSpace && next < missing.length) {
-        const url = missing[next++];
+        const file = missing[next++];
         try {
-          await storeFile(cache, url, signal);
+          await storeFile(savedUrl(file, volume.vol), signal);
           savedCount++;
         } catch (error) {
           if (signal.aborted) return;
@@ -98,13 +95,8 @@ export function downloadAudioVolume(volume: AudioVolume, signal: AbortSignal, on
   }, signal);
 }
 
-export function deleteStoredAudioVolume(vol: number, signal?: AbortSignal) {
-  return withVolumeLock(vol, async () => {
-    const cache = await caches.open(CACHE);
-    const requests = (await cache.keys()).filter((request) => {
-      const url = new URL(request.url);
-      return url.origin === window.location.origin && url.pathname.startsWith(`${BASE}tts/`) && url.searchParams.get('volume') === String(vol);
-    });
-    await Promise.all(requests.map((request) => cache.delete(request)));
+export function deleteStoredAudioVolume(volume: AudioVolume, signal?: AbortSignal) {
+  return withVolumeLock(volume.vol, async () => {
+    await Promise.all(volume.files.map((file) => audioStore.delete(savedUrl(file, volume.vol))));
   }, signal);
 }

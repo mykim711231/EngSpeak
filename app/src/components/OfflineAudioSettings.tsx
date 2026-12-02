@@ -82,7 +82,7 @@ export default function OfflineAudioSettings() {
           : result.saved < row.files.length ? '일부 음원을 받지 못했어요. 연결을 확인하고 다시 시도해 주세요.'
           : `${row.vol}권 음원을 저장했어요.`;
       } else {
-        await deleteStoredAudioVolume(row.vol, job.controller.signal);
+        await deleteStoredAudioVolume(row, job.controller.signal);
         message = `${row.vol}권에서 내려받은 음원을 지웠어요.`;
       }
     } catch {
