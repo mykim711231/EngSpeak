@@ -3,6 +3,10 @@ import { Link } from 'react-router-dom';
 export default function AboutPage() {
   return (
     <main className="p-4 pb-24 text-sm leading-relaxed">
+      <div role="status" className="mb-3 rounded-2xl border border-amber-300 bg-amber-50 p-3 text-sm text-amber-900">
+        <b>AI 초안 · 원어민 미검증</b>
+        <span className="mt-0.5 block text-xs">원어민 검수 전 초안입니다.</span>
+      </div>
       <Link to="/settings" className="text-slate-500">← 설정</Link>
       <h1 className="my-2 text-xl font-bold">콘텐츠 출처 및 이용 안내</h1>
       <p>본 앱의 영어 회화·어휘·발음 설명은 학습용으로 제공됩니다. 학습 목적의 무료 앱이며 앱 코드는 MIT 라이선스입니다.</p>
