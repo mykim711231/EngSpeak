@@ -6,7 +6,6 @@ import { useProgressStore } from './stores/useProgressStore';
 import { useReviewStore } from './stores/useReviewStore';
 import { useSettingsStore } from './stores/useSettingsStore';
 import './index.css';
-import { startOfflineFeatures } from './lib/pwa';
 import { useOfflineStore } from './stores/useOfflineStore';
 import { isStandalone, maybeOpenInChrome } from './lib/inapp';
 
@@ -41,7 +40,10 @@ createRoot(document.getElementById('root')!).render(
 );
 
 // 화면을 먼저 그린 뒤 유휴 시간에 오프라인 준비를 시작한다.
-const startOffline = () => void Promise.resolve().then(startOfflineFeatures).catch(() => useOfflineStore.setState({ core: 'error' }));
+// lib/pwa(오프라인·TTS·콘텐츠 로더)는 동적 import 로 분리해 초기 번들에서 뺀다.
+const startOffline = () => void import('./lib/pwa')
+  .then((mod) => mod.startOfflineFeatures())
+  .catch(() => useOfflineStore.setState({ core: 'error' }));
 const idle = (window as Window & { requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number }).requestIdleCallback;
 if (idle) idle(startOffline, { timeout: 2000 });
 else window.setTimeout(startOffline, 1200);
