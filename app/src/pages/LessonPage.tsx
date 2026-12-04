@@ -326,7 +326,6 @@ export default function LessonPage() {
       <div className="flex flex-wrap gap-2">
         <button type="button" disabled={!!stage} aria-pressed={showEnglish} className={chip(showEnglish)} onClick={() => settings.toggle('showEn')}>영어</button>
         <button type="button" disabled={!!stage} aria-pressed={showKorean} className={chip(showKorean)} onClick={() => settings.toggle('showKo')}>한글</button>
-        {!isVocabulary && <button type="button" aria-pressed={settings.showChunks} className={chip(settings.showChunks)} onClick={() => settings.toggle('showChunks')}>의미단위</button>}
         {playing && !playing.sequence && <span className="self-center text-xs text-slate-500">재생 중</span>}
       </div>
       {!stage && settings.showEn && (
@@ -356,7 +355,7 @@ export default function LessonPage() {
                     const current = playing?.kind === dialog.kind && playing.idx === index;
                     const showEn = showEnglish && (!stage?.recall || current);
                     return (
-                      <DialogueLine key={i} turn={t} markId={sentenceMarkId(lesson.id, dialog.kind, t.en)} playing={current} showEn={showEn} showKo={showKorean} showChunks={settings.showChunks} onPlay={() => void playText(dialog.kind, index, t.en, t.speaker)} onWord={openWord} location={location(dialog.kind, index)} />
+                      <DialogueLine key={i} turn={t} markId={sentenceMarkId(lesson.id, dialog.kind, t.en)} playing={current} showEn={showEn} showKo={showKorean} onPlay={() => void playText(dialog.kind, index, t.en, t.speaker)} onWord={openWord} location={location(dialog.kind, index)} />
                     );
                   })}
                 </section>
@@ -413,13 +412,12 @@ function DialogText({ text }: { text: string }) {
     : part);
 }
 
-function DialogueLine({ turn, markId, playing, showEn, showKo, showChunks, onPlay, onWord, location }: {
+function DialogueLine({ turn, markId, playing, showEn, showKo, onPlay, onWord, location }: {
   turn: Turn;
   markId: string;
   playing: boolean;
   showEn: boolean;
   showKo: boolean;
-  showChunks: boolean;
   onPlay: () => void;
   onWord: (selection: WordSelection) => void;
   location: { id: string; tabIndex: number | undefined; 'data-expression-match': boolean | undefined };
@@ -433,7 +431,7 @@ function DialogueLine({ turn, markId, playing, showEn, showKo, showChunks, onPla
         </div>
         <div className="min-w-0">
           <p className="text-xs text-slate-500">{turn.speaker}</p>
-          {showEn && <WordText text={turn.chunks.join(showChunks ? ' / ' : ' ')} className="font-en text-lg leading-snug" onSelect={onWord} />}
+          {showEn && <WordText text={turn.chunks.join(' ')} className="font-en text-lg leading-snug" onSelect={onWord} />}
           {showKo && <p className="text-sm text-slate-600">{turn.ko}</p>}
         </div>
       </div>

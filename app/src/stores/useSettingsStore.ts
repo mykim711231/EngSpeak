@@ -12,7 +12,6 @@ type StudyLevel = typeof STUDY_LEVELS[number];
 export type SettingsData = {
   showEn: boolean;
   showKo: boolean;
-  showChunks: boolean;
   showIpa: boolean;
   theme: Theme;
   keepAwake: boolean;
@@ -76,7 +75,7 @@ type S = SettingsData & {
   setKoreanVoiceUri: (v: string | null) => void;
   setKoreanRate: (v: number) => void;
   setKoOrder: (v: 'after' | 'before') => void;
-  toggle: (k: 'showEn' | 'showKo' | 'showChunks' | 'showIpa' | 'flashcardAutoPlay' | 'readKoreanInLessons' | 'readKoreanInPractice') => void;
+  toggle: (k: 'showEn' | 'showKo' | 'showIpa' | 'flashcardAutoPlay' | 'readKoreanInLessons' | 'readKoreanInPractice') => void;
   setFontSize: (v: FontSize) => void;
   setBlueLight: (v: BlueLight) => void;
   setLevel: (v: StudyLevel) => void;
@@ -96,7 +95,6 @@ export const useSettingsStore = create<S>()(
     (set) => ({
       showEn: true,
       showKo: true,
-      showChunks: false,
       fontSize: 'md',
       rate: 1,
       voiceMode: 'device',
@@ -123,14 +121,15 @@ export const useSettingsStore = create<S>()(
       setAutoDownload: (autoDownload) => set({ autoDownload }),
       setOnboarded: (onboarded) => set({ onboarded }),
       dismissInstall: () => set({ installDismissedAt: Date.now() }),
-      resetSettings: () => set((state) => ({ showEn: true, showKo: true, showChunks: false, fontSize: 'md', ...STUDY_SETTING_DEFAULTS, ...KOREAN_AUDIO_DEFAULTS, rate: 1, voiceMode: 'device', deviceAB: true, voiceUri: null, voiceUriB: null, onboarded: state.onboarded, installDismissedAt: state.installDismissedAt, autoDownload: state.autoDownload })),
+      resetSettings: () => set((state) => ({ showEn: true, showKo: true, fontSize: 'md', ...STUDY_SETTING_DEFAULTS, ...KOREAN_AUDIO_DEFAULTS, rate: 1, voiceMode: 'device', deviceAB: true, voiceUri: null, voiceUriB: null, onboarded: state.onboarded, installDismissedAt: state.installDismissedAt, autoDownload: state.autoDownload })),
       setRate: (rate) => set({ rate }),
     }),
     {
       name: 'engspeak-settings',
-      version: 3,
+      version: 4,
       migrate: (persisted) => {
         const state = (persisted ?? {}) as Partial<S>;
+        delete (state as { showChunks?: boolean }).showChunks;
         return {
           ...state,
           theme: state.theme === 'system' || !state.theme ? 'light' : state.theme,

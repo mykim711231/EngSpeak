@@ -138,9 +138,6 @@ export default function SettingsPage() {
           <Row label="발음기호(IPA) 표시" description="단어의 발음기호를 함께 보여줍니다.">
             <Toggle label="발음기호(IPA) 표시" on={s.showIpa} onClick={() => s.toggle('showIpa')} />
           </Row>
-          <Row label="의미단위 표시" description="문장을 이해하기 좋은 의미 덩어리로 나누어 표시해요.">
-            <Toggle label="의미단위 표시" on={s.showChunks} onClick={() => s.toggle('showChunks')} />
-          </Row>
           <Row label="한글 표시" description="한국어 뜻을 함께 보여줍니다.">
             <Toggle label="한글 표시" on={s.showKo} onClick={() => s.toggle('showKo')} />
           </Row>
