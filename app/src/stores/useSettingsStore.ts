@@ -33,7 +33,6 @@ export type SettingsData = {
   readKoreanInPractice: boolean;
   koreanVoiceUri: string | null;
   koreanRate: number;
-  koOrder: 'after' | 'before';
 };
 
 export const KOREAN_AUDIO_DEFAULTS = {
@@ -41,7 +40,6 @@ export const KOREAN_AUDIO_DEFAULTS = {
   readKoreanInPractice: true,
   koreanVoiceUri: null,
   koreanRate: 1,
-  koOrder: 'after' as 'after' | 'before',
 };
 
 export const STUDY_SETTING_DEFAULTS = {
@@ -74,7 +72,6 @@ type S = SettingsData & {
   setVoiceUriB: (v: string | null) => void;
   setKoreanVoiceUri: (v: string | null) => void;
   setKoreanRate: (v: number) => void;
-  setKoOrder: (v: 'after' | 'before') => void;
   toggle: (k: 'showEn' | 'showKo' | 'showIpa' | 'flashcardAutoPlay' | 'readKoreanInLessons' | 'readKoreanInPractice') => void;
   setFontSize: (v: FontSize) => void;
   setBlueLight: (v: BlueLight) => void;
@@ -109,7 +106,6 @@ export const useSettingsStore = create<S>()(
       setVoiceUriB: (voiceUriB) => set({ voiceUriB }),
       setKoreanVoiceUri: (koreanVoiceUri) => set({ koreanVoiceUri }),
       setKoreanRate: (koreanRate) => set({ koreanRate }),
-      setKoOrder: (koOrder) => set({ koOrder }),
       toggle: (k) => set((s) => ({ [k]: !s[k] }) as Partial<S>),
       setFontSize: (fontSize) => set({ fontSize }),
       setBlueLight: (blueLight) => set({ blueLight }),
@@ -126,10 +122,11 @@ export const useSettingsStore = create<S>()(
     }),
     {
       name: 'engspeak-settings',
-      version: 4,
+      version: 5,
       migrate: (persisted) => {
         const state = (persisted ?? {}) as Partial<S>;
         delete (state as { showChunks?: boolean }).showChunks;
+        delete (state as { koOrder?: string }).koOrder;
         return {
           ...state,
           theme: state.theme === 'system' || !state.theme ? 'light' : state.theme,
