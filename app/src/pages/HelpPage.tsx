@@ -31,7 +31,7 @@ export default function HelpPage() {
       <Section title="학습 방법" icon="book">
         <p>과를 열어 대화를 듣고, 주요 단어를 익힌 뒤 대사를 따라 말해 보세요.</p>
         <ul className="list-disc pl-5 space-y-1">
-          <li><L to="/path">학습 경로</L>에서 권·과를 고릅니다.</li>
+          <li><L to="/path">교재 목차</L>에서 권·과를 고릅니다.</li>
           <li><L to="/study">학습</L>에서 10분 데일리·심화 학습·복습을 이어갑니다.</li>
           <li><L to="/flashcards">플래시카드</L>로 단어와 문장을 반복합니다.</li>
         </ul>

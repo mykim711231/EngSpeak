@@ -373,7 +373,7 @@ export default function SettingsPage() {
 
       <div className="text-center text-xs text-slate-400">
         <p>EngSpeak · 12권 240과</p>
-        <Link to="/path" className="text-brand underline">학습 경로로</Link>
+        <Link to="/path" className="text-brand underline">교재 목차로</Link>
       </div>
     </main>
   );
