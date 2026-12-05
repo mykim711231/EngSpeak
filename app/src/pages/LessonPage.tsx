@@ -317,9 +317,6 @@ export default function LessonPage() {
       {!stage && settings.showEn && (
         <p className="text-xs text-slate-600">영어 단어를 누르면 뜻과 발음을 볼 수 있어요.</p>
       )}
-      {!stage && tabDialogs.length > 0 && (
-        <p className="text-xs text-slate-600">이해도 표시를 누르면 ✓ 이해했어요, ? 헷갈려요, ! 다시 볼래요 순서로 바뀌어요. !에서 한 번 더 누르면 표시가 지워져요. <Link to="/review#sentence-marks-heading" className="font-semibold text-brand underline">표시한 문장 보기</Link></p>
-      )}
 
       {!isVocabulary && (
         <div {...panelProps} className="space-y-4">
