@@ -278,12 +278,6 @@ export default function LessonPage() {
       </header>
 
       <div ref={follow.controlsRef} role="group" aria-label="학습 도구" className="sticky z-20 flex flex-wrap items-center gap-2 bg-paper py-1">
-        <Link to={`/daily?id=${lesson.id}`} className="inline-flex items-center gap-1 whitespace-nowrap rounded-full border border-brand bg-brand px-2 py-1.5 text-sm font-semibold text-white">
-          <Icon name="timer" size={14} /> 10분 데일리
-        </Link>
-        <Link to={`/mastery?id=${lesson.id}`} className="inline-flex items-center gap-1 whitespace-nowrap rounded-full border border-brand px-2 py-1.5 text-sm font-semibold text-brand">
-          <Icon name="target" size={14} /> 심화 학습
-        </Link>
         <button type="button" onClick={() => playCurrent(true)} className={`${chip(!!stage, 'px-2')} whitespace-nowrap`} aria-pressed={!!stage} disabled={!lines.length}>
           {stage ? '학습 듣기 멈추기' : `${TAB_NAMES[tab]} ${LISTENING_STAGES.length}단계 학습 듣기`}
         </button>
