@@ -18,6 +18,7 @@ import OfflineAudioSettings from '../components/OfflineAudioSettings';
 import OfflineStatus from '../components/OfflineStatus';
 import VoiceHelp from '../components/VoiceHelp';
 import BackupSettings from '../components/BackupSettings';
+import { feedbackUrl } from '../lib/feedback';
 
 const pill = 'inline-flex items-center gap-1.5 rounded-full border border-brand px-3 py-1.5 text-sm font-semibold text-brand';
 
@@ -40,6 +41,8 @@ export default function SettingsPage() {
   const previewRequest = useRef(0);
   const koreanSection = useRef<HTMLElement>(null);
   const { hash } = useLocation();
+  const offlineUnsupported = !audioStoreSupported();
+  const fbUrl = feedbackUrl('/settings');
 
   useEffect(() => {
     const load = () => setDeviceVoiceList(window.speechSynthesis.getVoices());
@@ -132,53 +135,9 @@ export default function SettingsPage() {
     <main className="p-4 space-y-2">
       <h1 className="text-xl font-bold">설정</h1>
 
+      {/* 1. 소리 */}
       <section>
-        <SectionHeader title="화면" />
-        <Card className="divide-y divide-slate-200">
-          <Row label="화면 테마" description="라이트·세피아·다크·시스템 중에서 고릅니다." stack>
-            <Segmented<string>
-              value={s.theme}
-              options={THEMES.map((value) => ({ v: value, l: value === 'light' ? '라이트' : value === 'sepia' ? '세피아' : value === 'dark' ? '다크' : '시스템' }))}
-              onChange={(value) => s.setTheme(value as typeof s.theme)}
-            />
-          </Row>
-          <Row label="청색광 차단" description="화면 전체에 따뜻한 색을 덧입혀 파란빛을 줄여요." stack>
-            <Segmented<string>
-              value={String(s.blueLight)}
-              options={[{ v: '0', l: '끄기' }, { v: '1', l: '약하게' }, { v: '2', l: '보통' }, { v: '3', l: '강하게' }]}
-              onChange={(value) => s.setBlueLight(Number(value) as typeof s.blueLight)}
-            />
-          </Row>
-          <Row label="글자 크기" description="화면 전체의 글자 크기예요." stack>
-            <Segmented<string>
-              value={s.fontSize}
-              options={[{ v: 'md', l: '보통' }, { v: 'lg', l: '크게' }, { v: 'xl', l: '아주 크게' }]}
-              onChange={(value) => s.setFontSize(value as typeof s.fontSize)}
-            />
-          </Row>
-          <Row label="영어 표시" description="영어 문장을 보여줍니다.">
-            <Toggle label="영어 표시" on={s.showEn} onClick={() => s.toggle('showEn')} />
-          </Row>
-          <Row label="발음기호(IPA) 표시" description="단어의 발음기호를 함께 보여줍니다.">
-            <Toggle label="발음기호(IPA) 표시" on={s.showIpa} onClick={() => s.toggle('showIpa')} />
-          </Row>
-          <Row label="한글 표시" description="한국어 뜻을 함께 보여줍니다.">
-            <Toggle label="한글 표시" on={s.showKo} onClick={() => s.toggle('showKo')} />
-          </Row>
-        </Card>
-      </section>
-
-      <section>
-        <SectionHeader title="학습" subtitle="카드 학습 동작을 설정해요." />
-        <Card>
-          <Row label="자동 음성 재생" description="카드가 바뀌면 자동으로 영어 음성이 한 번 재생돼요.">
-            <Toggle label="자동 음성 재생" on={s.flashcardAutoPlay} onClick={() => s.toggle('flashcardAutoPlay')} />
-          </Row>
-        </Card>
-      </section>
-
-      <section>
-        <SectionHeader title="음성 재생 방식" subtitle="기기 음성과 녹음 음성 중에서 고릅니다." />
+        <SectionHeader title="소리" subtitle="재생 방식·속도·음량·영어 음성을 설정해요." />
         <Card className="divide-y divide-slate-200">
           <Row label="재생 방식" description="기기 음성을 오프라인에서 쓰려면 스마트폰에 영어 음성팩이 설치되어 있어야 해요." stack>
             <Segmented<'device' | 'recorded'>
@@ -204,30 +163,6 @@ export default function SettingsPage() {
               <span className="text-sm text-slate-500">A 음성으로 재생</span>
             </Row>
           )}
-        </Card>
-        <p className="mt-2 px-1 text-xs text-slate-500">기기 음성은 화자 분리를 고르면 A와 다른 영어 음성을 B에 자동 배정하고, 다른 음성이 없으면 A로 재생해요. 단일 음성을 고르면 B도 A 음성으로 재생합니다. 녹음 음성은 항상 준비된 A/B 음원으로 화자를 분리해 재생합니다.</p>
-      </section>
-
-      <section>
-        <SectionHeader title="녹음 음원·오프라인 저장" subtitle="녹음 음성을 쓸 때 음원을 저장해 두면 오프라인에서도 들어요." />
-        <Card className="divide-y divide-slate-200 mb-3">
-          <div className="p-4"><OfflineStatus /></div>
-          {s.voiceMode === 'recorded' ? (
-            <Row label="녹음 음원 자동 저장" description="녹음 음성을 사용할 때 전체 음원을 받아 두고 중단되면 이어받아요.">
-              <Toggle label="녹음 음원 자동 저장" on={s.autoDownload} onClick={() => s.setAutoDownload(!s.autoDownload)} />
-            </Row>
-          ) : <Row label="녹음 음원 자동 저장" description="기기 음성 사용 중에는 받지 않아요."><span className="text-sm text-slate-500">사용 안 함</span></Row>}
-          <Row label="Wi-Fi에서만 음원 받기" description="모바일 데이터 사용을 줄이고 Wi-Fi에서만 오프라인 음원을 받아요.">
-            <Toggle label="Wi-Fi에서만 음원 받기" on={s.wifiOnlyDownloads} onClick={() => s.setWifiOnlyDownloads(!s.wifiOnlyDownloads)} />
-          </Row>
-        </Card>
-        <SectionHeader title="권별 녹음 음원" subtitle="필요한 권만 골라 저장할 수 있어요." />
-        <OfflineAudioSettings />
-      </section>
-
-      <section>
-        <SectionHeader title="음성 (TTS)" subtitle="선택한 기기·온라인 음성으로 읽어 줘요." />
-        <Card className="divide-y divide-slate-200">
           <Row label={`속도: ${s.rate.toFixed(2)}×`} description="처음 배울 때는 0.80× 정도를 권해요.">
             <input type="range" {...PLAYBACK_RATE_RANGE} value={s.rate} className="h-6 w-36 max-w-full accent-brand" aria-label="영어 속도"
               onChange={(event) => s.setRate(event.currentTarget.valueAsNumber)} />
@@ -271,10 +206,11 @@ export default function SettingsPage() {
           ))}
         </Card>
         <div className="mt-2"><VoiceSetupCard voices={voices} locale="en-US" languageLabel="영어" externalUrl={externalUrl} onRefresh={refreshVoices} /></div>
+        <VoiceHelp externalUrl={externalUrl} />
+        <p className="mt-2 px-1 text-xs text-slate-500">기기 음성은 화자 분리를 고르면 A와 다른 영어 음성을 B에 자동 배정하고, 다른 음성이 없으면 A로 재생해요. 단일 음성을 고르면 B도 A 음성으로 재생합니다. 녹음 음성은 항상 준비된 A/B 음원으로 화자를 분리해 재생합니다.</p>
       </section>
 
-      <VoiceHelp externalUrl={externalUrl} />
-
+      {/* 2. 한국어 뜻 읽기 */}
       <section id="korean-voice-settings" aria-labelledby="korean-voice-title" ref={koreanSection} tabIndex={-1} className="scroll-mt-20">
         <SectionHeader title="한국어 뜻 읽기" subtitle="교재 전체 듣기·10분 데일리는 원문 → 한국어, 편하게 듣기는 한국어 → 원문 순서로 읽어요." />
         <Card className="divide-y divide-slate-200">
@@ -307,52 +243,101 @@ export default function SettingsPage() {
         {previewNotice && <p role="status" className="mt-2 text-sm text-slate-600">{previewNotice}</p>}
       </section>
 
+      {/* 3. 화면 */}
       <section>
-        <SectionHeader title="앱 관리" subtitle="업데이트·백업·저장 공간을 한곳에서 관리해요." />
-        <h3 className="mb-1 mt-4 text-sm font-semibold text-slate-700">앱 업데이트</h3>
-        <Card className="p-4 space-y-3">
-          <AppUpdate />
-          <p className="text-sm">
-            현재 사용 모드: <b>{basic ? '기본 학습' : '전체 기능'}</b>
-          </p>
-          {basic && (
-            <div className="space-y-2">
-              <p className="text-xs text-slate-500">구형 Android·Chrome에서는 교재·듣기 위주의 기본 학습 모드로 실행해요. 설치한 앱이 바로 닫히면 아래 방법을 써 주세요.</p>
-              <div className="flex flex-wrap gap-2">
-                <a className="inline-block rounded-full border border-brand px-3 py-2 font-semibold text-brand" href={`${import.meta.env.BASE_URL}browser.html#/`}>브라우저 호환 모드 열기</a>
-                <a className="inline-block rounded-full border border-brand px-3 py-2 font-semibold text-brand" href={openInChromeUrl(`${window.location.origin}${import.meta.env.BASE_URL}`)}>Chrome에서 열고 다시 설치</a>
-              </div>
-            </div>
-          )}
-        </Card>
-        <h3 className="mb-1 mt-4 text-sm font-semibold text-slate-700">학습 진행상황 백업</h3>
-        <Card className="p-4 space-y-3">
-          <p className="text-sm text-slate-500">이 앱은 서버가 없어 기록이 이 기기 안에만 저장됩니다.</p>
-          <BackupSettings />
-          <button type="button" onClick={resetProgress} className="rounded-full border border-red-200 px-3 py-1.5 text-sm font-semibold text-red-700">진도 초기화</button>
-        </Card>
-        <h3 className="mb-1 mt-4 text-sm font-semibold text-slate-700">저장 공간</h3>
-        <Card className="p-4 space-y-3">
-          {storage ? (
-            <>
-              <p className="text-sm">사용 중 <b>{storage.usage}</b> / 할당 <b>{storage.quota}</b> <span className="text-slate-500">({storage.percent}%)</span></p>
-              <div className="flex h-2 w-full overflow-hidden rounded-full bg-slate-200">
-                <div className="h-full bg-brand" style={{ width: `${storage.audioPercent}%` }} />
-                <div className="h-full bg-slate-400" style={{ width: `${Math.max(0, storage.percent - storage.audioPercent)}%` }} />
-              </div>
-              <ul className="space-y-1 text-sm text-slate-600">
-                <li className="flex items-center gap-2"><span aria-hidden className="inline-block h-2.5 w-2.5 rounded-full bg-brand" /> 녹음 음원 <b className="ml-auto text-slate-900">{storage.audio}</b></li>
-                <li className="flex items-center gap-2"><span aria-hidden className="inline-block h-2.5 w-2.5 rounded-full bg-slate-400" /> 앱·교재·기타 <b className="ml-auto text-slate-900">{storage.other}</b></li>
-              </ul>
-            </>
-          ) : <p className="text-sm text-slate-500">브라우저가 저장 공간 정보를 제공하지 않아요.</p>}
-          <p className="text-xs text-slate-500">음원은 위의 오프라인 음원에서 관리할 수 있어요.</p>
+        <SectionHeader title="화면" />
+        <Card className="divide-y divide-slate-200">
+          <Row label="화면 테마" description="라이트·세피아·다크·시스템 중에서 고릅니다." stack>
+            <Segmented<string>
+              value={s.theme}
+              options={THEMES.map((value) => ({ v: value, l: value === 'light' ? '라이트' : value === 'sepia' ? '세피아' : value === 'dark' ? '다크' : '시스템' }))}
+              onChange={(value) => s.setTheme(value as typeof s.theme)}
+            />
+          </Row>
+          <Row label="청색광 차단" description="화면 전체에 따뜻한 색을 덧입혀 파란빛을 줄여요." stack>
+            <Segmented<string>
+              value={String(s.blueLight)}
+              options={[{ v: '0', l: '끄기' }, { v: '1', l: '약하게' }, { v: '2', l: '보통' }, { v: '3', l: '강하게' }]}
+              onChange={(value) => s.setBlueLight(Number(value) as typeof s.blueLight)}
+            />
+          </Row>
+          <Row label="글자 크기" description="화면 전체의 글자 크기예요." stack>
+            <Segmented<string>
+              value={s.fontSize}
+              options={[{ v: 'md', l: '보통' }, { v: 'lg', l: '크게' }, { v: 'xl', l: '아주 크게' }]}
+              onChange={(value) => s.setFontSize(value as typeof s.fontSize)}
+            />
+          </Row>
         </Card>
       </section>
 
+      {/* 4. 글자 표시 */}
+      <section>
+        <SectionHeader title="글자 표시" />
+        <Card className="divide-y divide-slate-200">
+          <Row label="영어 표시" description="영어 문장을 보여줍니다.">
+            <Toggle label="영어 표시" on={s.showEn} onClick={() => s.toggle('showEn')} />
+          </Row>
+          <Row label="발음기호(IPA) 표시" description="단어의 발음기호를 함께 보여줍니다.">
+            <Toggle label="발음기호(IPA) 표시" on={s.showIpa} onClick={() => s.toggle('showIpa')} />
+          </Row>
+          <Row label="한글 표시" description="한국어 뜻을 함께 보여줍니다.">
+            <Toggle label="한글 표시" on={s.showKo} onClick={() => s.toggle('showKo')} />
+          </Row>
+        </Card>
+      </section>
+
+      {/* 5. 인터넷 없이 듣기 */}
+      <section>
+        <SectionHeader title="인터넷 없이 듣기" subtitle="녹음 음성을 쓸 때 음원을 저장해 두면 오프라인에서도 들어요." />
+        {offlineUnsupported && (
+          <p className="mb-2 rounded-xl bg-amber-50 border border-amber-200 p-3 text-sm text-amber-900">이 브라우저에서는 오프라인 음원 저장을 사용할 수 없어요.</p>
+        )}
+        <Card className="divide-y divide-slate-200 mb-3">
+          <div className="p-4"><OfflineStatus /></div>
+          {s.voiceMode === 'recorded' ? (
+            <Row label="녹음 음원 자동 저장" description="녹음 음성을 사용할 때 전체 음원을 받아 두고 중단되면 이어받아요.">
+              <Toggle label="녹음 음원 자동 저장" on={s.autoDownload} onClick={() => s.setAutoDownload(!s.autoDownload)} />
+            </Row>
+          ) : <Row label="녹음 음원 자동 저장" description="기기 음성 사용 중에는 받지 않아요."><span className="text-sm text-slate-500">사용 안 함</span></Row>}
+          <Row label="Wi-Fi에서만 음원 받기" description="모바일 데이터 사용을 줄이고 Wi-Fi에서만 오프라인 음원을 받아요.">
+            <Toggle label="Wi-Fi에서만 음원 받기" on={s.wifiOnlyDownloads} onClick={() => s.setWifiOnlyDownloads(!s.wifiOnlyDownloads)} />
+          </Row>
+        </Card>
+        <SectionHeader title="권별 녹음 음원" subtitle="필요한 권만 골라 저장할 수 있어요." />
+        <OfflineAudioSettings />
+        {storage && (
+          <Card className="mt-3 p-4 space-y-3">
+            <h3 className="text-sm font-semibold">저장 공간</h3>
+            <p className="text-sm">사용 중 <b>{storage.usage}</b> / 할당 <b>{storage.quota}</b> <span className="text-slate-500">({storage.percent}%)</span></p>
+            <div className="flex h-2 w-full overflow-hidden rounded-full bg-slate-200">
+              <div className="h-full bg-brand" style={{ width: `${storage.audioPercent}%` }} />
+              <div className="h-full bg-slate-400" style={{ width: `${Math.max(0, storage.percent - storage.audioPercent)}%` }} />
+            </div>
+            <ul className="space-y-1 text-sm text-slate-600">
+              <li className="flex items-center gap-2"><span aria-hidden className="inline-block h-2.5 w-2.5 rounded-full bg-brand" /> 녹음 음원 <b className="ml-auto text-slate-900">{storage.audio}</b></li>
+              <li className="flex items-center gap-2"><span aria-hidden className="inline-block h-2.5 w-2.5 rounded-full bg-slate-400" /> 앱·교재·기타 <b className="ml-auto text-slate-900">{storage.other}</b></li>
+            </ul>
+          </Card>
+        )}
+      </section>
+
+      {/* 6. 기록 백업 */}
+      <section>
+        <SectionHeader title="기록 백업" subtitle="이 앱은 서버가 없어 기록이 이 기기 안에만 저장됩니다." />
+        <Card className="p-4 space-y-3">
+          <BackupSettings />
+        </Card>
+      </section>
+
+      {/* 7. 정보 */}
       <section>
         <SectionHeader title="정보" />
         <Card className="divide-y divide-slate-200">
+          <Link to="/series" className="flex items-center justify-between gap-3 px-4 py-3">
+            <span className="inline-flex items-center gap-2"><Icon name="map" size={16} className="text-brand" /> Speak 시리즈 · 다른 언어 앱</span>
+            <Icon name="chevronRight" size={16} className="text-slate-400" />
+          </Link>
           <Link to="/settings/about" className="flex items-center justify-between gap-3 px-4 py-3">
             <span className="inline-flex items-center gap-2"><Icon name="help" size={16} className="text-brand" /> 앱 정보 · 라이선스</span>
             <Icon name="chevronRight" size={16} className="text-slate-400" />
@@ -365,9 +350,40 @@ export default function SettingsPage() {
             <span className="inline-flex items-center gap-2"><Icon name="download" size={16} className="text-brand" /> 앱 설치 안내 다시 보기</span>
             <Icon name="chevronRight" size={16} className="text-slate-400" />
           </button>
-          <button type="button" onClick={() => { if (window.confirm('화면·음성·학습 설정만 기본값으로 되돌릴까요? 학습 진도와 기록은 유지됩니다.')) s.resetSettings(); }} className="w-full px-4 py-3 text-left text-sm font-semibold text-red-700">
-            설정만 초기화
-          </button>
+          {fbUrl && (
+            <a href={fbUrl} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between gap-3 px-4 py-3">
+              <span className="inline-flex items-center gap-2"><Icon name="flag" size={16} className="text-brand" /> 오류 제보</span>
+              <Icon name="chevronRight" size={16} className="text-slate-400" />
+            </a>
+          )}
+        </Card>
+        <Card className="mt-2 p-4 space-y-3">
+          <AppUpdate />
+          <p className="text-sm">현재 사용 모드: <b>{basic ? '기본 학습' : '전체 기능'}</b></p>
+          {basic && (
+            <div className="space-y-2">
+              <p className="text-xs text-slate-500">구형 Android·Chrome에서는 교재·듣기 위주의 기본 학습 모드로 실행해요. 설치한 앱이 바로 닫히면 아래 방법을 써 주세요.</p>
+              <div className="flex flex-wrap gap-2">
+                <a className="inline-block rounded-full border border-brand px-3 py-2 font-semibold text-brand" href={`${import.meta.env.BASE_URL}browser.html#/`}>브라우저 호환 모드 열기</a>
+                <a className="inline-block rounded-full border border-brand px-3 py-2 font-semibold text-brand" href={openInChromeUrl(`${window.location.origin}${import.meta.env.BASE_URL}`)}>Chrome에서 열고 다시 설치</a>
+              </div>
+            </div>
+          )}
+        </Card>
+      </section>
+
+      {/* 8. 초기화 */}
+      <section>
+        <SectionHeader title="초기화" />
+        <Card className="divide-y divide-slate-200">
+          <div className="px-4 py-3">
+            <button type="button" onClick={resetProgress} className="rounded-full border border-red-200 px-3 py-1.5 text-sm font-semibold text-red-700">진도 초기화</button>
+            <p className="mt-1 text-xs text-slate-500">학습 진도·문장 이해도·복습 목록·플래시카드 기록을 모두 지워요.</p>
+          </div>
+          <div className="px-4 py-3">
+            <button type="button" onClick={() => { if (window.confirm('화면·음성·학습 설정만 기본값으로 되돌릴까요? 학습 진도와 기록은 유지됩니다.')) s.resetSettings(); }} className="rounded-full border border-red-200 px-3 py-1.5 text-sm font-semibold text-red-700">설정만 초기화</button>
+            <p className="mt-1 text-xs text-slate-500">화면·음성·학습 설정만 기본값으로 되돌려요. 학습 진도와 기록은 유지됩니다.</p>
+          </div>
         </Card>
       </section>
 

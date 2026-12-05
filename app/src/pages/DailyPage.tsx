@@ -1,14 +1,14 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { onPlaybackExit, playbackDelay } from '../lib/playbackLifecycle';
 import { Link, useSearchParams } from 'react-router-dom';
-import { loadLesson, loadMeta } from '../lib/contentLoader';
+import { loadLesson } from '../lib/contentLoader';
 import { useListeningTarget } from '../hooks/useListeningTarget';
-import { LISTENING_TARGETS, targetLines, type ListeningTarget } from '../lib/listeningTargets';
-import ListeningTargetSelector from '../components/ListeningTargetSelector';
+import { LISTENING_TARGETS, targetLines } from '../lib/listeningTargets';
+import { useLessonMeta } from '../hooks/useLessonMeta';
 import { speakAsync, speakDialogueB, speakKorean, stopSpeak } from '../lib/tts';
 import { today, useProgressStore } from '../stores/useProgressStore';
 import { useSettingsStore } from '../stores/useSettingsStore';
-import type { Lesson, LessonMeta } from '../types/lesson';
+import type { Lesson } from '../types/lesson';
 import Icon from '../components/Icon';
 
 const STEPS = [
@@ -26,12 +26,13 @@ const mmss = (seconds: number) => {
 };
 
 export default function DailyPage() {
-  const [params, setParams] = useSearchParams();
-  const [meta, setMeta] = useState<LessonMeta[]>([]);
+  const [params] = useSearchParams();
+  const { meta: loadedMeta } = useLessonMeta();
+  const meta = loadedMeta ?? [];
   const routeId = params.get('id');
   const [id, setId] = useState<string | null>(routeId);
   const [lesson, setLesson] = useState<Lesson | null>(null);
-  const { target, setTarget } = useListeningTarget();
+  const { target } = useListeningTarget();
   const [state, setState] = useState<'idle' | 'running' | 'paused' | 'done'>('idle');
   const [step, setStep] = useState(0);
   const [left, setLeft] = useState<number>(STEPS[0].sec);
@@ -45,7 +46,6 @@ export default function DailyPage() {
   const cursor = useRef(0);
   stepRef.current = step;
 
-  useEffect(() => { void loadMeta().then(setMeta); }, []);
   const rec = useMemo(() => meta.find((m) => !prog.done[m.id]) ?? meta[0], [meta, prog.done]);
   const curId = id ?? rec?.id ?? null;
 
@@ -150,12 +150,6 @@ export default function DailyPage() {
     reset();
   }, [routeId, reset]);
 
-  const changeTarget = (next: ListeningTarget) => {
-    if (next === target) return;
-    reset();
-    setTarget(next);
-  };
-
   const remaining = STEPS.slice(step + 1).reduce((a, s) => a + s.sec, 0) + Math.max(0, left);
   const cur = STEPS[step];
   const line = lines[idx];
@@ -171,21 +165,12 @@ export default function DailyPage() {
         {state === 'running' || state === 'paused' ? <span className="font-mono text-lg">{mmss(remaining)}</span> : null}
       </div>
 
-      <ListeningTargetSelector value={target} onChange={changeTarget} enabled={lesson ? (value) => targetLines(lesson, value).length > 0 : undefined} />
-      {lesson && !lines.length && <p role="status" className="text-sm text-slate-500">선택한 대상의 문장이 없어요. 다른 대상을 선택해 주세요.</p>}
       <p className="text-xs text-slate-500">{targetLabel} · {lines.length}문장 {isDone ? '· 오늘 완료' : ''}</p>
 
       {state === 'idle' && (
         <section className="space-y-3">
-          <p className="text-sm text-slate-600">선택한 대화나 표현을 10분 동안 듣고 따라 말해요. 6단계가 타이머로 자동 전환됩니다.</p>
-          <label className="block text-sm font-semibold">
-            오늘의 과
-            <select value={curId ?? ''} onChange={(e) => {
-              const q = new URLSearchParams(params); q.set('id', e.target.value); setParams(q, { replace: true });
-            }} className="mt-1 block w-full rounded-xl border border-slate-300 bg-white px-3 py-2 font-normal">
-              {meta.map((m) => <option key={m.id} value={m.id}>Vol.{m.vol} · {m.no}과 · {m.titleKo}{m.id === rec?.id ? ' (추천)' : ''}</option>)}
-            </select>
-          </label>
+          <p className="text-sm text-slate-600">대화를 10분 동안 듣고 따라 말해요. 6단계가 타이머로 자동 전환됩니다.</p>
+          {rec && <p className="text-sm text-slate-700">추천 과: <b>{rec.vol}권 {rec.no}과 · {rec.titleKo}</b></p>}
           <ol className="space-y-1 rounded-xl border border-slate-200 bg-white p-3 text-sm">
             {STEPS.map((s, i) => <li key={s.name} className="flex gap-2"><span className="w-12 flex-none text-slate-500">{s.sec / 60}분</span><span><b>{i + 1}. {s.name}</b> — {s.desc}</span></li>)}
           </ol>

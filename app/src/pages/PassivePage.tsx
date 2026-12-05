@@ -3,12 +3,12 @@ import { onPlaybackExit, playbackDelay } from '../lib/playbackLifecycle';
 import { Link, useSearchParams } from 'react-router-dom';
 import { loadLesson } from '../lib/contentLoader';
 import { useListeningTarget } from '../hooks/useListeningTarget';
-import { targetLines, type ListeningTarget } from '../lib/listeningTargets';
+import { targetLines } from '../lib/listeningTargets';
 import { speakAsync, speakDialogueB, speakKorean, stopSpeak } from '../lib/tts';
 import { useSettingsStore } from '../stores/useSettingsStore';
+import { useProgressStore } from '../stores/useProgressStore';
 import LessonRange from '../components/LessonRange';
 import { useLessonRange } from '../hooks/useLessonRange';
-import ListeningTargetSelector from '../components/ListeningTargetSelector';
 import Icon from '../components/Icon';
 import ScreenLock from '../components/ScreenLock';
 
@@ -24,9 +24,10 @@ export default function PassivePage() {
   const [params] = useSearchParams();
   const requestedId = params.get('id');
   const range = useLessonRange(requestedId, 'all');
-  const { target, setTarget } = useListeningTarget();
+  const { target } = useListeningTarget();
+  const { passiveLast, setPassiveLast } = useProgressStore();
   const [mode, setMode] = useState<Mode>('all');
-  const [cur, setCur] = useState<string | null>(requestedId);
+  const [cur, setCur] = useState<string | null>(requestedId ?? passiveLast);
   const currentId = cur && range.selected.has(cur) ? cur : range.scope[0]?.id ?? '';
   const [playing, setPlaying] = useState(false);
   const [note, setNote] = useState<string | null>(null);
@@ -57,8 +58,8 @@ export default function PassivePage() {
     checkpoint.current = null;
     setPaused(false);
     setNote(null);
-    setCur(requestedId);
-  }, [requestedId, stop]);
+    setCur(requestedId ?? passiveLast);
+  }, [requestedId, passiveLast, stop]);
 
   const resetPlayback = () => {
     stop();
@@ -90,6 +91,7 @@ export default function PassivePage() {
     if (!resume) checkpoint.current = null;
     setPlaying(true);
     setNote(null);
+    setPassiveLast(startId);
     let id: string | null = startId;
     let emptyLessons = 0;
     while (id && !signal.aborted) {
@@ -130,13 +132,10 @@ export default function PassivePage() {
     if (!signal.aborted) { session.current = null; setPlaying(false); }
   };
 
-  const changeTarget = (next: ListeningTarget) => { if (next !== target) { resetPlayback(); setTarget(next); } };
-
   return (
     <main className="p-4 pb-28 space-y-4">
       <h1 className="inline-flex items-center gap-2 text-xl font-bold"><Icon name="headphones" size={22} className="text-brand" /> 편하게 듣기</h1>
-      <ListeningTargetSelector value={target} onChange={changeTarget} />
-      <p className="text-sm text-slate-600">선택한 대화를 반복·순차·랜덤으로 들어요. 화면을 켜 둔 상태에서 사용해 주세요.</p>
+      <p className="text-sm text-slate-600">대화를 반복·순차·랜덤으로 들어요. 화면을 켜 둔 상태에서 사용해 주세요.</p>
 
       {range.loading && <p role="status" className="text-sm text-slate-500">교재 목록을 불러오는 중이에요.</p>}
       {range.failed && <p role="status" className="text-sm text-slate-600">교재 목록을 불러오지 못했어요.</p>}

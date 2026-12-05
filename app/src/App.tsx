@@ -21,6 +21,7 @@ const FlashcardsPage = lazy(() => import('./pages/FlashcardsPage'));
 const PassivePage = lazy(() => import('./pages/PassivePage'));
 const SearchPage = lazy(() => import('./pages/SearchPage'));
 const HelpPage = lazy(() => import('./pages/HelpPage'));
+const SeriesPage = lazy(() => import('./pages/SeriesPage'));
 const AboutPage = lazy(() => import('./pages/AboutPage'));
 
 const routeFallback = <div className="p-6 text-sm text-slate-500">불러오는 중…</div>;
@@ -72,6 +73,7 @@ export default function App() {
           <Route path="/search" element={<SearchPage />} />
           <Route path="/help" element={<HelpPage />} />
           <Route path="/settings/about" element={<AboutPage />} />
+          <Route path="/series" element={<SeriesPage />} />
           <Route path="/settings" element={<SettingsPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>

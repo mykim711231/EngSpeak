@@ -22,6 +22,9 @@ type P = ProgressData & {
   markDaily: (id: string) => void;
   markMastered: (id: string, score: number) => void;
   setLast: (id: string) => void;
+  /** 편하게 듣기에서 마지막으로 재생한 과(백업 대상 아님). */
+  passiveLast: string | null;
+  setPassiveLast: (id: string) => void;
   cycleSentenceMark: (id: string) => void;
 };
 
@@ -36,6 +39,7 @@ export const useProgressStore = create<P>()(
       days: {},
       sentenceMarks: {},
       last: null,
+      passiveLast: null,
       markDone: (id) => set((s) => ({ done: { ...s.done, [id]: true }, days: { ...s.days, [today()]: true }, last: id })),
       markUndone: (id) => set((s) => {
         const done = { ...s.done };
@@ -45,6 +49,7 @@ export const useProgressStore = create<P>()(
       markDaily: (id) => set((s) => ({ dailyDone: { ...s.dailyDone, [id]: today() }, days: { ...s.days, [today()]: true }, last: id })),
       markMastered: (id, score) => set((s) => ({ mastered: { ...s.mastered, [id]: { score, at: today() } }, days: { ...s.days, [today()]: true }, last: id })),
       setLast: (last) => set({ last }),
+      setPassiveLast: (passiveLast) => set({ passiveLast }),
       cycleSentenceMark: (id) => set((s) => {
         const sentenceMarks = { ...s.sentenceMarks };
         const previous = sentenceMarks[id];

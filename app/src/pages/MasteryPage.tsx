@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { loadLesson, loadMeta } from '../lib/contentLoader';
+import { loadLesson } from '../lib/contentLoader';
 import { speak, speakAsync, speakDialogueB, stopSpeak } from '../lib/tts';
 import { onPlaybackExit } from '../lib/playbackLifecycle';
 import { useProgressStore } from '../stores/useProgressStore';
@@ -8,8 +8,8 @@ import { useReviewStore } from '../stores/useReviewStore';
 import { useSettingsStore } from '../stores/useSettingsStore';
 import type { Lesson } from '../types/lesson';
 import { useListeningTarget } from '../hooks/useListeningTarget';
-import { LISTENING_TARGETS, targetLines, type ListeningItem, type ListeningTarget } from '../lib/listeningTargets';
-import ListeningTargetSelector from '../components/ListeningTargetSelector';
+import { LISTENING_TARGETS, targetLines, type ListeningItem } from '../lib/listeningTargets';
+import { useLessonMeta } from '../hooks/useLessonMeta';
 import Icon from '../components/Icon';
 import ShadowPractice from '../components/ShadowPractice';
 
@@ -45,17 +45,18 @@ function usePlayAll(turns: ListeningItem[]) {
 }
 
 export default function MasteryPage() {
-  const [params, setParams] = useSearchParams();
-  const [meta, setMeta] = useState<Awaited<ReturnType<typeof loadMeta>>>([]);
-  const id = params.get('id') ?? meta[0]?.id ?? '';
+  const [params] = useSearchParams();
+  const { meta: loadedMeta } = useLessonMeta();
+  const meta = loadedMeta ?? [];
+  const prog = useProgressStore();
+  const id = params.get('id') ?? prog.last ?? meta[0]?.id ?? '';
   const [lesson, setLesson] = useState<Lesson | null | undefined>(undefined);
-  const { target, setTarget } = useListeningTarget();
+  const { target } = useListeningTarget();
   const [stage, setStage] = useState<Stage>(0);
   const [quiz, setQuiz] = useState<{ correct: number; total: number } | null>(null);
   const [recall, setRecall] = useState<{ correct: number; total: number } | null>(null);
   const [finished, setFinished] = useState(false);
   const [shadowDone, setShadowDone] = useState(false);
-  const prog = useProgressStore();
   const review = useReviewStore();
 
   const reset = useCallback(() => {
@@ -67,7 +68,6 @@ export default function MasteryPage() {
     setShadowDone(false);
   }, []);
 
-  useEffect(() => { void loadMeta().then(setMeta); }, []);
   useEffect(() => {
     let active = true;
     reset();
@@ -79,12 +79,6 @@ export default function MasteryPage() {
   const turns = useMemo(() => lesson ? targetLines(lesson, target) : [], [lesson, target]);
   const targetLabel = LISTENING_TARGETS.find(([value]) => value === target)?.[1];
   const all = usePlayAll(turns);
-
-  const changeTarget = (next: ListeningTarget) => {
-    if (next === target) return;
-    setTarget(next);
-    reset();
-  };
 
   const totalScore = quiz && recall
     ? Math.round(((quiz.correct / Math.max(1, quiz.total)) + (recall.correct / Math.max(1, recall.total))) * 50)
@@ -111,16 +105,6 @@ export default function MasteryPage() {
         {done && <span className="rounded-full bg-green-100 px-2 py-0.5 text-xs text-green-800">{done.score}점</span>}
       </div>
 
-      <div className="flex flex-wrap gap-2">
-        <label className="text-sm font-semibold">
-          과 선택
-          <select value={lesson.id} onChange={(e) => setParams({ id: e.target.value, source: target }, { replace: true })} className="mt-1 block rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-normal">
-            {meta.map((m) => <option key={m.id} value={m.id}>Vol.{m.vol} · {m.no}과 · {m.titleKo}</option>)}
-          </select>
-        </label>
-      </div>
-
-      <ListeningTargetSelector value={target} onChange={changeTarget} enabled={(value) => targetLines(lesson, value).length > 0} />
       <p className="text-xs text-slate-500">{targetLabel} · {turns.length}문장</p>
 
       <ol className="grid grid-cols-3 gap-1" aria-label="진행 단계">
