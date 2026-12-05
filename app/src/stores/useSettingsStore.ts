@@ -14,8 +14,6 @@ export type SettingsData = {
   theme: Theme;
   /** 편하게 듣기 재생 중 터치를 막아 화면 이동을 방지한다. */
   passiveLock: boolean;
-  /** 간단 모드: 어르신용으로 꼭 필요한 기능만 보여 준다. */
-  simpleMode: boolean;
   ttsVolume: number;
   wifiOnlyDownloads: boolean;
   autoDownload: boolean;
@@ -46,7 +44,6 @@ export const STUDY_SETTING_DEFAULTS = {
   showIpa: true,
   theme: 'light' as Theme,
   passiveLock: false,
-  simpleMode: true,
   ttsVolume: 1,
   wifiOnlyDownloads: false,
   autoDownload: true,
@@ -77,7 +74,6 @@ type S = SettingsData & {
   setBlueLight: (v: BlueLight) => void;
   setTheme: (v: Theme) => void;
   setPassiveLock: (v: boolean) => void;
-  setSimpleMode: (v: boolean) => void;
   setTtsVolume: (v: number) => void;
   setWifiOnlyDownloads: (v: boolean) => void;
   setAutoDownload: (v: boolean) => void;
@@ -111,7 +107,6 @@ export const useSettingsStore = create<S>()(
       setBlueLight: (blueLight) => set({ blueLight }),
       setTheme: (theme) => set({ theme }),
       setPassiveLock: (passiveLock) => set({ passiveLock }),
-      setSimpleMode: (simpleMode) => set({ simpleMode }),
       setTtsVolume: (ttsVolume) => set({ ttsVolume }),
       setWifiOnlyDownloads: (wifiOnlyDownloads) => set({ wifiOnlyDownloads }),
       setAutoDownload: (autoDownload) => set({ autoDownload }),

@@ -75,7 +75,6 @@ export default function LessonPage() {
     setPlaying(null);
   }), [cancel]);
   const settings = useSettingsStore();
-  const simple = settings.simpleMode;
   const setLast = useProgressStore((state) => state.setLast);
   const activeStage = playing?.sequence?.stage;
   const stage = activeStage == null ? undefined : LISTENING_STAGES[activeStage];
@@ -279,7 +278,7 @@ export default function LessonPage() {
       </header>
 
       <div ref={follow.controlsRef} role="group" aria-label="학습 도구" className="sticky z-20 flex flex-wrap items-center gap-2 bg-paper py-1">
-        <button type="button" onClick={() => playCurrent(true)} className={`min-h-11 rounded-full border-2 border-brand px-4 text-sm font-semibold whitespace-nowrap ${stage ? 'bg-brand text-white' : 'bg-white text-brand'} ${simple ? 'hidden' : ''}`} aria-pressed={!!stage} disabled={!lines.length}>
+        <button type="button" onClick={() => playCurrent(true)} className={`min-h-11 rounded-full border-2 border-brand px-4 text-sm font-semibold whitespace-nowrap ${stage ? 'bg-brand text-white' : 'bg-white text-brand'}`} aria-pressed={!!stage} disabled={!lines.length}>
           <span className="inline-flex items-center gap-1"><Icon name={stage ? 'stop' : 'repeat'} size={14} /> {stage ? '학습 듣기 멈추기' : `${TAB_NAMES[tab]} ${LISTENING_STAGES.length}단계 학습 듣기`}</span>
         </button>
         <button type="button" onClick={() => playCurrent()} className={`min-h-11 rounded-full border-2 border-brand px-4 text-sm font-semibold whitespace-nowrap shadow-sm ${sequencePlaying ? 'bg-white text-brand' : 'bg-brand text-white'}`} aria-pressed={sequencePlaying} disabled={!lines.length}>
@@ -318,7 +317,7 @@ export default function LessonPage() {
       {!stage && settings.showEn && (
         <p className="text-xs text-slate-600">영어 단어를 누르면 뜻과 발음을 볼 수 있어요.</p>
       )}
-      {!simple && !stage && tabDialogs.length > 0 && (
+      {!stage && tabDialogs.length > 0 && (
         <p className="text-xs text-slate-600">이해도 표시를 누르면 ✓ 이해했어요, ? 헷갈려요, ! 다시 볼래요 순서로 바뀌어요. !에서 한 번 더 누르면 표시가 지워져요. <Link to="/review#sentence-marks-heading" className="font-semibold text-brand underline">표시한 문장 보기</Link></p>
       )}
 
@@ -376,9 +375,9 @@ export default function LessonPage() {
       )}
 
       <nav className="flex items-center justify-between gap-3 border-t border-slate-200 pt-4">
-        {prev ? <Link to={`/lesson/${prev.id}`} className={`rounded-full border border-slate-200 px-4 py-2 text-sm ${simple ? 'min-h-12 inline-flex items-center px-6 text-base' : ''}`}>← 이전</Link> : <span />}
-        <Link to="/path" className={`text-sm text-slate-500 underline ${simple ? 'text-base' : ''}`}>목차</Link>
-        {next ? <Link to={`/lesson/${next.id}`} className={`rounded-full bg-brand px-4 py-2 text-sm font-semibold text-white ${simple ? 'min-h-12 inline-flex items-center px-6 text-base' : ''}`}>다음 →</Link> : <span />}
+        {prev ? <Link to={`/lesson/${prev.id}`} className={`rounded-full border border-slate-200 px-4 py-2 text-sm`}>← 이전</Link> : <span />}
+        <Link to="/path" className={`text-sm text-slate-500 underline`}>목차</Link>
+        {next ? <Link to={`/lesson/${next.id}`} className={`rounded-full bg-brand px-4 py-2 text-sm font-semibold text-white`}>다음 →</Link> : <span />}
       </nav>
       {word && (
         <WordSheet
