@@ -29,6 +29,7 @@ export default function OfflineAudioSettings() {
   const [counts, setCounts] = useState<Record<number, number>>({});
   const [selected, setSelected] = useState<number>();
   const [busy, setBusy] = useState<Job['kind'] | 'stopping'>();
+  const [deleted, setDeleted] = useState<{ done: number; total: number }>();
   const [notice, setNotice] = useState('');
   const [loadError, setLoadError] = useState(false);
   const [attempt, setAttempt] = useState(0);
@@ -37,15 +38,35 @@ export default function OfflineAudioSettings() {
   useEffect(() => {
     if (!supported) return;
     let active = true;
+    let timer: number | undefined;
+    let rowsRef: AudioVolume[] | undefined;
     void loadAudioCatalog()
       .then(async (rows) => {
         const saved = await getStoredAudioCounts(rows);
         if (!active) return;
+        rowsRef = rows;
         setVolumes(rows);
         setCounts(saved);
       })
       .catch(() => { if (active) setLoadError(true); });
-    return () => { active = false; };
+    // 자동 저장·다른 화면의 변경도 반영한다. 파일마다 이벤트가 오므로 묶어서 읽는다.
+    const onChanged = () => {
+      if (timer !== undefined || !rowsRef) return;
+      timer = window.setTimeout(async () => {
+        timer = undefined;
+        if (!active || !rowsRef || current.current) return;
+        try {
+          const saved = await getStoredAudioCounts(rowsRef);
+          if (active && !current.current) setCounts(saved);
+        } catch { /* 다음 이벤트에서 다시 읽는다 */ }
+      }, 500);
+    };
+    window.addEventListener('speak-audio-changed', onChanged);
+    return () => {
+      active = false;
+      window.clearTimeout(timer);
+      window.removeEventListener('speak-audio-changed', onChanged);
+    };
   }, [attempt, supported]);
 
   useEffect(() => () => {
@@ -107,7 +128,13 @@ export default function OfflineAudioSettings() {
           : incomplete ? '일부 음원을 받지 못했어요. 연결을 확인하고 다시 시도해 주세요.'
           : rows.length === 1 ? `${rows[0].vol}권 음원을 저장했어요.` : `${rows.length}권 음원을 저장했어요.`;
       } else {
-        for (const row of rows) await deleteStoredAudioVolume(row, job.controller.signal);
+        const grand = rows.reduce((sum, row) => sum + row.files.length, 0);
+        let before = 0;
+        setDeleted({ done: 0, total: grand });
+        for (const row of rows) {
+          await deleteStoredAudioVolume(row, job.controller.signal, (done) => setDeleted({ done: before + done, total: grand }));
+          before += row.files.length;
+        }
         message = rows.length === 1 ? `${rows[0].vol}권에서 내려받은 음원을 지웠어요.` : `전체 ${rows.length}권의 내려받은 음원을 지웠어요.`;
       }
     } catch {
@@ -126,6 +153,7 @@ export default function OfflineAudioSettings() {
       if (current.current === job) {
         current.current = null;
         setBusy(undefined);
+        setDeleted(undefined);
         setNotice(message);
       }
       pwa.releaseOfflineDownload();
@@ -150,7 +178,7 @@ export default function OfflineAudioSettings() {
             <input type="checkbox" checked={wifiOnly} onChange={(event) => setWifiOnly(event.target.checked)} className="accent-brand" />
             Wi-Fi에서만 음원 받기
           </label>
-          {voiceMode === 'recorded' && totalSaved === 0 && <p role="status" className="rounded-xl bg-amber-50 p-3 text-sm text-amber-900">녹음 음성을 선택했지만 저장된 음원이 아직 없어요. 아래 ‘전체 받기’나 권별 받기로 저장하면 오프라인에서도 들려요. 저장 전에는 인터넷이 연결돼 있어야 재생돼요.</p>}
+          {voiceMode === 'recorded' && !autoDownload && !busy && totalSaved === 0 && <p role="status" className="rounded-xl bg-amber-50 p-3 text-sm text-amber-900">녹음 음성을 선택했지만 저장된 음원이 아직 없어요. 아래 ‘전체 받기’나 권별 받기로 저장하면 오프라인에서도 들려요. 저장 전에는 인터넷이 연결돼 있어야 재생돼요.</p>}
           {wifiOnly && !connectionKnown && <p className="text-xs text-slate-600">이 기기는 연결 종류를 알 수 없어 Wi-Fi 여부를 확인하지 못해요. 모바일 데이터에서는 직접 받지 않도록 주의해 주세요.</p>}
           <div className="space-y-2 rounded-xl border border-slate-200 p-3">
             <p className="text-sm font-medium">전체 {totalSaved.toLocaleString()}/{totalFiles.toLocaleString()}개 저장됨</p>
@@ -193,11 +221,21 @@ export default function OfflineAudioSettings() {
                 {saved > 0 && <button type="button" disabled={!!busy} className="rounded-full border border-slate-300 px-3 py-2 text-sm font-semibold disabled:opacity-50" onClick={() => void run([volume], 'delete')}>저장 삭제</button>}
               </div>
               {saved > 0 && voiceMode === 'device' && (
-                <button type="button" className="text-sm font-semibold text-brand underline" onClick={() => setVoiceMode('recorded')}>녹음 음성으로 듣기</button>
+                <button type="button" className="text-sm font-semibold text-brand underline" onClick={() => { if (!autoDownload) setAutoDownload(true); setVoiceMode('recorded'); }}>녹음 음성으로 듣기</button>
               )}
             </>
           ) : <p className="text-sm text-slate-600">이 권은 내려받을 수 있는 음원이 아직 없어요.</p>}
-          {busy === 'delete' && <p role="status" className="text-sm text-slate-600">저장 음원을 지우는 중…</p>}
+          {busy === 'delete' && (() => {
+            const percent = deleted?.total ? Math.round((deleted.done / deleted.total) * 100) : 0;
+            return (
+              <div role="status" className="space-y-1">
+                <div className="h-2 w-full overflow-hidden rounded-full bg-slate-200" role="progressbar" aria-label="음원 삭제 진행률" aria-valuemin={0} aria-valuemax={100} aria-valuenow={percent}>
+                  <div className="h-full bg-brand transition-[width]" style={{ width: `${percent}%` }} />
+                </div>
+                <p className="text-sm text-slate-600">지우는 중 {percent}%</p>
+              </div>
+            );
+          })()}
           {notice && <p role="status" className="text-sm text-slate-600">{notice}</p>}
           <p className="text-xs text-slate-600">저장한 MP3는 녹음 음성 모드에서 들을 수 있어요. 설정을 나가면 다운로드는 멈추고, 받은 파일은 남아요.</p>
         </>

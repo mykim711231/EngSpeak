@@ -95,8 +95,19 @@ export function downloadAudioVolume(volume: AudioVolume, signal: AbortSignal, on
   }, signal);
 }
 
-export function deleteStoredAudioVolume(volume: AudioVolume, signal?: AbortSignal) {
+export function deleteStoredAudioVolume(
+  volume: AudioVolume,
+  signal?: AbortSignal,
+  onProgress?: (done: number, total: number) => void,
+) {
   return withVolumeLock(volume.vol, async () => {
-    await Promise.all(volume.files.map((file) => audioStore.delete(savedUrl(file, volume.vol))));
+    const batchSize = 100;
+    const total = volume.files.length;
+    onProgress?.(0, total);
+    for (let i = 0; i < total && !signal?.aborted; i += batchSize) {
+      const files = volume.files.slice(i, i + batchSize);
+      await Promise.all(files.map((file) => audioStore.delete(savedUrl(file, volume.vol))));
+      onProgress?.(Math.min(i + batchSize, total), total);
+    }
   }, signal);
 }
