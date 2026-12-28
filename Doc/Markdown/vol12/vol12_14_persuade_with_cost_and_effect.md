@@ -15,11 +15,11 @@ A는 운영 책임자, B는 재무 분석가 Ms. Rivera입니다. 배송 차량 
   - 배송 차량에 세 가지 선택지가 있습니다. 2년 동안 하이브리드 10대를 리스하는 것을 추천합니다.
 - **B** Why not go electric now?
   - 왜 지금 전기차로 가지 않나요?
-- **A** The upfront cost is lower, and we avoid building charging infrastructure. / If we had depot charging, electric would win on operating cost.
+- **A** The upfront cost is lower, and we avoid building charging infrastructure. / If we had charging at the depot, electric would have lower operating costs.
   - 초기 비용이 낮고 충전 설비 공사도 피할 수 있습니다. 차고에 충전 시설이 있었다면 전기차가 운영 비용에서 이겼을 겁니다.
 - **B** What's the cost difference, and the risk?
   - 비용 차이와 위험은 어떻게 되나요?
-- **A** Hybrids run about eighty thousand a year; electric is a hundred twenty thousand in year one, then ninety after that. / Hybrids are proven and can be resold, but electric depends on a charger build we haven't approved.
+- **A** The hybrids cost about eighty thousand a year; the electric fleet costs a hundred twenty thousand in year one, then ninety thousand a year after that. / Hybrids are proven and can be resold, but electric depends on a charger build we haven't approved.
   - 하이브리드는 연간 약 8만 달러이고, 전기차는 첫해 12만 달러, 이후에는 9만 달러입니다. 하이브리드는 검증됐고 재판매도 가능하지만, 전기차는 아직 승인되지 않은 충전 설비에 의존합니다.
 - **B** What are you asking for today?
   - 오늘 무엇을 요청하시나요?
@@ -38,7 +38,7 @@ A는 운영 책임자, B는 재무 분석가 Ms. Rivera입니다. 배송 차량 
   - 수입안은 리드 타임이 4주 더 듭니다. 디자인이 바뀌면 6개월치 재고를 떠안게 됩니다.
 - **B** What's the break-even if we order in bulk?
   - 대량 주문하면 손익분기점은 어떻게 되나요?
-- **A** Imported is cheaper only above ten thousand boxes a quarter. / We use six thousand.
+- **A** The imported boxes are cheaper only above ten thousand a quarter. / We use six thousand.
   - 수입안은 분기 1만 상자 이상일 때만 더 쌉니다. 우리는 6천 상자를 씁니다.
 - **B** So local wins on flexibility, not price. / What do you need approved?
   - 그럼 현지안이 가격이 아니라 유연성에서 이기네요. 무엇을 승인받으시겠어요?
@@ -51,7 +51,7 @@ A는 운영 책임자, B는 재무 분석가 Ms. Rivera입니다. 배송 차량 
   - 2년 동안 하이브리드 10대를 리스하는 것을 추천합니다.
 - Hybrids run about eighty thousand a year.
   - 하이브리드는 연간 약 8만 달러입니다.
-- If we had depot charging, electric would win on operating cost.
+- If we had charging at the depot, electric would have lower operating costs.
   - 차고에 충전 시설이 있었다면 전기차가 운영 비용에서 이겼을 겁니다.
 - Approval for the two-year lease, with a review in twelve months.
   - 2년 리스 승인과 12개월 뒤 검토입니다.
@@ -77,7 +77,7 @@ A는 운영 책임자, B는 재무 분석가 Ms. Rivera입니다. 배송 차량 
 
 ## 문장 구조와 바꿔 말하기
 
-- 대화 문장 · If we had depot charging, electric would win on operating cost.
+- 대화 문장 · If we had charging at the depot, electric would have lower operating costs.
 - 문장 구조 · `If`(조건) + `we had depot charging`(과거형 조건절) + `,` + `electric would win`(주어 + would + 동사원형) + `on operating cost`(비교 기준)
 - 뜻과 어순 · G16의 가정법 과거는 현재 사실의 반대를 상상합니다. 지금은 충전 시설이 없으므로 `If we had ...`를 쓰고, 결과는 `would win`으로 받습니다. G17과 함께 쓰면 비용, 편익, 위험, 시점을 근거로 추천을 만듭니다. 먼저 `We have three options`로 선택지를 제시하고, `I'd recommend ...`로 결론을 먼저 말합니다. 이어서 `The upfront cost is lower`, `Electric could save more after year one`, `The risk is ...`로 근거를 붙입니다. 조건은 `but only if charging is built`처럼 명시하고, 마지막은 `I'm asking for ...`로 결정 요청을 분명히 합니다. `stage the decision`은 결정을 단계로 나누다, `lock in`은 장기간 확정하다, `conditional`은 조건부라는 뜻입니다. 추천이 조건부라면 `We revisit electric`처럼 재검토 시점을 함께 말해야 설득력이 생깁니다.
 - 바꿔 말하기 · 추천을 바꿀 때는 `I'd recommend a one-year pilot before a full lease.`, 조건을 붙일 때는 `If the charger grant comes through, electric becomes the better case.`, 결정을 요청할 때는 `I'm asking for approval of the pilot, not the full rollout.`이라고 해 보세요.

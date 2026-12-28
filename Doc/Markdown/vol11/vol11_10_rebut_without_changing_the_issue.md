@@ -17,8 +17,8 @@ A는 Dana, B는 Ravi입니다. 회사에서 주 4일 근무 시범 도입을 두
   - 주장을 제대로 이해했는지 확인할게. 근거가 약하니 여기서 위험을 감수할 가치가 없다는 거지.
 - **A** Exactly. / If it didn't work there, why would it work for us?
   - 맞아. 거기서 안 됐는데 왜 우리에게는 되겠어?
-- **B** That's a fair question. / The strongest version is that the results may not transfer to our kind of work.
-  - 타당한 질문이야. 가장 강한 형태로 말하면, 결과가 우리 업무 방식에 그대로 적용되지 않을 수 있다는 거지.
+- **B** That's a fair question. / Your strongest point is that the results may not transfer to our kind of work.
+  - 타당한 질문이야. 네가 말한 핵심은 그 결과가 우리 업무 방식에 그대로 적용되지 않을 수 있다는 거지.
 - **A** Right. / So what's your answer?
   - 맞아. 그래서 네 답은 뭐야?
 - **B** The overseas study measured output in manufacturing. / Our work is project-based, so the same metric may not apply.

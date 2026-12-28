@@ -21,11 +21,11 @@ A는 Elena(면접관), B는 Sam(지원자)입니다. Elena가 지원 동기를 �
   - 업무 범위가 제가 4년간 해 온 일과 맞습니다. 팀이 작아서 영향이 바로 보입니다. 그리고 이미 제가 잘 아는 시장에 진출하고 계십니다.
 - **A** Which of those matters most?
   - 그중 무엇이 가장 중요한가요?
-- **B** The scope. / I've been doing the analysis; I want the decision.
+- **B** The scope. / I've been doing the analysis; I want to make the decisions.
   - 업무 범위입니다. 지금까지 분석을 해 왔는데, 이제 결정을 하고 싶습니다.
 - **A** What would you need from us?
-  - 저희에게 무엇이 필요하신가요?
-- **B** A clear decision lane and early feedback. / That's it.
+  - 저희에게 무엇을 기대하시나요?
+- **B** Clarity on which decisions I own and early feedback. / That's it.
   - 명확한 의사결정 권한과 이른 피드백입니다. 그게 전부입니다.
 
 ### 2. 촉박한 마감일에 결론부터 답하기

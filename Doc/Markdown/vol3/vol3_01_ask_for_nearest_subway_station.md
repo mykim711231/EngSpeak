@@ -228,7 +228,7 @@
 - **B** Do the turnstiles take cards, or do I need cash?
   - 개찰구에서 카드가 되나요, 아니면 현금이 필요한가요?
 - **A** Cards work fine. Just tap at the gate.
-  - 카드도 잘 돼요. 개찰구에서 대기만 하면 돼요.
+  - 카드도 잘 돼요. 개찰구에서 카드만 대면 돼요.
 - **B** Great, I'll follow the walkway.
   - 좋아요, 통로를 따라갈게요.
 

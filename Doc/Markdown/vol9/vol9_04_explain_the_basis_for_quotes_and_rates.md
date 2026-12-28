@@ -32,8 +32,8 @@ A는 Pinecrest의 담당 리드 Maya이고, B는 Harbor Market 재무 책임자 
 
 - **A** You asked what the testing hours actually cover.
   - 테스트 시간이 실제로 무엇을 포함하는지 물으셨죠.
-- **B** Yes. Five days seems long to me.
-  - 네. 5일은 저에게 길게 느껴집니다.
+- **B** Yes. Ninety hours seems like a lot.
+  - 네. 90시간이면 꽤 많은 것 같은데요.
 - **A** It covers device testing on twelve phones, two rounds of fixes, and a final regression pass.
   - 12종 휴대폰 기기 테스트, 두 차례 수정, 최종 회귀 테스트를 포함합니다.
 - **B** And the payment schedule?

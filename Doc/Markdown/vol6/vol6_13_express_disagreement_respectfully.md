@@ -26,7 +26,7 @@ A와 B는 친구 넷이 함께 떠나는 여행을 준비합니다. A는 차를 
 - **A** Exactly. / And we can split it four ways, / so it won't hit anyone too hard.
   - 바로 그거야. 그리고 넷이 나눠 내면 아무도 부담이 크지 않아.
 - **B** Okay. / I'm still not thrilled about the price, / but I can live with that plan.
-  - 좋아. 가격이 마음에 썩 드는 건 아니지만, 그 계획이면 받아들일 수 있어.
+  - 좋아. 가격이 썩 마음에 들지는 않지만, 그 계획은 받아들일 수 있어.
 
 ### 2. 모임 장소를 두고 의견이 다를 때
 

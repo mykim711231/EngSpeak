@@ -21,7 +21,7 @@ A는 Nadia(중재자), B는 Sam(제품 책임자)입니다. 제품팀은 주간 
   - 맞아요. 지원팀은 우리가 티켓 부담을 신경 쓰지 않는다고 생각하는데, 그건 사실이 아니에요.
 - **A** I've heard from them that predictable releases matter more than the exact interval. / They want fewer surprise escalations.
   - 지원팀에게는 정확한 주기보다 예측 가능한 배포가 더 중요하다고 들었습니다. 갑작스러운 에스컬레이션을 줄이고 싶어 해요.
-- **B** We could give them a fixed weekly window. / That's not the same as monthly.
+- **B** We could give them a fixed weekly window. / That would still be more often than once a month.
   - 고정된 주간 배포 시간대를 주면 됩니다. 그건 월간과는 다르죠.
 - **A** That sounds like common ground: a predictable schedule with a shorter interval. / I'd like to propose a two-week trial with a shared dashboard.
   - 공통점이 보이네요. 더 짧은 주기지만 예측 가능한 일정입니다. 공유 대시보드와 함께 2주 시범 운영을 제안하고 싶습니다.
@@ -40,7 +40,7 @@ A는 Nadia(중재자), B는 Sam(제품 책임자)입니다. 제품팀은 주간 
   - 맞아요. 개발팀은 우리가 계속 범위를 늘린다고 생각하지만, 우리는 흐름을 끝내려고 기능을 줄이고 있어요.
 - **A** I heard they need the API stable before they build screens. / Is that compatible?
   - 개발팀은 화면을 만들기 전에 API가 안정적이어야 한다고 하던데, 양립 가능한가요?
-- **B** If the API freezes first, we can design against it. / That's a fair order.
+- **B** If the API freezes first, we can design against it. / That sounds like the right order.
   - API가 먼저 고정되면 그에 맞춰 디자인할 수 있습니다. 그건 공정한 순서예요.
 
 ## 핵심 문장

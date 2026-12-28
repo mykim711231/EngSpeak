@@ -13,7 +13,7 @@ A는 Priya, B는 Marcus입니다. 학군의 등교 시간을 8시 30분으로 �
 
 - **A** I think the district should push start times back to 8:30.
   - 학군이 등교 시간을 8시 30분으로 늦춰야 한다고 생각해.
-- **B** I get the sleep research. / My concern is what it does to practice and games.
+- **B** I understand what the sleep research says. / My concern is what it does to practice and games.
   - 수면 연구는 이해해. 내 걱정은 훈련과 경기 일정에 어떤 영향을 주느냐야.
 - **A** That's a fair point. / You'd lose an hour of daylight for practice in the fall.
   - 타당한 지적이야. 가을에는 해가 떠 있을 때 연습할 수 있는 시간이 한 시간 줄겠네.
@@ -32,7 +32,7 @@ A는 Priya, B는 Marcus입니다. 학군의 등교 시간을 8시 30분으로 �
 
 - **A** The city wants to turn the lot on Fifth Street into a small park.
   - 시가 5번가 주차장을 작은 공원으로 바꾸려 해.
-- **B** I like the idea, / but that lot is where the evening market parks.
+- **B** I like the idea, / but that's where the evening market vendors park.
   - 생각은 좋지만, 그 주차장은 저녁 시장 차량이 주차하는 곳이야.
 - **A** That's a fair point. / Vendors would lose their usual spot.
   - 타당한 지적이야. 상인들이 늘 쓰던 자리를 잃겠네.

@@ -28,12 +28,12 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 사촌에게 자전거를 빌려준 �
 - **B** That's probably the right move.
   - 그게 맞는 것 같아.
 
-### 2. bring과 take를 헷갈렸을 때
+### 2. buy와 bring을 헷갈렸을 때
 
-- **A** I brought some snacks to the party—sorry, I mean I took them.
-  - 내가 파티에 간식을 가져왔어—아니, 가져갔어.
-- **B** Got it. / You took snacks to the party.
-  - 알겠어. 파티에 간식을 가져갔구나.
+- **A** I bought some snacks for the party—sorry, I mean I brought them.
+  - 파티 간식을 샀어—아니, 가져왔어.
+- **B** Got it. / You brought snacks to the party.
+  - 알겠어. 파티에 간식을 가져왔구나.
 - **A** Right. / And I accidentally took home someone else's jacket.
   - 맞아. 그리고 실수로 다른 사람 재킷을 집에 가져갔어.
 - **B** Oh no. / Do you know whose it is?

@@ -30,17 +30,17 @@ A는 Jisoo, B는 Ethan입니다. Jisoo가 토요일 근무를 대신해 달라�
 
 ### 2. 근무 교대 확정하기
 
-- **A** Hey, I checked. I can take your Saturday shift.
+- **B** Hey, I checked. I can take your Saturday shift.
   - 어, 확인해 봤어. 네 토요일 근무 내가 들어갈 수 있어.
-- **B** Seriously? Thank you so much.
+- **A** Seriously? Thank you so much.
   - 진짜? 정말 고마워.
-- **A** No problem. Do you think you could take my Sunday?
+- **B** No problem. Do you think you could take my Sunday shift?
   - 괜찮아. 그런데 네가 내 일요일 근무를 대신해 줄 수 있어?
-- **B** I was wondering when you'd ask. Yeah, I can.
+- **A** I was wondering when you'd ask. Yeah, I can.
   - 언제 물어보나 했어. 응, 할 수 있어.
-- **A** You're a lifesaver. Dinner's on me.
+- **B** You're a lifesaver. Dinner's on me.
   - 네가 날 살렸다. 저녁은 내가 살게.
-- **B** Just don't make it a habit.
+- **A** Just don't make it a habit.
   - 그냥 습관으로 만들지는 마.
 
 ## 핵심 문장

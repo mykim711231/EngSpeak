@@ -38,8 +38,8 @@ A는 Pinecrest의 비즈니스 분석가 Jisoo이고, B는 Harbor Market 운영 
   - 그럼 이렇게 적겠습니다. 주문은 99퍼센트의 경우 60초 안에 표시됩니다.
 - **B** That's fair. What about when the connection drops?
   - 타당합니다. 연결이 끊기면요?
-- **A** Then the tablet is queued and synced when it reconnects. Shall I add that as a second criterion?
-  - 그러면 태블릿에 대기되었다가 다시 연결되면 동기화됩니다. 두 번째 기준으로 추가할까요?
+- **A** Then orders are queued and synced to the tablet when it reconnects. Shall I add that as a second criterion?
+  - 그러면 주문을 대기열에 두었다가 태블릿이 다시 연결되면 동기화합니다. 두 번째 기준으로 추가할까요?
 - **B** Yes, please. That one matters on busy weekends.
   - 네, 부탁합니다. 바쁜 주말에는 그게 중요합니다.
 

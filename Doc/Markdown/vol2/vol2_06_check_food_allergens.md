@@ -40,8 +40,12 @@ B는 땅콩 알레르기가 있다고 말한 뒤 주문 전에 수프 재료를 
   - 알려 주셔서 감사해요. 치킨 파스타는 어떤가요?
 - **A** It doesn't contain shellfish, but it's made in the same kitchen.
   - 조개류는 안 들어가지만 같은 주방에서 만들어요.
-- **B** I understand. I'll have the chicken pasta.
-  - 알겠어요. 치킨 파스타로 할게요.
+- **B** Could you check the risk of cross-contact with the kitchen?
+  - 주방에 알레르기 성분이 섞일 위험이 있는지 확인해 주실래요?
+- **A** I can't confirm that it's safe from cross-contact.
+  - 알레르기 성분이 섞이지 않는다고 확답하기는 어려워요.
+- **B** Thanks for checking. I'll skip that one, too.
+  - 확인해 주셔서 감사해요. 그것도 주문하지 않을게요.
 
 ## 핵심 문장
 

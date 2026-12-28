@@ -38,8 +38,8 @@ A의 휴대전화 배터리가 거의 다 닳았습니다. 수업 전에 B에게
   - 사실, 달걀 두 개도 나눠 주실 수 있나요?
 - **B** Sure. I'll bring them over now.
   - 네. 지금 가져다드릴게요.
-- **A** Thanks so much. I'll return them tomorrow.
-  - 정말 고마워요. 내일 돌려드릴게요.
+- **A** Thanks so much. I'll replace them tomorrow.
+  - 정말 고마워요. 내일 새로 사다 드릴게요.
 - **B** No rush. Good luck with the cake!
   - 천천히 하세요. 케이크 잘 만들어요!
 

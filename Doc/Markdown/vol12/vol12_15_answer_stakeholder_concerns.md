@@ -15,9 +15,9 @@ A는 CFO Maya, B는 Sam(고객 환불 정책 책임자)입니다. Sam이 200달�
   - 200달러 이하 자동 환불을 제안하시는 거죠. 사람들이 악용하지 못하게 무엇이 막나요?
 - **B** Three controls: repeat-refund limits, order history, and a manual review above the threshold.
   - 세 가지 통제가 있습니다. 반복 환불 제한, 주문 이력, 기준액 초과 시 수동 검토입니다.
-- **A** What does it cost us in leakage?
+- **A** How much do we lose to refunds made in error?
   - 누수 비용은 얼마나 되나요?
-- **B** About two percent of refund value in the pilot. / That's less than the manual review cost we remove.
+- **B** About two percent of refund value in the pilot. / That's less than what we'd save by removing manual reviews.
   - 시범 운영에서 환불액의 약 2퍼센트입니다. 우리가 없애는 수동 검토 비용보다 적습니다.
 - **A** And legal is worried about inconsistent treatment. / How do you answer that?
   - 법무는 일관성 없는 처리를 우려합니다. 어떻게 답하시겠어요?
@@ -66,7 +66,7 @@ A는 CFO Maya, B는 Sam(고객 환불 정책 책임자)입니다. Sam이 200달�
   - 표현이 달라져도 답은 같아야 합니다.
 - About two percent of refund value leaked in the pilot.
   - 시범 운영에서 환불액의 약 2퍼센트가 누수됐습니다.
-- That's less than the manual review cost we remove.
+- That's less than what we'd save by removing manual reviews.
   - 우리가 없애는 수동 검토 비용보다 적습니다.
 - The threshold is published, and exceptions are logged.
   - 기준액은 공개되고 예외는 기록됩니다.

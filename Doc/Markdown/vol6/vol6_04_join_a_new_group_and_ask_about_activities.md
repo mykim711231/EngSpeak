@@ -39,7 +39,7 @@ A는 도예 모임을 운영하는 사람이고 B는 도서관에서 전단을 �
 - **B** How do you choose the books? / Do members vote?
   - 책은 어떻게 정하나요? 회원들이 투표하나요?
 - **A** We take turns suggesting a title, / then the group votes.
-  - 돌아가면서 책을 추천하고, 그다음 모임에서 투표해요.
+  - 돌아가면서 책을 추천하고, 그다음 다 같이 투표해요.
 - **B** Sounds easy enough. / Could I sit in on the next meeting before joining?
   - 괜찮네요. 가입 전에 다음 모임에 참관해 봐도 될까요?
 

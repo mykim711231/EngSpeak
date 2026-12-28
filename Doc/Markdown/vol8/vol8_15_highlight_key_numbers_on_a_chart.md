@@ -38,7 +38,7 @@ A는 데이터 분석가 Maya이고 B는 매니저 Daniel입니다. Maya가 주�
   - 3월입니다. 매출이 9만 달러에서 7만 2천 달러로 떨어졌고, 대부분 일회성 환불 때문이었습니다.
 - **B** Can we treat that as a trend?
   - 그걸 추세로 봐도 될까요?
-- **A** Not really. / The refund and a seasonal slowdown happened together, / so the two are hard to tell apart. / Still, recurring revenue has held steady, / which suggests the base is stable.
+- **A** Not really. / The refund and a seasonal slowdown happened together, / so their separate effects are hard to estimate. / Still, recurring revenue has held steady, / which suggests the base is stable.
   - 그렇지는 않습니다. 환불과 계절적 둔화가 함께 일어나서 두 요인을 구분하기 어렵습니다. 그래도 반복 매출은 꾸준히 유지돼서 기본 고객층은 안정적이라는 걸 보여 줍니다.
 - **B** Understood. / I'll use the recurring number in the board update.
   - 알겠습니다. 이사회 보고에는 반복 매출 수치를 쓰겠습니다.

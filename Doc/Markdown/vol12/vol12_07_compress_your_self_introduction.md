@@ -40,8 +40,8 @@ A는 Alex(지원자), B는 Dana(면접 코치)입니다. 네트워킹 행사 전
   - 할 수 있다는 걸 증명하는 결과야. 그다음 직무와 연결해.
 - **A** "I redesigned checkout and cut drop-off by a third. / I'm looking to do that on a product team that ships fast."
   - "결제 화면을 다시 설계해서 이탈률을 3분의 1로 줄였습니다. 빠르게 출시하는 제품 팀에서 그 일을 하고 싶습니다."
-- **B** That's a strong thirty seconds. / One result, clear scope, and a target.
-  - 훌륭한 30초야. 결과 하나, 분명한 범위, 그리고 목표가 있네.
+- **B** That's a strong thirty-second introduction. / One result, clear scope, and a target.
+  - 훌륭한 30초 자기소개야. 결과 하나, 분명한 범위, 그리고 목표가 있네.
 
 ## 핵심 문장
 

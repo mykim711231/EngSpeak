@@ -225,7 +225,7 @@ B는 일정이 바뀔 수 있어 운임 조건을 상담원에게 확인합니�
   - 업그레이드하면 덴버 경유가 바뀌나요?
 - **A** No, the connection stays the same.
   - 아니요, 연결편은 그대로예요.
-- **B** Is there a co-pay with the miles?
+- **B** Is there an extra fee for the upgrade?
   - 마일 외에 추가로 내는 금액이 있나요?
 - **A** Yes, there's a small fee plus the miles.
   - 네, 마일과 별도로 적은 수수료가 있어요.

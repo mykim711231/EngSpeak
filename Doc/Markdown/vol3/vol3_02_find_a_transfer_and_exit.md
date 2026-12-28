@@ -38,10 +38,10 @@ B는 박물관에 가려고 역 직원 A에게 갈아타는 곳과 나올 출구
   - 맞아요. 계단으로 올라가 건너편으로 가서 2번 승강장에서 기다리세요.
 - **B** How many stops is it to the museum?
   - 박물관까지 몇 정거장인가요?
-- **A** Three stops. The museum is at the rear of the train.
-  - 세 정거장이에요. 박물관은 열차 뒤쪽에 있어요.
-- **B** Rear of the train—got it.
-  - 열차 뒤쪽이군요. 알겠습니다.
+- **A** Three stops. Get off at Museum Station.
+  - 세 정거장이에요. 뮤지엄역에서 내리세요.
+- **B** Museum Station—got it.
+  - 뮤지엄역이군요. 알겠습니다.
 
 ## 핵심 문장
 
@@ -224,7 +224,7 @@ B는 박물관에 가려고 역 직원 A에게 갈아타는 곳과 나올 출구
 - **B** Then how do I get to the Green Line?
   - 그럼 그린 라인에는 어떻게 가나요?
 - **A** Exit the station, walk one block, and use the entrance on Fifth Street.
-  - 역 밖으로 나와 한 블록 걸은 뒤 파이프스 스트리트 입구를 이용하세요.
+  - 역 밖으로 나와 한 블록 걸은 뒤 피프스 스트리트 입구를 이용하세요.
 - **B** Will I have to pay again?
   - 다시 요금을 내야 하나요?
 - **A** No, just show your ticket at the gate.

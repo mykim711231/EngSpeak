@@ -15,7 +15,7 @@ A는 Maya(전략 책임자)이고, B는 Daniel(제품 관리자)입니다. Maya�
   - 우리가 플랫폼 전략이라고 할 때, 제품을 더 많이 내놓는다는 뜻이 아닙니다. 다른 사람의 제품이 고객을 만나는 장소를 만든다는 뜻입니다.
 - **B** So it's less like a store and more like a mall?
   - 그럼 가게라기보다 쇼핑몰에 가깝다는 거죠?
-- **A** Exactly. / A store controls what it sells; a mall sets the rules, the traffic, and the experience.
+- **A** Exactly. / A store controls what it sells; a mall sets the rules and shapes the flow of customers and their experience.
   - 정확합니다. 가게는 파는 물건을 통제하지만, 쇼핑몰은 규칙과 유동 인구, 경험을 설계합니다.
 - **B** Can you give an example from our own business?
   - 우리 사업에서 예를 하나 들어 주시겠어요?
@@ -257,7 +257,7 @@ A는 CFO, B는 Maya입니다. 발표 뒤 CFO가 "쇼핑몰이라면 누가 주�
 
 - 상대 음성 · I still don't understand what "platform strategy" means.
 - 힌트 · "가게가 아니라 쇼핑몰"이라는 비유를 쓰고, 규칙과 유동 인구의 차이를 설명하세요.
-- 예시 답변 · Think of it as a mall, not a single store. A store controls what it sells; a mall sets the rules, the traffic, and the experience. We're building the place where partners and customers meet.
+- 예시 답변 · Think of it as a mall, not a single store. A store controls what it sells; a mall sets the rules and shapes the flow of customers and their experience. We're building the place where partners and customers meet.
 - 확인 · 비유가 개념의 핵심 차이를 보여 주나요?
 
 ### 2. 구체적 사례로 연결하기

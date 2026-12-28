@@ -38,8 +38,8 @@ A는 차량 호출 기사이고 B는 호텔 입구에서 기다리는 승객입�
   - 네, 그런데 일방통행이라 북쪽에서 올게요.
 - **B** Okay. I'll stand near the flagpole so you can spot me.
   - 알겠습니다. 잘 보이시라고 깃대 근처에 서 있을게요.
-- **A** Great. Wave when you see a silver sedan.
-  - 좋아요. 은색 세단이 보이면 손 흔들어 주세요.
+- **A** Great. Wave when you see a gray sedan.
+  - 좋아요. 회색 세단이 보이면 손 흔들어 주세요.
 - **B** Will do.
   - 그럴게요.
 

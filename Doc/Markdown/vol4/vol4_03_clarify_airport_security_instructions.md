@@ -226,8 +226,8 @@ A는 보안 검색 직원이고 B는 가방 속 노트북을 어떻게 해야 �
   - 네, 금속 물품은 모두 바구니에 넣으세요.
 - **B** Will I get a pat-down after the scanner?
   - 검색대를 지나면 신체 검사를 받나요?
-- **A** Only if the scanner beeps.
-  - 검색대에서 소리가 날 때만요.
+- **A** It depends. The officer will let you know if a pat-down is needed.
+  - 상황에 따라 달라요. 신체 검사가 필요하면 직원이 알려 드릴 거예요.
 - **B** Understood. I'll put everything in the bin.
   - 알겠습니다. 모든 것을 바구니에 넣을게요.
 

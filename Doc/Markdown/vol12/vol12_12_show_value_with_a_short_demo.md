@@ -15,7 +15,7 @@ A는 Priya(시연자), B는 Marcus(잠재 고객)입니다. Priya가 회계 팀�
   - 대부분의 회계 팀은 아직 송장과 발주서를 손으로 대조합니다. 불일치 하나가 지급을 며칠씩 막을 수 있죠.
 - **B** So the problem is speed or accuracy?
   - 그럼 문제가 속도인가요, 정확성인가요?
-- **A** Both. / Let me show you one action: I'll drop this invoice in, and the system looks for the PO and the receipt.
+- **A** Both. / Let me show you one action: I'll upload this invoice, and the system will look for the PO and the receipt.
   - 둘 다입니다. 핵심 동작 하나만 보여 드리죠. 이 송장을 넣으면 시스템이 발주서와 영수증을 찾습니다.
 - **B** It's already suggesting a match?
   - 벌써 일치 항목을 제안하네요?

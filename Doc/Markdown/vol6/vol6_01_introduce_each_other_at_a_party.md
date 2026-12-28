@@ -39,7 +39,7 @@ A는 친구 제니의 파티에 온 손님이고 B도 같은 파티에 온 손�
 - **B** Nice to meet you, Alex. / I don't really know anyone here yet.
   - 만나서 반가워요, 알렉스. 아직 여기서 아는 사람이 거의 없어요.
 - **A** Don't worry. / Most people here are pretty friendly. / I'll show you around.
-  - 걱정 마세요. 여기 사람들은 대부분 친절해요. 제가 둘러보게 해 줄게요.
+  - 걱정 마세요. 여기 사람들은 대부분 친절해요. 제가 여기저기 안내해 드릴게요.
 - **B** That would help a lot. / I'm terrible at mingling on my own.
   - 그러면 정말 도움이 될 거예요. 저는 혼자 어울리는 걸 정말 못하거든요.
 

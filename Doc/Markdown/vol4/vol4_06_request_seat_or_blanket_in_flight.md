@@ -64,8 +64,8 @@ B가 비행기 안에서 추워 A 승무원에게 담요를 부탁합니다.
   - 저 자리에 앉는 분이 있나요?
 - Please stay in your assigned seat for now.
   - 지금은 지정된 좌석에 앉아 계세요.
-- I'll check after boarding.
-  - 탑승이 끝나면 확인할게요.
+- I'll check once everyone is seated.
+  - 모두 자리에 앉으면 확인할게요.
 - We don't have any empty seats right now.
   - 지금은 빈자리가 없어요.
 - Okay, I'll stay here.
@@ -153,7 +153,7 @@ B가 비행기 안에서 추워 A 승무원에게 담요를 부탁합니다.
 - 발음 (미국식 IPA) · /ˈæf.tɚ ˈbɔɹ.dɪŋ/
 - 뜻 · 승객이 다 탄 뒤에
 - 예문 · I'll check after boarding.
-- 번역 · 탑승이 끝나면 확인할게요.
+- 번역 · 모두 자리에 앉으면 확인할게요.
 
 ### empty seats
 
@@ -202,8 +202,8 @@ B가 빈 것처럼 보이는 통로 자리로 옮기고 싶어 승무원 A에게
   - 괜찮으세요?
 - **B** Yes. Is it possible to move to an aisle seat?
   - 네. 통로 자리로 옮길 수 있을까요?
-- **A** Please stay in your assigned seat for now. I'll check after boarding.
-  - 지금은 지정된 좌석에 앉아 계세요. 탑승이 끝나면 확인할게요.
+- **A** Please stay in your assigned seat for now. I'll check once everyone is seated.
+  - 지금은 지정된 좌석에 앉아 계세요. 모두 자리에 앉으면 확인할게요.
 - **B** Okay. Is anyone sitting there?
   - 알겠습니다. 저 자리에 앉는 분이 있나요?
 - **A** Yes, that seat is taken. We don't have any empty seats right now.

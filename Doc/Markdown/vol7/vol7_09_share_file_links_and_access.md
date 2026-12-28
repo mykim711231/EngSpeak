@@ -19,11 +19,11 @@ A는 링크를 받은 동료 Ryan이고 B는 파일을 공유하는 Jisoo입니�
   - 알겠어요. 업무용으로 어떤 이메일을 쓰는지 알려 주시겠어요?
 - **A** It's ryan.kim@ourcompany.com.
   - ryan.kim@ourcompany.com이에요.
-- **B** Got it. / What access level do you need—edit access or view?
+- **B** Got it. / What access level do you need—edit or view-only access?
   - 알겠어요. 어떤 권한이 필요하세요? 편집 권한인가요, 보기인가요?
 - **A** View is fine for now. / Could you tell me if I can download the files?
   - 지금은 보기만으로 충분해요. 파일을 다운로드할 수 있는지 알려 주시겠어요?
-- **B** Yes, viewing includes download. / I'll notify you when the new link is ready.
+- **B** Yes, view-only access includes downloading. / I'll notify you when the new link is ready.
   - 네, 보기 권한에 다운로드도 포함돼요. 새 링크가 준비되면 알려 드릴게요.
 - **A** Thanks. / Let me know if you need my employee ID.
   - 감사합니다. 직원 번호가 필요하면 알려 주세요.
@@ -36,7 +36,7 @@ A는 링크를 받은 동료 Ryan이고 B는 파일을 공유하는 Jisoo입니�
   - 새로 만들어 드릴게요.
 - **A** Could you give me editing rights this time?
   - 이번에는 편집 권한을 주시겠어요?
-- **B** Sure. / Do you want anyone else on the folder?
+- **B** Sure. / Do you want me to give anyone else access to the folder?
   - 네. 폴더에 다른 사람도 추가할까요?
 - **A** Please add my teammate Sam.
   - 제 동료 샘을 추가해 주세요.
@@ -51,7 +51,7 @@ A는 링크를 받은 동료 Ryan이고 B는 파일을 공유하는 Jisoo입니�
   - 업무용으로 어떤 이메일을 쓰는지 알려 주시겠어요?
 - Could you tell me if I can download the files?
   - 파일을 다운로드할 수 있는지 알려 주시겠어요?
-- What access level do you need—edit access or view?
+- What access level do you need—edit or view-only access?
   - 어떤 권한이 필요하세요? 편집 권한인가요, 보기인가요?
 - I'll notify you when the new link is ready.
   - 새 링크가 준비되면 알려 드릴게요.
@@ -234,7 +234,7 @@ A의 회사가 외부 링크를 차단해 폴더가 계속 열리지 않습니�
 ## 복습
 
 1. 필요한 접근 권한 수준을 묻는 문장을 고르세요.
-   - A. What access level do you need—edit access or view?
+   - A. What access level do you need—edit or view-only access?
    - B. Where is the folder?
    - C. Who wrote the report?
    - D. When is the meeting?

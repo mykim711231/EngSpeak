@@ -226,8 +226,8 @@ B는 전화로 방문 장소를 안내받지만 중간에 소리가 끊겨 마�
   - 사십팔 달러 오십 센트요.
 - **B** And did you say cash or card?
   - 그리고 현금이라고 하셨나요, 카드라고 하셨나요?
-- **A** Card is fine. Just tap here.
-  - 카드 괜찮아요. 여기 대 주세요.
+- **A** You can pay by card. Just tap here.
+  - 카드로 결제하실 수 있어요. 여기 대 주세요.
 - **B** Thanks for being patient.
   - 기다려 주셔서 감사합니다.
 

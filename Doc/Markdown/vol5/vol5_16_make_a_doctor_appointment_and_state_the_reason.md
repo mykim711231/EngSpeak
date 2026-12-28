@@ -205,8 +205,8 @@ B는 다음 날 열이 올라 같은 날 진료를 다시 요청합니다. A는 
   - 확인해 볼게요. 3시는 예약이 찼는데, 5시 40분에 넣어 드릴 수 있어요.
 - **B** Five forty is fine. / If my fever gets higher before then, / should I go to urgent care?
   - 5시 40분 괜찮아요. 그 전에 열이 더 오르면 응급 진료를 가야 하나요?
-- **A** If it goes above 103, yes. / Otherwise, come here at five forty / and wear a mask at the entrance.
-  - 화씨 103도가 넘으면 그러세요. 그렇지 않으면 5시 40분에 오시고, 입구에서 마스크를 써 주세요.
+- **A** Let me have a nurse help you with that. / If you have trouble breathing, / get emergency help right away.
+  - 간호사에게 안내를 요청할게요. 숨쉬기 어렵다면 즉시 응급 도움을 받으세요.
 - **B** Okay. / Do I need to bring anything besides my insurance card?
   - 알겠습니다. 보험 카드 외에 다른 것도 가져가야 하나요?
 - **A** Just your ID / and a list of any medications you're taking.

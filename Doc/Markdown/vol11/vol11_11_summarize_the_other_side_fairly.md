@@ -23,8 +23,8 @@ A는 Maya, B는 Alex입니다. 학교의 수업 중 휴대폰 사용을 전면 �
   - 공정하게 정리해 볼게. 전면 금지는 다수에게 도움이 될 수 있지만, 휴대폰에 가장 의지하는 학생들에게 해가 될 수 있다는 거지? 맞아?
 - **B** That's close. / I'd add that teachers already handle distraction in class.
   - 거의 맞아. 교사들이 이미 수업 중 산만함을 다루고 있다는 점도 덧붙이고 싶어.
-- **A** So the issue is enforcement, not phones. / For my part, I'd still start with a bell-to-bell rule, but with written exceptions for medical and translation use.
-  - 그럼 문제는 휴대폰 자체가 아니라 시행 방식이네. 나는 그래도 수업 시간 전체 규칙으로 시작하되, 의료와 번역 용도의 예외를 문서로 정하는 쪽이야.
+- **A** So the issue is how the rule is applied as well as which uses it allows. / For my part, I'd still start with a bell-to-bell rule, but with written exceptions for medical and translation use.
+  - 그럼 규칙을 어떻게 시행하고 어떤 사용을 허용할지가 쟁점이네. 나는 그래도 수업 시간 전체 규칙으로 시작하되, 의료와 번역 용도의 예외를 문서로 정하는 쪽이야.
 - **B** That's more workable than what I expected. / I could support that.
   - 생각보다 실행 가능하네. 그거라면 지지할 수 있어.
 
@@ -68,8 +68,8 @@ A는 Maya, B는 Alex입니다. 학교의 수업 중 휴대폰 사용을 전면 �
   - 금지는 그런 학생들에게 학교를 더 불편하게 만듭니다.
 - I'd add that teachers already handle distraction in class.
   - 교사들이 이미 수업 중 산만함을 다루고 있다는 점을 덧붙이고 싶습니다.
-- So the issue is enforcement, not phones.
-  - 그럼 문제는 휴대폰이 아니라 시행 방식입니다.
+- So the issue is how the rule is applied as well as which uses it allows.
+  - 그럼 규칙의 시행 방식과 허용할 사용 범위가 쟁점입니다.
 - That's more workable than what I expected.
   - 생각보다 실행 가능합니다.
 - You're saying the rule should be strict by default but flexible in practice.

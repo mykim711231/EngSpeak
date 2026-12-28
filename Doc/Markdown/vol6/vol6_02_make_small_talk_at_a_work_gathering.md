@@ -26,7 +26,7 @@ A는 회계팀의 이든이고 B는 재무팀의 프리야입니다. 두 사람�
 - **A** Fair enough. / Are you staying for dessert? / The cheesecake here is good.
   - 그렇겠네요. 디저트 드실 거예요? 여기 치즈케이크가 맛있어요.
 - **B** Definitely. / I skipped lunch / because I knew this dinner would be big.
-  - 그럼요. 이 저녁이 클 걸 알아서 점심을 건너뛰었어요.
+  - 그럼요. 저녁을 푸짐하게 먹을 줄 알아서 점심을 건너뛰었어요.
 
 ### 2. 옆자리 동료와 부서 이야기
 
@@ -54,7 +54,7 @@ A는 회계팀의 이든이고 B는 재무팀의 프리야입니다. 두 사람�
 - Are you staying for dessert?
   - 디저트 드실 거예요?
 - I skipped lunch because I knew this dinner would be big.
-  - 이 저녁이 클 걸 알아서 점심을 건너뛰었어요.
+  - 저녁을 푸짐하게 먹을 줄 알아서 점심을 건너뛰었어요.
 
 ### 확장 표현
 

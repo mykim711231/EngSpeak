@@ -197,21 +197,21 @@ A는 시장의 과일 판매자이고 B는 무게로 파는 사과를 삽니다.
 
 A가 진열대의 가격 표시가 봉투 전체 가격인지 개당 가격인지 확인합니다.
 
-- **A** Are these peaches two dollars?
+- **B** Are these peaches two dollars?
   - 이 복숭아는 2달러인가요?
-- **B** Yes, it's two dollars each.
+- **A** Yes, it's two dollars each.
   - 네, 개당 2달러예요.
-- **A** Oh, I thought it was the price for the whole bag.
+- **B** Oh, I thought it was the price for the whole bag.
   - 아, 한 봉투 전체 가격인 줄 알았어요.
-- **B** No, that sign is for each peach.
+- **A** No, that sign is for each peach.
   - 아니요, 그 표시는 복숭아 한 개 가격이에요.
-- **A** Okay. I'll take three, then.
+- **B** Okay. I'll take three, then.
   - 알겠어요. 그럼 세 개 살게요.
-- **B** Sure. That's six dollars.
+- **A** Sure. That's six dollars.
   - 네. 모두 육 달러입니다.
-- **A** Great. / Could I also get a bag?
+- **B** Great. / Could I also get a bag?
   - 좋아요. 봉투도 하나 주실래요?
-- **B** Sure. / Here you go.
+- **A** Sure. / Here you go.
   - 네. 여기요.
 
 가격 숫자만 보이면 `Is that per pound?`나 `Is that the price for the whole bag?`으로 가격의 기준을 확인할 수 있습니다.

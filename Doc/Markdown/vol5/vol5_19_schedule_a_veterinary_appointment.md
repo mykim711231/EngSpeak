@@ -23,8 +23,8 @@ A는 동물병원 접수 직원이고 B는 3일째 귀를 긁는 반려견을 �
   - 오늘 4시 30분에 진료할 수 있어요. 예방접종을 다 맞았는지 알려 주시겠어요?
 - **B** Yes, he had his rabies shot in March. / Do you need the record?
   - 네, 3월에 광견병 주사를 맞았어요. 기록이 필요한가요?
-- **A** Please bring it if you have it. / Also, don't feed him after noon / in case he needs a sedative.
-  - 있으면 가져와 주세요. 그리고 진정제가 필요할 경우를 대비해 정오 이후에는 먹이를 주지 마세요.
+- **A** Please bring it if you have it. / The vet will let you know / if he needs to fast beforehand.
+  - 있으면 가져와 주세요. 미리 금식해야 하는지는 수의사가 알려 드릴 거예요.
 - **B** Okay. / Could you tell me / how long the visit usually takes?
   - 알겠습니다. 진료가 보통 얼마나 걸리는지 알려 주시겠어요?
 
@@ -209,8 +209,8 @@ B는 강아지 귀 상태가 나빠져 더 이른 시간으로 바꿀 수 있는
   - 진찰비는 60달러이고, 치료비로 40달러 이상이 더 들 수 있어요.
 - **B** That helps. / Do you know / if I should go to an emergency clinic instead?
   - 도움이 되네요. 대신 응급 동물병원에 가야 하는지 아세요?
-- **A** If he stops eating or his ear starts bleeding, yes. / Otherwise, two fifteen should be fine.
-  - 밥을 먹지 않거나 귀에서 피가 나면 그렇게 하세요. 그렇지 않으면 2시 15분이면 괜찮을 거예요.
+- **A** Let me check with the vet / about whether he needs to be seen sooner.
+  - 더 일찍 진료를 받아야 하는지 수의사에게 확인해 볼게요.
 - **B** Okay. / I'll be there with his record from the other clinic.
   - 알겠습니다. 다른 병원에서 받은 기록을 가지고 갈게요.
 

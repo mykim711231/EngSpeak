@@ -11,7 +11,7 @@
 
 A는 매니저 Maya이고 B는 직원 Jisoo입니다. Maya가 발표를 칭찬한 뒤 슬라이드에 대한 개선 의견을 전하고, Jisoo가 예시와 다음 행동을 확인합니다.
 
-- **A** Jisoo, your presentation landed well with the client. / I also have one improvement point.
+- **A** Jisoo, your presentation landed well with the client. / I also have one suggestion for improvement.
   - 지수 씨, 발표가 고객에게 잘 전달됐어요. 개선할 점도 하나 있어요.
 - **B** Thank you. / I'm glad it landed well.
   - 감사합니다. 잘 전달돼서 다행이에요.

@@ -25,8 +25,8 @@ A는 Jina, B는 Marcus입니다. 두 사람은 같은 동네에 사는 친구로
   - 주민 대다수가 지지한다는 문장은? 여론조사라도 있었어?
 - **A** No number in the article. / She just wrote that residents "seem supportive."
   - 기사에 숫자는 없어. "지지하는 것처럼 보인다"고만 썼어.
-- **B** Then I'd file that under claim, not fact. / We'd need the actual polling data before repeating it.
-  - 그럼 그건 사실이 아니라 주장으로 분류해야지. 우리가 옮겨 말하려면 실제 조사 자료가 필요해.
+- **B** Then I'd treat that as a claim we haven't checked. / We'd need the actual polling data before repeating it.
+  - 그럼 그건 아직 확인되지 않은 주장으로 봐야지. 우리가 옮겨 말하려면 실제 조사 자료가 필요해.
 
 ### 2. 공원 조명 기사
 

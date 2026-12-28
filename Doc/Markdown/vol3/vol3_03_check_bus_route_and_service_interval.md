@@ -224,8 +224,8 @@ B가 서 있는 정류장의 전광판에 다음 차가 취소됐다고 나옵�
   - 그래도 도서관 근처에 서나요?
 - **A** The closest stop will be two blocks past it.
   - 가장 가까운 정류장은 도서관을 두 블록 지난 곳이에요.
-- **B** How long is the detour?
-  - 우회 구간은 얼마나 길어요?
+- **B** How much extra time will that take?
+  - 그러면 시간이 얼마나 더 걸리나요?
 - **A** Maybe ten extra minutes.
   - 아마 10분쯤 더 걸릴 거예요.
 - **B** That's fine. I'll walk back from there.

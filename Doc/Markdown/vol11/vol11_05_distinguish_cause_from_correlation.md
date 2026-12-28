@@ -23,8 +23,8 @@ A는 Nia, B는 Ben입니다. 두 사람은 동네 계획 모임에서 공유 킥
   - 시가 주요 도로 두 곳의 제한속도를 낮췄어. 그것이 감소의 일부를 설명할 수 있어.
 - **B** And crash reporting changed in 2023, / so the counts may not be comparable.
   - 그리고 2023년에 사고 신고 방식이 바뀌었어. 그래서 집계를 그대로 견주기 어려울 수 있어.
-- **A** So the correlation is real, but causation is unproven.
-  - 그럼 상관관계는 실제지만 인과관계는 입증되지 않았네.
+- **A** So the timing lines up, but causation is unproven.
+  - 그럼 시기는 겹치지만 인과관계는 입증되지 않았네.
 - **B** Exactly. / The trend is encouraging, but to show cause, we'd need to compare similar streets.
   - 바로 그거야. 추세는 고무적이지만, 원인을 보이려면 비슷한 거리들을 비교해야 해.
 

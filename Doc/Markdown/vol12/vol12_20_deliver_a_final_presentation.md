@@ -13,9 +13,9 @@ A는 발표자, B는 경영진입니다. 고객 온보딩 지연을 주제로 �
 
 - **A** Our onboarding takes twelve days, and a third of new customers drop off before day five. / I'll cover the evidence, the options, and the ask.
   - 온보딩에 12일이 걸리고, 신규 고객의 3분의 1이 5일째가 되기 전에 이탈합니다. 근거, 대안, 요청 순서로 말씀드리겠습니다.
-- **B** Could you tell us what the evidence is that speed is the cause?
+- **B** What evidence do we have that speed is the cause?
   - 속도가 원인이라는 근거가 무엇인지 말씀해 주시겠어요?
-- **A** Customers who finish in seven days retain twenty percent better. / The drop-off clusters around step three, the document upload.
+- **A** Customers who finish in seven days have a twenty percent higher retention rate. / The drop-off clusters around step three, the document upload.
   - 7일 안에 끝낸 고객은 유지율이 20퍼센트 더 높습니다. 이탈은 3단계, 서류 업로드에 집중됩니다.
 - **B** What are the options, and what do you recommend?
   - 대안은 무엇이고, 무엇을 권하시나요?
@@ -34,7 +34,7 @@ A는 발표자, B는 경영진입니다. 고객 온보딩 지연을 주제로 �
   - 지원 적체가 6개월 만에 두 배가 됐습니다. 원인, 대안, 요청 순서로 말씀드리겠습니다.
 - **B** What's the evidence for the cause?
   - 원인에 대한 근거가 뭔가요?
-- **A** Ticket volume grew fifteen percent, but staffing stayed flat. / The gap is capacity, not demand alone.
+- **A** Ticket volume grew fifteen percent, but staffing stayed flat. / The gap is between capacity and demand.
   - 티켓 양은 15퍼센트 늘었는데 인력은 그대로였습니다. 격차는 수요만이 아니라 처리 능력입니다.
 - **B** What do you recommend?
   - 무엇을 권하시나요?
@@ -49,9 +49,9 @@ A는 발표자, B는 경영진입니다. 고객 온보딩 지연을 주제로 �
 
 - Our onboarding takes twelve days, and a third of new customers drop off before day five.
   - 온보딩에 12일이 걸리고, 신규 고객의 3분의 1이 5일째가 되기 전에 이탈합니다.
-- Could you tell us what the evidence is that speed is the cause?
+- What evidence do we have that speed is the cause?
   - 속도가 원인이라는 근거가 무엇인지 말씀해 주시겠어요?
-- Customers who finish in seven days retain twenty percent better.
+- Customers who finish in seven days have a twenty percent higher retention rate.
   - 7일 안에 끝낸 고객은 유지율이 20퍼센트 더 높습니다.
 - I'm asking for approval of the six-week pilot.
   - 6주 시범 운영 승인을 요청합니다.
@@ -249,7 +249,7 @@ A는 경영진, B는 발표자입니다. "경쟁사 도구를 사면 되지 않�
 - 1번 · A
 - 2번 · 먼저 업로드를 자동화하고 6주 동안 측정하며, 유지율이 움직이지 않으면 중단합니다.
 - 3번 · 구매가 더 빠르지만 업체의 업로드 흐름에 묶이기 때문입니다. 직접 구축하면 대체 경로와 데이터를 유지할 수 있습니다.
-- 4번 · `Our onboarding takes twelve days, and a third of customers drop off before day five. Customers who finish in seven days retain twenty percent better. We could automate the upload, add a checklist, or both. I'd automate first and measure for six weeks. The risk is vendor dependency, so we'd keep a manual fallback. I'm asking for approval of the pilot.`
+- 4번 · `Our onboarding takes twelve days, and a third of customers drop off before day five. Customers who finish in seven days have a twenty percent higher retention rate. We could automate the upload, add a checklist, or both. I'd automate first and measure for six weeks. The risk is vendor dependency, so we'd keep a manual fallback. I'm asking for approval of the pilot.`
 
 ## 듣고 답하기
 

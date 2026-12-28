@@ -25,7 +25,7 @@ A는 프로젝트 리드 Maya이고 B는 팀원 Jisoo입니다. 회의를 마무
   - 알겠습니다. 언제 다시 확인하면 좋을지 알려 주시겠어요?
 - **A** Let's do a quick sync Thursday morning. / I'll send an invite.
   - 목요일 오전에 짧게 맞춰 봐요. 제가 초대를 보낼게요.
-- **B** Perfect. / I'll have the update ready by then.
+- **B** Perfect. / I'll have a draft of the update ready by then.
   - 좋아요. 그때까지 업데이트를 준비해 둘게요.
 
 ### 2. 회의 직후 메모 정리하기
@@ -53,8 +53,8 @@ A는 프로젝트 리드 Maya이고 B는 팀원 Jisoo입니다. 회의를 마무
   - 디자인 파일은 언제 준비되는지 아세요?
 - Could you tell me when we should check in again?
   - 언제 다시 확인하면 좋을지 알려 주시겠어요?
-- I'll have the update ready by then.
-  - 그때까지 업데이트를 준비해 둘게요.
+- I'll have a draft of the update ready by then.
+  - 그때까지 업데이트 초안을 준비해 둘게요.
 
 ### 확장 표현
 
@@ -269,5 +269,5 @@ A는 프로젝트 리드 Maya이고 B는 팀원 Jisoo입니다. 회의를 마무
 
 - 상대 음성 · Let's do a quick sync Thursday morning.
 - 힌트 · 언제 다시 확인하면 좋을지 묻고, 그때까지 준비하겠다고 답하세요.
-- 예시 답변 · Perfect. I'll have the update ready by then.
+- 예시 답변 · Perfect. I'll have a draft of the update ready by then.
 - 확인 · 일정을 받아들이고 준비 완료 시점을 말했나요?
